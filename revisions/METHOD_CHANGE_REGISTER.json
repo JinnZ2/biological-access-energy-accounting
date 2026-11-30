@@ -56,6 +56,21 @@
     "scripts/validate_registers.py",
     "PREREGISTRATION.md"
    ]
+  },
+  {
+   "change_id": "MC-004",
+   "date": "2026-11-30",
+   "source": "outside-input/2026-11-30-chatgpt-verification-note/",
+   "accepted_by": "forwarded by the project originator without further text; implemented as tightened verification requirements, no rule or architecture change",
+   "implemented_by": "Perplexity Computer",
+   "summary": "V-002 split into separate EIA and LLNL checks. V-003 requires a NIST PDF-versus-HTML comparison with three possible outcomes. All obligations get a closure rule; the validator rejects CLOSED without closure evidence and V-002 CLOSED while either institution is open.",
+   "files_changed": [
+    "registers/MEASUREMENT_REGIME_REGISTER.json",
+    "registers/UNKNOWN_REGISTER.json",
+    "scripts/validate_registers.py",
+    "tests/test_validator_catches_zero.py",
+    "READING_NOTES.md"
+   ]
   }
  ]
 }

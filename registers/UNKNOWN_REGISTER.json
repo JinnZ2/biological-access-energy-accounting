@@ -34,7 +34,8 @@
    "review_condition": "next discovery pass",
    "resolution_status": "UNRESOLVED",
    "dated_notes": [
-    "2026-11-30: Decision O-9 (U01): keep the EIA and LLNL Btu definitions UNRESOLVED until authoritative documentation establishes which definition applies. Status changed from NOT_REPORTED to UNRESOLVED."
+    "2026-11-30: Decision O-9 (U01): keep the EIA and LLNL Btu definitions UNRESOLVED until authoritative documentation establishes which definition applies. Status changed from NOT_REPORTED to UNRESOLVED.",
+    "2026-11-30: V-002 now requires the Btu definition to be verified separately for EIA and LLNL. EIA documentation alone does not resolve LLNL's definition; required_evidence above is kept as originally written. Source: ChatGPT note, outside-input/2026-11-30-chatgpt-verification-note/."
    ]
   },
   {
@@ -414,7 +415,8 @@
    "review_condition": "next pass",
    "resolution_status": "UNRESOLVED",
    "dated_notes": [
-    "2026-11-30: Decision O-9 (U02): the footnote inconsistency is preserved as observed. No correction made and no intended reference inferred. Note: T-003's earlier wording 'may be mis-rendered' is kept as written and is not adopted as a finding."
+    "2026-11-30: Decision O-9 (U02): the footnote inconsistency is preserved as observed. No correction made and no intended reference inferred. Note: T-003's earlier wording 'may be mis-rendered' is kept as written and is not adopted as a finding.",
+    "2026-11-30: V-003 now requires comparing the NIST PDF with the HTML pages, to tell a source-document inconsistency from a rendering or transcription error. No outcome assumed. Source: ChatGPT note, outside-input/2026-11-30-chatgpt-verification-note/."
    ]
   }
  ]

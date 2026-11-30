@@ -169,19 +169,63 @@
    "obligation_id": "V-001",
    "subject": "EIA captured-energy methodology document (October 2023 update)",
    "why": "T-006 convention provenance currently rests on LLNL's description",
-   "status": "OPEN"
+   "status": "OPEN",
+   "closure_rule": "Remains OPEN until primary-source evidence supports closure. CLOSED requires closure_evidence naming the primary document(s), version or retrieval date, and location.",
+   "closure_evidence": [],
+   "dated_notes": [
+    "2026-11-30: closure rule added from outside-input/2026-11-30-chatgpt-verification-note/ (ChatGPT), added by Perplexity Computer."
+   ]
   },
   {
    "obligation_id": "V-002",
    "subject": "EIA and LLNL Btu definition",
    "why": "U-001",
-   "status": "OPEN"
+   "status": "OPEN",
+   "closure_rule": "Remains OPEN until primary-source evidence supports closure. CLOSED requires closure_evidence naming the primary document(s), version or retrieval date, and location.",
+   "closure_evidence": [],
+   "dated_notes": [
+    "2026-11-30: per-institution requirement added from outside-input/2026-11-30-chatgpt-verification-note/ (ChatGPT), added by Perplexity Computer. V-002 closes only when both per-institution checks close."
+   ],
+   "per_institution_checks": [
+    {
+     "institution": "EIA",
+     "status": "OPEN",
+     "evidence": []
+    },
+    {
+     "institution": "LLNL",
+     "status": "OPEN",
+     "evidence": []
+    }
+   ],
+   "requirement": "Verify the Btu definition separately for EIA and for LLNL. Agreement of published conversion factors after rounding is not evidence that both use the same definition, and evidence about one institution does not close the other."
   },
   {
    "obligation_id": "V-003",
    "subject": "NIST SP 811 PDF footnote for the quad row",
    "why": "U-021",
-   "status": "OPEN"
+   "status": "OPEN",
+   "closure_rule": "Remains OPEN until primary-source evidence supports closure. CLOSED requires closure_evidence naming the primary document(s), version or retrieval date, and location.",
+   "closure_evidence": [],
+   "dated_notes": [
+    "2026-11-30: PDF-versus-HTML comparison added from outside-input/2026-11-30-chatgpt-verification-note/ (ChatGPT), added by Perplexity Computer. No outcome is assumed."
+   ],
+   "requirement": "Compare the original NIST SP 811 PDF with the HTML pages (B.8 and footnotes) for the quad row's footnote marker and the footnote it resolves to.",
+   "documents_to_compare": [
+    {
+     "document": "NIST SP 811 PDF",
+     "status": "NOT_RETRIEVED"
+    },
+    {
+     "document": "NIST HTML B.8 and footnotes pages",
+     "status": "OBSERVED 2026-11-30 (U-021)"
+    }
+   ],
+   "possible_outcomes": [
+    "SOURCE_DOCUMENT_INCONSISTENCY (PDF shows the same mismatch)",
+    "RENDERING_OR_TRANSCRIPTION_ERROR (PDF differs from HTML)",
+    "UNDETERMINED"
+   ]
   }
  ]
 }

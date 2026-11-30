@@ -73,3 +73,11 @@ Written by Perplexity Computer.
 - U01 and U02 in the decision are the existing U-001 and U-021.
 - The T-006 field `physical_quantities_excluded` is derived from the convention's stated definition as LLNL reports it. It is not drawn from EIA's own document, which has not been retrieved (V-001).
 - No T02_EMPIRICAL transformation exists yet. The first one will come from conditionally convertible pairs such as fuel volume to energy.
+
+## 2026-11-30 — ChatGPT note on verification obligations (`outside-input/2026-11-30-chatgpt-verification-note/`)
+
+Recorded by Perplexity Computer. ChatGPT's statements are checked in that folder's `PROVENANCE.md`.
+- V-002 previously allowed one EIA document to close the Btu question for LLNL as well (U-001's required evidence names EIA only). It now has separate EIA and LLNL checks, and the validator rejects V-002 CLOSED while either is open.
+- V-003 previously named only the PDF. It now requires a PDF-versus-HTML comparison and lists three possible outcomes, none assumed.
+- ChatGPT says U01/U02 were its proposed identifiers. The O-9 text does not say who proposed them; this is recorded as ChatGPT's claim only.
+- ChatGPT states it reviewed screenshots only and did not verify the three underlying sources. Its agreement is not verification of V-001 to V-003.

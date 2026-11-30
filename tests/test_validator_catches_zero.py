@@ -45,6 +45,21 @@ class ValidatorNegative(unittest.TestCase):
         r = self._run_with("TRANSFORMATION_REGISTER.json", m)
         self.assertNotEqual(r.returncode, 0); self.assertIn("T04 application needs", r.stdout)
 
+    def _v(self, o, vid):
+        return next(v for v in o["verification_obligations"] if v["obligation_id"] == vid)
+
+    def test_closed_obligation_without_evidence_fails(self):
+        def m(o): self._v(o, "V-003")["status"] = "CLOSED"
+        r = self._run_with("MEASUREMENT_REGIME_REGISTER.json", m)
+        self.assertNotEqual(r.returncode, 0); self.assertIn("CLOSED without closure_evidence", r.stdout)
+
+    def test_v002_closed_on_one_institution_fails(self):
+        def m(o):
+            v = self._v(o, "V-002"); v["status"] = "CLOSED"; v["closure_evidence"] = ["EIA document"]
+            c = v["per_institution_checks"][0]; c["status"] = "CLOSED"; c["evidence"] = ["EIA document"]
+        r = self._run_with("MEASUREMENT_REGIME_REGISTER.json", m)
+        self.assertNotEqual(r.returncode, 0); self.assertIn("per-institution check is open", r.stdout)
+
     def test_clean_registers_pass(self):
         r = subprocess.run([sys.executable, str(ROOT / "scripts/validate_registers.py")], capture_output=True, text=True)
         self.assertEqual(r.returncode, 0, r.stdout)

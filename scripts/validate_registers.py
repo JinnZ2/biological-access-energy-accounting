@@ -110,6 +110,15 @@ for g in reg.get("regimes", []):
     for t in g["applicable_transformations"]:
         if t not in tids:
             errors.append(f"{g['regime_id']}: dangling transformation {t}")
+for v in reg.get("verification_obligations", []):
+    vid = v["obligation_id"]
+    if v["status"] == "CLOSED" and not v.get("closure_evidence"):
+        errors.append(f"{vid}: CLOSED without closure_evidence (primary-source rule, MC-004)")
+    for c in v.get("per_institution_checks", []):
+        if c["status"] == "CLOSED" and not c.get("evidence"):
+            errors.append(f"{vid}/{c['institution']}: CLOSED without evidence")
+    if v.get("per_institution_checks") and v["status"] == "CLOSED" and any(c["status"] != "CLOSED" for c in v["per_institution_checks"]):
+        errors.append(f"{vid}: CLOSED while a per-institution check is open (MC-004)")
 
 text = "".join((R / f).read_text() for f in sorted(p.name for p in R.glob("*.json")))
 for ref in set(re.findall(r"\bU-\d{3}\b", text)) - uids:
