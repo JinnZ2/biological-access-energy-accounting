@@ -27,7 +27,10 @@
    "revalidation_triggers": [
     "Btu variant confirmed differently (U-001)"
    ],
-   "current_validity_status": "VALID for T-001; CONDITIONAL for T-002/T-003 pending U-001"
+   "current_validity_status": "VALID for T-001; CONDITIONAL for T-002/T-003 pending U-001",
+   "dated_notes": [
+    "2026-11-30: NIST footnote 9 gives Btu_IT = 1.055 055 852 62 kJ exactly; the 'not marked exact' wording above refers to the rounded B.8 table entry. T-002 and T-003 now store the exact factor. The status is still CONDITIONAL on U-001, because the Btu variant LLNL/EIA use is unknown."
+   ]
   },
   {
    "regime_id": "MR-002",

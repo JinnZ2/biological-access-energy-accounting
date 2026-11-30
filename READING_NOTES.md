@@ -45,3 +45,21 @@ Written by Perplexity Computer.
 Reconciling §11 against existing contents:
 - The work order §13 list had no physical-expenditure register. One was added (`PHYSICAL_EXPENDITURE_REGISTER.json`) so that each quantity is stored once and referenced by id, which is what §8 and MI08 require.
 - `FINANCIAL_TRANSFER_REGISTER.json` from the §13 list is still not created, because no financial records have been extracted yet. Monetary sources stay in the source register as category B.
+
+## 2026-11-30 — ChatGPT note on conversion types (`outside-input/2026-11-30-chatgpt-conversion-note/`)
+
+Written by Perplexity Computer.
+
+| # | Claim (ChatGPT) | Status | Check |
+|---|---|---|---|
+| 1 | Exact, empirical and model-derived conversions should be kept separate | Partly already present | The denominator classes D02, D03 and D04 cover the same ground for unit pairs, and BAEA-001's own D03 example is fuel volume to energy. What was missing was a per-conversion field. That field is now `conversion_basis` in `TRANSFORMATION_REGISTER.json`. |
+| 2 | "1 kWh = 3.6 MJ" is exact | Holds | NIST SP 811 B.8 boldface (exact) |
+| 3 | Record the NIST publication version | Done, with a limit | The pages state no SP 811 edition. Recorded: page dates (B.8 created 2016-02-01, updated 2025-08-18) and the footnotes page's statement that Appendix B is essentially the 1995 Edition's |
+| 4 | "I haven't independently verified the specific constants" | Accurate for ChatGPT | Perplexity Computer checked the constants against the NIST pages; see below |
+
+Correction found while checking (an error by Perplexity Computer):
+- T-002 and T-003 stored the rounded B.8 factor (1.055 056) and were marked `exact: false`. NIST footnote 9 states the IT Btu is exactly 1.055 055 852 62 kJ. Both entries now store the exact factor and keep the listed rounded value beside it.
+- The Btu variant is still unknown (U-001), so the conversion is exact only once the variant is fixed.
+
+Not fitted:
+- T-006 (3,412 Btu/kWh) is the exact kWh→Btu_IT conversion, rounded (3,412.14). It is used as a primary-energy accounting convention, which is none of the three types. Left UNRESOLVED as O-9.

@@ -392,6 +392,24 @@
    "candidate_measurement_method": "n.a.",
    "review_condition": "next discovery pass",
    "resolution_status": "NOT_TESTED"
+  },
+  {
+   "unknown_id": "U-021",
+   "associated_node": "T-003",
+   "associated_relationship": "NIST B.8 quad row",
+   "variable": "Which footnote applies to the quad row",
+   "expected_units": "n.a.",
+   "reason_unknown": "Marker 11 on B.8 resolves to a kilocalorie footnote on the footnotes page",
+   "source_search_history": [
+    "2026-11-30 NIST B.8 and footnotes pages"
+   ],
+   "known_lower_bound": null,
+   "known_upper_bound": null,
+   "dependent_calculations": [],
+   "required_evidence": "NIST SP 811 PDF",
+   "candidate_measurement_method": "n.a.",
+   "review_condition": "next pass",
+   "resolution_status": "UNRESOLVED"
   }
  ]
 }

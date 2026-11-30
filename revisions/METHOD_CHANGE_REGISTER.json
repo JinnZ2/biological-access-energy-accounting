@@ -25,6 +25,21 @@
     "L5-v1 (ChatGPT notes)",
     "L7-v1 (BAEA-001 \u00a74)"
    ]
+  },
+  {
+   "change_id": "MC-002",
+   "date": "2026-11-30",
+   "source": "outside-input/2026-11-30-chatgpt-conversion-note/",
+   "accepted_by": "not yet decided by the originator; implemented as a field, not a rule change",
+   "implemented_by": "Perplexity Computer",
+   "summary": "conversion_basis (EXACT / EMPIRICAL / MODEL_DERIVED / UNRESOLVED) and a NIST reference with page dates added to each transformation. T-002 and T-003 corrected from rounded to exact factors (NIST footnote 9). T-006 left UNRESOLVED (O-9). U-021 added.",
+   "files_changed": [
+    "registers/TRANSFORMATION_REGISTER.json",
+    "registers/UNKNOWN_REGISTER.json",
+    "scripts/validate_registers.py",
+    "PREREGISTRATION.md (O-9 added)",
+    "READING_NOTES.md"
+   ]
   }
  ]
 }

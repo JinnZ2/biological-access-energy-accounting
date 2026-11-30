@@ -53,6 +53,10 @@ for p in den.get("pairs", []):
 tr = load("TRANSFORMATION_REGISTER.json") or []
 tids = {t["transformation_id"] for t in tr}
 for t in tr:
+    if t.get("conversion_basis") not in {"EXACT", "EMPIRICAL", "MODEL_DERIVED", "UNRESOLVED"}:
+        errors.append(f"{t['transformation_id']}: conversion_basis {t.get('conversion_basis')} invalid")
+    if t.get("conversion_basis") == "EXACT" and not t.get("nist_reference"):
+        errors.append(f"{t['transformation_id']}: EXACT conversion needs a cited reference with version/date")
     if t["class"] not in classes:
         errors.append(f"{t['transformation_id']}: class {t['class']} not declared")
 

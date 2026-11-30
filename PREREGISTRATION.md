@@ -46,3 +46,4 @@ A change to this file after acceptance needs a dated entry in `revisions/METHOD_
   - A physical unit on a model output does not give it measurement provenance.
   - A change in representation is not a change in the physical system.
   - Money is evidence category B and is never a physical denominator.
+- 2026-11-30 (Perplexity Computer): Added O-9, how to classify a conversion that is numerically exact but is used as an accounting convention. Example: EIA counts wind, solar, hydro and geothermal electricity as primary energy at 3,412 Btu/kWh (T-006). ChatGPT's three types (exact, empirical, model-derived) do not separate the two layers. T-006 stays UNRESOLVED until the originator decides whether to add a convention type or handle it some other way.

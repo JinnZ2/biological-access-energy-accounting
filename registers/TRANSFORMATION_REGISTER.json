@@ -7,27 +7,65 @@
   "class": "D02",
   "exact": true,
   "source_url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
-  "note": "NIST SP 811 Appendix B.8 marks this factor exact."
+  "note": "NIST SP 811 Appendix B.8 marks this factor exact.",
+  "conversion_basis": "EXACT",
+  "nist_reference": {
+   "publication": "NIST Special Publication 811, Guide for the Use of the SI (online Extended Contents)",
+   "edition": "n.a. on page; Appendix B stated to be essentially the same as Appendix B of the 1995 Edition (footnotes page)",
+   "page_dates": "B.8 page created 2016-02-01, updated 2025-08-18",
+   "retrieved": "2026-11-30",
+   "table": "Appendix B.8",
+   "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+   "quoted": "kilowatt hour (kW·h) → joule (J): 3.6 E+06, boldface (exact)"
+  },
+  "precision": "exact"
  },
  {
   "transformation_id": "T-002",
   "from": "Btu_IT",
   "to": "J",
-  "factor": 1055.056,
+  "factor": 1055.05585262,
   "class": "D02",
-  "exact": false,
+  "exact": true,
   "source_url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
-  "note": "NIST lists 1.055 056 E+03, not marked exact (rounded). Which Btu variant LLNL/EIA use is unverified (U-001)."
+  "note": "Exact for Btu_IT. Whether LLNL/EIA use Btu_IT or another Btu (e.g. Btu_th, based on cal_th = 4.184 J exactly per the same footnote) is still unknown (U-001). The conversion is exact only once the variant is fixed. Corrected 2026-11-30: the earlier entry stored the rounded listed factor and was marked exact: false.",
+  "factor_listed_by_nist": 1055.056,
+  "conversion_basis": "EXACT",
+  "precision": "exact by definition; B.8 lists rounded 1.055 056 E+03",
+  "nist_reference": {
+   "publication": "NIST Special Publication 811, Guide for the Use of the SI (online Extended Contents)",
+   "edition": "n.a. on page; Appendix B stated to be essentially the same as Appendix B of the 1995 Edition (footnotes page)",
+   "page_dates": "B.8 page created 2016-02-01, updated 2025-08-18",
+   "retrieved": "2026-11-30",
+   "table": "Appendix B.8 row + footnote 9",
+   "url": [
+    "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+    "https://www.nist.gov/pml/special-publication-811/nist-guide-si-footnotes"
+   ],
+   "quoted": "Footnote 9: 'the exact conversion factor for the International Table Btu is 1.055 055 852 62 kJ' (IT calorie = 4.1868 J, 1956)."
+  }
  },
  {
   "transformation_id": "T-003",
   "from": "quad (1e15 Btu_IT)",
   "to": "J",
-  "factor": 1.055056e+18,
+  "factor": 1.05505585262e+18,
   "class": "D02",
-  "exact": false,
+  "exact": true,
   "source_url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
-  "note": "Inherits T-002 rounding and U-001."
+  "note": "Inherits T-002 and U-001. The B.8 quad row carries footnote marker 11; footnote 11 on the footnotes page concerns the kilocalorie, so the marker may be mis-rendered (U-021). Corrected 2026-11-30: factor changed from rounded to exact.",
+  "factor_listed_by_nist": 1.055056e+18,
+  "conversion_basis": "EXACT",
+  "precision": "exact given Btu_IT; quad = 1e15 Btu_IT (B.8 row label)",
+  "nist_reference": {
+   "publication": "NIST Special Publication 811, Guide for the Use of the SI (online Extended Contents)",
+   "edition": "n.a. on page; Appendix B stated to be essentially the same as Appendix B of the 1995 Edition (footnotes page)",
+   "page_dates": "B.8 page created 2016-02-01, updated 2025-08-18",
+   "retrieved": "2026-11-30",
+   "table": "Appendix B.8",
+   "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+   "quoted": "quad (10^15 Btu_IT) → joule: 1.055 056 E+18"
+  }
  },
  {
   "transformation_id": "T-004",
@@ -42,7 +80,9 @@
   "class": "D04",
   "exact": false,
   "source_url": "https://flowcharts.llnl.gov/sites/flowcharts/files/2026-08/energy-2024-united-states.pdf",
-  "note": "LLNL footnote: 'End use efficiency is estimated as 65% for the residential sector, 65% for the commercial sector, 49% for the industrial sector, and 21% for the transportation sector.' The services/rejected split for end-use sectors is therefore an assumed constant, not a measurement (U-003)."
+  "note": "LLNL footnote: 'End use efficiency is estimated as 65% for the residential sector, 65% for the commercial sector, 49% for the industrial sector, and 21% for the transportation sector.' The services/rejected split for end-use sectors is therefore an assumed constant, not a measurement (U-003).",
+  "conversion_basis": "MODEL_DERIVED",
+  "nist_reference": null
  },
  {
   "transformation_id": "T-005",
@@ -52,7 +92,9 @@
   "class": "D04",
   "exact": false,
   "source_url": "https://exiobase.eu/about-exiobase/",
-  "note": "Environmentally extended input-output allocation follows monetary flows. Using it imports monetary allocation into physical accounts; must be declared, never a default (proposal §5)."
+  "note": "Environmentally extended input-output allocation follows monetary flows. Using it imports monetary allocation into physical accounts; must be declared, never a default (proposal §5).",
+  "conversion_basis": "MODEL_DERIVED",
+  "nist_reference": null
  },
  {
   "transformation_id": "T-006",
@@ -62,6 +104,9 @@
   "class": "D03",
   "exact": false,
   "source_url": "https://flowcharts.llnl.gov/sites/flowcharts/files/2026-08/energy-2024-united-states.pdf",
-  "note": "EIA 'captured energy approach' (3,412 Btu/kWh), per LLNL footnote. A convention choice: other primary-energy conventions give different primary totals for the same physical flow (U-002)."
+  "note": "EIA 'captured energy approach' (3,412 Btu/kWh), per LLNL footnote. A convention choice: other primary-energy conventions give different primary totals for the same physical flow (U-002).",
+  "conversion_basis": "UNRESOLVED",
+  "nist_reference": null,
+  "basis_note": "Two layers. The number is the exact kWh→Btu_IT conversion, rounded: 3.6e6 / 1055.05585262 = 3412.14 Btu/kWh (T-001, T-002). Treating that value as the 'primary energy' of wind, solar, hydro and geothermal electricity is an accounting convention chosen by EIA (MR-002), which is neither exact, empirical nor model-derived. Recorded as open decision O-9."
  }
 ]
