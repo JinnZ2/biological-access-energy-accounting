@@ -1,0 +1,21 @@
+# Reading notes
+
+Dated notes on outside input, kept separate from the preserved originals. Each note says who wrote it and what it checked.
+
+## 2026-11-30 — ChatGPT voice-mode design notes (`outside-input/2026-11-30-chatgpt-voice/`)
+
+Written by Perplexity Computer. The notes contain no runnable claims. Each checkable claim is marked as holding, wrong about the repository, or not checkable.
+
+| # | Claim (ChatGPT) | Status | Check |
+|---|---|---|---|
+| 1 | EXIOBASE is an environmentally extended input-output database for supply-chain resource accounting | Holds | [EXIOBASE](https://exiobase.eu/about-exiobase/) describes itself as a multi-regional environmentally extended supply-use and input-output table. Its 3.x releases cover 44 countries plus 5 rest-of-world regions ([Zenodo record](https://zenodo.org/records/14614930)). |
+| 2 | The UN International Resource Panel maintains material-flow databases | Holds | [UNEP IRP Global Material Flows Database](https://www.resourcepanel.org/global-material-flows-database): 1970–2024, more than 200 countries and regions. |
+| 3 | IEA and national energy statistics provide physical energy balances | Not checked in this note | — |
+| 4 | "The proposed first instrument for the repository would be an Energy Dependency and Boundary Register" | Proposal, not a fact about the repository | At main commit `c651601`, the repository holds only the founding proposal and metadata files. No register exists. |
+| 5 | "Eight stages" | Internally consistent | Stages 0–7 make eight. |
+
+Tensions to resolve. These are recorded, not settled.
+
+- **EXIOBASE allocates by money.** An input-output table assigns energy and materials to products along monetary transactions between sectors. ChatGPT names it as a first source and in the same notes says "we should not adopt conventional financial allocation as the default." The founding proposal (§5) says "Money must not be substituted directly for energy." Using EXIOBASE would therefore need its monetary allocation registered as a declared transformation, not taken as a neutral input. EXIOBASE 3.9+ also carries a non-commercial CC BY-NC-SA-derived licence ([XIO](https://www.xio-sa.com/exiobase)).
+- **Two decompositions.** ChatGPT's five map layers (physical flows, enabling infrastructure, ecological contributions, financial distribution, dependency relationships) do not line up with the proposal's energy channels E01–E08. Stage 1 also adds "institutional dependencies", which is not one of the five layers. Neither decomposition replaces the other until a mapping is declared.
+- **Attribution.** "Your observation about externalized costs" is ChatGPT's paraphrase. The user's own words are not in the screenshots and are not attributed here.
