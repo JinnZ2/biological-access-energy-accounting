@@ -1,0 +1,601 @@
+{
+ "case_study": "petroleum_forecast_2027",
+ "register": "CONDITION_CHANGE_REGISTER",
+ "work_order": "BAEA-003-A §3, §5, §6",
+ "eia_forecast_cutoff": "2026-11-05",
+ "cutoff_source": "STEO-2026-11-PDF p.4: 'This month's forecast does not specifically account for market events after that day.'",
+ "confirmation_status_vocabulary": [
+  "CONFIRMED_BY_AUTHORITY",
+  "CLAIMED_BY_PARTY",
+  "REPORTED_BY_INDUSTRY_SOURCES",
+  "MEASURED_BY_THIRD_PARTY",
+  "STATED_BY_OPERATOR",
+  "OFFICIAL_ACT"
+ ],
+ "cutoff_relation_vocabulary": [
+  "BEFORE_CUTOFF",
+  "AFTER_CUTOFF",
+  "STRADDLES_CUTOFF"
+ ],
+ "rules": [
+  "A claim by a party to the conflict is recorded as CLAIMED_BY_PARTY, not as an event.",
+  "An event after the cutoff is outside the forecast's stated scope. That is a documented boundary, not a finding of omission.",
+  "Aggregate descriptions only. Facility names in the cited news reports are not copied into this register (BAEA-003-A §5).",
+  "Prices are financial and are not recorded as physical effects."
+ ],
+ "web_sources": [
+  {
+   "source_id": "IEA-OMR-2026-11",
+   "title": "IEA Oil Market Report, November 2026 (published 2026-11-13)",
+   "url": "https://www.iea.org/reports/oil-market-report-november-2026?language=en",
+   "retrieval_date": "2026-11-30",
+   "preserved_copy": false,
+   "note": "Read via web fetch; not preserved under evidence/original. News and analyst reports are secondary; an authority confirmation is recorded only where the text says so."
+  },
+  {
+   "source_id": "OPEC-MOMR-2026-11",
+   "title": "OPEC Monthly Oil Market Report, November 2026 (11 November 2026), as summarized by IEF comparative analysis",
+   "url": "https://www.ief.org/news/comparative-analysis-of-monthly-reports-on-the-oil-market-81",
+   "retrieval_date": "2026-11-30",
+   "preserved_copy": false,
+   "note": "Read via web fetch; not preserved under evidence/original. News and analyst reports are secondary; an authority confirmation is recorded only where the text says so."
+  },
+  {
+   "source_id": "OPEC-MOMR-2026-11-COPY",
+   "title": "Third-party copy of OPEC MOMR November 2026 PDF (not the OPEC site; regional demand table)",
+   "url": "https://static.poder360.com.br/uploads/2026/11/OPEC_MOMR_November_2026.pdf",
+   "retrieval_date": "2026-11-30",
+   "preserved_copy": false,
+   "note": "Read via web fetch; not preserved under evidence/original. News and analyst reports are secondary; an authority confirmation is recorded only where the text says so."
+  },
+  {
+   "source_id": "EIA-STEO-PAGE",
+   "title": "EIA STEO landing page: release 2026-11-10, forecast completed 2026-11-05, next release 2026-12-08",
+   "url": "https://www.eia.gov/outlooks/steo/",
+   "retrieval_date": "2026-11-30",
+   "preserved_copy": false,
+   "note": "Read via web fetch; not preserved under evidence/original. News and analyst reports are secondary; an authority confirmation is recorded only where the text says so."
+  },
+  {
+   "source_id": "AP-2026-09-11",
+   "title": "AP, Houthi advance closes in on key shipping route (updated 2026-09-11)",
+   "url": "https://apnews.com/article/yemen-houthis-iran-strait-mokha-shipping-ab2e69eb2959979bae44eb4d45ae637e",
+   "retrieval_date": "2026-11-30",
+   "preserved_copy": false,
+   "note": "Read via web fetch; not preserved under evidence/original. News and analyst reports are secondary; an authority confirmation is recorded only where the text says so."
+  },
+  {
+   "source_id": "AP-2026-09-08",
+   "title": "AP, Houthi attacks on Saudi Arabia ignite fires at oil facilities (updated 2026-09-08)",
+   "url": "https://apnews.com/article/saudi-arabia-yemen-houthis-4ad9446f0bb8c096750c84b6e1ba86b8",
+   "retrieval_date": "2026-11-30",
+   "preserved_copy": false,
+   "note": "Read via web fetch; not preserved under evidence/original. News and analyst reports are secondary; an authority confirmation is recorded only where the text says so."
+  },
+  {
+   "source_id": "REUTERS-2026-11-19",
+   "title": "Reuters, Houthi attacks on Saudi Arabia (factbox, 2026-11-19)",
+   "url": "https://www.reuters.com/world/middle-east/houthi-attacks-saudi-arabia-2026-11-19/",
+   "retrieval_date": "2026-11-30",
+   "preserved_copy": false,
+   "note": "Read via web fetch; not preserved under evidence/original. News and analyst reports are secondary; an authority confirmation is recorded only where the text says so."
+  },
+  {
+   "source_id": "REUTERS-2026-11-12",
+   "title": "Reuters, Houthis say they attacked pumping station on East-West pipeline (2026-11-12)",
+   "url": "https://www.reuters.com/world/middle-east/yemens-houthis-say-they-attacked-pumping-station-saudi-arabias-east-west-oil-2026-11-12/",
+   "retrieval_date": "2026-11-30",
+   "preserved_copy": false,
+   "note": "Read via web fetch; not preserved under evidence/original. News and analyst reports are secondary; an authority confirmation is recorded only where the text says so."
+  },
+  {
+   "source_id": "CNN-2026-11-26",
+   "title": "CNN, Houthis strike Saudi oil infrastructure (2026-11-26)",
+   "url": "https://edition.cnn.com/2026/11/26/middleeast/houthi-saudi-oil-refinery-strike-satellite-imagery-intl",
+   "retrieval_date": "2026-11-30",
+   "preserved_copy": false,
+   "note": "Read via web fetch; not preserved under evidence/original. News and analyst reports are secondary; an authority confirmation is recorded only where the text says so."
+  },
+  {
+   "source_id": "REUTERS-2026-11-29",
+   "title": "Reuters, Houthis say they attacked Jeddah port (2026-11-29)",
+   "url": "https://www.reuters.com/world/middle-east/houthis-threaten-saudi-red-sea-ports-after-coalition-calls-ras-isa-evacuation-2026-11-29/",
+   "retrieval_date": "2026-11-30",
+   "preserved_copy": false,
+   "note": "Read via web fetch; not preserved under evidence/original. News and analyst reports are secondary; an authority confirmation is recorded only where the text says so."
+  },
+  {
+   "source_id": "DJ-2026-11-30",
+   "title": "Dow Jones via Morningstar, Aramco can raise output to 12 million b/d within 10 days (2026-11-30)",
+   "url": "https://www.morningstar.com/news/dow-jones/202611302830/saudi-aramco-can-raise-oil-output-to-12-million-barrels-a-day-within-10-days-ceo-says",
+   "retrieval_date": "2026-11-30",
+   "preserved_copy": false,
+   "note": "Read via web fetch; not preserved under evidence/original. News and analyst reports are secondary; an authority confirmation is recorded only where the text says so."
+  },
+  {
+   "source_id": "REUTERS-2026-04-17",
+   "title": "Reuters, Iran war's sulfurous fallout spreads to copper and nickel (2026-04-17)",
+   "url": "https://www.reuters.com/markets/commodities/iran-wars-sulfurous-fallout-spreads-copper-nickel-2026-04-17/",
+   "retrieval_date": "2026-11-30",
+   "preserved_copy": false,
+   "note": "Read via web fetch; not preserved under evidence/original. News and analyst reports are secondary; an authority confirmation is recorded only where the text says so."
+  },
+  {
+   "source_id": "REUTERS-2026-09-28",
+   "title": "Reuters, Putin further restricts disclosures about Russian energy and refining (2026-09-28)",
+   "url": "https://www.reuters.com/business/energy/putin-further-restricts-disclosures-about-russian-energy-refining-2026-09-28/",
+   "retrieval_date": "2026-11-30",
+   "preserved_copy": false,
+   "note": "Read via web fetch; not preserved under evidence/original. News and analyst reports are secondary; an authority confirmation is recorded only where the text says so."
+  },
+  {
+   "source_id": "KI-2026-09-29",
+   "title": "Kyiv Independent, Putin restricts publication of Russian refinery, energy data (2026-09-29)",
+   "url": "https://kyivindependent.com/putin-restricts-publication-of-russian-refinery-energy-data-amid-ukrainian-strikes/",
+   "retrieval_date": "2026-11-30",
+   "preserved_copy": false,
+   "note": "Read via web fetch; not preserved under evidence/original. News and analyst reports are secondary; an authority confirmation is recorded only where the text says so."
+  },
+  {
+   "source_id": "REUTERS-2026-11-18",
+   "title": "Reuters, Drone attacks nearly halve Russia's November oil refining, sources say (2026-11-18)",
+   "url": "https://www.reuters.com/business/energy/drone-attacks-nearly-halve-russias-november-oil-refining-sources-say-2026-11-18/",
+   "retrieval_date": "2026-11-30",
+   "preserved_copy": false,
+   "note": "Read via web fetch; not preserved under evidence/original. News and analyst reports are secondary; an authority confirmation is recorded only where the text says so."
+  },
+  {
+   "source_id": "RIGZONE-2026-11-28",
+   "title": "Bloomberg via Rigzone, Rystad says Russian refinery runs drop to lowest in decades (2026-11-28)",
+   "url": "https://www.rigzone.com/news/wire/rystad_says_russian_refinery_runs_drop_to_lowest_in_decades-28-nov-2026-185187-article/",
+   "retrieval_date": "2026-11-30",
+   "preserved_copy": false,
+   "note": "Read via web fetch; not preserved under evidence/original. News and analyst reports are secondary; an authority confirmation is recorded only where the text says so."
+  },
+  {
+   "source_id": "IFPRI-2026-09-18",
+   "title": "IFPRI blog, Glauber and Arita, How are fertilizer markets coping with the continued closure of the Strait of Hormuz? (2026-09-18)",
+   "url": "https://www.ifpri.org/blog/how-are-fertilizer-markets-coping-with-the-continued-closure-of-the-strait-of-hormuz/",
+   "retrieval_date": "2026-11-30",
+   "preserved_copy": false,
+   "note": "Read via web fetch; not preserved under evidence/original. News and analyst reports are secondary; an authority confirmation is recorded only where the text says so."
+  },
+  {
+   "source_id": "UN-ITC-2026-08-04",
+   "title": "UN News, ITC analysis of Hormuz trade disruption (2026-08-04)",
+   "url": "https://news.un.org/en/story/2026/08/1168074",
+   "retrieval_date": "2026-11-30",
+   "preserved_copy": false,
+   "note": "Read via web fetch; not preserved under evidence/original. News and analyst reports are secondary; an authority confirmation is recorded only where the text says so."
+  },
+  {
+   "source_id": "ICIS-2026-11-24",
+   "title": "ICIS, GPCA '26: GCC retains cost edge but faces structural shifts (2026-11-24)",
+   "url": "https://www.icis.com/explore/resources/news/2026/11/24/11243176/gpca-26-gcc-retains-cost-edge-but-faces-structural-shifts-icis/",
+   "retrieval_date": "2026-11-30",
+   "preserved_copy": false,
+   "note": "Read via web fetch; not preserved under evidence/original. News and analyst reports are secondary; an authority confirmation is recorded only where the text says so."
+  },
+  {
+   "source_id": "USGS-MCS-2026-REE",
+   "title": "USGS Mineral Commodity Summaries 2026: Rare Earths (February 2026)",
+   "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-rare-earths.pdf",
+   "retrieval_date": "2026-11-30",
+   "preserved_copy": false,
+   "note": "Read via web fetch; not preserved under evidence/original. News and analyst reports are secondary; an authority confirmation is recorded only where the text says so."
+  },
+  {
+   "source_id": "TR-2026-11-09",
+   "title": "Thomson Reuters regulatory insight: China extends suspension of rare earth export controls through 2027-01-10",
+   "url": "https://www.thomsonreuters.com/en-us/help/onesource-global-trade/regulatory-insights/2026/november-9th/china-extends-rare-earth-export-controls-2027",
+   "retrieval_date": "2026-11-30",
+   "preserved_copy": false,
+   "note": "Read via web fetch; not preserved under evidence/original. News and analyst reports are secondary; an authority confirmation is recorded only where the text says so."
+  },
+  {
+   "source_id": "REUTERS-2026-11-16",
+   "title": "Reuters, China's top rare earth firms' profits surge on supply caps (2026-11-16)",
+   "url": "https://www.reuters.com/markets/asia/chinas-top-rare-earth-firms-profits-surge-supply-caps-2026-11-16/",
+   "retrieval_date": "2026-11-30",
+   "preserved_copy": false,
+   "note": "Read via web fetch; not preserved under evidence/original. News and analyst reports are secondary; an authority confirmation is recorded only where the text says so."
+  }
+ ],
+ "changes": [
+  {
+   "change_id": "CC-001",
+   "region": "Persian Gulf",
+   "event_date_or_interval": "2026-02-28",
+   "change_type": "TRANSPORT_ACCESS",
+   "aggregate_description": "Strait of Hormuz effectively closed",
+   "confirmation_status": "REPORTED_BY_INDUSTRY_SOURCES",
+   "relation_to_eia_nov_2026_cutoff": "BEFORE_CUTOFF",
+   "documented_aggregate_effect": "Gulf sulfur 'effectively trapped since the Strait of Hormuz closed on February 28' (Reuters)",
+   "source_references": [
+    "REUTERS-2026-04-17"
+   ],
+   "linked_records": [
+    "FA-001",
+    "FA-003",
+    "CD-007"
+   ],
+   "unknowns": [],
+   "public_detail_level": "AGGREGATE"
+  },
+  {
+   "change_id": "CC-002",
+   "region": "Saudi Arabia",
+   "event_date_or_interval": "2026-08",
+   "change_type": "PRODUCTION_AND_EXPORT",
+   "aggregate_description": "Red Sea loadings and Saudi supply fell under Houthi threat to Red Sea shipping",
+   "confirmation_status": "MEASURED_BY_THIRD_PARTY",
+   "relation_to_eia_nov_2026_cutoff": "BEFORE_CUTOFF",
+   "documented_aggregate_effect": "IEA as quoted by AP: Red Sea oil loadings fell from 3.8 to 2.2 million b/d in August; Saudi supply fell 2.3 to 6 million b/d",
+   "source_references": [
+    "AP-2026-09-11"
+   ],
+   "linked_records": [
+    "FA-001",
+    "FA-003"
+   ],
+   "unknowns": [],
+   "public_detail_level": "AGGREGATE"
+  },
+  {
+   "change_id": "CC-003",
+   "region": "Saudi Arabia",
+   "event_date_or_interval": "2026-09-08",
+   "change_type": "PROCESSING",
+   "aggregate_description": "Attacks on oil facilities and utilities in the southern region",
+   "confirmation_status": "CONFIRMED_BY_AUTHORITY",
+   "relation_to_eia_nov_2026_cutoff": "BEFORE_CUTOFF",
+   "documented_aggregate_effect": "Energy Ministry: operations at the oil facilities and utilities temporarily suspended; no volume or restart date given",
+   "source_references": [
+    "AP-2026-09-08"
+   ],
+   "linked_records": [
+    "FA-005"
+   ],
+   "unknowns": [
+    "U-036"
+   ],
+   "public_detail_level": "AGGREGATE"
+  },
+  {
+   "change_id": "CC-004",
+   "region": "Saudi Arabia",
+   "event_date_or_interval": "2026-09-10 to 2026-09-11",
+   "change_type": "TRANSPORT_ACCESS",
+   "aggregate_description": "Cross-country export pipeline to the Red Sea attacked and shut as a precaution",
+   "confirmation_status": "CONFIRMED_BY_AUTHORITY",
+   "relation_to_eia_nov_2026_cutoff": "BEFORE_CUTOFF",
+   "documented_aggregate_effect": "Ministry: shut down 'as a precautionary measure' after an attack the previous day (AP). Restart reported by EIA: Middle East exports rose slightly in October 'following the restart' (STEO-2026-11-PDF p.6). Reuters: Saudi authorities attributed the attack to militias in Iraq",
+   "source_references": [
+    "AP-2026-09-11",
+    "REUTERS-2026-11-19",
+    "STEO-2026-11-PDF"
+   ],
+   "linked_records": [
+    "FA-003",
+    "RC-001"
+   ],
+   "unknowns": [],
+   "public_detail_level": "AGGREGATE"
+  },
+  {
+   "change_id": "CC-005",
+   "region": "Saudi Arabia",
+   "event_date_or_interval": "2026-10",
+   "change_type": "PROCESSING_AND_TRANSPORT",
+   "aggregate_description": "Claimed attacks on the export pipeline (twice) and on refineries (three claims)",
+   "confirmation_status": "CLAIMED_BY_PARTY",
+   "relation_to_eia_nov_2026_cutoff": "BEFORE_CUTOFF",
+   "documented_aggregate_effect": "Reuters: 'Saudi authorities have not confirmed any attacks on refineries.' No volume effect documented",
+   "source_references": [
+    "REUTERS-2026-11-19"
+   ],
+   "linked_records": [
+    "FA-005"
+   ],
+   "unknowns": [
+    "U-036"
+   ],
+   "public_detail_level": "AGGREGATE"
+  },
+  {
+   "change_id": "CC-006",
+   "region": "Saudi Arabia",
+   "event_date_or_interval": "2026-11 (four claims; one dated 2026-11-12)",
+   "change_type": "TRANSPORT_ACCESS",
+   "aggregate_description": "Claimed attacks on the export pipeline or its pumping stations and on a Red Sea export facility",
+   "confirmation_status": "CLAIMED_BY_PARTY",
+   "relation_to_eia_nov_2026_cutoff": "AFTER_CUTOFF",
+   "documented_aggregate_effect": "No authority confirmation or volume effect found",
+   "source_references": [
+    "REUTERS-2026-11-12",
+    "REUTERS-2026-11-19"
+   ],
+   "linked_records": [
+    "FA-003",
+    "RC-001"
+   ],
+   "unknowns": [
+    "U-036"
+   ],
+   "public_detail_level": "AGGREGATE"
+  },
+  {
+   "change_id": "CC-007",
+   "region": "Saudi Arabia",
+   "event_date_or_interval": "2026-11-25",
+   "change_type": "PROCESSING_AND_EXPORT",
+   "aggregate_description": "Claimed attack on the largest refinery and adjacent Gulf export terminal; a shipping source reported loadings suspended",
+   "confirmation_status": "CLAIMED_BY_PARTY",
+   "relation_to_eia_nov_2026_cutoff": "AFTER_CUTOFF",
+   "documented_aggregate_effect": "Shipping source to CNN: loadings suspended, unclear whether resumed. No authority statement found",
+   "source_references": [
+    "CNN-2026-11-26"
+   ],
+   "linked_records": [
+    "FA-001",
+    "FA-005"
+   ],
+   "unknowns": [
+    "U-036"
+   ],
+   "public_detail_level": "AGGREGATE"
+  },
+  {
+   "change_id": "CC-008",
+   "region": "Saudi Arabia",
+   "event_date_or_interval": "2026-11-26",
+   "change_type": "PROCESSING",
+   "aggregate_description": "Refinery in the southwestern region struck",
+   "confirmation_status": "CONFIRMED_BY_AUTHORITY",
+   "relation_to_eia_nov_2026_cutoff": "AFTER_CUTOFF",
+   "documented_aggregate_effect": "Ministry of Energy: fire, some operations temporarily suspended, one worker killed. No volume or restart date",
+   "source_references": [
+    "CNN-2026-11-26"
+   ],
+   "linked_records": [
+    "FA-005"
+   ],
+   "unknowns": [
+    "U-036"
+   ],
+   "public_detail_level": "AGGREGATE"
+  },
+  {
+   "change_id": "CC-009",
+   "region": "Saudi Arabia",
+   "event_date_or_interval": "2026-11-29",
+   "change_type": "TRANSPORT_AND_PROCESSING",
+   "aggregate_description": "Claimed attacks on a Red Sea port and two gas facilities",
+   "confirmation_status": "CLAIMED_BY_PARTY",
+   "relation_to_eia_nov_2026_cutoff": "AFTER_CUTOFF",
+   "documented_aggregate_effect": "Reuters: Saudi authorities had not confirmed",
+   "source_references": [
+    "REUTERS-2026-11-29"
+   ],
+   "linked_records": [
+    "FA-003"
+   ],
+   "unknowns": [
+    "U-036"
+   ],
+   "public_detail_level": "AGGREGATE"
+  },
+  {
+   "change_id": "CC-010",
+   "region": "Saudi Arabia",
+   "event_date_or_interval": "statement 2026-11-30",
+   "change_type": "RECOVERY_ESTIMATE",
+   "aggregate_description": "Operator statement on capacity and restoration",
+   "confirmation_status": "STATED_BY_OPERATOR",
+   "relation_to_eia_nov_2026_cutoff": "AFTER_CUTOFF",
+   "documented_aggregate_effect": "Aramco CEO: can raise output to 12 million b/d within 10 days; liquids production averaged 8.7 million b/d in 3Q26 vs 10.8 a year earlier. No uncertainty range stated",
+   "source_references": [
+    "DJ-2026-11-30"
+   ],
+   "linked_records": [
+    "FA-001",
+    "CD-007",
+    "RC-001"
+   ],
+   "unknowns": [
+    "U-023"
+   ],
+   "public_detail_level": "AGGREGATE"
+  },
+  {
+   "change_id": "CC-020",
+   "region": "Russia",
+   "event_date_or_interval": "2026-09-28",
+   "change_type": "MEASUREMENT_REGIME",
+   "aggregate_description": "Decree No. 686 restricts publication of refinery processing and output volumes and of export data",
+   "confirmation_status": "OFFICIAL_ACT",
+   "relation_to_eia_nov_2026_cutoff": "BEFORE_CUTOFF",
+   "documented_aggregate_effect": "Official refinery throughput is no longer publicly available; post-decree throughput figures are third-party estimates",
+   "source_references": [
+    "REUTERS-2026-09-28",
+    "KI-2026-09-29"
+   ],
+   "linked_records": [
+    "CD-004"
+   ],
+   "unknowns": [
+    "U-037"
+   ],
+   "public_detail_level": "AGGREGATE"
+  },
+  {
+   "change_id": "CC-021",
+   "region": "Russia",
+   "event_date_or_interval": "2026-10-30 to 2026-11-18",
+   "change_type": "PROCESSING",
+   "aggregate_description": "Refinery runs fell after repeated drone strikes",
+   "confirmation_status": "REPORTED_BY_INDUSTRY_SOURCES",
+   "relation_to_eia_nov_2026_cutoff": "STRADDLES_CUTOFF",
+   "documented_aggregate_effect": "Two unnamed industry sources: from over 700,000 t/d at end-October to about 400,000 t/d (about 3 million b/d); November average above 500,000 t/d, 5-10% below September-October; 15 of 35 major refineries disrupted",
+   "source_references": [
+    "REUTERS-2026-11-18"
+   ],
+   "linked_records": [
+    "FA-005"
+   ],
+   "unknowns": [
+    "U-037"
+   ],
+   "public_detail_level": "AGGREGATE"
+  },
+  {
+   "change_id": "CC-022",
+   "region": "Russia",
+   "event_date_or_interval": "as of 2026-11-23",
+   "change_type": "PROCESSING_AND_EXPORT",
+   "aggregate_description": "Refinery runs estimate; unprocessed crude diverted to exports",
+   "confirmation_status": "MEASURED_BY_THIRD_PARTY",
+   "relation_to_eia_nov_2026_cutoff": "AFTER_CUTOFF",
+   "documented_aggregate_effect": "Rystad (tanker tracking, satellite images, industry sources): 2.6-2.7 million b/d, roughly half the 30 October level; crude Moscow cannot process diverted into the export stream",
+   "source_references": [
+    "RIGZONE-2026-11-28"
+   ],
+   "linked_records": [
+    "FA-005"
+   ],
+   "unknowns": [
+    "U-037"
+   ],
+   "public_detail_level": "AGGREGATE"
+  },
+  {
+   "change_id": "CC-023",
+   "region": "Russia",
+   "event_date_or_interval": "2026-10",
+   "change_type": "PRODUCTION",
+   "aggregate_description": "Crude production estimates for October while refining fell",
+   "confirmation_status": "MEASURED_BY_THIRD_PARTY",
+   "relation_to_eia_nov_2026_cutoff": "BEFORE_CUTOFF",
+   "documented_aggregate_effect": "IEA October crude supply 8.73 million b/d (September 8.52). EIA November vintage October value 8.781. Values differ by source; no reconciliation attempted",
+   "source_references": [
+    "IEA-OMR-2026-11",
+    "STEO-2026-11-XLSX"
+   ],
+   "linked_records": [
+    "TP-003"
+   ],
+   "unknowns": [
+    "U-037"
+   ],
+   "public_detail_level": "AGGREGATE"
+  },
+  {
+   "change_id": "CC-030",
+   "region": "Global (Gulf share)",
+   "event_date_or_interval": "2026-01 to 2026-06",
+   "change_type": "MATERIAL_TRADE",
+   "aggregate_description": "Elemental sulfur exports fell",
+   "confirmation_status": "MEASURED_BY_THIRD_PARTY",
+   "relation_to_eia_nov_2026_cutoff": "BEFORE_CUTOFF",
+   "documented_aggregate_effect": "IFPRI from mirror trade data: 13.5 to 9 million t (-33%) in 1H26 vs 1H25; Gulf almost three quarters of the reduction. Sulfur is mainly a by-product of sour gas sweetening and refining",
+   "source_references": [
+    "IFPRI-2026-09-18"
+   ],
+   "linked_records": [
+    "CI-001",
+    "G-021"
+   ],
+   "unknowns": [
+    "U-043"
+   ],
+   "public_detail_level": "AGGREGATE"
+  },
+  {
+   "change_id": "CC-031",
+   "region": "China",
+   "event_date_or_interval": "from 2026-05",
+   "change_type": "MATERIAL_TRADE",
+   "aggregate_description": "Sulfuric acid exports suspended",
+   "confirmation_status": "REPORTED_BY_INDUSTRY_SOURCES",
+   "relation_to_eia_nov_2026_cutoff": "BEFORE_CUTOFF",
+   "documented_aggregate_effect": "IFPRI: China, the largest sulfuric acid producer, suspended exports in May. Russia extended its sulfur export ban through end-2026",
+   "source_references": [
+    "IFPRI-2026-09-18",
+    "REUTERS-2026-04-17"
+   ],
+   "linked_records": [
+    "CI-002",
+    "G-022"
+   ],
+   "unknowns": [
+    "U-043"
+   ],
+   "public_detail_level": "AGGREGATE"
+  },
+  {
+   "change_id": "CC-032",
+   "region": "Hormuz-dependent economies",
+   "event_date_or_interval": "2026-04 vs 2025-04",
+   "change_type": "MATERIAL_TRADE",
+   "aggregate_description": "Export volumes of gas-derived chemicals and polymers fell",
+   "confirmation_status": "MEASURED_BY_THIRD_PARTY",
+   "relation_to_eia_nov_2026_cutoff": "BEFORE_CUTOFF",
+   "documented_aggregate_effect": "ITC via UN News: methanol -80%, ammonia -75%, urea -83%, polypropylene -24%, LNG -95% (export volume, April 2026 vs April 2025)",
+   "source_references": [
+    "UN-ITC-2026-08-04"
+   ],
+   "linked_records": [
+    "CI-011",
+    "CI-012",
+    "SP-001"
+   ],
+   "unknowns": [
+    "U-043"
+   ],
+   "public_detail_level": "AGGREGATE"
+  },
+  {
+   "change_id": "CC-033",
+   "region": "Global",
+   "event_date_or_interval": "2026 forecast revision",
+   "change_type": "MATERIAL_PRODUCTION",
+   "aggregate_description": "Commodity petrochemical supply forecasts revised down",
+   "confirmation_status": "REPORTED_BY_INDUSTRY_SOURCES",
+   "relation_to_eia_nov_2026_cutoff": "STRADDLES_CUTOFF",
+   "documented_aggregate_effect": "ICIS: 2026 global supply forecasts down 8% ethylene, 9% propylene, 6% paraxylene; Middle East PE exports about -50% in 2Q26. These are commodity polymers, not the BAEA-003-B §3 specialized categories",
+   "source_references": [
+    "ICIS-2026-11-24"
+   ],
+   "linked_records": [
+    "SP-001"
+   ],
+   "unknowns": [
+    "U-041"
+   ],
+   "public_detail_level": "AGGREGATE"
+  },
+  {
+   "change_id": "CC-034",
+   "region": "China",
+   "event_date_or_interval": "2025-04-04 onward; suspension extended 2026-11-09",
+   "change_type": "MATERIAL_TRADE",
+   "aggregate_description": "Rare earth export controls",
+   "confirmation_status": "OFFICIAL_ACT",
+   "relation_to_eia_nov_2026_cutoff": "STRADDLES_CUTOFF",
+   "documented_aggregate_effect": "April 2025 licensing on Sm, Gd, Tb, Dy, Lu, Sc, Y remains in force (USGS MCS 2026). October 2025 expansion suspended; suspension extended to 2027-01-10 (MOFCOM/GAC 2026-11-09). Magnet exports 48,057 t in Jan-Sep 2026 vs 39,826 t a year earlier (Chinese customs via Reuters)",
+   "source_references": [
+    "USGS-MCS-2026-REE",
+    "TR-2026-11-09",
+    "REUTERS-2026-11-16"
+   ],
+   "linked_records": [
+    "RE-008",
+    "RE-009"
+   ],
+   "unknowns": [
+    "U-042"
+   ],
+   "public_detail_level": "AGGREGATE"
+  }
+ ]
+}

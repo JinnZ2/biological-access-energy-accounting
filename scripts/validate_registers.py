@@ -125,7 +125,8 @@ CS = R.parent / "case_studies"
 gids = {e["edge_id"] for e in dep.get("edges", [])}
 cs_text, cs_ids = "", set()
 ID_KEYS = ("assumption_id", "relationship_id", "mechanism_id", "condition_id", "revision_id",
-           "measurement_id", "change_id", "revalidation_id")
+           "measurement_id", "change_id", "revalidation_id",
+           "utilization_id", "polymer_id", "stage_id", "chemical_id", "record_id")
 def walk(o, path, f):
     if isinstance(o, dict):
         for k, v in o.items():
@@ -164,12 +165,48 @@ for f in sorted(CS.glob("*/registers/*.json")) if CS.exists() else []:
         st = x.get("temporal_compatibility_status")
         if st is not None and st not in tv:
             errors.append(f"{rel}: status {st} not in temporal_compatibility_vocabulary")
+    # BAEA-003-A/B/C vocabularies and aggregate detail
+    for x in d.get("changes", []):
+        if x.get("confirmation_status") not in d.get("confirmation_status_vocabulary", []):
+            errors.append(f"{x['change_id']}: confirmation_status not in vocabulary")
+        if x.get("relation_to_eia_nov_2026_cutoff") not in d.get("cutoff_relation_vocabulary", []):
+            errors.append(f"{x['change_id']}: cutoff relation not in vocabulary")
+    for x in d.get("utilization", []):
+        if x.get("allocation_basis") not in d.get("allocation_basis_vocabulary", []):
+            errors.append(f"{x['utilization_id']}: allocation_basis not in vocabulary")
+    for x in d.get("chemicals", []):
+        st = x.get("temporal_compatibility")
+        if st not in tv:
+            errors.append(f"{x['chemical_id']}: temporal_compatibility {st} not in temporal_compatibility_vocabulary")
+    # BAEA-003-E
+    if "operating_status_vocabulary" in d:
+        for x in d.get("records", []):
+            if x["operating_status"] not in d["operating_status_vocabulary"]:
+                errors.append(f"{x['record_id']}: operating_status not in vocabulary")
+            for c in x.get("reported_causes", []):
+                if c not in d.get("cause_vocabulary", []):
+                    errors.append(f"{x['record_id']}: cause {c} not in cause_vocabulary")
+    if "joint_conditions_required" in d:
+        for x in d.get("records", []):
+            if x["completion_status"] not in d.get("completion_stage_vocabulary", []):
+                errors.append(f"{x['record_id']}: completion_status not in vocabulary")
+            jc = x.get("joint_conditions", {})
+            if x["completion_status"] == "FUNCTIONAL_OPERATION_VERIFIED" and any(jc.get(k) != "SATISFIED" for k in d["joint_conditions_required"]):
+                errors.append(f"{x['record_id']}: completion verified while a joint condition is not SATISFIED (BAEA-003-E §5)")
+    if "standardization_class_vocabulary" in d:
+        for x in d.get("records", []):
+            if x.get("standardization_class") not in d["standardization_class_vocabulary"]:
+                errors.append(f"{x['record_id']}: standardization_class not in vocabulary")
+    for key in ("changes", "categories", "stages", "records"):
+        for x in d.get(key, []):
+            if isinstance(x, dict) and "public_detail_level" in x and x["public_detail_level"] != "AGGREGATE":
+                errors.append(f"{rel}: {key} record must be AGGREGATE (BAEA-003-A §5)")
     for x in d.get("measurements", []):
         if x.get("physical_measurement_interval") is not None and x.get("physical_measurement_interval") == x.get("publication_date"):
             errors.append(f"{x['measurement_id']}: publication date substituted for measurement interval (BAEA-003-A §2)")
 for ref in set(re.findall(r"\bG-\d{3}\b", cs_text)) - gids:
     errors.append(f"dangling dependency edge reference {ref}")
-for ref in set(re.findall(r"\b(?:FA|CD|IS|RC|FR|TP|CC|AR)-\d{3}\b", cs_text)) - cs_ids:
+for ref in set(re.findall(r"\b(?:FA|CD|IS|RC|FR|TP|CC|AR|PU|SP|RE|CI|II|SM|CP|SC|MA)-\d{3}\b", cs_text)) - cs_ids:
     errors.append(f"dangling case-study reference {ref}")
 
 text = "".join((R / f).read_text() for f in sorted(p.name for p in R.glob("*.json")))

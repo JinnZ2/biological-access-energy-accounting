@@ -1,0 +1,119 @@
+{
+ "case_study": "petroleum_forecast_2027",
+ "register": "ASSUMPTION_REVALIDATION_REGISTER",
+ "work_order": "BAEA-003-A §7",
+ "temporal_compatibility_vocabulary": [
+  "COMPATIBLE",
+  "CONDITIONALLY_COMPATIBLE",
+  "REVALIDATION_REQUIRED",
+  "INCOMPATIBLE",
+  "UNKNOWN"
+ ],
+ "rules": [
+  "Age alone does not make an assumption invalid; recent publication alone does not make it valid.",
+  "REVALIDATION_REQUIRED means a consequential condition change is documented after the assumption's supporting measurements. It is not a finding that the assumption is wrong."
+ ],
+ "revalidations": [
+  {
+   "revalidation_id": "AR-001",
+   "assumption_reference": "FA-001",
+   "original_supporting_conditions": "Restoration of Middle East production outside Iran after export routes and shut-ins ease",
+   "when_conditions_measured": "Inputs to 2026-11-05; production estimates through October 2026 (TP-001, TP-005)",
+   "subsequent_changes": [
+    "CC-006",
+    "CC-007",
+    "CC-008",
+    "CC-009",
+    "CC-010"
+   ],
+   "independently_revalidated": "No",
+   "forecast_incorporates_changes": "No, by EIA's stated scope: events after 2026-11-05 are not specifically accounted for (FA-007)",
+   "remaining_uncertainty": "Aggregate effect of post-cutoff events on Saudi production and exports not documented (U-036); operator states capacity can be raised within 10 days (CC-010)",
+   "temporal_compatibility_status": "REVALIDATION_REQUIRED"
+  },
+  {
+   "revalidation_id": "AR-002",
+   "assumption_reference": "FA-003, RC-001",
+   "original_supporting_conditions": "Export workarounds, including the cross-country pipeline restart",
+   "when_conditions_measured": "October 2026 flows (Vortexa via EIA)",
+   "subsequent_changes": [
+    "CC-004",
+    "CC-006",
+    "CC-009"
+   ],
+   "independently_revalidated": "No",
+   "forecast_incorporates_changes": "Restart before cutoff is incorporated (STEO-2026-11-PDF p.6); post-cutoff claims are not",
+   "remaining_uncertainty": "Whether claimed attacks changed route availability is unknown (U-026, U-036)",
+   "temporal_compatibility_status": "REVALIDATION_REQUIRED"
+  },
+  {
+   "revalidation_id": "AR-003",
+   "assumption_reference": "FA-004",
+   "original_supporting_conditions": "Shut-in path 2.52 (4Q26), 1.90 (1H27), 1.30 (2H27) million b/d",
+   "when_conditions_measured": "Through October 2026",
+   "subsequent_changes": [
+    "CC-007",
+    "CC-008"
+   ],
+   "independently_revalidated": "No",
+   "forecast_incorporates_changes": "No (FA-007)",
+   "remaining_uncertainty": "U-022, U-036",
+   "temporal_compatibility_status": "REVALIDATION_REQUIRED"
+  },
+  {
+   "revalidation_id": "AR-004",
+   "assumption_reference": "FA-005",
+   "original_supporting_conditions": "Product markets constrained through 2027; Middle East and Russia refinery damage",
+   "when_conditions_measured": "Text dated at cutoff",
+   "subsequent_changes": [
+    "CC-021",
+    "CC-022"
+   ],
+   "independently_revalidated": "No",
+   "forecast_incorporates_changes": "Partly: Russia refinery damage is cited (STEO-2026-11-PDF p.10); the late-October to November decline is mostly after the cutoff",
+   "remaining_uncertainty": "Size of the change relative to the forecast's product assumptions unknown (U-037)",
+   "temporal_compatibility_status": "REVALIDATION_REQUIRED"
+  },
+  {
+   "revalidation_id": "AR-005",
+   "assumption_reference": "FA-008",
+   "original_supporting_conditions": "Ongoing disruptions continue 'unless otherwise verified'",
+   "when_conditions_measured": "Method statement, January 2023",
+   "subsequent_changes": [
+    "CC-020"
+   ],
+   "independently_revalidated": "No",
+   "forecast_incorporates_changes": "n.a.",
+   "remaining_uncertainty": "Verification depends on data whose publication Russia restricted on 2026-09-28 (CC-020). How verification is done without official data is unknown",
+   "temporal_compatibility_status": "CONDITIONALLY_COMPATIBLE"
+  },
+  {
+   "revalidation_id": "AR-006",
+   "assumption_reference": "CD-001, CD-002",
+   "original_supporting_conditions": "Historical price, GDP and inventory relationships",
+   "when_conditions_measured": "Calibration interval unknown (U-029)",
+   "subsequent_changes": [
+    "CC-001",
+    "CC-002"
+   ],
+   "independently_revalidated": "No",
+   "forecast_incorporates_changes": "Not documented",
+   "remaining_uncertainty": "U-028, U-029",
+   "temporal_compatibility_status": "REVALIDATION_REQUIRED"
+  },
+  {
+   "revalidation_id": "AR-007",
+   "assumption_reference": "CD-004, FA-009",
+   "original_supporting_conditions": "Non-OPEC production is not price-responsive in the short term and follows decline and project schedules",
+   "when_conditions_measured": "2020 documentation",
+   "subsequent_changes": [
+    "CC-021",
+    "CC-022"
+   ],
+   "independently_revalidated": "No",
+   "forecast_incorporates_changes": "Not documented for Russia",
+   "remaining_uncertainty": "Whether Russian crude extraction follows refinery losses is not established; Rystad reports diversion to exports (CC-022)",
+   "temporal_compatibility_status": "CONDITIONALLY_COMPATIBLE"
+  }
+ ]
+}

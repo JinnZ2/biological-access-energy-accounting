@@ -90,6 +90,42 @@
     "READING_NOTES.md",
     "reports/DISCOVERY_REPORT_BAEA-003_2026-11-30.md"
    ]
+  },
+  {
+   "change_id": "MC-006",
+   "date": "2026-11-30",
+   "source": "outside-input/2026-11-30-gpt-work-order-BAEA-003-A/, -B/, -C/",
+   "accepted_by": "forwarded by the project originator as work orders BAEA-003-A, BAEA-003-B and BAEA-003-C",
+   "implemented_by": "Perplexity Computer",
+   "summary": "Adds temporal provenance, condition change, assumption revalidation, petroleum utilization (also serving as the proposed chemical allocation register), specialized polymer, rare earth transformation and chemical intermediate registers to case_studies/petroleum_forecast_2027. RECONSTRUCTION_ENERGY_REGISTER and CHEMICAL_ALLOCATION_REGISTER are not created as separate files; their content is held in PETROLEUM_UTILIZATION_REGISTER (see case-study README reconciliation). Adds U-032 to U-043 and candidate edges G-021 to G-025. Adds FSA11 to FSA25 as NOT_EXECUTED. Validator extended to the new ID prefixes and vocabularies.",
+   "files_changed": [
+    "case_studies/petroleum_forecast_2027/",
+    "registers/UNKNOWN_REGISTER.json",
+    "registers/ENERGY_DEPENDENCY_REGISTER.json",
+    "scripts/validate_registers.py",
+    "tests/test_case_study_validator.py",
+    ".github/workflows/checks.yml",
+    "PREREGISTRATION.md",
+    "READING_NOTES.md",
+    "reports/DISCOVERY_REPORT_BAEA-003-ABC_2026-11-30.md",
+    "outside-input/"
+   ]
+  },
+  {
+   "change_id": "MC-007",
+   "date": "2026-11-30",
+   "source": "outside-input/2026-11-30-gpt-work-order-BAEA-003-E/",
+   "accepted_by": "forwarded by the project originator as work order BAEA-003-E",
+   "implemented_by": "Perplexity Computer",
+   "summary": "Adds industrial interruption, specialty maintenance, replacement component, service completion and maintenance accumulation registers. Maintenance product categories already held in the polymer or chemical registers point to those records. Adds U-044 to U-051 and candidate edges G-026 to G-029. Adds FSA33 to FSA39 as NOT_EXECUTED. FSA26 to FSA32 and BAEA-003-D requirements are not applied because BAEA-003-D has not been received. Validator enforces the joint-condition rule for service completion and the interruption vocabularies.",
+   "files_changed": [
+    "case_studies/petroleum_forecast_2027/",
+    "registers/UNKNOWN_REGISTER.json",
+    "registers/ENERGY_DEPENDENCY_REGISTER.json",
+    "scripts/validate_registers.py",
+    "tests/test_case_study_validator.py",
+    "outside-input/2026-11-30-gpt-work-order-BAEA-003-E/"
+   ]
   }
  ]
 }

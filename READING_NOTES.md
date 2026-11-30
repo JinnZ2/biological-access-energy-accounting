@@ -91,3 +91,11 @@ Recorded by Perplexity Computer.
 - The 2020 price documentation says no reliable measure of global inventories is available. The 2027 build is mostly outside the measured inventory rows.
 - Not found in retrieved documents: calibration windows, coefficients, add-factor values. Recorded as NOT_FOUND, not as absent.
 
+## 2026-11-30: BAEA-003-A, -B, -C, -E pass (Perplexity Computer)
+
+- Monthly country values can be revised by more than the month-to-month change they report (Saudi September crude, 8.1 to 8.5).
+- Most industrial interruptions found are suspensions. A stop is not a loss of capability; one zinc site stopped and restarted within 2024.
+- Evidence on maintenance products exists only upstream, at the base oil. Nothing meeting the evidentiary standard was found on finished products by grade or on component lead times. Vendor lead-time posts were found and not used.
+- Emergency provisional licensing changes how lubricant equivalence is certified. That is not evidence that substitutes are equivalent.
+- The work order chain skips from C to E; D was not received.
+

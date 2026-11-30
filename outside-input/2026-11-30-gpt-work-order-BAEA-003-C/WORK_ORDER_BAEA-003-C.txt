@@ -1,0 +1,293 @@
+BAEA-003-C — Industrial Chemical Intermediates and Recovery Sequencing
+
+Repository: JinnZ2/biological-access-energy-accounting
+Assigned research instrument: Perplexity
+Date: November 30, 2026
+Parent work orders: BAEA-003, BAEA-003-A and BAEA-003-B
+Status: Supplemental research directive
+
+1. Research objective
+
+Investigate the availability, production requirements and allocation of specialized industrial chemicals necessary to sustain and restore industrial manufacturing.
+
+Determine whether petroleum recovery forecasts account for the intermediate chemical transformations required to convert primary resources into usable industrial materials.
+
+Establish three independent measurement obligations:
+
+* Allocation: Where available energy and chemical feedstocks are distributed.
+* Transformation: What usable industrial chemical quantities result.
+* Sequencing: Which industrial processes must become operational before dependent manufacturing processes can recover.
+
+Do not assume that a balanced petroleum forecast establishes the physical feasibility of industrial recovery.
+
+2. Initial chemical investigation categories
+
+Investigate aggregate production and availability of:
+
+* Elemental sulfur.
+* Sulfuric acid.
+* Hydrochloric acid.
+* Nitric acid.
+* Phosphoric acid.
+* Industrial hexanes and other hydrocarbon solvents.
+* Fluorochemical intermediates.
+* Industrial fluorides.
+* Chlorine.
+* Sodium hydroxide.
+* Ammonia.
+* Methanol.
+* Industrial catalysts.
+* Hydrogen.
+* Industrial process gases.
+* Specialized chemical additives.
+* Purification and separation chemicals.
+* Water treatment chemicals.
+
+Preserve distinctions between chemical species, purity grades, concentrations and functional applications.
+
+Do not treat chemically similar substances as interchangeable without establishing their applicable operating conditions.
+
+3. Physical production requirements
+
+For each chemical category, investigate:
+
+* Primary feedstock requirements.
+* Intermediate chemical requirements.
+* Thermal energy requirements.
+* Electrical energy requirements.
+* Natural gas requirements.
+* Petroleum requirements.
+* Mineral requirements.
+* Water requirements.
+* Catalyst requirements.
+* Manufacturing capacity.
+* Actual production.
+* Purification requirements.
+* Inventory availability.
+* Transportation requirements.
+* Waste treatment requirements.
+
+Distinguish petroleum used as a chemical feedstock from petroleum consumed as process energy.
+
+Do not assume that all chemical production depends directly on crude petroleum. Preserve dependencies involving natural gas, electricity, minerals and other energy carriers.
+
+4. Industrial chemical correspondence
+
+Investigate aggregate chemical requirements associated with:
+
+* Steel production and processing.
+* Specialty metal production.
+* Rare-earth separation and refining.
+* Polymer manufacturing.
+* Synthetic rubber manufacturing.
+* Industrial coatings.
+* Electrical insulation.
+* Semiconductor manufacturing.
+* Industrial electronics.
+* Water treatment.
+* Petroleum extraction.
+* Petroleum refining.
+* Agricultural production.
+* Equipment maintenance and replacement.
+
+Determine whether the available chemical grades and quantities correspond to the functional requirements of these industries.
+
+Aggregate chemical tonnage does not establish the availability of a particular industrial chemical grade.
+
+5. Allocation accounting
+
+Investigate how EIA, IEA and OPEC represent the allocation of petroleum and associated energy resources among industrial sectors.
+
+Determine whether their forecasts distinguish:
+
+* Primary chemical feedstock consumption.
+* Intermediate chemical manufacturing.
+* Finished chemical production.
+* Ordinary industrial consumption.
+* Industrial maintenance.
+* Industrial reconstruction.
+* Inventory replenishment.
+
+Establish whether allocation is directly measured, statistically estimated, economically modeled or externally assumed.
+
+Identify whether forecast allocation reflects historical consumption shares or independently verified current industrial requirements.
+
+Do not assume historical allocation remains applicable under changed operating conditions.
+
+6. Recovery sequencing
+
+Investigate whether petroleum forecasts explicitly account for the temporal ordering of industrial recovery.
+
+Distinguish:
+
+* Resource availability.
+* Chemical conversion capacity.
+* Intermediate chemical availability.
+* Finished material manufacturing.
+* Component manufacturing.
+* Industrial equipment availability.
+* Installation and commissioning.
+* Restoration of functional operation.
+
+Each transformation introduces physical requirements, energy consumption and elapsed time.
+
+Determine whether published recovery projections represent these intervals independently or implicitly aggregate them.
+
+Investigate whether independently projected industrial recoveries remain physically compatible when occurring concurrently.
+
+Do not prescribe a universal recovery sequence. Establish sequence requirements from documented physical relationships and use synthetic systems for experimental testing.
+
+7. Chemical inventory and functional availability
+
+For each chemical category, distinguish:
+
+* Installed production capacity.
+* Operational production capacity.
+* Actual output.
+* Available inventory.
+* Required inventory.
+* Replenishment rate.
+* Consumption rate.
+* Product purity.
+* Functional substitutability.
+* Manufacturing and distribution intervals.
+
+Investigate whether current industrial output is being sustained through inventory depletion rather than continuing chemical production.
+
+Do not treat temporary manufacturing continuity as evidence of sustained replenishment capacity.
+
+8. Temporal data hygiene
+
+Apply BAEA-003-A to every consequential measurement.
+
+Required temporal information includes:
+
+* Physical measurement interval.
+* Reporting date.
+* Historical calibration interval.
+* Last verified operating conditions.
+* Subsequent changes in operating conditions.
+* Condition-dependent expiration.
+* Revalidation status.
+
+Investigate whether chemical production and allocation assumptions predate consequential changes in petroleum production, transportation, energy availability or industrial manufacturing.
+
+Recently published information must not automatically be classified as recently measured information.
+
+9. Supplemental register
+
+Establish:
+
+CHEMICAL_INTERMEDIATE_REGISTER.json
+
+Proposed fields:
+
+chemical_id
+chemical_species
+functional_grade
+measurement_unit
+production_boundary
+measurement_interval
+calibration_interval
+feedstock_requirements
+energy_requirements
+transformation_requirements
+observed_production
+operational_capacity
+inventory_status
+functional_applications
+dependency_references
+substitution_conditions
+forecast_representation
+allocation_basis
+temporal_compatibility
+evidence_basis
+measurement_validity
+uncertainty
+unknowns
+expiry_condition
+source_references
+
+Link records to existing energy, material transformation and industrial dependency registers.
+
+Preserve multiple functional correspondences without double counting physical energy or material quantities.
+
+10. Supplemental experimental sequence
+
+FSA20 — Chemical allocation correspondence
+
+Construct synthetic conditions with identical aggregate petroleum consumption but different allocations among chemical manufacturing processes.
+
+Determine whether the accounting method preserves the resulting differences in industrial output.
+
+FSA21 — Chemical grade correspondence
+
+Hold aggregate chemical production constant while varying the distribution of functional grades.
+
+Determine whether aggregate accounting detects changes in usable material availability.
+
+FSA22 — Transformation sequencing
+
+Construct synthetic industrial processes with explicitly declared transformation intervals and prerequisite conditions.
+
+Investigate whether aggregate resource sufficiency establishes temporal feasibility.
+
+FSA23 — Intermediate inventory masking
+
+Maintain synthetic finished-product output temporarily through depletion of intermediate chemical inventories.
+
+Determine whether the accounting architecture distinguishes continuing output from continuing replenishment capacity.
+
+FSA24 — Concurrent recovery compatibility
+
+Investigate synthetic industrial recovery processes requiring overlapping chemical and energy resources.
+
+Determine the conditions under which their recovery schedules remain jointly achievable.
+
+FSA25 — Historical allocation revalidation
+
+Change synthetic operating conditions while retaining historical allocation coefficients.
+
+Measure the resulting difference between projected and physically achievable output.
+
+All experiments remain proposed and unexecuted.
+
+11. Required deliverables
+
+Proposed supplemental records:
+
+* CHEMICAL_INTERMEDIATE_REGISTER.json
+* CHEMICAL_ALLOCATION_REGISTER.json
+* CHEMICAL_TRANSFORMATION_CORRESPONDENCE.md
+* RECOVERY_SEQUENCE_METHOD.md
+* CHEMICAL_MEASUREMENT_GAP_REPORT.md
+
+Reconcile these proposed structures with existing repository records before implementation.
+
+Preserve original evidence and independent findings.
+
+Keep experimental work isolated. Use synthetic fixtures for detailed dependency and sequencing experiments. Public-facing findings should emphasize aggregate manufacturing continuity, measurement quality and stability-supporting conditions rather than exploitable infrastructure details.
+
+12. Provenance and limitations
+
+The project originator identified specialized industrial chemicals, including sulfuric acid, hexanes and fluorides, as necessary intermediate transformations requiring independent investigation.
+
+The project originator also identified the unresolved question of how petroleum resources are allocated and how industrial recovery is sequenced.
+
+GPT-6.2 contributed the proposed chemical categories, measurement obligations, register structures and experimental designs.
+
+Actual current chemical production quantities, inventories, allocation mechanisms and their representation within petroleum forecasting models have not yet been independently established.
+
+The proposed chemical categories are an initial investigation scope, not an exhaustive industrial chemical inventory.
+
+No conclusion concerning the physical feasibility of the 2027 petroleum forecast has been established.
+
+13. Governing research principle
+
+Resource sufficiency, transformation sufficiency and temporal compatibility are independent measurement obligations.
+
+An aggregate petroleum surplus does not independently establish that the required chemical intermediates can be produced, distributed and transformed into usable industrial materials within the projected recovery interval.
+
+The investigation must establish the physical conditions under which those transformations can contribute to sustained industrial operation.
+
+End of supplemental work order.

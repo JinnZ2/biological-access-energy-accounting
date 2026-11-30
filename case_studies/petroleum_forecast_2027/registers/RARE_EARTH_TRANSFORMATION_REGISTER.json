@@ -1,0 +1,178 @@
+{
+ "case_study": "petroleum_forecast_2027",
+ "register": "RARE_EARTH_TRANSFORMATION_REGISTER",
+ "work_order": "BAEA-003-B §4",
+ "rules": [
+  "Scandium and yttrium are recorded as rare earths following USGS usage; other specialty metals (gallium, germanium, antimony, tungsten) are not rare earths and are not recorded here.",
+  "Extracted mineral quantity does not establish separated oxide, metal, alloy, magnet or qualified component availability.",
+  "USGS MCS 2026 data describe 2025 and are published February 2026; they are not current-month measurements."
+ ],
+ "stages": [
+  {
+   "stage_id": "RE-001",
+   "stage": "Mineral extraction",
+   "energy_requirements": "UNKNOWN",
+   "chemical_requirements": "UNKNOWN",
+   "water_requirements": "UNKNOWN",
+   "transportation_requirements": "UNKNOWN",
+   "manufacturing_requirements": "UNKNOWN",
+   "operational_capacity": "UNKNOWN",
+   "output": "UNKNOWN",
+   "element_resolution": "Per element where data allow; Nd, Pr, Dy, Tb, Sm, Gd, Lu, Sc, Y and others kept separate",
+   "documented_conditions": [],
+   "evidence_basis": "NONE_ACQUIRED",
+   "unknowns": [
+    "U-042"
+   ],
+   "public_detail_level": "AGGREGATE"
+  },
+  {
+   "stage_id": "RE-002",
+   "stage": "Concentration",
+   "energy_requirements": "UNKNOWN",
+   "chemical_requirements": "UNKNOWN",
+   "water_requirements": "UNKNOWN",
+   "transportation_requirements": "UNKNOWN",
+   "manufacturing_requirements": "UNKNOWN",
+   "operational_capacity": "UNKNOWN",
+   "output": "UNKNOWN",
+   "element_resolution": "Per element where data allow; Nd, Pr, Dy, Tb, Sm, Gd, Lu, Sc, Y and others kept separate",
+   "documented_conditions": [],
+   "evidence_basis": "NONE_ACQUIRED",
+   "unknowns": [
+    "U-042"
+   ],
+   "public_detail_level": "AGGREGATE"
+  },
+  {
+   "stage_id": "RE-003",
+   "stage": "Chemical processing",
+   "energy_requirements": "UNKNOWN",
+   "chemical_requirements": "Acid-dependent; Benchmark Mineral Intelligence and others report exposure of rare earth refiners to sulfuric acid supply (not preserved; see G-022)",
+   "water_requirements": "UNKNOWN",
+   "transportation_requirements": "UNKNOWN",
+   "manufacturing_requirements": "UNKNOWN",
+   "operational_capacity": "UNKNOWN",
+   "output": "UNKNOWN",
+   "element_resolution": "Per element where data allow; Nd, Pr, Dy, Tb, Sm, Gd, Lu, Sc, Y and others kept separate",
+   "documented_conditions": [],
+   "evidence_basis": "REPORTED_QUALITATIVE",
+   "unknowns": [
+    "U-042"
+   ],
+   "public_detail_level": "AGGREGATE"
+  },
+  {
+   "stage_id": "RE-004",
+   "stage": "Element separation",
+   "energy_requirements": "UNKNOWN",
+   "chemical_requirements": "UNKNOWN",
+   "water_requirements": "UNKNOWN",
+   "transportation_requirements": "UNKNOWN",
+   "manufacturing_requirements": "UNKNOWN",
+   "operational_capacity": "UNKNOWN",
+   "output": "UNKNOWN",
+   "element_resolution": "Per element where data allow; Nd, Pr, Dy, Tb, Sm, Gd, Lu, Sc, Y and others kept separate",
+   "documented_conditions": [],
+   "evidence_basis": "NONE_ACQUIRED",
+   "unknowns": [
+    "U-042"
+   ],
+   "public_detail_level": "AGGREGATE"
+  },
+  {
+   "stage_id": "RE-005",
+   "stage": "Oxide production",
+   "energy_requirements": "UNKNOWN",
+   "chemical_requirements": "UNKNOWN",
+   "water_requirements": "UNKNOWN",
+   "transportation_requirements": "UNKNOWN",
+   "manufacturing_requirements": "UNKNOWN",
+   "operational_capacity": "UNKNOWN",
+   "output": "UNKNOWN",
+   "element_resolution": "Per element where data allow; Nd, Pr, Dy, Tb, Sm, Gd, Lu, Sc, Y and others kept separate",
+   "documented_conditions": [],
+   "evidence_basis": "NONE_ACQUIRED",
+   "unknowns": [
+    "U-042"
+   ],
+   "public_detail_level": "AGGREGATE"
+  },
+  {
+   "stage_id": "RE-006",
+   "stage": "Metal refining",
+   "energy_requirements": "UNKNOWN",
+   "chemical_requirements": "UNKNOWN",
+   "water_requirements": "UNKNOWN",
+   "transportation_requirements": "UNKNOWN",
+   "manufacturing_requirements": "UNKNOWN",
+   "operational_capacity": "UNKNOWN",
+   "output": "UNKNOWN",
+   "element_resolution": "Per element where data allow; Nd, Pr, Dy, Tb, Sm, Gd, Lu, Sc, Y and others kept separate",
+   "documented_conditions": [],
+   "evidence_basis": "NONE_ACQUIRED",
+   "unknowns": [
+    "U-042"
+   ],
+   "public_detail_level": "AGGREGATE"
+  },
+  {
+   "stage_id": "RE-007",
+   "stage": "Alloy production",
+   "energy_requirements": "UNKNOWN",
+   "chemical_requirements": "UNKNOWN",
+   "water_requirements": "UNKNOWN",
+   "transportation_requirements": "UNKNOWN",
+   "manufacturing_requirements": "UNKNOWN",
+   "operational_capacity": "UNKNOWN",
+   "output": "UNKNOWN",
+   "element_resolution": "Per element where data allow; Nd, Pr, Dy, Tb, Sm, Gd, Lu, Sc, Y and others kept separate",
+   "documented_conditions": [],
+   "evidence_basis": "NONE_ACQUIRED",
+   "unknowns": [
+    "U-042"
+   ],
+   "public_detail_level": "AGGREGATE"
+  },
+  {
+   "stage_id": "RE-008",
+   "stage": "Functional material manufacturing",
+   "energy_requirements": "UNKNOWN",
+   "chemical_requirements": "UNKNOWN",
+   "water_requirements": "UNKNOWN",
+   "transportation_requirements": "UNKNOWN",
+   "manufacturing_requirements": "UNKNOWN",
+   "operational_capacity": "UNKNOWN",
+   "output": "UNKNOWN",
+   "element_resolution": "Per element where data allow; Nd, Pr, Dy, Tb, Sm, Gd, Lu, Sc, Y and others kept separate",
+   "documented_conditions": [
+    "CC-034"
+   ],
+   "evidence_basis": "OFFICIAL_ACT_AND_TRADE_DATA",
+   "unknowns": [
+    "U-042"
+   ],
+   "public_detail_level": "AGGREGATE"
+  },
+  {
+   "stage_id": "RE-009",
+   "stage": "Finished component manufacturing",
+   "energy_requirements": "UNKNOWN",
+   "chemical_requirements": "UNKNOWN",
+   "water_requirements": "UNKNOWN",
+   "transportation_requirements": "UNKNOWN",
+   "manufacturing_requirements": "UNKNOWN",
+   "operational_capacity": "UNKNOWN",
+   "output": "Chinese magnet exports 48,057 t Jan-Sep 2026 (Chinese customs via Reuters). A traded quantity, not global production or qualified-component availability",
+   "element_resolution": "Per element where data allow; Nd, Pr, Dy, Tb, Sm, Gd, Lu, Sc, Y and others kept separate",
+   "documented_conditions": [
+    "CC-034"
+   ],
+   "evidence_basis": "OFFICIAL_ACT_AND_TRADE_DATA",
+   "unknowns": [
+    "U-042"
+   ],
+   "public_detail_level": "AGGREGATE"
+  }
+ ]
+}

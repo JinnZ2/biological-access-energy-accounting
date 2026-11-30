@@ -14,9 +14,34 @@ Recorded 2026-11-30. Designs are from the BAEA-003 work order (§17). Nothing he
 | FSA08 | Measurement regime test | NOT_EXECUTED | Price is a named regressor (CD-001, CD-002) | U-029 |
 | FSA09 | Stability contribution test (synthetic) | NOT_EXECUTED | RC-001–RC-004 | none for the synthetic design |
 | FSA10 | Unknown propagation test (synthetic) | NOT_EXECUTED | The validator already rejects numeric 0 in case-study registers (`tests/test_case_study_validator.py`); that tests the registers, not a forecast calculation | none |
+| FSA11 | Temporal incompatibility test (BAEA-003-A §9) | NOT_EXECUTED | TEMPORAL_PROVENANCE_REGISTER statuses | none for the synthetic design |
+| FSA12 | Condition-triggered expiration test (BAEA-003-A §9) | NOT_EXECUTED | CC-001 to CC-034 dated against the 2026-11-05 cutoff | none for the synthetic design |
+| FSA13 | Computational latency test (BAEA-003-A §9) | NOT_EXECUTED | none | none for the synthetic design |
+| FSA14 | Regional forecast revision test (BAEA-003-A §9) | NOT_EXECUTED | Oct and Nov vintages (`evidence/derived/steo_regional_series.json`); needs the 2026-12-08 vintage | U-032, U-033, U-034, U-036, U-037 |
+| FSA15 | Feedstock-to-component correspondence (BAEA-003-B §9) | NOT_EXECUTED | PU-002 | U-038, U-041 |
+| FSA16 | Mineral-to-functional-material correspondence (BAEA-003-B §9) | NOT_EXECUTED | RE-001 to RE-009 | U-042 |
+| FSA17 | Reconstruction demand separation (BAEA-003-B §9) | NOT_EXECUTED | PU-001 to PU-003 categories | U-040 |
+| FSA18 | Concurrent material recovery (BAEA-003-B §9) | NOT_EXECUTED | none | none for the synthetic design |
+| FSA19 | Suppressed consumption test (BAEA-003-B §9) | NOT_EXECUTED | none | none for the synthetic design |
+| FSA20 | Chemical allocation correspondence (BAEA-003-C §10) | NOT_EXECUTED | PETROLEUM_UTILIZATION_REGISTER | U-043 |
+| FSA21 | Chemical grade correspondence (BAEA-003-C §10) | NOT_EXECUTED | CI-001 to CI-018 (grades UNKNOWN) | U-043 |
+| FSA22 | Transformation sequencing (BAEA-003-C §10) | NOT_EXECUTED | `RECOVERY_SEQUENCE_METHOD.md` | none for the synthetic design |
+| FSA23 | Intermediate inventory masking (BAEA-003-C §10) | NOT_EXECUTED | `RECOVERY_SEQUENCE_METHOD.md` | none for the synthetic design |
+| FSA24 | Concurrent recovery compatibility (BAEA-003-C §10) | NOT_EXECUTED | `RECOVERY_SEQUENCE_METHOD.md` | none for the synthetic design |
+| FSA25 | Historical allocation revalidation (BAEA-003-C §10) | NOT_EXECUTED | none | U-043 |
+| FSA26–FSA32 | Unassigned (BAEA-003-D not received) | n.a. | n.a. | n.a. |
+| FSA33 | Contractor availability versus completion (BAEA-003-E §12) | NOT_EXECUTED | SERVICE_COMPLETION_REGISTER joint-condition rule | U-049 |
+| FSA34 | Specialty product substitution (BAEA-003-E §12) | NOT_EXECUTED | SM-001 to SM-019 | U-046 |
+| FSA35 | Maintenance accumulation (BAEA-003-E §12) | NOT_EXECUTED | MA-001 to MA-007 | U-048 |
+| FSA36 | Temporal service compatibility (BAEA-003-E §12) | NOT_EXECUTED | none | U-047 |
+| FSA37 | Recursive maintenance correspondence (BAEA-003-E §12) | NOT_EXECUTED | G-029 | none for the synthetic design |
+| FSA38 | Production loss versus capability loss (BAEA-003-E §12) | NOT_EXECUTED | II-001 to II-016 | U-045 |
+| FSA39 | Joint service sufficiency (BAEA-003-E §12) | NOT_EXECUTED | none | none for the synthetic design |
 
 ## Acceptance rule carried from the work order
 
 Completion of an experiment does not mean the forecast has been validated or invalidated (§20). Each result records what it does not establish.
 
 ## Dated notes
+
+- 2026-11-30 (Perplexity Computer, from work orders BAEA-003-A, -B, -C and -E in `outside-input/`): Added FSA11–FSA25 and FSA33–FSA39. The names are verbatim from those work orders, and each row cites its section. All are NOT_EXECUTED. FSA26–FSA32 are unassigned because BAEA-003-D has not been received. The FSA01–FSA10 rows are unchanged.

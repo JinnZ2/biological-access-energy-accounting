@@ -1,0 +1,743 @@
+{
+ "case_study": "petroleum_forecast_2027",
+ "register": "INDUSTRIAL_INTERRUPTION_REGISTER",
+ "work_order": "BAEA-003-E §2",
+ "operating_status_vocabulary": [
+  "TEMPORARY_PRODUCTION_REDUCTION",
+  "OPERATIONAL_SUSPENSION",
+  "MOTHBALLING",
+  "PERMANENT_CLOSURE",
+  "REPURPOSING",
+  "DISMANTLING",
+  "NO_INTERRUPTION_DOCUMENTED",
+  "UNKNOWN"
+ ],
+ "cause_vocabulary": [
+  "PHYSICAL_ENERGY_SHORTAGE",
+  "ENERGY_COST",
+  "FEEDSTOCK_SHORTAGE",
+  "INTERMEDIATE_CHEMICAL_SHORTAGE",
+  "TRANSPORTATION_INTERRUPTION",
+  "EQUIPMENT_DEGRADATION",
+  "REPLACEMENT_COMPONENT_UNAVAILABILITY",
+  "MAINTENANCE_PRODUCT_UNAVAILABILITY",
+  "QUALIFIED_PERSONNEL_UNAVAILABILITY",
+  "REDUCED_ECONOMIC_DEMAND",
+  "PHYSICAL_DAMAGE",
+  "UNKNOWN"
+ ],
+ "rules": [
+  "Causes are listed separately; a record with two or more contributing causes lists all of them instead of choosing one.",
+  "Production loss and capability loss are separate fields. capability_loss is NOT_ESTABLISHED unless a closure, dismantling or multi-year repair is stated.",
+  "A count of records is not a measure of lost capability; affected_capacity is reported where a source states it.",
+  "Aggregate regional boundaries only. Operator names appear only in source titles."
+ ],
+ "summary": {
+  "records": 16,
+  "with_documented_interruption": 12,
+  "no_interruption_documented": 2,
+  "not_acquired": 2,
+  "capacity_stated": "aluminium about 0.31 Mt/yr (derived) plus a 30-40% utilization cut at a second smelter; zinc 0.315 Mt/yr; European chemicals 37 Mt/yr announced (mostly pre-war); European ethylene 3.3 Mt/yr closed",
+  "note": "The capacities are on different bases (nameplate, share, announced) and are not summed."
+ },
+ "web_sources": [
+  {
+   "source_id": "REUTERS-2026-03-15",
+   "title": "Reuters, Bahrain's Alba shuts 19% of aluminium capacity as Hormuz disruption continues (2026-03-15)",
+   "url": "https://www.reuters.com/world/middle-east/bahrains-alba-shuts-19-aluminium-capacity-hormuz-disruption-continues-2026-03-15/",
+   "retrieval_date": "2026-11-30",
+   "preserved_copy": false
+  },
+  {
+   "source_id": "REUTERS-2026-03-30",
+   "title": "Reuters, Iran's strikes on major Gulf producers intensify aluminium supply fears (2026-03-30)",
+   "url": "https://www.reuters.com/world/middle-east/irans-strikes-major-gulf-producers-intensify-aluminium-supply-fears-2026-03-30",
+   "retrieval_date": "2026-11-30",
+   "preserved_copy": false
+  },
+  {
+   "source_id": "MW-2026-11-26",
+   "title": "Mining Weekly, Norsk Hydro expects full return of Qatalum aluminium output early next year (2026-11-26)",
+   "url": "https://www.miningweekly.com/article/norsk-hydro-expects-full-return-of-qatalum-aluminium-output-early-next-year-2026-11-26",
+   "retrieval_date": "2026-11-30",
+   "preserved_copy": false
+  },
+  {
+   "source_id": "NYRSTAR-2026-11-26",
+   "title": "Nyrstar press release, Nyrstar Budel to stop zinc production (2026-11-26)",
+   "url": "https://www.nyrstar.com/resource-center/press-releases/nyrstar-budel-to-stop-zinc-production",
+   "retrieval_date": "2026-11-30",
+   "preserved_copy": false
+  },
+  {
+   "source_id": "REUTERS-2026-11-26",
+   "title": "Reuters, Nyrstar to halt zinc production at Dutch plant from November 30 (2026-11-26)",
+   "url": "https://www.reuters.com/markets/commodities/nyrstar-halt-zinc-production-dutch-plant-november-30-2026-11-26/",
+   "retrieval_date": "2026-11-30",
+   "preserved_copy": false
+  },
+  {
+   "source_id": "SPGLOBAL-2026-11-12",
+   "title": "S&P Global, Italy's steelmakers halt output as power prices reach 2026 high (2026-11-12)",
+   "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/111226-italys-steelmakers-halt-output-as-power-prices-reach-2026-high",
+   "retrieval_date": "2026-11-30",
+   "preserved_copy": false
+  },
+  {
+   "source_id": "MEPS-2026-11-19",
+   "title": "MEPS International, Soaring energy costs stall EU steel production and support prices (2026-11-19)",
+   "url": "https://mepsinternational.com/gb/en/news/soaring-energy-costs-stall-production-and-support-prices",
+   "retrieval_date": "2026-11-30",
+   "preserved_copy": false
+  },
+  {
+   "source_id": "CEFIC-2026-01-28",
+   "title": "Cefic, European Chemical Closures & Investments Radar 2022-2025 (2026-01-28)",
+   "url": "https://cefic.org/resources/european-chemical-closures-investments-radar-2022-2025",
+   "retrieval_date": "2026-11-30",
+   "preserved_copy": false
+  },
+  {
+   "source_id": "EC-QR-2026-06",
+   "title": "European Commission, chemical industry quarterly report June 2026 (Roland Berger radar May 2026 update; Duslo case study)",
+   "url": "https://webgate.ec.europa.eu/circabc-ewpp/d/d/workspace/SpacesStore/471c025b-a039-4211-a9b5-7100e08fbba3/download",
+   "retrieval_date": "2026-11-30",
+   "preserved_copy": false
+  },
+  {
+   "source_id": "DJ-OPIS-2026-10-21",
+   "title": "Dow Jones / OPIS, European energy crisis forces acetyls plant closures (2026-10-21)",
+   "url": "https://www.dowjones.com/business-intelligence/blog/european-energy-crisis-forces-acetyls-plant-closures-tightening-global-chemical-markets/",
+   "retrieval_date": "2026-11-30",
+   "preserved_copy": false
+  },
+  {
+   "source_id": "PLATTS-CHEM-H1-2026",
+   "title": "S&P Global Platts, Chemical Trends H1 2026",
+   "url": "https://spglobal.scene7.com/is/content/spglobalcom/DR_H126_Chem_Trendspdf",
+   "retrieval_date": "2026-11-30",
+   "preserved_copy": false
+  },
+  {
+   "source_id": "AP-2026-03-21",
+   "title": "AP, Iran war halts Qatar helium output (updated 2026-03-21)",
+   "url": "https://apnews.com/article/fe934332f7c83bb722ca87db22cd57d0",
+   "retrieval_date": "2026-11-30",
+   "preserved_copy": false
+  },
+  {
+   "source_id": "DJ-2026-06-25",
+   "title": "Dow Jones via Morningstar, Why the Middle East helium supply shock didn't hit chip makers (2026-06-25)",
+   "url": "http://morningstar.com/news/dow-jones/202606253275/why-the-middle-east-helium-supply-shock-didnt-hit-chip-makers",
+   "retrieval_date": "2026-11-30",
+   "preserved_copy": false
+  },
+  {
+   "source_id": "ILMA-2026-05-11",
+   "title": "ILMA, Customer information: base oil supply crisis (last updated 2026-05-11)",
+   "url": "https://ilma.org/wp-content/uploads/2026/05/ILMA-Customer-Info-Base-Oil-Supply-Crisis.pdf",
+   "retrieval_date": "2026-11-30",
+   "preserved_copy": false
+  },
+  {
+   "source_id": "STLE-2026-08",
+   "title": "STLE Tribology & Lubrication Technology, Lubricant supply (August 2026)",
+   "url": "https://www.stle.org/files/TLTArchives/2026/08_August/Lubricant_Supply.aspx",
+   "retrieval_date": "2026-11-30",
+   "preserved_copy": false
+  },
+  {
+   "source_id": "ARGUS-2026-11-16",
+   "title": "Argus, US refiners keep rates high, defer some work (2026-11-16)",
+   "url": "https://www.argusmedia.com/es/news-and-insights/latest-market-news/2904988-us-refiners-keep-rates-high-defer-some-work",
+   "retrieval_date": "2026-11-30",
+   "preserved_copy": false
+  },
+  {
+   "source_id": "EAM-2026-11-25",
+   "title": "EnterpriseAM, Idle hands: tanker damage and Gulf repair docks (2026-11-25)",
+   "url": "https://enterpriseam.com/infrastructure/issues/idle-hands/",
+   "retrieval_date": "2026-11-30",
+   "preserved_copy": false
+  }
+ ],
+ "records": [
+  {
+   "record_id": "II-001",
+   "industrial_category": "Aluminum smelting",
+   "functional_requirement": "Primary aluminium output",
+   "aggregate_geographic_boundary": "Gulf (Bahrain)",
+   "operating_status": "OPERATIONAL_SUSPENSION",
+   "measurement_interval": "from 2026-03-15",
+   "historical_calibration_interval": "n.a.",
+   "last_verified_conditions": "Company statement 2026-03-15",
+   "physical_requirements": "UNKNOWN",
+   "functional_compatibility": "UNKNOWN",
+   "availability_status": "n.a.",
+   "completion_status": "n.a.",
+   "revalidation_conditions": "Restart statement by the operator",
+   "forecast_representation": "NOT_REPRESENTED (non-petroleum)",
+   "evidence_basis": "STATED_BY_OPERATOR",
+   "measurement_validity": "Capacity share is stated by the operator; current output not acquired",
+   "uncertainty": "Restart status after March not verified from a primary source",
+   "unknowns": [
+    "U-044",
+    "U-045"
+   ],
+   "expiry_condition": "Restart of the suspended lines",
+   "source_references": [
+    "REUTERS-2026-03-15"
+   ],
+   "dependency_references": [
+    "CC-001"
+   ],
+   "public_detail_level": "AGGREGATE",
+   "reported_causes": [
+    "TRANSPORTATION_INTERRUPTION",
+    "FEEDSTOCK_SHORTAGE"
+   ],
+   "cause_note": "Unable to ship metal (force majeure 2026-03-04) and unable to bring in alumina by sea; both reported",
+   "affected_capacity": "19% of 1.62 million t/yr, about 0.31 million t/yr (derived)",
+   "capability_loss": "NOT_ESTABLISHED"
+  },
+  {
+   "record_id": "II-002",
+   "industrial_category": "Aluminum smelting",
+   "functional_requirement": "Primary aluminium output",
+   "aggregate_geographic_boundary": "Gulf (Qatar)",
+   "operating_status": "TEMPORARY_PRODUCTION_REDUCTION",
+   "measurement_interval": "2026-03-03 to at least 2026-11-25",
+   "historical_calibration_interval": "n.a.",
+   "last_verified_conditions": "Operator partner statement 2026-11-25",
+   "physical_requirements": "UNKNOWN",
+   "functional_compatibility": "UNKNOWN",
+   "availability_status": "n.a.",
+   "completion_status": "n.a.",
+   "revalidation_conditions": "Full capacity targeted 1Q27 'if the situation we have in the Gulf at the moment remains as it is'",
+   "forecast_representation": "NOT_REPRESENTED (non-petroleum)",
+   "evidence_basis": "STATED_BY_OPERATOR",
+   "measurement_validity": "Utilization share stated; absolute capacity not in the fetched source",
+   "uncertainty": "Restart target is conditional",
+   "unknowns": [
+    "U-044"
+   ],
+   "expiry_condition": "Return to full capacity",
+   "source_references": [
+    "MW-2026-11-26"
+   ],
+   "dependency_references": [
+    "G-023"
+   ],
+   "public_detail_level": "AGGREGATE",
+   "reported_causes": [
+    "PHYSICAL_ENERGY_SHORTAGE"
+   ],
+   "cause_note": "Gas supply suspension after attacks on the gas supplier",
+   "affected_capacity": "Held at about 60% of capacity from mid-March; about 70% by 2026-11-25",
+   "capability_loss": "NOT_ESTABLISHED"
+  },
+  {
+   "record_id": "II-003",
+   "industrial_category": "Aluminum smelting",
+   "functional_requirement": "Primary aluminium output",
+   "aggregate_geographic_boundary": "Gulf (UAE, Bahrain)",
+   "operating_status": "UNKNOWN",
+   "measurement_interval": "2026-03-28 onward",
+   "historical_calibration_interval": "n.a.",
+   "last_verified_conditions": "Reuters 2026-03-30",
+   "physical_requirements": "UNKNOWN",
+   "functional_compatibility": "UNKNOWN",
+   "availability_status": "n.a.",
+   "completion_status": "n.a.",
+   "revalidation_conditions": "Operator damage assessment",
+   "forecast_representation": "NOT_REPRESENTED (non-petroleum)",
+   "evidence_basis": "REPORTED_BY_NEWS",
+   "measurement_validity": "Attack reported; output effect not acquired",
+   "uncertainty": "Effect on capacity unknown",
+   "unknowns": [
+    "U-044"
+   ],
+   "expiry_condition": "Damage assessment published",
+   "source_references": [
+    "REUTERS-2026-03-30"
+   ],
+   "dependency_references": [],
+   "public_detail_level": "AGGREGATE",
+   "reported_causes": [
+    "PHYSICAL_DAMAGE"
+   ],
+   "cause_note": "PHYSICAL_DAMAGE added to the BAEA-003-E §2 list; attack damage is not equipment degradation",
+   "affected_capacity": "UNKNOWN",
+   "capability_loss": "NOT_ESTABLISHED"
+  },
+  {
+   "record_id": "II-004",
+   "industrial_category": "Zinc processing",
+   "functional_requirement": "Refined zinc output",
+   "aggregate_geographic_boundary": "Western Europe (Netherlands)",
+   "operating_status": "OPERATIONAL_SUSPENSION",
+   "measurement_interval": "from 2026-11-30",
+   "historical_calibration_interval": "n.a.",
+   "last_verified_conditions": "Company statement 2026-11-26",
+   "physical_requirements": "UNKNOWN",
+   "functional_compatibility": "UNKNOWN",
+   "availability_status": "n.a.",
+   "completion_status": "n.a.",
+   "revalidation_conditions": "Outcome of the strategic review begun in September 2026",
+   "forecast_representation": "NOT_REPRESENTED (non-petroleum)",
+   "evidence_basis": "STATED_BY_OPERATOR",
+   "measurement_validity": "Nameplate capacity stated by Reuters",
+   "uncertainty": "Not a permanent closure decision; the site previously stopped in January 2024 and restarted in May 2024",
+   "unknowns": [
+    "U-045"
+   ],
+   "expiry_condition": "Restart or closure decision",
+   "source_references": [
+    "NYRSTAR-2026-11-26",
+    "REUTERS-2026-11-26"
+   ],
+   "dependency_references": [],
+   "public_detail_level": "AGGREGATE",
+   "reported_causes": [
+    "ENERGY_COST",
+    "REDUCED_ECONOMIC_DEMAND"
+   ],
+   "cause_note": "Energy cost increase on top of weak smelting market conditions; two interacting causes, not one",
+   "affected_capacity": "315,000 t/yr nameplate",
+   "capability_loss": "NOT_ESTABLISHED"
+  },
+  {
+   "record_id": "II-005",
+   "industrial_category": "Steel manufacturing",
+   "functional_requirement": "Long steel products (electric arc furnace route)",
+   "aggregate_geographic_boundary": "Europe (Italy, Germany, Poland)",
+   "operating_status": "TEMPORARY_PRODUCTION_REDUCTION",
+   "measurement_interval": "2026-11 (mid-month onward)",
+   "historical_calibration_interval": "n.a.",
+   "last_verified_conditions": "Industry association statement 2026-11-12; MEPS contacts mid-November",
+   "physical_requirements": "UNKNOWN",
+   "functional_compatibility": "UNKNOWN",
+   "availability_status": "n.a.",
+   "completion_status": "n.a.",
+   "revalidation_conditions": "Power prices; operator restart statements",
+   "forecast_representation": "NOT_REPRESENTED",
+   "evidence_basis": "REPORTED_BY_INDUSTRY_SOURCES",
+   "measurement_validity": "Several stoppages named; no aggregate tonnage",
+   "uncertainty": "Number of mills and tonnage not established",
+   "unknowns": [
+    "U-044",
+    "U-045"
+   ],
+   "expiry_condition": "Restart",
+   "source_references": [
+    "SPGLOBAL-2026-11-12",
+    "MEPS-2026-11-19"
+   ],
+   "dependency_references": [],
+   "public_detail_level": "AGGREGATE",
+   "reported_causes": [
+    "ENERGY_COST",
+    "REDUCED_ECONOMIC_DEMAND"
+   ],
+   "cause_note": "Italian power prices doubled since 2026-02-28 per Platts; MEPS also reports weak demand",
+   "affected_capacity": "UNKNOWN",
+   "capability_loss": "NOT_ESTABLISHED"
+  },
+  {
+   "record_id": "II-006",
+   "industrial_category": "Chemical manufacturing",
+   "functional_requirement": "Chemical production capacity (all products)",
+   "aggregate_geographic_boundary": "Europe",
+   "operating_status": "PERMANENT_CLOSURE",
+   "measurement_interval": "announcements 2022 to 2025 (37 Mt); 2022 to 1Q26 (39 Mt incl. 1.2 Mt correction)",
+   "historical_calibration_interval": "n.a.",
+   "last_verified_conditions": "Cefic radar 2026-01-28; May 2026 update via EC",
+   "physical_requirements": "UNKNOWN",
+   "functional_compatibility": "UNKNOWN",
+   "availability_status": "n.a.",
+   "completion_status": "n.a.",
+   "revalidation_conditions": "Next radar update",
+   "forecast_representation": "NOT_REPRESENTED",
+   "evidence_basis": "STATISTICALLY_COMPILED_BY_INDUSTRY",
+   "measurement_validity": "Announced closures, not verified shutdowns",
+   "uncertainty": "Most announcements predate the 2026 war; they are not attributed to it",
+   "unknowns": [
+    "U-045"
+   ],
+   "expiry_condition": "Reversal of announcements",
+   "source_references": [
+    "CEFIC-2026-01-28",
+    "EC-QR-2026-06"
+   ],
+   "dependency_references": [],
+   "public_detail_level": "AGGREGATE",
+   "reported_causes": [
+    "ENERGY_COST",
+    "FEEDSTOCK_SHORTAGE",
+    "REDUCED_ECONOMIC_DEMAND"
+   ],
+   "cause_note": "Cefic cites energy and feedstock costs, lack of demand and decarbonization costs (EC meeting minutes 2026-04-24). FEEDSTOCK_SHORTAGE here means feedstock cost, recorded as stated",
+   "affected_capacity": "37 million t/yr, about 9% of European capacity (announced)",
+   "capability_loss": "ANNOUNCED_PERMANENT"
+  },
+  {
+   "record_id": "II-007",
+   "industrial_category": "Chemical manufacturing",
+   "functional_requirement": "Ammonia",
+   "aggregate_geographic_boundary": "Central Europe (Slovakia)",
+   "operating_status": "TEMPORARY_PRODUCTION_REDUCTION",
+   "measurement_interval": "from 2026-03",
+   "historical_calibration_interval": "n.a.",
+   "last_verified_conditions": "EC quarterly report June 2026",
+   "physical_requirements": "UNKNOWN",
+   "functional_compatibility": "UNKNOWN",
+   "availability_status": "n.a.",
+   "completion_status": "n.a.",
+   "revalidation_conditions": "Gas price",
+   "forecast_representation": "NOT_REPRESENTED",
+   "evidence_basis": "REPORTED_BY_PUBLIC_AUTHORITY",
+   "measurement_validity": "Cut to 'technical minimum'; the minimum is not quantified",
+   "uncertainty": "Output during the cut not known",
+   "unknowns": [
+    "U-044"
+   ],
+   "expiry_condition": "Return to normal output",
+   "source_references": [
+    "EC-QR-2026-06"
+   ],
+   "dependency_references": [
+    "CI-011",
+    "G-023"
+   ],
+   "public_detail_level": "AGGREGATE",
+   "reported_causes": [
+    "ENERGY_COST"
+   ],
+   "cause_note": "Gas prices up more than 50%; gas is both feedstock and fuel for ammonia, so the cost is not only an energy cost",
+   "affected_capacity": "1,600 t/d nameplate; reduced amount UNKNOWN",
+   "capability_loss": "NOT_ESTABLISHED"
+  },
+  {
+   "record_id": "II-008",
+   "industrial_category": "Chemical manufacturing",
+   "functional_requirement": "Acetyls",
+   "aggregate_geographic_boundary": "United Kingdom",
+   "operating_status": "OPERATIONAL_SUSPENSION",
+   "measurement_interval": "from 2026-10",
+   "historical_calibration_interval": "n.a.",
+   "last_verified_conditions": "OPIS 2026-10-21",
+   "physical_requirements": "UNKNOWN",
+   "functional_compatibility": "UNKNOWN",
+   "availability_status": "n.a.",
+   "completion_status": "n.a.",
+   "revalidation_conditions": "Operator restart statement",
+   "forecast_representation": "NOT_REPRESENTED",
+   "evidence_basis": "REPORTED_BY_INDUSTRY_SOURCES",
+   "measurement_validity": "Three plants idled 'until further notice'",
+   "uncertainty": "Capacity not in the fetched source",
+   "unknowns": [
+    "U-044",
+    "U-045"
+   ],
+   "expiry_condition": "Restart",
+   "source_references": [
+    "DJ-OPIS-2026-10-21"
+   ],
+   "dependency_references": [],
+   "public_detail_level": "AGGREGATE",
+   "reported_causes": [
+    "ENERGY_COST"
+   ],
+   "cause_note": "Gas prices relative to US and Asia, plus carbon costs",
+   "affected_capacity": "UNKNOWN",
+   "capability_loss": "NOT_ESTABLISHED"
+  },
+  {
+   "record_id": "II-009",
+   "industrial_category": "Chemical manufacturing",
+   "functional_requirement": "Phosphate fertilizer",
+   "aggregate_geographic_boundary": "United States (Louisiana) and Saudi Arabia",
+   "operating_status": "TEMPORARY_PRODUCTION_REDUCTION",
+   "measurement_interval": "from late 2026-08",
+   "historical_calibration_interval": "n.a.",
+   "last_verified_conditions": "IFPRI 2026-09-18",
+   "physical_requirements": "UNKNOWN",
+   "functional_compatibility": "UNKNOWN",
+   "availability_status": "n.a.",
+   "completion_status": "n.a.",
+   "revalidation_conditions": "Sulfur supply",
+   "forecast_representation": "NOT_REPRESENTED",
+   "evidence_basis": "REPORTED_BY_RESEARCH_INSTITUTE",
+   "measurement_validity": "Idling and guidance cuts reported; tonnage not given",
+   "uncertainty": "Output effect unknown",
+   "unknowns": [
+    "U-044",
+    "U-043"
+   ],
+   "expiry_condition": "Restart",
+   "source_references": [
+    "IFPRI-2026-09-18"
+   ],
+   "dependency_references": [
+    "CI-001",
+    "CI-002",
+    "G-021",
+    "G-022"
+   ],
+   "public_detail_level": "AGGREGATE",
+   "reported_causes": [
+    "INTERMEDIATE_CHEMICAL_SHORTAGE",
+    "ENERGY_COST"
+   ],
+   "cause_note": "Reduced availability and high cost of sulfur; the cost component is a chemical cost recorded under the closest listed class",
+   "affected_capacity": "UNKNOWN",
+   "capability_loss": "NOT_ESTABLISHED"
+  },
+  {
+   "record_id": "II-010",
+   "industrial_category": "Chemical manufacturing (industrial process gas)",
+   "functional_requirement": "Helium",
+   "aggregate_geographic_boundary": "Gulf (Qatar)",
+   "operating_status": "OPERATIONAL_SUSPENSION",
+   "measurement_interval": "from 2026-03-02",
+   "historical_calibration_interval": "n.a.",
+   "last_verified_conditions": "AP 2026-03-21",
+   "physical_requirements": "UNKNOWN",
+   "functional_compatibility": "UNKNOWN",
+   "availability_status": "n.a.",
+   "completion_status": "n.a.",
+   "revalidation_conditions": "Producer restart statement",
+   "forecast_representation": "NOT_REPRESENTED",
+   "evidence_basis": "REPORTED_BY_NEWS",
+   "measurement_validity": "Production halt and export cut reported by the producer via AP",
+   "uncertainty": "Current status after March not verified",
+   "unknowns": [
+    "U-051"
+   ],
+   "expiry_condition": "Restart",
+   "source_references": [
+    "AP-2026-03-21"
+   ],
+   "dependency_references": [
+    "G-026"
+   ],
+   "public_detail_level": "AGGREGATE",
+   "reported_causes": [
+    "PHYSICAL_DAMAGE",
+    "TRANSPORTATION_INTERRUPTION"
+   ],
+   "cause_note": "Producer reported 'extensive' damage that 'will take years to repair'; annual helium exports cut 14%",
+   "affected_capacity": "Qatar about 30% of global helium supply (USGS via AP); effect on that capacity not quantified",
+   "capability_loss": "REPORTED_MULTI_YEAR_REPAIR"
+  },
+  {
+   "record_id": "II-011",
+   "industrial_category": "Semiconductor manufacturing",
+   "functional_requirement": "Wafer fabrication",
+   "aggregate_geographic_boundary": "Asia",
+   "operating_status": "NO_INTERRUPTION_DOCUMENTED",
+   "measurement_interval": "2026-03 to 2026-06",
+   "historical_calibration_interval": "n.a.",
+   "last_verified_conditions": "Dow Jones 2026-06-25",
+   "physical_requirements": "UNKNOWN",
+   "functional_compatibility": "UNKNOWN",
+   "availability_status": "n.a.",
+   "completion_status": "n.a.",
+   "revalidation_conditions": "Helium supply",
+   "forecast_representation": "NOT_REPRESENTED",
+   "evidence_basis": "REPORTED_BY_NEWS",
+   "measurement_validity": "Absence of a documented interruption, not a measured absence",
+   "uncertainty": "Contract and inventory buffers reported; duration not known",
+   "unknowns": [
+    "U-051"
+   ],
+   "expiry_condition": "Exhaustion of buffers",
+   "source_references": [
+    "DJ-2026-06-25"
+   ],
+   "dependency_references": [
+    "G-026",
+    "G-027"
+   ],
+   "public_detail_level": "AGGREGATE",
+   "reported_causes": [],
+   "cause_note": "Dow Jones: the feared crunch 'never materialized' because of long-term gas contracts",
+   "affected_capacity": "UNKNOWN",
+   "capability_loss": "NOT_ESTABLISHED"
+  },
+  {
+   "record_id": "II-012",
+   "industrial_category": "Polymer manufacturing (olefin feedstock)",
+   "functional_requirement": "Ethylene",
+   "aggregate_geographic_boundary": "Europe",
+   "operating_status": "PERMANENT_CLOSURE",
+   "measurement_interval": "2024 to 1Q26; further closures announced for 2027",
+   "historical_calibration_interval": "n.a.",
+   "last_verified_conditions": "Platts Chemical Trends H1 2026",
+   "physical_requirements": "UNKNOWN",
+   "functional_compatibility": "UNKNOWN",
+   "availability_status": "n.a.",
+   "completion_status": "n.a.",
+   "revalidation_conditions": "Announcement changes",
+   "forecast_representation": "NOT_REPRESENTED",
+   "evidence_basis": "REPORTED_BY_INDUSTRY_SOURCES",
+   "measurement_validity": "Announced and executed closures",
+   "uncertainty": "Cause predates the 2026 war",
+   "unknowns": [
+    "U-045"
+   ],
+   "expiry_condition": "n.a.",
+   "source_references": [
+    "PLATTS-CHEM-H1-2026"
+   ],
+   "dependency_references": [
+    "SP-001"
+   ],
+   "public_detail_level": "AGGREGATE",
+   "reported_causes": [
+    "REDUCED_ECONOMIC_DEMAND",
+    "ENERGY_COST",
+    "FEEDSTOCK_SHORTAGE"
+   ],
+   "cause_note": "Overcapacity from new Asian, US and Middle East assets; feedstock and energy competitiveness",
+   "affected_capacity": "3.3 million t/yr ethylene left Europe in two years; further 1.1 million t/yr announced for 2027",
+   "capability_loss": "PERMANENT"
+  },
+  {
+   "record_id": "II-013",
+   "industrial_category": "Industrial maintenance product manufacturing",
+   "functional_requirement": "Group III base oil (lubricant base stock)",
+   "aggregate_geographic_boundary": "Gulf (Qatar, UAE, Bahrain)",
+   "operating_status": "UNKNOWN",
+   "measurement_interval": "from 2026-03",
+   "historical_calibration_interval": "n.a.",
+   "last_verified_conditions": "ILMA 2026-05-11",
+   "physical_requirements": "UNKNOWN",
+   "functional_compatibility": "UNKNOWN",
+   "availability_status": "n.a.",
+   "completion_status": "n.a.",
+   "revalidation_conditions": "Gulf export route; damaged plant restart",
+   "forecast_representation": "NOT_REPRESENTED",
+   "evidence_basis": "STATED_BY_TRADE_ASSOCIATION",
+   "measurement_validity": "Share of US Group III supply stated; plant output not acquired",
+   "uncertainty": "Not resolved until at least mid-2027 per ILMA",
+   "unknowns": [
+    "U-046"
+   ],
+   "expiry_condition": "Gulf exports resume",
+   "source_references": [
+    "ILMA-2026-05-11"
+   ],
+   "dependency_references": [
+    "SM-001",
+    "SM-003",
+    "SM-004",
+    "G-028"
+   ],
+   "public_detail_level": "AGGREGATE",
+   "reported_causes": [
+    "PHYSICAL_DAMAGE",
+    "TRANSPORTATION_INTERRUPTION"
+   ],
+   "cause_note": "A Gulf gas-to-liquids base oil plant damaged in March; exports blocked",
+   "affected_capacity": "Three Gulf producers supply about 44% of US Group III (ILMA)",
+   "capability_loss": "NOT_ESTABLISHED"
+  },
+  {
+   "record_id": "II-014",
+   "industrial_category": "Shipbuilding and ship repair",
+   "functional_requirement": "Ship repair docking",
+   "aggregate_geographic_boundary": "Gulf and Arabian Sea",
+   "operating_status": "NO_INTERRUPTION_DOCUMENTED",
+   "measurement_interval": "2026-02-28 to 2026-11-25",
+   "historical_calibration_interval": "n.a.",
+   "last_verified_conditions": "EnterpriseAM 2026-11-25",
+   "physical_requirements": "UNKNOWN",
+   "functional_compatibility": "UNKNOWN",
+   "availability_status": "n.a.",
+   "completion_status": "n.a.",
+   "revalidation_conditions": "n.a.",
+   "forecast_representation": "NOT_REPRESENTED",
+   "evidence_basis": "REPORTED_BY_INDUSTRY_SOURCES",
+   "measurement_validity": "A consultancy count of damaged tankers and one yard's project count; demand-side evidence only",
+   "uncertainty": "Repair capacity relative to demand not known",
+   "unknowns": [
+    "U-048"
+   ],
+   "expiry_condition": "n.a.",
+   "source_references": [
+    "EAM-2026-11-25"
+   ],
+   "dependency_references": [],
+   "public_detail_level": "AGGREGATE",
+   "reported_causes": [],
+   "cause_note": "At least 47 VLCCs damaged since 2026-02-28 (E.A. Gibson). A yard outside the Gulf completed 119 projects in Jan-Aug, a record. This is repair demand, not a yard interruption",
+   "affected_capacity": "UNKNOWN",
+   "capability_loss": "NOT_ESTABLISHED"
+  },
+  {
+   "record_id": "II-015",
+   "industrial_category": "Specialty metal manufacturing",
+   "functional_requirement": "Specialty metals",
+   "aggregate_geographic_boundary": "Global",
+   "operating_status": "UNKNOWN",
+   "measurement_interval": "n.a.",
+   "historical_calibration_interval": "n.a.",
+   "last_verified_conditions": "none",
+   "physical_requirements": "UNKNOWN",
+   "functional_compatibility": "UNKNOWN",
+   "availability_status": "n.a.",
+   "completion_status": "n.a.",
+   "revalidation_conditions": "n.a.",
+   "forecast_representation": "NOT_REPRESENTED",
+   "evidence_basis": "NONE_ACQUIRED",
+   "measurement_validity": "No interruption record acquired",
+   "uncertainty": "n.a.",
+   "unknowns": [
+    "U-044"
+   ],
+   "expiry_condition": "n.a.",
+   "source_references": [],
+   "dependency_references": [],
+   "public_detail_level": "AGGREGATE",
+   "reported_causes": [
+    "UNKNOWN"
+   ],
+   "cause_note": "Not searched in depth this pass",
+   "affected_capacity": "UNKNOWN",
+   "capability_loss": "NOT_ESTABLISHED"
+  },
+  {
+   "record_id": "II-016",
+   "industrial_category": "Industrial component manufacturing",
+   "functional_requirement": "Industrial components",
+   "aggregate_geographic_boundary": "Global",
+   "operating_status": "UNKNOWN",
+   "measurement_interval": "n.a.",
+   "historical_calibration_interval": "n.a.",
+   "last_verified_conditions": "none",
+   "physical_requirements": "UNKNOWN",
+   "functional_compatibility": "UNKNOWN",
+   "availability_status": "n.a.",
+   "completion_status": "n.a.",
+   "revalidation_conditions": "n.a.",
+   "forecast_representation": "NOT_REPRESENTED",
+   "evidence_basis": "NONE_ACQUIRED",
+   "measurement_validity": "Only vendor-published lead-time claims found; not used (equal evidentiary standard, BAEA-003 §21)",
+   "uncertainty": "n.a.",
+   "unknowns": [
+    "U-047"
+   ],
+   "expiry_condition": "n.a.",
+   "source_references": [],
+   "dependency_references": [],
+   "public_detail_level": "AGGREGATE",
+   "reported_causes": [
+    "UNKNOWN"
+   ],
+   "cause_note": "See REPLACEMENT_COMPONENT_REGISTER",
+   "affected_capacity": "UNKNOWN",
+   "capability_loss": "NOT_ESTABLISHED"
+  }
+ ]
+}

@@ -53,3 +53,10 @@ A change to this file after acceptance needs a dated entry in `revisions/METHOD_
   - No probability without a documented statistical basis; the validator rejects probability fields in case-study registers.
   - Case-study registers record aggregate conditions only.
   - Freight rates and insurance costs are not physical transport measurements.
+- 2026-11-30 (Perplexity Computer, from work orders BAEA-003-A, -B, -C and -E, MC-006 and MC-007): Added fixed rules:
+  - A publication date is not a measurement interval (BAEA-003-A).
+  - Claimed events and confirmed events are recorded separately.
+  - Allocation of petroleum to uses lives in one register (`PETROLEUM_UTILIZATION_REGISTER.json`) for both BAEA-003-B and -C.
+  - A service is not FUNCTIONAL_OPERATION_VERIFIED unless every joint condition is SATISFIED; the validator enforces this (BAEA-003-E §5).
+  - Contracts, purchase orders and continued production are not evidence of completed maintenance.
+  BAEA-003-D has not been received and none of its requirements are applied.

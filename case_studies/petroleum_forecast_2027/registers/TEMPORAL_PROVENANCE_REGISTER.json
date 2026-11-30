@@ -1,0 +1,279 @@
+{
+ "case_study": "petroleum_forecast_2027",
+ "register": "TEMPORAL_PROVENANCE_REGISTER",
+ "work_order": "BAEA-003-A §2, §4",
+ "temporal_compatibility_vocabulary": [
+  "COMPATIBLE",
+  "CONDITIONALLY_COMPATIBLE",
+  "REVALIDATION_REQUIRED",
+  "INCOMPATIBLE",
+  "UNKNOWN"
+ ],
+ "rules": [
+  "Publication date is never entered as the physical measurement interval; the validator rejects identical values.",
+  "Statuses describe applicability to later forecast months, not the original accuracy of the measurement.",
+  "UNKNOWN fields are strings 'UNKNOWN', never 0 or a guessed date."
+ ],
+ "measurements": [
+  {
+   "measurement_id": "TP-001",
+   "quantity": "Saudi Arabia crude oil production, October 2026",
+   "value_as_published": "9.3 million b/d (first published value)",
+   "source_reference": "STEO-2026-11-XLSX 3dtab copr_sa",
+   "physical_measurement_interval": "2026-10 (month)",
+   "original_reporting_date": "UNKNOWN: EIA estimate from third-party sources; no reporting date published",
+   "publication_date": "2026-11-10",
+   "model_ingestion_date": "UNKNOWN",
+   "historical_calibration_interval": "n.a. (estimate, not a fitted parameter)",
+   "forecast_execution_date": "2026-11-05 (inputs finalized; modeling completed)",
+   "forecast_applicability_interval": "n.a. (estimate of a past month)",
+   "last_independently_verified_conditions": "UNKNOWN",
+   "subsequent_condition_changes": [
+    "CC-006",
+    "CC-007",
+    "CC-008",
+    "CC-009"
+   ],
+   "expiry_condition": "Expires for forecast use when production or export availability changes after the measurement month; applicability to November onward requires revalidation after CC-007 and CC-008",
+   "revalidation_required": true,
+   "revalidation_evidence": "None yet. The next EIA vintage (release 2026-12-08) has not been published",
+   "dependent_forecast_variables": [
+    "FA-001",
+    "world production",
+    "OPEC production"
+   ],
+   "temporal_compatibility_status": "REVALIDATION_REQUIRED",
+   "status_basis": "Post-cutoff condition changes are documented for the same region (CC-008 authority-confirmed). The value may still be accurate for October; this status concerns applicability to later months only"
+  },
+  {
+   "measurement_id": "TP-002",
+   "quantity": "Saudi Arabia crude oil production, September 2026",
+   "value_as_published": "8.1 million b/d in the October vintage; 8.5 in the November vintage",
+   "source_reference": "STEO-2026-10-XLSX, STEO-2026-11-XLSX 3dtab copr_sa",
+   "physical_measurement_interval": "2026-09 (month)",
+   "original_reporting_date": "UNKNOWN",
+   "publication_date": "2026-10-06 (first); 2026-11-10 (revised)",
+   "model_ingestion_date": "UNKNOWN",
+   "historical_calibration_interval": "n.a.",
+   "forecast_execution_date": "2026-11-05 (inputs finalized; modeling completed)",
+   "forecast_applicability_interval": "n.a.",
+   "last_independently_verified_conditions": "UNKNOWN",
+   "subsequent_condition_changes": [],
+   "expiry_condition": "n.a. (historical estimate)",
+   "revalidation_required": false,
+   "revalidation_evidence": "Revision trace pinned in experiments/known_answer_tests/test_steo_regional_revisions.py",
+   "dependent_forecast_variables": [
+    "FA-001"
+   ],
+   "temporal_compatibility_status": "UNKNOWN",
+   "status_basis": "The first published value was revised by +0.4 million b/d one month later. Which value is closer to physical production is not established"
+  },
+  {
+   "measurement_id": "TP-003",
+   "quantity": "Russia crude oil production, October 2026",
+   "value_as_published": "EIA 8.781 million b/d; IEA 8.73",
+   "source_reference": "STEO-2026-11-XLSX 3dtab copr_rs; IEA-OMR-2026-11",
+   "physical_measurement_interval": "2026-10 (month)",
+   "original_reporting_date": "UNKNOWN",
+   "publication_date": "EIA 2026-11-10; IEA 2026-11-13",
+   "model_ingestion_date": "UNKNOWN",
+   "historical_calibration_interval": "n.a.",
+   "forecast_execution_date": "2026-11-05 (inputs finalized; modeling completed)",
+   "forecast_applicability_interval": "n.a.",
+   "last_independently_verified_conditions": "UNKNOWN: official refinery data restricted since 2026-09-28 (CC-020); crude production data classified earlier (REUTERS-2026-09-28)",
+   "subsequent_condition_changes": [
+    "CC-021",
+    "CC-022"
+   ],
+   "expiry_condition": "Crude production and refinery runs can diverge (CC-022 reports crude diverted to export); a refinery change does not by itself expire a crude production value",
+   "revalidation_required": true,
+   "revalidation_evidence": "None",
+   "dependent_forecast_variables": [
+    "Russia total liquids production 2026-2027"
+   ],
+   "temporal_compatibility_status": "CONDITIONALLY_COMPATIBLE",
+   "status_basis": "Applicable to forecast months only if crude extraction is not constrained by the refinery losses; that condition is not established (BAEA-003-A §6)"
+  },
+  {
+   "measurement_id": "TP-004",
+   "quantity": "Russia total liquids production, 2027 annual (forecast)",
+   "value_as_published": "10.27 million b/d (November vintage; October vintage 10.52)",
+   "source_reference": "STEO-2026-11-XLSX 3ctab papr_rs",
+   "physical_measurement_interval": "n.a. (forecast)",
+   "original_reporting_date": "n.a.",
+   "publication_date": "2026-11-10",
+   "model_ingestion_date": "UNKNOWN",
+   "historical_calibration_interval": "UNKNOWN",
+   "forecast_execution_date": "2026-11-05 (inputs finalized; modeling completed)",
+   "forecast_applicability_interval": "2027-01 to 2027-12",
+   "last_independently_verified_conditions": "UNKNOWN",
+   "subsequent_condition_changes": [
+    "CC-021",
+    "CC-022"
+   ],
+   "expiry_condition": "Revalidate when refinery runs or export routes change materially relative to the conditions at cutoff",
+   "revalidation_required": true,
+   "revalidation_evidence": "None",
+   "dependent_forecast_variables": [
+    "world production 2027",
+    "world net withdrawals 2027"
+   ],
+   "temporal_compatibility_status": "REVALIDATION_REQUIRED",
+   "status_basis": "Most of the reported refinery decline (CC-021, CC-022) is dated after the cutoff. Cause of the -0.25 revision between vintages is not stated (U-034)"
+  },
+  {
+   "measurement_id": "TP-005",
+   "quantity": "Estimated Persian Gulf shut-ins, October 2026",
+   "value_as_published": "2.54 million b/d",
+   "source_reference": "STEO-2026-11-PDF p.6 Table 1",
+   "physical_measurement_interval": "2026-10 (month)",
+   "original_reporting_date": "UNKNOWN",
+   "publication_date": "2026-11-10",
+   "model_ingestion_date": "UNKNOWN",
+   "historical_calibration_interval": "n.a.",
+   "forecast_execution_date": "2026-11-05 (inputs finalized; modeling completed)",
+   "forecast_applicability_interval": "Forecast path 4Q26-2H27 (FA-004)",
+   "last_independently_verified_conditions": "UNKNOWN",
+   "subsequent_condition_changes": [
+    "CC-006",
+    "CC-007",
+    "CC-008"
+   ],
+   "expiry_condition": "Expires when production availability in the region changes",
+   "revalidation_required": true,
+   "revalidation_evidence": "None",
+   "dependent_forecast_variables": [
+    "FA-004",
+    "world production"
+   ],
+   "temporal_compatibility_status": "REVALIDATION_REQUIRED",
+   "status_basis": "Shut-ins are estimates from capacity and production estimates (IS-003). Post-cutoff changes documented"
+  },
+  {
+   "measurement_id": "TP-006",
+   "quantity": "U.S. commercial crude oil inventories, end of October 2026",
+   "value_as_published": "410 million barrels",
+   "source_reference": "STEO-2026-11-PDF p.3 (Weekly Petroleum Status Report)",
+   "physical_measurement_interval": "week ending on or near 2026-10-30",
+   "original_reporting_date": "weekly survey (date of the specific report not recorded)",
+   "publication_date": "2026-11-10",
+   "model_ingestion_date": "UNKNOWN",
+   "historical_calibration_interval": "n.a.",
+   "forecast_execution_date": "2026-11-05 (inputs finalized; modeling completed)",
+   "forecast_applicability_interval": "n.a.",
+   "last_independently_verified_conditions": "Survey data as reported by EIA",
+   "subsequent_condition_changes": [],
+   "expiry_condition": "Weekly survey superseded by later weekly reports; not condition-expired",
+   "revalidation_required": false,
+   "revalidation_evidence": "Later Weekly Petroleum Status Reports (not acquired)",
+   "dependent_forecast_variables": [
+    "IS-001",
+    "FA-012"
+   ],
+   "temporal_compatibility_status": "COMPATIBLE",
+   "status_basis": "Short reporting latency and a direct survey; no documented change in the measurement regime"
+  },
+  {
+   "measurement_id": "TP-007",
+   "quantity": "Price, demand and inventory relationships in STIFS (CD-001, CD-002)",
+   "value_as_published": "coefficients not published",
+   "source_reference": "HB-CRUDE-PRICE (2020); HB-OVERVIEW (2020)",
+   "physical_measurement_interval": "n.a. (fitted relationship)",
+   "original_reporting_date": "n.a.",
+   "publication_date": "2020 (documentation)",
+   "model_ingestion_date": "UNKNOWN",
+   "historical_calibration_interval": "UNKNOWN (U-029)",
+   "forecast_execution_date": "2026-11-05 (inputs finalized; modeling completed)",
+   "forecast_applicability_interval": "2026-11 to 2027-12",
+   "last_independently_verified_conditions": "UNKNOWN",
+   "subsequent_condition_changes": [
+    "CC-001",
+    "CC-002"
+   ],
+   "expiry_condition": "Revalidate after a regime change in supply access or inventory location; HB-OVERVIEW states prior relationships 'often lose their forecasting significance'",
+   "revalidation_required": true,
+   "revalidation_evidence": "None",
+   "dependent_forecast_variables": [
+    "Brent price",
+    "world consumption"
+   ],
+   "temporal_compatibility_status": "REVALIDATION_REQUIRED",
+   "status_basis": "Calibration interval unknown; documented supply-access regime change since February 2026. Not classified invalid because of age (BAEA-003-A §7)"
+  },
+  {
+   "measurement_id": "TP-008",
+   "quantity": "World 2027 demand growth and composition (IEA)",
+   "value_as_published": "+2.0 million b/d; LPG/ethane and naphtha about 80% of the increase",
+   "source_reference": "IEA-OMR-2026-11",
+   "physical_measurement_interval": "n.a. (forecast)",
+   "original_reporting_date": "n.a.",
+   "publication_date": "2026-11-13",
+   "model_ingestion_date": "UNKNOWN",
+   "historical_calibration_interval": "UNKNOWN",
+   "forecast_execution_date": "UNKNOWN (IEA states no data cutoff on the page)",
+   "forecast_applicability_interval": "2027 annual vs 2026",
+   "last_independently_verified_conditions": "UNKNOWN",
+   "subsequent_condition_changes": [
+    "CC-008",
+    "CC-021"
+   ],
+   "expiry_condition": "Revalidate when feedstock supply chains do not normalize as stated",
+   "revalidation_required": true,
+   "revalidation_evidence": "None",
+   "dependent_forecast_variables": [
+    "PU-002"
+   ],
+   "temporal_compatibility_status": "UNKNOWN",
+   "status_basis": "IEA gives no cutoff date, so which condition changes are inside its scope cannot be determined"
+  },
+  {
+   "measurement_id": "TP-009",
+   "quantity": "World 2027 demand (OPEC)",
+   "value_as_published": "108.28 million b/d, +2.55",
+   "source_reference": "OPEC-MOMR-2026-11",
+   "physical_measurement_interval": "n.a. (forecast)",
+   "original_reporting_date": "n.a.",
+   "publication_date": "2026-11-11",
+   "model_ingestion_date": "UNKNOWN",
+   "historical_calibration_interval": "UNKNOWN",
+   "forecast_execution_date": "UNKNOWN",
+   "forecast_applicability_interval": "2027 annual vs 2026",
+   "last_independently_verified_conditions": "UNKNOWN",
+   "subsequent_condition_changes": [],
+   "expiry_condition": "Not determined",
+   "revalidation_required": true,
+   "revalidation_evidence": "None",
+   "dependent_forecast_variables": [
+    "PU-003"
+   ],
+   "temporal_compatibility_status": "UNKNOWN",
+   "status_basis": "Report not acquired from OPEC directly"
+  },
+  {
+   "measurement_id": "TP-010",
+   "quantity": "Russian refinery throughput, November 2026",
+   "value_as_published": "about 3 million b/d (2026-11-18, two industry sources); 2.6-2.7 million b/d (as of 2026-11-23, Rystad)",
+   "source_reference": "REUTERS-2026-11-18; RIGZONE-2026-11-28",
+   "physical_measurement_interval": "daily estimates, dates as stated",
+   "original_reporting_date": "2026-11-18; 2026-11-28",
+   "publication_date": "2026-11-18; 2026-11-28",
+   "model_ingestion_date": "n.a. (not in the November EIA vintage)",
+   "historical_calibration_interval": "n.a.",
+   "forecast_execution_date": "n.a.",
+   "forecast_applicability_interval": "n.a.",
+   "last_independently_verified_conditions": "UNKNOWN: no official figure since Decree No. 686 (CC-020)",
+   "subsequent_condition_changes": [
+    "CC-020"
+   ],
+   "expiry_condition": "Industry estimates; superseded by later estimates",
+   "revalidation_required": true,
+   "revalidation_evidence": "Other independent estimates",
+   "dependent_forecast_variables": [
+    "FA-005",
+    "TP-004"
+   ],
+   "temporal_compatibility_status": "UNKNOWN",
+   "status_basis": "Two estimates five days apart differ by about 0.3-0.4 million b/d; method differs (unnamed sources vs tracking and imagery)"
+  }
+ ]
+}

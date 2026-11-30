@@ -1,0 +1,281 @@
+{
+ "case_study": "petroleum_forecast_2027",
+ "register": "PETROLEUM_UTILIZATION_REGISTER",
+ "work_order": "BAEA-003-B §2, §6, §7; BAEA-003-C §5 (this register also serves as the proposed CHEMICAL_ALLOCATION_REGISTER)",
+ "allocation_basis_vocabulary": [
+  "DIRECTLY_MEASURED",
+  "STATISTICALLY_ESTIMATED",
+  "ECONOMICALLY_MODELED",
+  "EXTERNALLY_ASSUMED",
+  "NOT_REPRESENTED",
+  "UNKNOWN"
+ ],
+ "rules": [
+  "One institution's consumption distribution is not transferred to another's forecast (BAEA-003-B §2).",
+  "Stock change is recorded as inventory accumulation, never as consumption.",
+  "A category not separately represented is UNKNOWN in treatment, not absent (BAEA-003-B §6).",
+  "Reduced consumption is not evidence that physical requirements are met (BAEA-003-B §7)."
+ ],
+ "web_sources_in": "CONDITION_CHANGE_REGISTER.json web_sources",
+ "utilization": [
+  {
+   "utilization_id": "PU-001",
+   "institution": "EIA",
+   "forecast": "STEO November 2026",
+   "source_reference": "STEO-2026-11-XLSX 3etab, 3atab, 4atab",
+   "headline_2027_change": "World consumption +1.97 million b/d (102.38 to 104.35, derived from 3etab)",
+   "consumption_definition": "OECD product supplied; non-OECD apparent consumption (Table 3a note c)",
+   "allocation_basis": "STATISTICALLY_ESTIMATED",
+   "allocation_basis_note": "History from International Energy Statistics; forecast from GDP-based equations and analyst judgment (HB-CRUDE-PRICE §5.1)",
+   "categories": [
+    {
+     "category": "Geographic distribution",
+     "representation": "REPRESENTED",
+     "detail": "2027 minus 2026 (derived): Asia and Oceania +1.05, North America +0.20 (U.S. +0.29), Middle East +0.39, Africa +0.21, Europe +0.09, Central and South America +0.07, Eurasia -0.04; China +0.27, India +0.22"
+    },
+    {
+     "category": "Industrial sector distribution",
+     "representation": "NOT_FOUND",
+     "detail": "Not found in the retrieved material"
+    },
+    {
+     "category": "Petroleum product distribution",
+     "representation": "U.S. ONLY",
+     "detail": "Table 4a product detail for the United States; no world product split"
+    },
+    {
+     "category": "Feedstock consumption",
+     "representation": "NOT_SEPARATELY_REPRESENTED",
+     "detail": "Petrochemical feedstocks are inside 'other oils' in U.S. tables (STEO-2026-11-PDF p.40 note i)"
+    },
+    {
+     "category": "Transportation fuel consumption",
+     "representation": "NOT_FOUND",
+     "detail": "Not found in the retrieved material"
+    },
+    {
+     "category": "Electricity generation",
+     "representation": "NOT_FOUND",
+     "detail": "Not found in the retrieved material"
+    },
+    {
+     "category": "Agricultural consumption",
+     "representation": "NOT_FOUND",
+     "detail": "Not found in the retrieved material"
+    },
+    {
+     "category": "Industrial process energy",
+     "representation": "NOT_FOUND",
+     "detail": "Not found in the retrieved material"
+    },
+    {
+     "category": "Maintenance and repair",
+     "representation": "NOT_SEPARATELY_REPRESENTED",
+     "detail": "Not a demand category; deferred refinery maintenance appears only as a supply-side risk (FA-005)"
+    },
+    {
+     "category": "Infrastructure reconstruction",
+     "representation": "NOT_SEPARATELY_REPRESENTED",
+     "detail": "Not identified; treatment UNKNOWN (U-040), not assumed absent"
+    },
+    {
+     "category": "Commercial inventory replenishment",
+     "representation": "REPRESENTED_AS_STOCK_CHANGE",
+     "detail": "U.S. commercial stock change (Table 4a); Other OECD and residual rows (Table 3a). Stock change is not consumption"
+    },
+    {
+     "category": "Strategic reserve replenishment",
+     "representation": "U.S. ONLY",
+     "detail": "U.S. SPR net withdrawals (Table 4a), included in the Table 3a U.S. row"
+    },
+    {
+     "category": "Intermediate chemical manufacturing (BAEA-003-C §5)",
+     "representation": "NOT_FOUND",
+     "detail": "Not found in the retrieved material"
+    },
+    {
+     "category": "Finished chemical production (BAEA-003-C §5)",
+     "representation": "NOT_FOUND",
+     "detail": "Not found in the retrieved material"
+    }
+   ]
+  },
+  {
+   "utilization_id": "PU-002",
+   "institution": "IEA",
+   "forecast": "Oil Market Report November 2026",
+   "source_reference": "IEA-OMR-2026-11",
+   "headline_2027_change": "World demand +2.0 million b/d to 104.3 (2026: 102.3)",
+   "consumption_definition": "Not stated on the summary page; not reconciled with EIA definitions",
+   "allocation_basis": "UNKNOWN",
+   "allocation_basis_note": "Method not stated on the summary page",
+   "eighty_percent_check": {
+    "statements": [
+     "'LPG/ethane and naphtha will account for around 80% of the increase next year'",
+     "'Petrochemical feedstocks - the products most affected by the war - will account for almost 80% of 2027 gains'"
+    ],
+    "denominator": "2027 year-on-year increase in world oil demand (2 mb/d)",
+    "interval": "2027 annual average vs 2026 annual average",
+    "implied_volume": "about 1.6 million b/d (derived: 0.8 x 2.0; both inputs rounded)",
+    "stated_assumptions": "'as supply chains normalise'; 2026 base depressed by the war (2026 demand -2.7 mb/d); road fuels dampened by high prices, electrification and efficiency",
+    "verification_status": "FIGURE_CONFIRMED_AS_PUBLISHED. The figure is in the IEA summary. Its product composition and category equivalence are not verified (U-038)",
+    "provenance_note": "BAEA-003-B calls this a 'previously identified' projection. No record of it existed in this repository before 2026-11-30; it is traced here to the IEA November 2026 OMR.",
+    "what_it_is_not": "A 2027 increase measured against a war-depressed 2026 is a rebound. It is not evidence of new petrochemical production capacity or of specialized polymer output (BAEA-003-B §1, §3)"
+   },
+   "categories": [
+    {
+     "category": "Geographic distribution",
+     "representation": "NOT_FOUND",
+     "detail": "No 2027 regional figures on the summary page"
+    },
+    {
+     "category": "Industrial sector distribution",
+     "representation": "NOT_FOUND",
+     "detail": "Not found in the retrieved material"
+    },
+    {
+     "category": "Petroleum product distribution",
+     "representation": "PARTIAL",
+     "detail": "LPG/ethane and naphtha share of the 2027 increase; road fuels 'very modest gain'"
+    },
+    {
+     "category": "Feedstock consumption",
+     "representation": "PARTIAL",
+     "detail": "About 80% of the 2027 increase; category equivalence U-038"
+    },
+    {
+     "category": "Transportation fuel consumption",
+     "representation": "QUALITATIVE",
+     "detail": "'transport fuels will see very modest gain'"
+    },
+    {
+     "category": "Electricity generation",
+     "representation": "NOT_FOUND",
+     "detail": "Not found in the retrieved material"
+    },
+    {
+     "category": "Agricultural consumption",
+     "representation": "NOT_FOUND",
+     "detail": "Not found in the retrieved material"
+    },
+    {
+     "category": "Industrial process energy",
+     "representation": "NOT_FOUND",
+     "detail": "Not found in the retrieved material"
+    },
+    {
+     "category": "Maintenance and repair",
+     "representation": "NOT_FOUND",
+     "detail": "Not found in the retrieved material"
+    },
+    {
+     "category": "Infrastructure reconstruction",
+     "representation": "NOT_FOUND",
+     "detail": "Not found in the retrieved material"
+    },
+    {
+     "category": "Commercial inventory replenishment",
+     "representation": "NOT_FOUND",
+     "detail": "Not found in the retrieved material"
+    },
+    {
+     "category": "Strategic reserve replenishment",
+     "representation": "NOT_FOUND",
+     "detail": "Not found in the retrieved material"
+    },
+    {
+     "category": "Intermediate chemical manufacturing (BAEA-003-C §5)",
+     "representation": "NOT_FOUND",
+     "detail": "Not found in the retrieved material"
+    },
+    {
+     "category": "Finished chemical production (BAEA-003-C §5)",
+     "representation": "NOT_FOUND",
+     "detail": "Not found in the retrieved material"
+    }
+   ]
+  },
+  {
+   "utilization_id": "PU-003",
+   "institution": "OPEC",
+   "forecast": "Monthly Oil Market Report November 2026",
+   "source_reference": "OPEC-MOMR-2026-11; OPEC-MOMR-2026-11-COPY",
+   "headline_2027_change": "World demand +2.55 million b/d to 108.28 (2026: 105.72)",
+   "consumption_definition": "Not reconciled. OPEC's 2026 level is about 3.3 million b/d above EIA and IEA (U-039)",
+   "allocation_basis": "UNKNOWN",
+   "allocation_basis_note": "Not acquired from OPEC directly",
+   "categories": [
+    {
+     "category": "Geographic distribution",
+     "representation": "REPRESENTED",
+     "detail": "Regional demand table in the MOMR (read from a third-party copy; not transcribed into this register until the OPEC original is preserved)"
+    },
+    {
+     "category": "Industrial sector distribution",
+     "representation": "NOT_FOUND",
+     "detail": "Not found in the retrieved material"
+    },
+    {
+     "category": "Petroleum product distribution",
+     "representation": "NOT_FOUND",
+     "detail": "Not found in the retrieved material"
+    },
+    {
+     "category": "Feedstock consumption",
+     "representation": "NOT_FOUND",
+     "detail": "Not found in the retrieved material"
+    },
+    {
+     "category": "Transportation fuel consumption",
+     "representation": "NOT_FOUND",
+     "detail": "Not found in the retrieved material"
+    },
+    {
+     "category": "Electricity generation",
+     "representation": "NOT_FOUND",
+     "detail": "Not found in the retrieved material"
+    },
+    {
+     "category": "Agricultural consumption",
+     "representation": "NOT_FOUND",
+     "detail": "Not found in the retrieved material"
+    },
+    {
+     "category": "Industrial process energy",
+     "representation": "NOT_FOUND",
+     "detail": "Not found in the retrieved material"
+    },
+    {
+     "category": "Maintenance and repair",
+     "representation": "NOT_FOUND",
+     "detail": "Not found in the retrieved material"
+    },
+    {
+     "category": "Infrastructure reconstruction",
+     "representation": "NOT_FOUND",
+     "detail": "Not found in the retrieved material"
+    },
+    {
+     "category": "Commercial inventory replenishment",
+     "representation": "NOT_FOUND",
+     "detail": "Not found in the retrieved material"
+    },
+    {
+     "category": "Strategic reserve replenishment",
+     "representation": "NOT_FOUND",
+     "detail": "Not found in the retrieved material"
+    },
+    {
+     "category": "Intermediate chemical manufacturing (BAEA-003-C §5)",
+     "representation": "NOT_FOUND",
+     "detail": "Not found in the retrieved material"
+    },
+    {
+     "category": "Finished chemical production (BAEA-003-C §5)",
+     "representation": "NOT_FOUND",
+     "detail": "Not found in the retrieved material"
+    }
+   ]
+  }
+ ]
+}
