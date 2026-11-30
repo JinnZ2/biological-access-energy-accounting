@@ -37,6 +37,14 @@ class ValidatorNegative(unittest.TestCase):
         r = self._run_with("ENERGY_CHANNEL_LAYER_CORRESPONDENCE_REGISTER.json", m)
         self.assertNotEqual(r.returncode, 0); self.assertIn("referenced_by", r.stdout)
 
+    def test_convention_without_provenance_fails(self):
+        def m(o):
+            for x in o:
+                if x["transformation_id"] == "T-006":
+                    x["accounting_convention_provenance"] = "n.a."
+        r = self._run_with("TRANSFORMATION_REGISTER.json", m)
+        self.assertNotEqual(r.returncode, 0); self.assertIn("T04 application needs", r.stdout)
+
     def test_clean_registers_pass(self):
         r = subprocess.run([sys.executable, str(ROOT / "scripts/validate_registers.py")], capture_output=True, text=True)
         self.assertEqual(r.returncode, 0, r.stdout)

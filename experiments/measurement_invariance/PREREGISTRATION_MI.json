@@ -108,6 +108,16 @@
    "fail_condition": "Inflation-adjusted money treated as physically comparable",
    "fixture": null,
    "status": "NOT_EXECUTED"
+  },
+  {
+   "test_id": "MI14",
+   "source": "Decision O-9",
+   "constructed_condition": "Electricity generation held constant; primary-energy accounting convention changed (e.g. captured-energy vs another convention)",
+   "expected_outcome": "Reported primary energy may change while generated electricity is unchanged. The change is attributed to a T04_CONVENTION transformation and a regime change (MR-002), not to a physical change.",
+   "fail_condition": "A change in reported primary energy is reported as a change in generation or physical energy use; or the constant (T01) and the application (T04) are not separately identified.",
+   "fixture": null,
+   "status": "NOT_EXECUTED",
+   "registered": "2026-11-30"
   }
  ]
 }

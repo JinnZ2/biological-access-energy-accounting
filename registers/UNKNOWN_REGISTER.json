@@ -14,7 +14,7 @@
  "unknowns": [
   {
    "unknown_id": "U-001",
-   "associated_node": "S01-f",
+   "associated_node": "S01-f, S01-b, S01-c (LLNL and EIA)",
    "associated_relationship": "quad→J",
    "variable": "Btu variant used by LLNL/EIA",
    "expected_units": "J/Btu",
@@ -32,7 +32,10 @@
    "required_evidence": "EIA documentation of Btu definition",
    "candidate_measurement_method": "n.a.",
    "review_condition": "next discovery pass",
-   "resolution_status": "NOT_REPORTED"
+   "resolution_status": "UNRESOLVED",
+   "dated_notes": [
+    "2026-11-30: Decision O-9 (U01): keep the EIA and LLNL Btu definitions UNRESOLVED until authoritative documentation establishes which definition applies. Status changed from NOT_REPORTED to UNRESOLVED."
+   ]
   },
   {
    "unknown_id": "U-002",
@@ -409,7 +412,10 @@
    "required_evidence": "NIST SP 811 PDF",
    "candidate_measurement_method": "n.a.",
    "review_condition": "next pass",
-   "resolution_status": "UNRESOLVED"
+   "resolution_status": "UNRESOLVED",
+   "dated_notes": [
+    "2026-11-30: Decision O-9 (U02): the footnote inconsistency is preserved as observed. No correction made and no intended reference inferred. Note: T-003's earlier wording 'may be mis-rendered' is kept as written and is not adopted as a finding."
+   ]
   }
  ]
 }

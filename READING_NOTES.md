@@ -63,3 +63,13 @@ Correction found while checking (an error by Perplexity Computer):
 
 Not fitted:
 - T-006 (3,412 Btu/kWh) is the exact kWh→Btu_IT conversion, rounded (3,412.14). It is used as a primary-energy accounting convention, which is none of the three types. Left UNRESOLVED as O-9.
+
+## 2026-11-30 — Decision O-9 (`decisions/O-9_2026-11-30.md`)
+
+Written by Perplexity Computer.
+
+- The decision's provenance line, "Perplexity identified the classification gap," holds: see the conversion-note entry above (T-006, "Not fitted").
+- The class codes T01–T04 collide visually with the record IDs T-001–T-006. The classes are stored as `T01_EXACT`, `T02_EMPIRICAL`, `T03_MODEL_DERIVED` and `T04_CONVENTION`.
+- U01 and U02 in the decision are the existing U-001 and U-021.
+- The T-006 field `physical_quantities_excluded` is derived from the convention's stated definition as LLNL reports it. It is not drawn from EIA's own document, which has not been retrieved (V-001).
+- No T02_EMPIRICAL transformation exists yet. The first one will come from conditionally convertible pairs such as fuel volume to energy.

@@ -40,6 +40,22 @@
     "PREREGISTRATION.md (O-9 added)",
     "READING_NOTES.md"
    ]
+  },
+  {
+   "change_id": "MC-003",
+   "date": "2026-11-30",
+   "source": "decisions/O-9_2026-11-30.md",
+   "accepted_by": "project originator (Decision O-9)",
+   "implemented_by": "Perplexity Computer",
+   "summary": "Four conversion classes (T01_EXACT, T02_EMPIRICAL, T03_MODEL_DERIVED, T04_CONVENTION). Constant and application classified separately, with the ten O-9 fields on every transformation. U-001 kept UNRESOLVED and U-021 preserved. Verification obligations V-001 to V-003 registered. MI14 preregistered.",
+   "files_changed": [
+    "registers/TRANSFORMATION_REGISTER.json",
+    "registers/UNKNOWN_REGISTER.json",
+    "registers/MEASUREMENT_REGIME_REGISTER.json",
+    "experiments/measurement_invariance/PREREGISTRATION_MI.json",
+    "scripts/validate_registers.py",
+    "PREREGISTRATION.md"
+   ]
   }
  ]
 }

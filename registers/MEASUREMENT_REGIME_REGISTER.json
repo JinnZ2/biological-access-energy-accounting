@@ -163,5 +163,25 @@
    ],
    "current_validity_status": "UNRESOLVED: currency year and regime not recorded (U-018)"
   }
+ ],
+ "verification_obligations": [
+  {
+   "obligation_id": "V-001",
+   "subject": "EIA captured-energy methodology document (October 2023 update)",
+   "why": "T-006 convention provenance currently rests on LLNL's description",
+   "status": "OPEN"
+  },
+  {
+   "obligation_id": "V-002",
+   "subject": "EIA and LLNL Btu definition",
+   "why": "U-001",
+   "status": "OPEN"
+  },
+  {
+   "obligation_id": "V-003",
+   "subject": "NIST SP 811 PDF footnote for the quad row",
+   "why": "U-021",
+   "status": "OPEN"
+  }
  ]
 }

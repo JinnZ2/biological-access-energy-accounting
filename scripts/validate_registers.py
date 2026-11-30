@@ -57,6 +57,21 @@ for t in tr:
         errors.append(f"{t['transformation_id']}: conversion_basis {t.get('conversion_basis')} invalid")
     if t.get("conversion_basis") == "EXACT" and not t.get("nist_reference"):
         errors.append(f"{t['transformation_id']}: EXACT conversion needs a cited reference with version/date")
+    O9 = ["conversion_constant_provenance", "conversion_constant_classification", "application_classification",
+          "accounting_convention_provenance", "applicable_energy_source", "convention_version_and_effective_dates",
+          "physical_quantities_represented", "physical_quantities_excluded", "rounding_uncertainty", "revalidation_conditions"]
+    miss = [f for f in O9 if f not in t]
+    if miss:
+        errors.append(f"{t['transformation_id']}: missing Decision O-9 fields {miss}")
+    CLS = {"T01_EXACT", "T02_EMPIRICAL", "T03_MODEL_DERIVED", "T04_CONVENTION"}
+    if t.get("conversion_constant_classification") not in CLS:
+        errors.append(f"{t['transformation_id']}: constant classification invalid")
+    if t.get("application_classification") not in CLS | {"NONE"}:
+        errors.append(f"{t['transformation_id']}: application classification invalid")
+    if t.get("application_classification") == "T04_CONVENTION":
+        for f in ("accounting_convention_provenance", "convention_version_and_effective_dates", "physical_quantities_excluded"):
+            if str(t.get(f, "n.a.")).startswith("n.a."):
+                errors.append(f"{t['transformation_id']}: T04 application needs {f} (Decision O-9)")
     if t["class"] not in classes:
         errors.append(f"{t['transformation_id']}: class {t['class']} not declared")
 
