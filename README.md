@@ -13,7 +13,9 @@ Governing principle (from the proposal): a comparative term is not a measurement
 | Energy accounting channels E01–E08 | PROPOSED |
 | Synthetic experiments BA01–BA15 | NOT_EXECUTED |
 | External evidence review | NOT_PERFORMED |
-| Code | NONE |
+| Discovery pass BAEA-001 | PASS 1 DONE (landing-page depth); see `reports/DISCOVERY_REPORT_2026-11-30.md` |
+| Preregistration | DRAFT, not filed |
+| Code | Register validator, one known-answer test |
 
 This repository makes no quantitative claims yet about institutional energy expenditure, how it is distributed across populations, whether regulation works, or how pharmaceutical institutions behave.
 
@@ -21,6 +23,9 @@ This repository makes no quantitative claims yet about institutional energy expe
 
 - [`docs/research-proposal-2026-11-30.txt`](docs/research-proposal-2026-11-30.txt): the founding proposal, committed unedited. Corrections go in dated notes beside it, not into the file itself.
 - [`PROVENANCE.md`](PROVENANCE.md): who contributed what, plus the file checksum.
+- [`PREREGISTRATION.md`](PREREGISTRATION.md): Stage 0 draft with open decisions O-1 to O-8.
+- [`registers/`](registers/): source, boundary, denominator, transformation, unknown, exclusion and dependency registers.
+- [`reports/`](reports/): dated discovery reports.
 - [`outside-input/`](outside-input/): unedited input from other AI systems, each with its own provenance record.
 - [`READING_NOTES.md`](READING_NOTES.md): dated checks and tensions found in that input.
 - [`DEPENDENCIES.md`](DEPENDENCIES.md): pinned references to methodological instruments kept in other repositories.
@@ -30,3 +35,12 @@ This repository makes no quantitative claims yet about institutional energy expe
 Covered: comparative biological access across species, institutional mediation, physiological requirements, how resource expenditure is distributed, regulatory constraints, alternative resource pathways, and thermodynamic accounting of institutional structures.
 
 This repository is independent of [Study Aperture](https://github.com/JinnZ2/study-aperture). The investigation is kept separate from the instruments that assess its evidence.
+
+## Checks
+
+```
+python scripts/build_source_register.py   # rebuild source register from the dated manifest
+python scripts/validate_registers.py      # hygiene: no unknown-to-zero, required fields, valid classes, no dangling ids
+python -m unittest discover -s tests
+python -m unittest experiments/known_answer_tests/test_llnl_2024_balance.py
+```

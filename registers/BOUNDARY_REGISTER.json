@@ -1,0 +1,460 @@
+{
+ "boundary_types": [
+  "physical",
+  "geographic",
+  "temporal",
+  "organizational",
+  "ownership",
+  "operational",
+  "supply_chain",
+  "infrastructure",
+  "ecological",
+  "population",
+  "institutional_eligibility",
+  "financial"
+ ],
+ "rule": "An organizational boundary does not become the physical system boundary.",
+ "records": [
+  {
+   "source_id": "S01-a",
+   "system_boundary_as_stated": "n.a.",
+   "geographic": "156 countries and 35 regional aggregates",
+   "temporal": "Generally 1971–2023; 1960 onward for OECD countries. Preliminary 2024 data are available for select countries, products, and flows.",
+   "population": "n.a.",
+   "excluded_as_stated": "n.a.",
+   "status": "NOT_REPORTED_ON_PAGE"
+  },
+  {
+   "source_id": "S01-b",
+   "system_boundary_as_stated": "U.S. energy statistics covering production, consumption, stocks, trade, prices, and related energy topics, including carbon dioxide emissions.",
+   "geographic": "United States",
+   "temporal": "Monthly and historical data; the page says most tables and figures present data for a new month.",
+   "population": "n.a.",
+   "excluded_as_stated": "n.a.",
+   "status": "STATED_ON_PAGE"
+  },
+  {
+   "source_id": "S01-c",
+   "system_boundary_as_stated": "State and U.S. energy production, consumption, prices, expenditures, indicators, and CO2 emissions from energy consumption",
+   "geographic": "U.S. states, the United States, and listed U.S. territories",
+   "temporal": "Annual time series: consumption, production, and CO2 emissions from 1960; prices and expenditures from 1970; indicators from 1960 or as far back as available. Page identifies 1960–2024 estimates and 2025 updates.",
+   "population": "n.a.",
+   "excluded_as_stated": "n.a.",
+   "status": "STATED_ON_PAGE"
+  },
+  {
+   "source_id": "S01-d",
+   "system_boundary_as_stated": "n.a.",
+   "geographic": "n.a.",
+   "temporal": "Annual and monthly",
+   "population": "n.a.",
+   "excluded_as_stated": "n.a.",
+   "status": "NOT_REPORTED_ON_PAGE"
+  },
+  {
+   "source_id": "S01-e",
+   "system_boundary_as_stated": "Annual national energy balances covering extraction, trade, transformation, and use of statistically significant energy products.",
+   "geographic": "Germany, France, Italy, and the United Kingdom",
+   "temporal": "1995",
+   "population": "n.a.",
+   "excluded_as_stated": "n.a.",
+   "status": "STATED_ON_PAGE"
+  },
+  {
+   "source_id": "S01-f",
+   "system_boundary_as_stated": "n.a.",
+   "geographic": "The page describes charts at the U.S. national level and also at international, state, municipal, and organizational levels.",
+   "temporal": "n.a.",
+   "population": "n.a.",
+   "excluded_as_stated": "n.a.",
+   "status": "NOT_REPORTED_ON_PAGE"
+  },
+  {
+   "source_id": "S02-a",
+   "system_boundary_as_stated": "Global, multi-regional economic supply chains represented in industry-by-industry and product-by-product input-output tables, with economic and environmental satellite accounts.",
+   "geographic": "44 countries (27 EU member states and 17 major economies) and five rest-of-world regions.",
+   "temporal": "1995–2020, with now-casted tables for 2021 and 2022. Latest data year differs by account: economic core 2020; non-combustion air emissions 2022; combustion emissions 2020; energy 2020; land 2021; nutrients and water 2011; materials and employment 2022; factor inputs 2020.",
+   "population": "n.a.",
+   "excluded_as_stated": "Unused Extraction Data is no longer included in the material data. Other exclusions are not stated on the page.",
+   "status": "STATED_ON_PAGE"
+  },
+  {
+   "source_id": "S02-b",
+   "system_boundary_as_stated": "Global supply chains.",
+   "geographic": "190 countries.",
+   "temporal": "Time series; specific dates not stated.",
+   "population": "n.a.",
+   "excluded_as_stated": "n.a.",
+   "status": "STATED_ON_PAGE"
+  },
+  {
+   "source_id": "S02-c",
+   "system_boundary_as_stated": "Production, consumption, and investment within countries, and international trade in goods and services between countries, broken down by economic activity and country.",
+   "geographic": "Regular ICIO covers 95 economies: 83 individual countries and 12 regions split out from the former “Rest of the World” aggregate. Extended ICIO covers the same economies, with China and Mexico split to account for firm heterogeneity.",
+   "temporal": "1995–2024 (2026 release)",
+   "population": "n.a.",
+   "excluded_as_stated": "n.a.",
+   "status": "STATED_ON_PAGE"
+  },
+  {
+   "source_id": "S02-d",
+   "system_boundary_as_stated": "n.a.",
+   "geographic": "2016 release: 43 countries and a model for the rest of the world; 2013 release: 40 countries and a model for the rest of the world; Long-run WIOD: 25 countries",
+   "temporal": "2016 release: 2000–2014; 2013 release: 1995–2011; Long-run WIOD: 1965–2000",
+   "population": "Economic sectors: 56 sectors in the 2016 release, 35 in the 2013 release, and 23 in the Long-run WIOD",
+   "excluded_as_stated": "n.a.",
+   "status": "NOT_REPORTED_ON_PAGE"
+  },
+  {
+   "source_id": "S02-e",
+   "system_boundary_as_stated": "n.a.",
+   "geographic": "United States; the page also references USEEIO models for U.S. states.",
+   "temporal": "n.a.",
+   "population": "Industry inputs and outputs, final consumption, and value added; no human-population coverage is stated.",
+   "excluded_as_stated": "n.a.",
+   "status": "NOT_REPORTED_ON_PAGE"
+  },
+  {
+   "source_id": "S03-a",
+   "system_boundary_as_stated": "n.a.",
+   "geographic": "More than 200 countries and regions",
+   "temporal": "1970-2024",
+   "population": "n.a.",
+   "excluded_as_stated": "n.a.",
+   "status": "NOT_REPORTED_ON_PAGE"
+  },
+  {
+   "source_id": "S03-b",
+   "system_boundary_as_stated": "Resident units, following the national accounting residence principle. Includes materials (excluding water and air) crossing the boundary between the environment and the economy, and material products traded with the rest of the world.",
+   "geographic": "Austria",
+   "temporal": "Annual; data refer to calendar years.",
+   "population": "The entire national economy of the reporting country.",
+   "excluded_as_stated": "Water and air.",
+   "status": "STATED_ON_PAGE"
+  },
+  {
+   "source_id": "S03-c",
+   "system_boundary_as_stated": "n.a.",
+   "geographic": "United States and world",
+   "temporal": "Includes 2025 mineral production data and 5-year salient statistics; exact periods for all statistics are not stated.",
+   "population": "More than 90 individual minerals and materials; the related data release covers over 90 nonfuel mineral commodities.",
+   "excluded_as_stated": "n.a.",
+   "status": "NOT_REPORTED_ON_PAGE"
+  },
+  {
+   "source_id": "S04-a",
+   "system_boundary_as_stated": "Commercial-building energy consumption and expenditures, including estimates by energy source and end use. The page does not specify a broader physical or lifecycle boundary.",
+   "geographic": "United States: the 50 states and the District of Columbia.",
+   "temporal": "Calendar year 2018",
+   "population": "U.S. commercial buildings. Eligible buildings are at least 1,000 square feet, with at least half of their floorspace used for commercial purposes. The 2018 survey estimates represent about 5.9 million buildings.",
+   "excluded_as_stated": "n.a.",
+   "status": "STATED_ON_PAGE"
+  },
+  {
+   "source_id": "S04-b",
+   "system_boundary_as_stated": "n.a.",
+   "geographic": "United States, including all 50 states and the District of Columbia.",
+   "temporal": "The 2024 RECS covers homes occupied as a primary residence in 2024. The page also references 2020 RECS data.",
+   "population": "U.S. homes occupied as a primary residence; the 2024 RECS is described as covering an estimated 132.5 million homes. The 2024 Household Survey collected responses from nearly 17,000 households.",
+   "excluded_as_stated": "n.a.",
+   "status": "NOT_REPORTED_ON_PAGE"
+  },
+  {
+   "source_id": "S04-c",
+   "system_boundary_as_stated": "n.a.",
+   "geographic": "United States",
+   "temporal": "Calendar year 2022",
+   "population": "U.S. manufacturing establishments; the 2022 sample frame represents 97–98% of manufacturing payroll. Estimates are available for 21 three-digit NAICS industry subsectors and 50 industry groups and industries.",
+   "excluded_as_stated": "n.a.",
+   "status": "NOT_REPORTED_ON_PAGE"
+  },
+  {
+   "source_id": "S04-d",
+   "system_boundary_as_stated": "n.a.",
+   "geographic": "n.a.",
+   "temporal": "n.a.",
+   "population": "n.a.",
+   "excluded_as_stated": "n.a.",
+   "status": "NOT_REPORTED_ON_PAGE"
+  },
+  {
+   "source_id": "S04-e",
+   "system_boundary_as_stated": "Whole-building energy consumption, including tenant and base-building consumption, reported for an individual building identified by BIN. Water consumption is included when required.",
+   "geographic": "New York City",
+   "temporal": "Annual calendar year; the page specifies January 1–December 31. The 2026 filing reports 2025 consumption.",
+   "population": "Buildings identified as covered under LL84, including buildings over 25,000 gross square feet; qualifying groups of buildings on a tax lot or under condominium ownership exceeding 100,000 gross square feet; and City buildings. Exceptions include certain City-owned tenant interim lease apartment purchase program buildings, Tax Class 1 properties, and certified garden-style apartments.",
+   "excluded_as_stated": "n.a.",
+   "status": "STATED_ON_PAGE"
+  },
+  {
+   "source_id": "S05-a",
+   "system_boundary_as_stated": "n.a.",
+   "geographic": "U.S.",
+   "temporal": "n.a.",
+   "population": "n.a.",
+   "excluded_as_stated": "n.a.",
+   "status": "NOT_REPORTED_ON_PAGE"
+  },
+  {
+   "source_id": "S05-b",
+   "system_boundary_as_stated": "n.a.",
+   "geographic": "Data are submitted by States; further geographic coverage is not specified.",
+   "temporal": "n.a.",
+   "population": "n.a.",
+   "excluded_as_stated": "n.a.",
+   "status": "NOT_REPORTED_ON_PAGE"
+  },
+  {
+   "source_id": "S05-c",
+   "system_boundary_as_stated": "n.a.",
+   "geographic": "n.a.",
+   "temporal": "n.a.",
+   "population": "n.a.",
+   "excluded_as_stated": "n.a.",
+   "status": "NOT_REPORTED_ON_PAGE"
+  },
+  {
+   "source_id": "S05-d",
+   "system_boundary_as_stated": "n.a.",
+   "geographic": "n.a.",
+   "temporal": "n.a.",
+   "population": "n.a.",
+   "excluded_as_stated": "n.a.",
+   "status": "NOT_REPORTED_ON_PAGE"
+  },
+  {
+   "source_id": "S06-a",
+   "system_boundary_as_stated": "Water withdrawals and consumptive use, with estimates distinguished by surface water and groundwater and by fresh and saline water.",
+   "geographic": "United States. The page describes estimates at the state level since 1950 and county level since 1985; some cited datasets cover the conterminous United States. The Accessing Water Use Data description includes the District of Columbia, Puerto Rico, and the U.S. Virgin Islands.",
+   "temporal": "Nationwide estimates have been produced since 1950, generally every five years. The page also describes monthly estimates for selected categories for 2000–2020, with thermoelectric-power estimates available from 2009–2020.",
+   "population": "Water use across eight categories: public supply, irrigation, thermoelectric power, domestic self-supply, industry, aquaculture, livestock, and mining. Public supply is defined as suppliers serving at least 25 people or having at least 15 service connections. No overall population total is specified.",
+   "excluded_as_stated": "Residential water supplied by public utilities is excluded from the domestic self-supply category and is covered under public supply. Other exclusions are not stated.",
+   "status": "STATED_ON_PAGE"
+  },
+  {
+   "source_id": "S06-b",
+   "system_boundary_as_stated": "n.a.",
+   "geographic": "Global, with country-level data; the page notes an emphasis on Africa, the Near East, countries of the former Soviet Union, Asia, and Latin America and the Caribbean.",
+   "temporal": "By year since 1960; the page also mentions a release of 2020 data for over 70 countries.",
+   "population": "n.a.",
+   "excluded_as_stated": "n.a.",
+   "status": "NOT_REPORTED_ON_PAGE"
+  },
+  {
+   "source_id": "S06-c",
+   "system_boundary_as_stated": "n.a.",
+   "geographic": "United States",
+   "temporal": "n.a.",
+   "population": "Municipal governments; drinking water and wastewater systems and utilities",
+   "excluded_as_stated": "n.a.",
+   "status": "NOT_REPORTED_ON_PAGE"
+  },
+  {
+   "source_id": "S06-d",
+   "system_boundary_as_stated": "The report describes energy used to supply, treat, distribute, and otherwise process water and wastewater, but does not define a boundary for a municipal electricity-use dataset.",
+   "geographic": "United States; the report discusses U.S. water and wastewater use.",
+   "temporal": "n.a. for the municipal water/wastewater electricity-use information.",
+   "population": "Water and wastewater utilities are discussed as a market sector; no defined utility sample or population is stated.",
+   "excluded_as_stated": "n.a.",
+   "status": "STATED_ON_PAGE"
+  },
+  {
+   "source_id": "S07-a",
+   "system_boundary_as_stated": "n.a.",
+   "geographic": "n.a.",
+   "temporal": "Electronic filings since 2001",
+   "population": "n.a.",
+   "excluded_as_stated": "n.a.",
+   "status": "NOT_REPORTED_ON_PAGE"
+  },
+  {
+   "source_id": "S07-b",
+   "system_boundary_as_stated": "Environmental impacts of the ECB’s buildings and day-to-day operations, including energy and materials use and travel-related emissions, at the three premises covered by the EMS.",
+   "geographic": "Three ECB premises in Frankfurt: the main building, Eurotower and Japan Center.",
+   "temporal": "Environmental performance in 2024; some comparisons cover 2019–2024 and 2023–2024.",
+   "population": "The ECB’s organisational footprint and operations at the three premises covered by its Environmental Management System (EMS).",
+   "excluded_as_stated": "n.a.",
+   "status": "STATED_ON_PAGE"
+  },
+  {
+   "source_id": "S07-c",
+   "system_boundary_as_stated": "n.a.",
+   "geographic": "United States",
+   "temporal": "Historical estimates back to 2014; future demand scenarios out to 2028.",
+   "population": "Data centers",
+   "excluded_as_stated": "n.a.",
+   "status": "NOT_REPORTED_ON_PAGE"
+  },
+  {
+   "source_id": "S07-d",
+   "system_boundary_as_stated": "Electricity consumption of data centres, including IT equipment and supporting infrastructure such as cooling and other infrastructure.",
+   "geographic": "Global, with regional coverage including the United States, China, Europe, Japan, Southeast Asia and Africa.",
+   "temporal": "2024 baseline and outlook through 2035; charts cover 2020–2035.",
+   "population": "n.a.",
+   "excluded_as_stated": "n.a.",
+   "status": "STATED_ON_PAGE"
+  },
+  {
+   "source_id": "S07-e",
+   "system_boundary_as_stated": "Financed emissions associated with financial activities; specific boundary details are not stated.",
+   "geographic": "n.a.",
+   "temporal": "n.a.",
+   "population": "Financial institutions and greenhouse gas emissions associated with their financial activities.",
+   "excluded_as_stated": "n.a.",
+   "status": "STATED_ON_PAGE"
+  },
+  {
+   "source_id": "S08-a",
+   "system_boundary_as_stated": "n.a.",
+   "geographic": "n.a.",
+   "temporal": "n.a.",
+   "population": "n.a.",
+   "excluded_as_stated": "n.a.",
+   "status": "NOT_REPORTED_ON_PAGE"
+  },
+  {
+   "source_id": "S08-b",
+   "system_boundary_as_stated": "n.a.",
+   "geographic": "United States",
+   "temporal": "n.a.",
+   "population": "Utility rates listed in the database; the page reports 63,298 rates.",
+   "excluded_as_stated": "n.a.",
+   "status": "NOT_REPORTED_ON_PAGE"
+  },
+  {
+   "source_id": "S08-c",
+   "system_boundary_as_stated": "n.a.",
+   "geographic": "n.a.",
+   "temporal": "Policy trends up to 2023; the abstract reports the fiscal cost for 2023 and compares Net Effective carbon rates with 2021 levels.",
+   "population": "n.a.",
+   "excluded_as_stated": "n.a.",
+   "status": "NOT_REPORTED_ON_PAGE"
+  },
+  {
+   "source_id": "S08-d",
+   "system_boundary_as_stated": "n.a.",
+   "geographic": "170 countries",
+   "temporal": "2024 findings; projections through 2035; assessment is bi-annual.",
+   "population": "n.a.",
+   "excluded_as_stated": "n.a.",
+   "status": "NOT_REPORTED_ON_PAGE"
+  },
+  {
+   "source_id": "S08-e",
+   "system_boundary_as_stated": "n.a.",
+   "geographic": "n.a.",
+   "temporal": "n.a.",
+   "population": "n.a.",
+   "excluded_as_stated": "n.a.",
+   "status": "NOT_REPORTED_ON_PAGE"
+  },
+  {
+   "source_id": "S08-f",
+   "system_boundary_as_stated": "Federal spending information, including information about federal awards.",
+   "geographic": "n.a.",
+   "temporal": "Fiscal year is offered as a time-period filter; no data coverage period is stated.",
+   "population": "Federal award spending, including contracts, grants, loans, and other types of awards.",
+   "excluded_as_stated": "n.a.",
+   "status": "STATED_ON_PAGE"
+  },
+  {
+   "source_id": "S09-a",
+   "system_boundary_as_stated": "n.a.",
+   "geographic": "n.a.",
+   "temporal": "n.a.",
+   "population": "Infants from birth to 12 months; children and adolescents; adults; pregnant women; lactating women.",
+   "excluded_as_stated": "n.a.",
+   "status": "NOT_REPORTED_ON_PAGE"
+  },
+  {
+   "source_id": "S09-b",
+   "system_boundary_as_stated": "n.a.",
+   "geographic": "n.a.",
+   "temporal": "n.a.",
+   "population": "n.a.",
+   "excluded_as_stated": "n.a.",
+   "status": "NOT_REPORTED_ON_PAGE"
+  },
+  {
+   "source_id": "S09-c",
+   "system_boundary_as_stated": "n.a.",
+   "geographic": "The report discusses beef cattle production systems across North America and around the globe; specific geographic coverage of the underlying data is not stated.",
+   "temporal": "n.a.",
+   "population": "Beef cattle; the report also covers feeds used in beef cattle production.",
+   "excluded_as_stated": "n.a.",
+   "status": "NOT_REPORTED_ON_PAGE"
+  },
+  {
+   "source_id": "S10-a",
+   "system_boundary_as_stated": "Ecosystem assets, their condition and services, and the use of those services by economic units, including households, within a specified ecosystem accounting area.",
+   "geographic": "Can be compiled at subnational or national scales across terrestrial, freshwater, and marine areas.",
+   "temporal": "Extent accounts track change over the accounting period; condition accounts record characteristics at specific points in time and changes over time.",
+   "population": "n.a.",
+   "excluded_as_stated": "n.a.",
+   "status": "STATED_ON_PAGE"
+  },
+  {
+   "source_id": "S10-b",
+   "system_boundary_as_stated": "Site-level eddy covariance flux and micrometeorological data, with processed and derived data products. The page does not specify a formal system boundary.",
+   "geographic": "Sites from multiple regional flux networks around the world; the page does not provide a complete geographic listing.",
+   "temporal": "Site-specific; file names identify the first and last years of eddy covariance flux data. The ERAI auxiliary product covers 1989–2014.",
+   "population": "n.a.",
+   "excluded_as_stated": "n.a.",
+   "status": "STATED_ON_PAGE"
+  },
+  {
+   "source_id": "S10-c",
+   "system_boundary_as_stated": "n.a.",
+   "geographic": "All 50 states",
+   "temporal": "n.a.",
+   "population": "Approximately 1.5 million sites",
+   "excluded_as_stated": "n.a.",
+   "status": "NOT_REPORTED_ON_PAGE"
+  },
+  {
+   "source_id": "S10-d",
+   "system_boundary_as_stated": "Atmospheric CO2 represented by globally averaged measurements from marine surface sites.",
+   "geographic": "Global, averaged over marine surface sites.",
+   "temporal": "Since 1980; the recent graph shows the last four complete years plus the current year.",
+   "population": "n.a.",
+   "excluded_as_stated": "n.a.",
+   "status": "STATED_ON_PAGE"
+  },
+  {
+   "source_id": "S10-e",
+   "system_boundary_as_stated": "n.a.",
+   "geographic": "Global",
+   "temporal": "Daily values are composited over 8-day intervals for a year; products include 8-day and yearly products.",
+   "population": "Terrestrial vegetation",
+   "excluded_as_stated": "n.a.",
+   "status": "NOT_REPORTED_ON_PAGE"
+  },
+  {
+   "source_id": "S11-a",
+   "system_boundary_as_stated": "n.a.",
+   "geographic": "n.a.",
+   "temporal": "n.a.",
+   "population": "n.a.",
+   "excluded_as_stated": "n.a.",
+   "status": "NOT_REPORTED_ON_PAGE"
+  },
+  {
+   "source_id": "S11-b",
+   "system_boundary_as_stated": "n.a.",
+   "geographic": "Municipalities; the page provides state and municipality navigation.",
+   "temporal": "n.a.",
+   "population": "n.a.",
+   "excluded_as_stated": "n.a.",
+   "status": "NOT_REPORTED_ON_PAGE"
+  },
+  {
+   "source_id": "S11-c",
+   "system_boundary_as_stated": "Model codes, jurisdiction-specific adoptions and amendments, regulations, and referenced standards related to the built environment, including structural design, fire safety, energy efficiency, plumbing, and mechanical systems.",
+   "geographic": "Worldwide; the page describes I-Codes as widely adopted building safety codes around the world.",
+   "temporal": "n.a.",
+   "population": "n.a.",
+   "excluded_as_stated": "n.a.",
+   "status": "STATED_ON_PAGE"
+  }
+ ]
+}

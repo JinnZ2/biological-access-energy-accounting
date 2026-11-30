@@ -1,0 +1,67 @@
+[
+ {
+  "transformation_id": "T-001",
+  "from": "kW·h",
+  "to": "J",
+  "factor": 3600000.0,
+  "class": "D02",
+  "exact": true,
+  "source_url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+  "note": "NIST SP 811 Appendix B.8 marks this factor exact."
+ },
+ {
+  "transformation_id": "T-002",
+  "from": "Btu_IT",
+  "to": "J",
+  "factor": 1055.056,
+  "class": "D02",
+  "exact": false,
+  "source_url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+  "note": "NIST lists 1.055 056 E+03, not marked exact (rounded). Which Btu variant LLNL/EIA use is unverified (U-001)."
+ },
+ {
+  "transformation_id": "T-003",
+  "from": "quad (1e15 Btu_IT)",
+  "to": "J",
+  "factor": 1.055056e+18,
+  "class": "D02",
+  "exact": false,
+  "source_url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+  "note": "Inherits T-002 rounding and U-001."
+ },
+ {
+  "transformation_id": "T-004",
+  "from": "sector end-use energy (quads)",
+  "to": "energy services / rejected energy (quads)",
+  "factor": {
+   "residential": 0.65,
+   "commercial": 0.65,
+   "industrial": 0.49,
+   "transportation": 0.21
+  },
+  "class": "D04",
+  "exact": false,
+  "source_url": "https://flowcharts.llnl.gov/sites/flowcharts/files/2026-08/energy-2024-united-states.pdf",
+  "note": "LLNL footnote: 'End use efficiency is estimated as 65% for the residential sector, 65% for the commercial sector, 49% for the industrial sector, and 21% for the transportation sector.' The services/rejected split for end-use sectors is therefore an assumed constant, not a measurement (U-003)."
+ },
+ {
+  "transformation_id": "T-005",
+  "from": "monetary inter-industry transactions (M EUR)",
+  "to": "embodied energy/material per product",
+  "factor": "model",
+  "class": "D04",
+  "exact": false,
+  "source_url": "https://exiobase.eu/about-exiobase/",
+  "note": "Environmentally extended input-output allocation follows monetary flows. Using it imports monetary allocation into physical accounts; must be declared, never a default (proposal §5)."
+ },
+ {
+  "transformation_id": "T-006",
+  "from": "noncombustible renewable electricity (kWh)",
+  "to": "primary energy (Btu)",
+  "factor": 3412,
+  "class": "D03",
+  "exact": false,
+  "source_url": "https://flowcharts.llnl.gov/sites/flowcharts/files/2026-08/energy-2024-united-states.pdf",
+  "note": "EIA 'captured energy approach' (3,412 Btu/kWh), per LLNL footnote. A convention choice: other primary-energy conventions give different primary totals for the same physical flow (U-002)."
+ }
+]

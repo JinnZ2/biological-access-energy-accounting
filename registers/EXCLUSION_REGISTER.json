@@ -1,0 +1,49 @@
+[
+ {
+  "exclusion_id": "X-001",
+  "source_id": "S01-f",
+  "excluded_flow": "Self-generated electricity",
+  "basis": "LLNL 2024 chart footnote",
+  "source_url": "https://flowcharts.llnl.gov/sites/flowcharts/files/2026-08/energy-2024-united-states.pdf",
+  "linked_unknown": "U-005"
+ },
+ {
+  "exclusion_id": "X-002",
+  "source_id": "S01-f",
+  "excluded_flow": "Biological metabolism of organisms (food energy as metabolism)",
+  "basis": "Chart covers commercial energy commodities; metabolism is not a node",
+  "source_url": "https://flowcharts.llnl.gov/sites/flowcharts/files/2026-08/energy-2024-united-states.pdf",
+  "linked_unknown": null,
+  "status": "DERIVED_FROM_CHART_NODES"
+ },
+ {
+  "exclusion_id": "X-003",
+  "source_id": "S01-f",
+  "excluded_flow": "Embodied energy of infrastructure stocks (construction, maintenance) as a separate line",
+  "basis": "Annual flows only; construction energy appears inside sector totals, not separately",
+  "source_url": "https://flowcharts.llnl.gov/sites/flowcharts/files/2026-08/energy-2024-united-states.pdf",
+  "status": "DERIVED_FROM_CHART_NODES"
+ },
+ {
+  "exclusion_id": "X-004",
+  "source_id": "S07-b",
+  "excluded_flow": "Upstream and externally maintained enabling conditions of one institution",
+  "basis": "ECB statement boundary: 'buildings and day-to-day operations'",
+  "source_url": "https://www.ecb.europa.eu/ecb/climate/green/html/ecb.environmentalstatement202507.en.html",
+  "status": "STATED_BOUNDARY; contents of exclusions NOT_TESTED"
+ },
+ {
+  "exclusion_id": "X-005",
+  "source_id": "S07-e",
+  "excluded_flow": "Operational energy of financial institutions",
+  "basis": "Financed emissions standard attributes client emissions; it does not measure the institution's own operations",
+  "source_url": "https://www.carbonaccountingfinancials.com/standard"
+ },
+ {
+  "exclusion_id": "X-006",
+  "source_id": "S10",
+  "excluded_flow": "Unpriced ecological contributions in monetary datasets (S02, S08)",
+  "basis": "Absence of a monetary transaction does not establish absence of a physical contribution (work order Layer E)",
+  "status": "STRUCTURAL; magnitude UNKNOWN"
+ }
+]
