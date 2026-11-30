@@ -1,0 +1,30 @@
+{
+ "changes": [
+  {
+   "change_id": "MC-001",
+   "date": "2026-11-30",
+   "source": "outside-input/2026-11-30-gpt-clarification-BAEA-002/BAEA-002.txt",
+   "accepted_by": "project originator (status line of BAEA-002, relayed in session)",
+   "implemented_by": "Perplexity Computer",
+   "summary": "Measurement invariance as a denominator requirement; evidence categories A/B/C; many-to-many channel\u2013layer correspondence; measurement regime register; MI01\u2013MI13 preregistered.",
+   "files_added": [
+    "registers/ENERGY_CHANNEL_LAYER_CORRESPONDENCE_REGISTER.json",
+    "registers/MEASUREMENT_REGIME_REGISTER.json",
+    "registers/PHYSICAL_EXPENDITURE_REGISTER.json",
+    "experiments/measurement_invariance/PREREGISTRATION_MI.json"
+   ],
+   "files_changed": [
+    "registers/SOURCE_REGISTER.json (evidence_categories added; no source removed)",
+    "registers/DENOMINATOR_REGISTER.json (acceptance section added; pairs unchanged)",
+    "registers/UNKNOWN_REGISTER.json (U-017\u2013U-020 added; U-001\u2013U-016 unchanged)",
+    "scripts/validate_registers.py",
+    "PREREGISTRATION.md (dated note; earlier text unchanged)"
+   ],
+   "prior_structures_preserved": [
+    "EC-v1 (proposal \u00a75)",
+    "L5-v1 (ChatGPT notes)",
+    "L7-v1 (BAEA-001 \u00a74)"
+   ]
+  }
+ ]
+}

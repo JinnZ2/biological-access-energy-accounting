@@ -316,6 +316,82 @@
    "candidate_measurement_method": "n.a.",
    "review_condition": "next discovery pass",
    "resolution_status": "NOT_TESTED"
+  },
+  {
+   "unknown_id": "U-017",
+   "associated_node": "MR-003",
+   "associated_relationship": "edition-to-edition",
+   "variable": "LLNL end-use efficiency values in earlier chart editions",
+   "expected_units": "dimensionless",
+   "reason_unknown": "Only the 2024 chart was read; a secondary article claims earlier constants differed, unverified",
+   "source_search_history": [
+    "2026-11-30 BAEA-002 implementation"
+   ],
+   "known_lower_bound": null,
+   "known_upper_bound": null,
+   "dependent_calculations": [
+    "any multi-year LLNL comparison"
+   ],
+   "required_evidence": "Earlier LLNL chart PDFs",
+   "candidate_measurement_method": "n.a.",
+   "review_condition": "next discovery pass",
+   "resolution_status": "NOT_TESTED"
+  },
+  {
+   "unknown_id": "U-018",
+   "associated_node": "MR-005",
+   "associated_relationship": "currency regime",
+   "variable": "Currency year and regime for each S08 monetary record",
+   "expected_units": "currency, year",
+   "reason_unknown": "Not recorded at landing-page depth",
+   "source_search_history": [
+    "2026-11-30 BAEA-002 implementation"
+   ],
+   "known_lower_bound": null,
+   "known_upper_bound": null,
+   "dependent_calculations": [],
+   "required_evidence": "Dataset-level metadata per record",
+   "candidate_measurement_method": "n.a.",
+   "review_condition": "next discovery pass",
+   "resolution_status": "NOT_REPORTED"
+  },
+  {
+   "unknown_id": "U-019",
+   "associated_node": "CL-001..CL-008",
+   "associated_relationship": "channel shares",
+   "variable": "Functional allocation of shared physical expenditures across channels",
+   "expected_units": "J",
+   "reason_unknown": "No allocation method declared (O-5); correspondence does not authorize aggregation",
+   "source_search_history": [
+    "2026-11-30 BAEA-002 implementation"
+   ],
+   "known_lower_bound": null,
+   "known_upper_bound": null,
+   "dependent_calculations": [
+    "any per-channel total"
+   ],
+   "required_evidence": "Declared allocation method plus measured usage data",
+   "candidate_measurement_method": "n.a.",
+   "review_condition": "next discovery pass",
+   "resolution_status": "UNRESOLVED"
+  },
+  {
+   "unknown_id": "U-020",
+   "associated_node": "S02-a",
+   "associated_relationship": "licensing",
+   "variable": "EXIOBASE licence terms for this project's use",
+   "expected_units": "n.a.",
+   "reason_unknown": "Only landing-page statement seen; BAEA-002 marks licensing verification NOT PERFORMED",
+   "source_search_history": [
+    "2026-11-30 BAEA-002 implementation"
+   ],
+   "known_lower_bound": null,
+   "known_upper_bound": null,
+   "dependent_calculations": [],
+   "required_evidence": "Licence text for the version used",
+   "candidate_measurement_method": "n.a.",
+   "review_condition": "next discovery pass",
+   "resolution_status": "NOT_TESTED"
   }
  ]
 }

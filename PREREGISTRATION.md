@@ -38,3 +38,11 @@ These are blank by design. Filling them in is the originator's decision, not a d
 ## Revision procedure
 
 A change to this file after acceptance needs a dated entry in `revisions/METHOD_CHANGE_REGISTER.json` (not yet created) that states what changed, who changed it, and why.
+
+## Dated notes
+
+- 2026-11-30 (Perplexity Computer, from BAEA-002 accepted by the originator): O-6 now has a direction. The energy channels and the dependency layers are kept as separate structures, joined by a many-to-many correspondence register with no one-to-one mapping (`registers/ENERGY_CHANNEL_LAYER_CORRESPONDENCE_REGISTER.json`). How shared expenditure is divided among channels is still open (U-019, O-5). Added fixed rules:
+  - A common denominator needs demonstrated consistency across the conditions compared.
+  - A physical unit on a model output does not give it measurement provenance.
+  - A change in representation is not a change in the physical system.
+  - Money is evidence category B and is never a physical denominator.

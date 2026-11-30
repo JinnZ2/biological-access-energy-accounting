@@ -17,6 +17,26 @@ class ValidatorNegative(unittest.TestCase):
             self.assertNotEqual(r.returncode, 0)
             self.assertIn("is 0", r.stdout)
 
+    def _run_with(self, name, mutate):
+        with tempfile.TemporaryDirectory() as d:
+            d = pathlib.Path(d)
+            shutil.copytree(ROOT / "registers", d / "registers")
+            (d / "scripts").mkdir()
+            shutil.copy(ROOT / "scripts/validate_registers.py", d / "scripts")
+            p = d / "registers" / name
+            o = json.loads(p.read_text()); mutate(o); p.write_text(json.dumps(o))
+            return subprocess.run([sys.executable, str(d / "scripts/validate_registers.py")], capture_output=True, text=True)
+
+    def test_quantity_in_correspondence_fails(self):
+        def m(o): o["correspondences"][0]["physical_quantity"] = 1.0
+        r = self._run_with("ENERGY_CHANNEL_LAYER_CORRESPONDENCE_REGISTER.json", m)
+        self.assertNotEqual(r.returncode, 0); self.assertIn("must not hold quantities", r.stdout)
+
+    def test_unrecorded_reference_to_expenditure_fails(self):
+        def m(o): o["correspondences"][0]["physical_expenditure_refs"] = ["PX-ILL-001"]
+        r = self._run_with("ENERGY_CHANNEL_LAYER_CORRESPONDENCE_REGISTER.json", m)
+        self.assertNotEqual(r.returncode, 0); self.assertIn("referenced_by", r.stdout)
+
     def test_clean_registers_pass(self):
         r = subprocess.run([sys.executable, str(ROOT / "scripts/validate_registers.py")], capture_output=True, text=True)
         self.assertEqual(r.returncode, 0, r.stdout)

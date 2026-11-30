@@ -163,5 +163,273 @@
    "boundary_class": "D05",
    "basis": "Operational vs embodied energy: different life-cycle stages; keep separate (work order S04)."
   }
+ ],
+ "acceptance_requirements": [
+  "operational_definition",
+  "measurement_units",
+  "reference_standard",
+  "operating_conditions",
+  "measurement_procedure",
+  "calibration_requirements",
+  "temporal_consistency",
+  "boundary_consistency",
+  "transformation_requirements",
+  "measurement_uncertainty",
+  "invalidating_conditions"
+ ],
+ "acceptance": [
+  {
+   "dimension": "energy",
+   "status": "CONDITIONAL",
+   "established": {
+    "operational_definition": "SI joule",
+    "measurement_units": "J",
+    "reference_standard": "MR-001"
+   },
+   "not_established": [
+    "measurement_procedure",
+    "calibration_requirements",
+    "temporal_consistency",
+    "boundary_consistency",
+    "measurement_uncertainty"
+   ],
+   "note": "The unit is invariant; whether two energy figures are comparable still depends on boundary and method (see unit_class vs boundary_class in pairs)."
+  },
+  {
+   "dimension": "financial_transfer",
+   "status": "UNRESOLVED",
+   "established": {
+    "measurement_units": "currency"
+   },
+   "not_established": [
+    "operational_definition",
+    "reference_standard",
+    "operating_conditions",
+    "measurement_procedure",
+    "calibration_requirements",
+    "temporal_consistency",
+    "boundary_consistency",
+    "transformation_requirements",
+    "measurement_uncertainty",
+    "invalidating_conditions"
+   ],
+   "note": "Not invariant across monetary regimes (BAEA-002 §1–§2). Inflation adjustment alone does not establish physical comparability. Kept as category B, never as a physical denominator."
+  },
+  {
+   "dimension": "power",
+   "status": "NOT_ASSESSED",
+   "established": {},
+   "not_established": [
+    "operational_definition",
+    "measurement_units",
+    "reference_standard",
+    "operating_conditions",
+    "measurement_procedure",
+    "calibration_requirements",
+    "temporal_consistency",
+    "boundary_consistency",
+    "transformation_requirements",
+    "measurement_uncertainty",
+    "invalidating_conditions"
+   ]
+  },
+  {
+   "dimension": "mass",
+   "status": "NOT_ASSESSED",
+   "established": {},
+   "not_established": [
+    "operational_definition",
+    "measurement_units",
+    "reference_standard",
+    "operating_conditions",
+    "measurement_procedure",
+    "calibration_requirements",
+    "temporal_consistency",
+    "boundary_consistency",
+    "transformation_requirements",
+    "measurement_uncertainty",
+    "invalidating_conditions"
+   ]
+  },
+  {
+   "dimension": "water_volume",
+   "status": "NOT_ASSESSED",
+   "established": {},
+   "not_established": [
+    "operational_definition",
+    "measurement_units",
+    "reference_standard",
+    "operating_conditions",
+    "measurement_procedure",
+    "calibration_requirements",
+    "temporal_consistency",
+    "boundary_consistency",
+    "transformation_requirements",
+    "measurement_uncertainty",
+    "invalidating_conditions"
+   ]
+  },
+  {
+   "dimension": "time",
+   "status": "NOT_ASSESSED",
+   "established": {},
+   "not_established": [
+    "operational_definition",
+    "measurement_units",
+    "reference_standard",
+    "operating_conditions",
+    "measurement_procedure",
+    "calibration_requirements",
+    "temporal_consistency",
+    "boundary_consistency",
+    "transformation_requirements",
+    "measurement_uncertainty",
+    "invalidating_conditions"
+   ]
+  },
+  {
+   "dimension": "area",
+   "status": "NOT_ASSESSED",
+   "established": {},
+   "not_established": [
+    "operational_definition",
+    "measurement_units",
+    "reference_standard",
+    "operating_conditions",
+    "measurement_procedure",
+    "calibration_requirements",
+    "temporal_consistency",
+    "boundary_consistency",
+    "transformation_requirements",
+    "measurement_uncertainty",
+    "invalidating_conditions"
+   ]
+  },
+  {
+   "dimension": "transport_work",
+   "status": "NOT_ASSESSED",
+   "established": {},
+   "not_established": [
+    "operational_definition",
+    "measurement_units",
+    "reference_standard",
+    "operating_conditions",
+    "measurement_procedure",
+    "calibration_requirements",
+    "temporal_consistency",
+    "boundary_consistency",
+    "transformation_requirements",
+    "measurement_uncertainty",
+    "invalidating_conditions"
+   ]
+  },
+  {
+   "dimension": "biological_exposure",
+   "status": "NOT_ASSESSED",
+   "established": {},
+   "not_established": [
+    "operational_definition",
+    "measurement_units",
+    "reference_standard",
+    "operating_conditions",
+    "measurement_procedure",
+    "calibration_requirements",
+    "temporal_consistency",
+    "boundary_consistency",
+    "transformation_requirements",
+    "measurement_uncertainty",
+    "invalidating_conditions"
+   ]
+  },
+  {
+   "dimension": "population",
+   "status": "NOT_ASSESSED",
+   "established": {},
+   "not_established": [
+    "operational_definition",
+    "measurement_units",
+    "reference_standard",
+    "operating_conditions",
+    "measurement_procedure",
+    "calibration_requirements",
+    "temporal_consistency",
+    "boundary_consistency",
+    "transformation_requirements",
+    "measurement_uncertainty",
+    "invalidating_conditions"
+   ]
+  },
+  {
+   "dimension": "infrastructure_service",
+   "status": "NOT_ASSESSED",
+   "established": {},
+   "not_established": [
+    "operational_definition",
+    "measurement_units",
+    "reference_standard",
+    "operating_conditions",
+    "measurement_procedure",
+    "calibration_requirements",
+    "temporal_consistency",
+    "boundary_consistency",
+    "transformation_requirements",
+    "measurement_uncertainty",
+    "invalidating_conditions"
+   ]
+  },
+  {
+   "dimension": "emissions",
+   "status": "NOT_ASSESSED",
+   "established": {},
+   "not_established": [
+    "operational_definition",
+    "measurement_units",
+    "reference_standard",
+    "operating_conditions",
+    "measurement_procedure",
+    "calibration_requirements",
+    "temporal_consistency",
+    "boundary_consistency",
+    "transformation_requirements",
+    "measurement_uncertainty",
+    "invalidating_conditions"
+   ]
+  },
+  {
+   "dimension": "exergy",
+   "status": "NOT_ASSESSED",
+   "established": {},
+   "not_established": [
+    "operational_definition",
+    "measurement_units",
+    "reference_standard",
+    "operating_conditions",
+    "measurement_procedure",
+    "calibration_requirements",
+    "temporal_consistency",
+    "boundary_consistency",
+    "transformation_requirements",
+    "measurement_uncertainty",
+    "invalidating_conditions"
+   ]
+  },
+  {
+   "dimension": "concentration",
+   "status": "NOT_ASSESSED",
+   "established": {},
+   "not_established": [
+    "operational_definition",
+    "measurement_units",
+    "reference_standard",
+    "operating_conditions",
+    "measurement_procedure",
+    "calibration_requirements",
+    "temporal_consistency",
+    "boundary_consistency",
+    "transformation_requirements",
+    "measurement_uncertainty",
+    "invalidating_conditions"
+   ]
+  }
  ]
 }

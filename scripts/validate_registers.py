@@ -56,6 +56,42 @@ for t in tr:
     if t["class"] not in classes:
         errors.append(f"{t['transformation_id']}: class {t['class']} not declared")
 
+# BAEA-002 checks
+for x in src:
+    cats = x.get("evidence_categories", [])
+    if not cats or not set(cats) <= {"A", "B", "C", "NOT_CLASSIFIED"}:
+        errors.append(f"{x['source_id']}: evidence_categories {cats} invalid")
+
+cor = load("ENERGY_CHANNEL_LAYER_CORRESPONDENCE_REGISTER.json") or {}
+px = load("PHYSICAL_EXPENDITURE_REGISTER.json") or {}
+pxids = {e["expenditure_id"] for e in px.get("expenditures", [])}
+structs = cor.get("structures", {})
+channels = set(structs.get("EC-v1", {}).get("items", {}))
+for c in cor.get("correspondences", []):
+    cid = c["correspondence_id"]
+    if c.get("physical_quantity") is not None:
+        errors.append(f"{cid}: correspondence records must not hold quantities (BAEA-002 §6, §8)")
+    if c["energy_channel"] not in channels:
+        errors.append(f"{cid}: unknown channel {c['energy_channel']}")
+    for l in c["layers"]:
+        if l["layer"] not in structs.get(l["version"], {}).get("items", {}):
+            errors.append(f"{cid}: layer {l} not in structure {l['version']}")
+    for r in c["physical_expenditure_refs"]:
+        if r not in pxids:
+            errors.append(f"{cid}: dangling expenditure {r}")
+    if "monetary" in c["allocation_method"].lower() and c["evidence_basis"] == "OBSERVED":
+        errors.append(f"{cid}: monetary allocation cannot carry evidence_basis OBSERVED (BAEA-002 §13)")
+for e in px.get("expenditures", []):
+    refs = {c["correspondence_id"] for c in cor.get("correspondences", []) if e["expenditure_id"] in c["physical_expenditure_refs"]}
+    if refs != set(e["referenced_by"]):
+        errors.append(f"{e['expenditure_id']}: referenced_by {sorted(e['referenced_by'])} != actual {sorted(refs)}")
+
+reg = load("MEASUREMENT_REGIME_REGISTER.json") or {}
+for g in reg.get("regimes", []):
+    for t in g["applicable_transformations"]:
+        if t not in tids:
+            errors.append(f"{g['regime_id']}: dangling transformation {t}")
+
 text = "".join((R / f).read_text() for f in sorted(p.name for p in R.glob("*.json")))
 for ref in set(re.findall(r"\bU-\d{3}\b", text)) - uids:
     errors.append(f"dangling unknown reference {ref}")

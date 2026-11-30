@@ -15,6 +15,7 @@ Governing principle (from the proposal): a comparative term is not a measurement
 | External evidence review | NOT_PERFORMED |
 | Discovery pass BAEA-001 | PASS 1 DONE (landing-page depth); see `reports/DISCOVERY_REPORT_2026-11-30.md` |
 | Preregistration | DRAFT, not filed |
+| BAEA-002 measurement invariance | Implemented as registers; MI01–MI13 preregistered, NOT_EXECUTED |
 | Code | Register validator, one known-answer test |
 
 This repository makes no quantitative claims yet about institutional energy expenditure, how it is distributed across populations, whether regulation works, or how pharmaceutical institutions behave.
@@ -24,7 +25,8 @@ This repository makes no quantitative claims yet about institutional energy expe
 - [`docs/research-proposal-2026-11-30.txt`](docs/research-proposal-2026-11-30.txt): the founding proposal, committed unedited. Corrections go in dated notes beside it, not into the file itself.
 - [`PROVENANCE.md`](PROVENANCE.md): who contributed what, plus the file checksum.
 - [`PREREGISTRATION.md`](PREREGISTRATION.md): Stage 0 draft with open decisions O-1 to O-8.
-- [`registers/`](registers/): source, boundary, denominator, transformation, unknown, exclusion and dependency registers.
+- [`registers/`](registers/): source, boundary, denominator, transformation, unknown, exclusion, dependency, channel–layer correspondence, measurement regime and physical expenditure registers.
+- [`revisions/`](revisions/): method change register.
 - [`reports/`](reports/): dated discovery reports.
 - [`outside-input/`](outside-input/): unedited input from other AI systems, each with its own provenance record.
 - [`READING_NOTES.md`](READING_NOTES.md): dated checks and tensions found in that input.

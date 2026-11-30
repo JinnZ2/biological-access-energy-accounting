@@ -76,3 +76,12 @@ On this reading the first accumulation phase is not complete. The structure is i
 3. Search for measured sector end-use efficiency or exergy studies to test T-004 (U-003).
 4. Find a source for rail energy (U-012) and measured energy per volume for water and wastewater (U-013).
 5. Originator decisions O-1 to O-8 in `PREREGISTRATION.md`.
+
+## Addendum, 2026-11-30 — after BAEA-002
+
+Perplexity Computer implemented BAEA-002 §11; see `revisions/METHOD_CHANGE_REGISTER.json` (MC-001). The pass-1 findings above are unchanged.
+
+- Sources were classified into evidence categories: 27 of 49 provisionally, 22 left NOT_CLASSIFIED. No source was removed.
+- Five measurement regimes were registered.
+- 13 channel–layer correspondences were registered, 5 of them illustrative.
+- MI01–MI13 have expected outcomes and fail conditions registered before any fixture exists. None has been executed.

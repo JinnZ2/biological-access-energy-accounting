@@ -47,7 +47,12 @@
   "extraction_method": "LLM extraction from one fetched page, instructed to use only page text; not human-verified field by field",
   "source_checksum": "n.a. (landing page, not a versioned file)",
   "independent_verification_status": "NOT_ASSESSED",
-  "dataset_level_audit": "NOT_PERFORMED"
+  "dataset_level_audit": "NOT_PERFORMED",
+  "evidence_categories": [
+   "A"
+  ],
+  "evidence_category_basis": "Energy balances in ktoe and TJ (page)",
+  "evidence_category_status": "PROVISIONAL"
  },
  {
   "source_id": "S01-b",
@@ -97,7 +102,12 @@
   "extraction_method": "LLM extraction from one fetched page, instructed to use only page text; not human-verified field by field",
   "source_checksum": "n.a. (landing page, not a versioned file)",
   "independent_verification_status": "NOT_ASSESSED",
-  "dataset_level_audit": "NOT_PERFORMED"
+  "dataset_level_audit": "NOT_PERFORMED",
+  "evidence_categories": [
+   "A"
+  ],
+  "evidence_category_basis": "National energy statistics: production, consumption, stocks, trade (page)",
+  "evidence_category_status": "PROVISIONAL"
  },
  {
   "source_id": "S01-c",
@@ -146,7 +156,14 @@
   "extraction_method": "LLM extraction from one fetched page, instructed to use only page text; not human-verified field by field",
   "source_checksum": "n.a. (landing page, not a versioned file)",
   "independent_verification_status": "NOT_ASSESSED",
-  "dataset_level_audit": "NOT_PERFORMED"
+  "dataset_level_audit": "NOT_PERFORMED",
+  "evidence_categories": [
+   "A",
+   "B",
+   "C"
+  ],
+  "evidence_category_basis": "Physical units and Btu; prices and expenditures in dollars; page states 'estimates' (mixed)",
+  "evidence_category_status": "PROVISIONAL"
  },
  {
   "source_id": "S01-d",
@@ -200,7 +217,12 @@
   "extraction_method": "LLM extraction from one fetched page, instructed to use only page text; not human-verified field by field",
   "source_checksum": "n.a. (landing page, not a versioned file)",
   "independent_verification_status": "NOT_ASSESSED",
-  "dataset_level_audit": "NOT_PERFORMED"
+  "dataset_level_audit": "NOT_PERFORMED",
+  "evidence_categories": [
+   "NOT_CLASSIFIED"
+  ],
+  "evidence_category_basis": "Landing page does not support a classification",
+  "evidence_category_status": "NOT_CLASSIFIED"
  },
  {
   "source_id": "S01-e",
@@ -252,6 +274,11 @@
   "source_checksum": "n.a. (landing page, not a versioned file)",
   "independent_verification_status": "NOT_ASSESSED",
   "dataset_level_audit": "NOT_PERFORMED",
+  "evidence_categories": [
+   "A"
+  ],
+  "evidence_category_basis": "Energy balance quantities in GWh (API response)",
+  "evidence_category_status": "PROVISIONAL",
   "register_note": "Page fetched was an API query (DE/FR/IT/UK, 1995, GWh). It confirms the access point, not the full dataset."
  },
  {
@@ -306,6 +333,12 @@
   "source_checksum": "n.a. (landing page, not a versioned file)",
   "independent_verification_status": "NOT_ASSESSED",
   "dataset_level_audit": "NOT_PERFORMED",
+  "evidence_categories": [
+   "A",
+   "C"
+  ],
+  "evidence_category_basis": "Consumption totals from EIA SEDS; services/rejected split from assumed efficiencies (T-004)",
+  "evidence_category_status": "PROVISIONAL",
   "register_note": "The 2024 chart PDF was read separately: services/rejected split rests on assumed end-use efficiencies (T-004)."
  },
  {
@@ -351,7 +384,13 @@
   "source_checksum": "n.a. (landing page, not a versioned file)",
   "independent_verification_status": "NOT_ASSESSED",
   "dataset_level_audit": "NOT_PERFORMED",
-  "register_note": "Supply-chain values are allocated along monetary transactions between sectors (D04). See T-005."
+  "evidence_categories": [
+   "B",
+   "C"
+  ],
+  "evidence_category_basis": "Economic core in M EUR at basic prices; physical extensions allocated via monetary input-output (T-005)",
+  "evidence_category_status": "PROVISIONAL",
+  "register_note": "Licensing seen on landing page only (dual commercial/non-commercial); not verified (BAEA-002 §12). Supply-chain values are allocated along monetary transactions between sectors (D04). See T-005."
  },
  {
   "source_id": "S02-b",
@@ -403,7 +442,13 @@
   "extraction_method": "LLM extraction from one fetched page, instructed to use only page text; not human-verified field by field",
   "source_checksum": "n.a. (landing page, not a versioned file)",
   "independent_verification_status": "NOT_ASSESSED",
-  "dataset_level_audit": "NOT_PERFORMED"
+  "dataset_level_audit": "NOT_PERFORMED",
+  "evidence_categories": [
+   "B",
+   "C"
+  ],
+  "evidence_category_basis": "Multi-region input-output model (page: model-derived)",
+  "evidence_category_status": "PROVISIONAL"
  },
  {
   "source_id": "S02-c",
@@ -454,7 +499,12 @@
   "extraction_method": "LLM extraction from one fetched page, instructed to use only page text; not human-verified field by field",
   "source_checksum": "n.a. (landing page, not a versioned file)",
   "independent_verification_status": "NOT_ASSESSED",
-  "dataset_level_audit": "NOT_PERFORMED"
+  "dataset_level_audit": "NOT_PERFORMED",
+  "evidence_categories": [
+   "B"
+  ],
+  "evidence_category_basis": "Inter-country input-output tables of production, consumption, investment and trade (page)",
+  "evidence_category_status": "PROVISIONAL"
  },
  {
   "source_id": "S02-d",
@@ -505,7 +555,13 @@
   "extraction_method": "LLM extraction from one fetched page, instructed to use only page text; not human-verified field by field",
   "source_checksum": "n.a. (landing page, not a versioned file)",
   "independent_verification_status": "NOT_ASSESSED",
-  "dataset_level_audit": "NOT_PERFORMED"
+  "dataset_level_audit": "NOT_PERFORMED",
+  "evidence_categories": [
+   "B",
+   "C"
+  ],
+  "evidence_category_basis": "World input-output tables (page: mixed)",
+  "evidence_category_status": "PROVISIONAL"
  },
  {
   "source_id": "S02-e",
@@ -557,7 +613,13 @@
   "extraction_method": "LLM extraction from one fetched page, instructed to use only page text; not human-verified field by field",
   "source_checksum": "n.a. (landing page, not a versioned file)",
   "independent_verification_status": "NOT_ASSESSED",
-  "dataset_level_audit": "NOT_PERFORMED"
+  "dataset_level_audit": "NOT_PERFORMED",
+  "evidence_categories": [
+   "B",
+   "C"
+  ],
+  "evidence_category_basis": "Environmentally extended input-output model (page: model-derived)",
+  "evidence_category_status": "PROVISIONAL"
  },
  {
   "source_id": "S03-a",
@@ -611,7 +673,12 @@
   "extraction_method": "LLM extraction from one fetched page, instructed to use only page text; not human-verified field by field",
   "source_checksum": "n.a. (landing page, not a versioned file)",
   "independent_verification_status": "NOT_ASSESSED",
-  "dataset_level_audit": "NOT_PERFORMED"
+  "dataset_level_audit": "NOT_PERFORMED",
+  "evidence_categories": [
+   "NOT_CLASSIFIED"
+  ],
+  "evidence_category_basis": "Landing page does not support a classification",
+  "evidence_category_status": "NOT_CLASSIFIED"
  },
  {
   "source_id": "S03-b",
@@ -659,7 +726,12 @@
   "extraction_method": "LLM extraction from one fetched page, instructed to use only page text; not human-verified field by field",
   "source_checksum": "n.a. (landing page, not a versioned file)",
   "independent_verification_status": "NOT_ASSESSED",
-  "dataset_level_audit": "NOT_PERFORMED"
+  "dataset_level_audit": "NOT_PERFORMED",
+  "evidence_categories": [
+   "A"
+  ],
+  "evidence_category_basis": "Material flows in thousand tonnes (page)",
+  "evidence_category_status": "PROVISIONAL"
  },
  {
   "source_id": "S03-c",
@@ -710,7 +782,12 @@
   "extraction_method": "LLM extraction from one fetched page, instructed to use only page text; not human-verified field by field",
   "source_checksum": "n.a. (landing page, not a versioned file)",
   "independent_verification_status": "NOT_ASSESSED",
-  "dataset_level_audit": "NOT_PERFORMED"
+  "dataset_level_audit": "NOT_PERFORMED",
+  "evidence_categories": [
+   "NOT_CLASSIFIED"
+  ],
+  "evidence_category_basis": "Landing page does not support a classification",
+  "evidence_category_status": "NOT_CLASSIFIED"
  },
  {
   "source_id": "S04-a",
@@ -757,7 +834,13 @@
   "extraction_method": "LLM extraction from one fetched page, instructed to use only page text; not human-verified field by field",
   "source_checksum": "n.a. (landing page, not a versioned file)",
   "independent_verification_status": "NOT_ASSESSED",
-  "dataset_level_audit": "NOT_PERFORMED"
+  "dataset_level_audit": "NOT_PERFORMED",
+  "evidence_categories": [
+   "A",
+   "B"
+  ],
+  "evidence_category_basis": "Energy in Btu and expenditures in dollars (page)",
+  "evidence_category_status": "PROVISIONAL"
  },
  {
   "source_id": "S04-b",
@@ -807,7 +890,12 @@
   "extraction_method": "LLM extraction from one fetched page, instructed to use only page text; not human-verified field by field",
   "source_checksum": "n.a. (landing page, not a versioned file)",
   "independent_verification_status": "NOT_ASSESSED",
-  "dataset_level_audit": "NOT_PERFORMED"
+  "dataset_level_audit": "NOT_PERFORMED",
+  "evidence_categories": [
+   "NOT_CLASSIFIED"
+  ],
+  "evidence_category_basis": "Landing page does not support a classification",
+  "evidence_category_status": "NOT_CLASSIFIED"
  },
  {
   "source_id": "S04-c",
@@ -858,7 +946,12 @@
   "extraction_method": "LLM extraction from one fetched page, instructed to use only page text; not human-verified field by field",
   "source_checksum": "n.a. (landing page, not a versioned file)",
   "independent_verification_status": "NOT_ASSESSED",
-  "dataset_level_audit": "NOT_PERFORMED"
+  "dataset_level_audit": "NOT_PERFORMED",
+  "evidence_categories": [
+   "NOT_CLASSIFIED"
+  ],
+  "evidence_category_basis": "Landing page does not support a classification",
+  "evidence_category_status": "NOT_CLASSIFIED"
  },
  {
   "source_id": "S04-d",
@@ -913,7 +1006,12 @@
   "extraction_method": "LLM extraction from one fetched page, instructed to use only page text; not human-verified field by field",
   "source_checksum": "n.a. (landing page, not a versioned file)",
   "independent_verification_status": "NOT_ASSESSED",
-  "dataset_level_audit": "NOT_PERFORMED"
+  "dataset_level_audit": "NOT_PERFORMED",
+  "evidence_categories": [
+   "NOT_CLASSIFIED"
+  ],
+  "evidence_category_basis": "Landing page does not support a classification",
+  "evidence_category_status": "NOT_CLASSIFIED"
  },
  {
   "source_id": "S04-e",
@@ -962,7 +1060,12 @@
   "extraction_method": "LLM extraction from one fetched page, instructed to use only page text; not human-verified field by field",
   "source_checksum": "n.a. (landing page, not a versioned file)",
   "independent_verification_status": "NOT_ASSESSED",
-  "dataset_level_audit": "NOT_PERFORMED"
+  "dataset_level_audit": "NOT_PERFORMED",
+  "evidence_categories": [
+   "NOT_CLASSIFIED"
+  ],
+  "evidence_category_basis": "Landing page does not support a classification",
+  "evidence_category_status": "NOT_CLASSIFIED"
  },
  {
   "source_id": "S05-a",
@@ -1018,7 +1121,12 @@
   "extraction_method": "LLM extraction from one fetched page, instructed to use only page text; not human-verified field by field",
   "source_checksum": "n.a. (landing page, not a versioned file)",
   "independent_verification_status": "NOT_ASSESSED",
-  "dataset_level_audit": "NOT_PERFORMED"
+  "dataset_level_audit": "NOT_PERFORMED",
+  "evidence_categories": [
+   "NOT_CLASSIFIED"
+  ],
+  "evidence_category_basis": "Landing page does not support a classification",
+  "evidence_category_status": "NOT_CLASSIFIED"
  },
  {
   "source_id": "S05-b",
@@ -1071,7 +1179,12 @@
   "extraction_method": "LLM extraction from one fetched page, instructed to use only page text; not human-verified field by field",
   "source_checksum": "n.a. (landing page, not a versioned file)",
   "independent_verification_status": "NOT_ASSESSED",
-  "dataset_level_audit": "NOT_PERFORMED"
+  "dataset_level_audit": "NOT_PERFORMED",
+  "evidence_categories": [
+   "NOT_CLASSIFIED"
+  ],
+  "evidence_category_basis": "Landing page does not support a classification",
+  "evidence_category_status": "NOT_CLASSIFIED"
  },
  {
   "source_id": "S05-c",
@@ -1127,6 +1240,11 @@
   "source_checksum": "n.a. (landing page, not a versioned file)",
   "independent_verification_status": "NOT_ASSESSED",
   "dataset_level_audit": "NOT_PERFORMED",
+  "evidence_categories": [
+   "NOT_CLASSIFIED"
+  ],
+  "evidence_category_basis": "Landing page does not support a classification",
+  "evidence_category_status": "NOT_CLASSIFIED",
   "register_note": "The page found is FRA safety data. It is not a rail energy source; a rail energy source is still needed (see U-012)."
  },
  {
@@ -1181,7 +1299,12 @@
   "extraction_method": "LLM extraction from one fetched page, instructed to use only page text; not human-verified field by field",
   "source_checksum": "n.a. (landing page, not a versioned file)",
   "independent_verification_status": "NOT_ASSESSED",
-  "dataset_level_audit": "NOT_PERFORMED"
+  "dataset_level_audit": "NOT_PERFORMED",
+  "evidence_categories": [
+   "NOT_CLASSIFIED"
+  ],
+  "evidence_category_basis": "Landing page does not support a classification",
+  "evidence_category_status": "NOT_CLASSIFIED"
  },
  {
   "source_id": "S06-a",
@@ -1225,7 +1348,12 @@
   "extraction_method": "LLM extraction from one fetched page, instructed to use only page text; not human-verified field by field",
   "source_checksum": "n.a. (landing page, not a versioned file)",
   "independent_verification_status": "NOT_ASSESSED",
-  "dataset_level_audit": "NOT_PERFORMED"
+  "dataset_level_audit": "NOT_PERFORMED",
+  "evidence_categories": [
+   "A"
+  ],
+  "evidence_category_basis": "Water withdrawals and consumptive use in gallons per day (page); mixed estimation methods",
+  "evidence_category_status": "PROVISIONAL"
  },
  {
   "source_id": "S06-b",
@@ -1279,7 +1407,12 @@
   "extraction_method": "LLM extraction from one fetched page, instructed to use only page text; not human-verified field by field",
   "source_checksum": "n.a. (landing page, not a versioned file)",
   "independent_verification_status": "NOT_ASSESSED",
-  "dataset_level_audit": "NOT_PERFORMED"
+  "dataset_level_audit": "NOT_PERFORMED",
+  "evidence_categories": [
+   "NOT_CLASSIFIED"
+  ],
+  "evidence_category_basis": "Landing page does not support a classification",
+  "evidence_category_status": "NOT_CLASSIFIED"
  },
  {
   "source_id": "S06-c",
@@ -1332,7 +1465,12 @@
   "extraction_method": "LLM extraction from one fetched page, instructed to use only page text; not human-verified field by field",
   "source_checksum": "n.a. (landing page, not a versioned file)",
   "independent_verification_status": "NOT_ASSESSED",
-  "dataset_level_audit": "NOT_PERFORMED"
+  "dataset_level_audit": "NOT_PERFORMED",
+  "evidence_categories": [
+   "NOT_CLASSIFIED"
+  ],
+  "evidence_category_basis": "Landing page does not support a classification",
+  "evidence_category_status": "NOT_CLASSIFIED"
  },
  {
   "source_id": "S06-d",
@@ -1377,6 +1515,11 @@
   "source_checksum": "n.a. (landing page, not a versioned file)",
   "independent_verification_status": "NOT_ASSESSED",
   "dataset_level_audit": "NOT_PERFORMED",
+  "evidence_categories": [
+   "NOT_CLASSIFIED"
+  ],
+  "evidence_category_basis": "Landing page does not support a classification",
+  "evidence_category_status": "NOT_CLASSIFIED",
   "register_note": "The document retrieved is EPRI report 1016460. The 2013 EPRI report the search targeted was not retrieved (see U-013)."
  },
  {
@@ -1430,7 +1573,12 @@
   "extraction_method": "LLM extraction from one fetched page, instructed to use only page text; not human-verified field by field",
   "source_checksum": "n.a. (landing page, not a versioned file)",
   "independent_verification_status": "NOT_ASSESSED",
-  "dataset_level_audit": "NOT_PERFORMED"
+  "dataset_level_audit": "NOT_PERFORMED",
+  "evidence_categories": [
+   "NOT_CLASSIFIED"
+  ],
+  "evidence_category_basis": "Landing page does not support a classification",
+  "evidence_category_status": "NOT_CLASSIFIED"
  },
  {
   "source_id": "S07-b",
@@ -1480,7 +1628,12 @@
   "extraction_method": "LLM extraction from one fetched page, instructed to use only page text; not human-verified field by field",
   "source_checksum": "n.a. (landing page, not a versioned file)",
   "independent_verification_status": "NOT_ASSESSED",
-  "dataset_level_audit": "NOT_PERFORMED"
+  "dataset_level_audit": "NOT_PERFORMED",
+  "evidence_categories": [
+   "A"
+  ],
+  "evidence_category_basis": "Single-institution operational footprint; carbon chart in tCO2e (emissions, not energy)",
+  "evidence_category_status": "PROVISIONAL"
  },
  {
   "source_id": "S07-c",
@@ -1532,7 +1685,12 @@
   "extraction_method": "LLM extraction from one fetched page, instructed to use only page text; not human-verified field by field",
   "source_checksum": "n.a. (landing page, not a versioned file)",
   "independent_verification_status": "NOT_ASSESSED",
-  "dataset_level_audit": "NOT_PERFORMED"
+  "dataset_level_audit": "NOT_PERFORMED",
+  "evidence_categories": [
+   "C"
+  ],
+  "evidence_category_basis": "Data-centre energy use report (page: model-derived)",
+  "evidence_category_status": "PROVISIONAL"
  },
  {
   "source_id": "S07-d",
@@ -1579,7 +1737,12 @@
   "extraction_method": "LLM extraction from one fetched page, instructed to use only page text; not human-verified field by field",
   "source_checksum": "n.a. (landing page, not a versioned file)",
   "independent_verification_status": "NOT_ASSESSED",
-  "dataset_level_audit": "NOT_PERFORMED"
+  "dataset_level_audit": "NOT_PERFORMED",
+  "evidence_categories": [
+   "C"
+  ],
+  "evidence_category_basis": "Data-centre electricity demand in TWh (page: model-derived)",
+  "evidence_category_status": "PROVISIONAL"
  },
  {
   "source_id": "S07-e",
@@ -1630,6 +1793,11 @@
   "source_checksum": "n.a. (landing page, not a versioned file)",
   "independent_verification_status": "NOT_ASSESSED",
   "dataset_level_audit": "NOT_PERFORMED",
+  "evidence_categories": [
+   "C"
+  ],
+  "evidence_category_basis": "Financed-emissions attribution standard; attributes client emissions (X-005)",
+  "evidence_category_status": "PROVISIONAL",
   "register_note": "Financed emissions (tCO2e attributed to lending and investment) are not a measure of the financial sector's own operational energy, as the work order states."
  },
  {
@@ -1685,7 +1853,12 @@
   "extraction_method": "LLM extraction from one fetched page, instructed to use only page text; not human-verified field by field",
   "source_checksum": "n.a. (landing page, not a versioned file)",
   "independent_verification_status": "NOT_ASSESSED",
-  "dataset_level_audit": "NOT_PERFORMED"
+  "dataset_level_audit": "NOT_PERFORMED",
+  "evidence_categories": [
+   "B"
+  ],
+  "evidence_category_basis": "Tax expenditure analysis (monetary)",
+  "evidence_category_status": "PROVISIONAL"
  },
  {
   "source_id": "S08-b",
@@ -1739,7 +1912,12 @@
   "extraction_method": "LLM extraction from one fetched page, instructed to use only page text; not human-verified field by field",
   "source_checksum": "n.a. (landing page, not a versioned file)",
   "independent_verification_status": "NOT_ASSESSED",
-  "dataset_level_audit": "NOT_PERFORMED"
+  "dataset_level_audit": "NOT_PERFORMED",
+  "evidence_categories": [
+   "B"
+  ],
+  "evidence_category_basis": "Utility rate schedules (monetary)",
+  "evidence_category_status": "PROVISIONAL"
  },
  {
   "source_id": "S08-c",
@@ -1792,7 +1970,12 @@
   "extraction_method": "LLM extraction from one fetched page, instructed to use only page text; not human-verified field by field",
   "source_checksum": "n.a. (landing page, not a versioned file)",
   "independent_verification_status": "NOT_ASSESSED",
-  "dataset_level_audit": "NOT_PERFORMED"
+  "dataset_level_audit": "NOT_PERFORMED",
+  "evidence_categories": [
+   "B"
+  ],
+  "evidence_category_basis": "Fossil-fuel support measures in USD (page)",
+  "evidence_category_status": "PROVISIONAL"
  },
  {
   "source_id": "S08-d",
@@ -1841,7 +2024,13 @@
   "extraction_method": "LLM extraction from one fetched page, instructed to use only page text; not human-verified field by field",
   "source_checksum": "n.a. (landing page, not a versioned file)",
   "independent_verification_status": "NOT_ASSESSED",
-  "dataset_level_audit": "NOT_PERFORMED"
+  "dataset_level_audit": "NOT_PERFORMED",
+  "evidence_categories": [
+   "B",
+   "C"
+  ],
+  "evidence_category_basis": "Subsidies in USD and percent of GDP, including estimated external costs (page)",
+  "evidence_category_status": "PROVISIONAL"
  },
  {
   "source_id": "S08-e",
@@ -1896,7 +2085,12 @@
   "extraction_method": "LLM extraction from one fetched page, instructed to use only page text; not human-verified field by field",
   "source_checksum": "n.a. (landing page, not a versioned file)",
   "independent_verification_status": "NOT_ASSESSED",
-  "dataset_level_audit": "NOT_PERFORMED"
+  "dataset_level_audit": "NOT_PERFORMED",
+  "evidence_categories": [
+   "B"
+  ],
+  "evidence_category_basis": "Subsidy dollar amounts (page)",
+  "evidence_category_status": "PROVISIONAL"
  },
  {
   "source_id": "S08-f",
@@ -1949,7 +2143,12 @@
   "extraction_method": "LLM extraction from one fetched page, instructed to use only page text; not human-verified field by field",
   "source_checksum": "n.a. (landing page, not a versioned file)",
   "independent_verification_status": "NOT_ASSESSED",
-  "dataset_level_audit": "NOT_PERFORMED"
+  "dataset_level_audit": "NOT_PERFORMED",
+  "evidence_categories": [
+   "B"
+  ],
+  "evidence_category_basis": "Federal spending and award records (page)",
+  "evidence_category_status": "PROVISIONAL"
  },
  {
   "source_id": "S09-a",
@@ -2004,7 +2203,12 @@
   "extraction_method": "LLM extraction from one fetched page, instructed to use only page text; not human-verified field by field",
   "source_checksum": "n.a. (landing page, not a versioned file)",
   "independent_verification_status": "NOT_ASSESSED",
-  "dataset_level_audit": "NOT_PERFORMED"
+  "dataset_level_audit": "NOT_PERFORMED",
+  "evidence_categories": [
+   "NOT_CLASSIFIED"
+  ],
+  "evidence_category_basis": "Landing page does not support a classification",
+  "evidence_category_status": "NOT_CLASSIFIED"
  },
  {
   "source_id": "S09-b",
@@ -2058,7 +2262,12 @@
   "extraction_method": "LLM extraction from one fetched page, instructed to use only page text; not human-verified field by field",
   "source_checksum": "n.a. (landing page, not a versioned file)",
   "independent_verification_status": "NOT_ASSESSED",
-  "dataset_level_audit": "NOT_PERFORMED"
+  "dataset_level_audit": "NOT_PERFORMED",
+  "evidence_categories": [
+   "A"
+  ],
+  "evidence_category_basis": "Doubly labelled water measurements (page: direct measurement)",
+  "evidence_category_status": "PROVISIONAL"
  },
  {
   "source_id": "S09-c",
@@ -2104,7 +2313,12 @@
   "extraction_method": "LLM extraction from one fetched page, instructed to use only page text; not human-verified field by field",
   "source_checksum": "n.a. (landing page, not a versioned file)",
   "independent_verification_status": "NOT_ASSESSED",
-  "dataset_level_audit": "NOT_PERFORMED"
+  "dataset_level_audit": "NOT_PERFORMED",
+  "evidence_categories": [
+   "NOT_CLASSIFIED"
+  ],
+  "evidence_category_basis": "Landing page does not support a classification",
+  "evidence_category_status": "NOT_CLASSIFIED"
  },
  {
   "source_id": "S10-a",
@@ -2155,7 +2369,12 @@
   "extraction_method": "LLM extraction from one fetched page, instructed to use only page text; not human-verified field by field",
   "source_checksum": "n.a. (landing page, not a versioned file)",
   "independent_verification_status": "NOT_ASSESSED",
-  "dataset_level_audit": "NOT_PERFORMED"
+  "dataset_level_audit": "NOT_PERFORMED",
+  "evidence_categories": [
+   "NOT_CLASSIFIED"
+  ],
+  "evidence_category_basis": "Landing page does not support a classification",
+  "evidence_category_status": "NOT_CLASSIFIED"
  },
  {
   "source_id": "S10-b",
@@ -2201,7 +2420,13 @@
   "extraction_method": "LLM extraction from one fetched page, instructed to use only page text; not human-verified field by field",
   "source_checksum": "n.a. (landing page, not a versioned file)",
   "independent_verification_status": "NOT_ASSESSED",
-  "dataset_level_audit": "NOT_PERFORMED"
+  "dataset_level_audit": "NOT_PERFORMED",
+  "evidence_categories": [
+   "A",
+   "C"
+  ],
+  "evidence_category_basis": "Eddy-covariance flux data with processed/gap-filled products (page: mixed)",
+  "evidence_category_status": "PROVISIONAL"
  },
  {
   "source_id": "S10-c",
@@ -2253,7 +2478,12 @@
   "extraction_method": "LLM extraction from one fetched page, instructed to use only page text; not human-verified field by field",
   "source_checksum": "n.a. (landing page, not a versioned file)",
   "independent_verification_status": "NOT_ASSESSED",
-  "dataset_level_audit": "NOT_PERFORMED"
+  "dataset_level_audit": "NOT_PERFORMED",
+  "evidence_categories": [
+   "NOT_CLASSIFIED"
+  ],
+  "evidence_category_basis": "Landing page does not support a classification",
+  "evidence_category_status": "NOT_CLASSIFIED"
  },
  {
   "source_id": "S10-d",
@@ -2301,7 +2531,12 @@
   "extraction_method": "LLM extraction from one fetched page, instructed to use only page text; not human-verified field by field",
   "source_checksum": "n.a. (landing page, not a versioned file)",
   "independent_verification_status": "NOT_ASSESSED",
-  "dataset_level_audit": "NOT_PERFORMED"
+  "dataset_level_audit": "NOT_PERFORMED",
+  "evidence_categories": [
+   "A"
+  ],
+  "evidence_category_basis": "Atmospheric CO2 measurements in ppm (page); a concentration, not an energy flow",
+  "evidence_category_status": "PROVISIONAL"
  },
  {
   "source_id": "S10-e",
@@ -2352,7 +2587,12 @@
   "extraction_method": "LLM extraction from one fetched page, instructed to use only page text; not human-verified field by field",
   "source_checksum": "n.a. (landing page, not a versioned file)",
   "independent_verification_status": "NOT_ASSESSED",
-  "dataset_level_audit": "NOT_PERFORMED"
+  "dataset_level_audit": "NOT_PERFORMED",
+  "evidence_categories": [
+   "C"
+  ],
+  "evidence_category_basis": "Net primary production from a satellite-driven model (page: model-derived)",
+  "evidence_category_status": "PROVISIONAL"
  },
  {
   "source_id": "S11-a",
@@ -2407,7 +2647,12 @@
   "extraction_method": "LLM extraction from one fetched page, instructed to use only page text; not human-verified field by field",
   "source_checksum": "n.a. (landing page, not a versioned file)",
   "independent_verification_status": "NOT_ASSESSED",
-  "dataset_level_audit": "NOT_PERFORMED"
+  "dataset_level_audit": "NOT_PERFORMED",
+  "evidence_categories": [
+   "NOT_CLASSIFIED"
+  ],
+  "evidence_category_basis": "Landing page does not support a classification",
+  "evidence_category_status": "NOT_CLASSIFIED"
  },
  {
   "source_id": "S11-b",
@@ -2463,7 +2708,12 @@
   "extraction_method": "LLM extraction from one fetched page, instructed to use only page text; not human-verified field by field",
   "source_checksum": "n.a. (landing page, not a versioned file)",
   "independent_verification_status": "NOT_ASSESSED",
-  "dataset_level_audit": "NOT_PERFORMED"
+  "dataset_level_audit": "NOT_PERFORMED",
+  "evidence_categories": [
+   "NOT_CLASSIFIED"
+  ],
+  "evidence_category_basis": "Landing page does not support a classification",
+  "evidence_category_status": "NOT_CLASSIFIED"
  },
  {
   "source_id": "S11-c",
@@ -2518,6 +2768,11 @@
   "extraction_method": "LLM extraction from one fetched page, instructed to use only page text; not human-verified field by field",
   "source_checksum": "n.a. (landing page, not a versioned file)",
   "independent_verification_status": "NOT_ASSESSED",
-  "dataset_level_audit": "NOT_PERFORMED"
+  "dataset_level_audit": "NOT_PERFORMED",
+  "evidence_categories": [
+   "NOT_CLASSIFIED"
+  ],
+  "evidence_category_basis": "Landing page does not support a classification",
+  "evidence_category_status": "NOT_CLASSIFIED"
  }
 ]

@@ -29,3 +29,19 @@ Written by Perplexity Computer.
 - The work order's own rules are consistent with the earlier EXIOBASE tension (S02: "Distinguish physically measured inputs from monetary-model-derived estimates").
 - The work order's Layers A–G and the proposal's E01–E08 are a third decomposition alongside ChatGPT's five layers. No correspondence has been declared yet; it is recorded as open decision O-6 in `PREREGISTRATION.md`.
 - §13 asks that the proposed structure be reconciled against the existing repository before files are created. Only files with content were created; the rest are listed in the discovery report.
+
+## 2026-11-30 — GPT clarification BAEA-002 (`outside-input/2026-11-30-gpt-clarification-BAEA-002/`)
+
+Written by Perplexity Computer.
+
+| # | Claim (BAEA-002) | Status | Check |
+|---|---|---|---|
+| 1 | "Perplexity identified the EXIOBASE allocation tension and the correspondence gap" | Holds | The ChatGPT-notes entry above, rows under "Tensions to resolve" |
+| 2 | "Initial five dependency map layers" exist as a structure to preserve | Holds | `outside-input/2026-11-30-chatgpt-voice/TRANSCRIPT.md`, IMG_4182; now registered as L5-v1 |
+| 3 | "Licensing verification: NOT PERFORMED" | Holds | Only the Zenodo landing-page statement for EXIOBASE was seen (S02-a); now U-020 |
+| 4 | "EXIOBASE independent audit: NOT PERFORMED" | Holds | No dataset-level audit in pass 1 (U-016) |
+| 5 | "No direct transmission to Perplexity has been performed" | Accurate for GPT; the text reached Perplexity Computer through the originator | PROVENANCE.md in the BAEA-002 folder |
+
+Reconciling §11 against existing contents:
+- The work order §13 list had no physical-expenditure register. One was added (`PHYSICAL_EXPENDITURE_REGISTER.json`) so that each quantity is stored once and referenced by id, which is what §8 and MI08 require.
+- `FINANCIAL_TRANSFER_REGISTER.json` from the §13 list is still not created, because no financial records have been extracted yet. Monetary sources stay in the source register as category B.
