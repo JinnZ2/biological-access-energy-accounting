@@ -27,6 +27,7 @@ Forecast examined: EIA Short-Term Energy Outlook (STEO), November 2026 vintage, 
 | `MATERIAL_RECOVERY_CORRESPONDENCE.md` | BAEA-003-B output |
 | `CHEMICAL_TRANSFORMATION_CORRESPONDENCE.md`, `RECOVERY_SEQUENCE_METHOD.md`, `CHEMICAL_MEASUREMENT_GAP_REPORT.md` | BAEA-003-C outputs |
 | `INDUSTRIAL_CAPABILITY_AND_MAINTENANCE.md` | BAEA-003-E outputs (§13) |
+| `PENDING_WORK_ORDERS.md` | BAEA-003-D (missing) and BAEA-003-F (received 2026-11-30, pending, not started) |
 
 ## Reconciliation with the work order's proposed structure (§18)
 
