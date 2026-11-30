@@ -1,0 +1,667 @@
+{
+ "source_dir": "evidence/original/eia_steo",
+ "aggregation": "day-weighted mean of monthly values",
+ "series": {
+  "papr_world": "World production, total liquids (million b/d)",
+  "copr_world": "World production, crude oil (million b/d)",
+  "world_nc": "World production, other liquids (million b/d)",
+  "patc_world": "World consumption (million b/d)",
+  "patc_oecd": "OECD consumption, product supplied (million b/d)",
+  "patc_non_oecd": "Non-OECD consumption, apparent consumption (million b/d)",
+  "t3_stchange_world": "World inventory net withdrawals (million b/d; negative = build)",
+  "t3_stchange_us": "U.S. inventory net withdrawals (million b/d)",
+  "t3_stchange_ooecd": "Other OECD inventory net withdrawals (million b/d)",
+  "t3_stchange_noecd": "Other inventory draws and balance (million b/d)"
+ },
+ "vintages": {
+  "jan26": {
+   "file": "jan26_base.xlsx",
+   "forecast_date_in_file": "Thursday, January 8, 2026",
+   "max_abs_identity_residual_consumption_minus_production_vs_net_withdrawals": 9.49999923172129e-09,
+   "max_abs_component_residual_world_vs_sum_of_regions": 1.0999989807913835e-10,
+   "annual": {
+    "papr_world": {
+     "2025": 106.2809,
+     "2026": 107.6545,
+     "2027": 108.1772
+    },
+    "copr_world": {
+     "2025": 78.8906,
+     "2026": 79.5904,
+     "2027": 79.7215
+    },
+    "world_nc": {
+     "2025": 27.3903,
+     "2026": 28.0641,
+     "2027": 28.4557
+    },
+    "patc_world": {
+     "2025": 103.6866,
+     "2026": 104.8243,
+     "2027": 106.0872
+    },
+    "patc_oecd": {
+     "2025": 45.8964,
+     "2026": 45.891,
+     "2027": 45.964
+    },
+    "patc_non_oecd": {
+     "2025": 57.7902,
+     "2026": 58.9333,
+     "2027": 60.1233
+    },
+    "t3_stchange_world": {
+     "2025": -2.5943,
+     "2026": -2.8302,
+     "2027": -2.09
+    },
+    "t3_stchange_us": {
+     "2025": -0.2152,
+     "2026": -0.1648,
+     "2027": -0.0318
+    },
+    "t3_stchange_ooecd": {
+     "2025": -0.354,
+     "2026": -0.4723,
+     "2027": -0.2817
+    },
+    "t3_stchange_noecd": {
+     "2025": -2.0251,
+     "2026": -2.193,
+     "2027": -1.7765
+    }
+   },
+   "derived_2027_share_of_world_build_in_other_inventory_draws_and_balance": 0.85
+  },
+  "feb26": {
+   "file": "feb26_base.xlsx",
+   "forecast_date_in_file": "Thursday, February 5, 2026",
+   "max_abs_identity_residual_consumption_minus_production_vs_net_withdrawals": 8.899999515143975e-08,
+   "max_abs_component_residual_world_vs_sum_of_regions": 1.000000304784976e-09,
+   "annual": {
+    "papr_world": {
+     "2025": 106.2912,
+     "2026": 107.8454,
+     "2027": 108.7532
+    },
+    "copr_world": {
+     "2025": 78.9405,
+     "2026": 79.9356,
+     "2027": 80.2797
+    },
+    "world_nc": {
+     "2025": 27.3508,
+     "2026": 27.9099,
+     "2027": 28.4736
+    },
+    "patc_world": {
+     "2025": 103.5938,
+     "2026": 104.7949,
+     "2027": 106.0732
+    },
+    "patc_oecd": {
+     "2025": 45.8019,
+     "2026": 45.8844,
+     "2027": 45.9435
+    },
+    "patc_non_oecd": {
+     "2025": 57.792,
+     "2026": 58.9105,
+     "2027": 60.1297
+    },
+    "t3_stchange_world": {
+     "2025": -2.6974,
+     "2026": -3.0506,
+     "2027": -2.68
+    },
+    "t3_stchange_us": {
+     "2025": -0.2303,
+     "2026": -0.1029,
+     "2027": -0.0527
+    },
+    "t3_stchange_ooecd": {
+     "2025": -0.2074,
+     "2026": -0.5574,
+     "2027": -0.4503
+    },
+    "t3_stchange_noecd": {
+     "2025": -2.2597,
+     "2026": -2.3902,
+     "2027": -2.177
+    }
+   },
+   "derived_2027_share_of_world_build_in_other_inventory_draws_and_balance": 0.8123
+  },
+  "mar26": {
+   "file": "mar26_base.xlsx",
+   "forecast_date_in_file": "Monday, March 9, 2026",
+   "max_abs_identity_residual_consumption_minus_production_vs_net_withdrawals": 9.50000145216734e-09,
+   "max_abs_component_residual_world_vs_sum_of_regions": 8.199974033118451e-11,
+   "annual": {
+    "papr_world": {
+     "2025": 106.3055,
+     "2026": 107.038,
+     "2027": 109.607
+    },
+    "copr_world": {
+     "2025": 78.9403,
+     "2026": 78.9988,
+     "2027": 80.7889
+    },
+    "world_nc": {
+     "2025": 27.3652,
+     "2026": 28.0391,
+     "2027": 28.8181
+    },
+    "patc_world": {
+     "2025": 103.9415,
+     "2026": 105.1729,
+     "2027": 106.607
+    },
+    "patc_oecd": {
+     "2025": 45.8606,
+     "2026": 45.8719,
+     "2027": 46.0427
+    },
+    "patc_non_oecd": {
+     "2025": 58.0809,
+     "2026": 59.301,
+     "2027": 60.5643
+    },
+    "t3_stchange_world": {
+     "2025": -2.364,
+     "2026": -1.865,
+     "2027": -3.0
+    },
+    "t3_stchange_us": {
+     "2025": -0.1915,
+     "2026": -0.1227,
+     "2027": -0.0765
+    },
+    "t3_stchange_ooecd": {
+     "2025": -0.121,
+     "2026": -0.1932,
+     "2027": -0.5342
+    },
+    "t3_stchange_noecd": {
+     "2025": -2.0515,
+     "2026": -1.5491,
+     "2027": -2.3894
+    }
+   },
+   "derived_2027_share_of_world_build_in_other_inventory_draws_and_balance": 0.7965
+  },
+  "apr26": {
+   "file": "apr26_base.xlsx",
+   "forecast_date_in_file": "Monday, April 6, 2026",
+   "max_abs_identity_residual_consumption_minus_production_vs_net_withdrawals": 9.000000522618734e-09,
+   "max_abs_component_residual_world_vs_sum_of_regions": 7.999956253001983e-11,
+   "annual": {
+    "papr_world": {
+     "2025": 106.3006,
+     "2026": 104.2677,
+     "2027": 109.4656
+    },
+    "copr_world": {
+     "2025": 78.9336,
+     "2026": 77.0103,
+     "2027": 80.8216
+    },
+    "world_nc": {
+     "2025": 27.367,
+     "2026": 27.2574,
+     "2027": 28.644
+    },
+    "patc_world": {
+     "2025": 103.9666,
+     "2026": 104.5646,
+     "2027": 106.155
+    },
+    "patc_oecd": {
+     "2025": 45.8916,
+     "2026": 45.6092,
+     "2027": 45.8274
+    },
+    "patc_non_oecd": {
+     "2025": 58.075,
+     "2026": 58.9555,
+     "2027": 60.3276
+    },
+    "t3_stchange_world": {
+     "2025": -2.334,
+     "2026": 0.2969,
+     "2027": -3.3105
+    },
+    "t3_stchange_us": {
+     "2025": -0.1915,
+     "2026": 0.3785,
+     "2027": -0.4159
+    },
+    "t3_stchange_ooecd": {
+     "2025": -0.095,
+     "2026": 0.2997,
+     "2027": -0.523
+    },
+    "t3_stchange_noecd": {
+     "2025": -2.0475,
+     "2026": -0.3813,
+     "2027": -2.3716
+    }
+   },
+   "derived_2027_share_of_world_build_in_other_inventory_draws_and_balance": 0.7164
+  },
+  "may26": {
+   "file": "may26_base.xlsx",
+   "forecast_date_in_file": "Thursday, May 7, 2026",
+   "max_abs_identity_residual_consumption_minus_production_vs_net_withdrawals": 8.100007331535153e-09,
+   "max_abs_component_residual_world_vs_sum_of_regions": 8.799982964546871e-11,
+   "annual": {
+    "papr_world": {
+     "2025": 106.3509,
+     "2026": 101.5968,
+     "2027": 109.4979
+    },
+    "copr_world": {
+     "2025": 78.8858,
+     "2026": 74.9159,
+     "2027": 80.8169
+    },
+    "world_nc": {
+     "2025": 27.4651,
+     "2026": 26.6809,
+     "2027": 28.6811
+    },
+    "patc_world": {
+     "2025": 103.9718,
+     "2026": 104.1548,
+     "2027": 105.6416
+    },
+    "patc_oecd": {
+     "2025": 45.8989,
+     "2026": 45.6057,
+     "2027": 45.595
+    },
+    "patc_non_oecd": {
+     "2025": 58.0729,
+     "2026": 58.5491,
+     "2027": 60.0466
+    },
+    "t3_stchange_world": {
+     "2025": -2.3791,
+     "2026": 2.5579,
+     "2027": -3.8563
+    },
+    "t3_stchange_us": {
+     "2025": -0.1915,
+     "2026": 0.5032,
+     "2027": -0.3674
+    },
+    "t3_stchange_ooecd": {
+     "2025": -0.0603,
+     "2026": 1.0141,
+     "2027": -0.6949
+    },
+    "t3_stchange_noecd": {
+     "2025": -2.1273,
+     "2026": 1.0406,
+     "2027": -2.7941
+    }
+   },
+   "derived_2027_share_of_world_build_in_other_inventory_draws_and_balance": 0.7246
+  },
+  "jun26": {
+   "file": "jun26_base.xlsx",
+   "forecast_date_in_file": "Thursday, June 4, 2026",
+   "max_abs_identity_residual_consumption_minus_production_vs_net_withdrawals": 8.599998935210351e-09,
+   "max_abs_component_residual_world_vs_sum_of_regions": 1.000000082740371e-10,
+   "annual": {
+    "papr_world": {
+     "2025": 106.0717,
+     "2026": 98.9942,
+     "2027": 109.3171
+    },
+    "copr_world": {
+     "2025": 78.8867,
+     "2026": 73.1974,
+     "2027": 80.8746
+    },
+    "world_nc": {
+     "2025": 27.185,
+     "2026": 25.7969,
+     "2027": 28.4425
+    },
+    "patc_world": {
+     "2025": 103.9534,
+     "2026": 102.8586,
+     "2027": 105.3234
+    },
+    "patc_oecd": {
+     "2025": 45.8987,
+     "2026": 45.5181,
+     "2027": 45.57
+    },
+    "patc_non_oecd": {
+     "2025": 58.0547,
+     "2026": 57.3405,
+     "2027": 59.7533
+    },
+    "t3_stchange_world": {
+     "2025": -2.1183,
+     "2026": 3.8643,
+     "2027": -3.9937
+    },
+    "t3_stchange_us": {
+     "2025": -0.1915,
+     "2026": 0.5619,
+     "2027": -0.3812
+    },
+    "t3_stchange_ooecd": {
+     "2025": -0.0602,
+     "2026": 1.4224,
+     "2027": -0.7326
+    },
+    "t3_stchange_noecd": {
+     "2025": -1.8666,
+     "2026": 1.88,
+     "2027": -2.8799
+    }
+   },
+   "derived_2027_share_of_world_build_in_other_inventory_draws_and_balance": 0.7211
+  },
+  "jul26": {
+   "file": "jul26_base.xlsx",
+   "forecast_date_in_file": "Wednesday, July 1, 2026",
+   "max_abs_identity_residual_consumption_minus_production_vs_net_withdrawals": 9.599995465237043e-09,
+   "max_abs_component_residual_world_vs_sum_of_regions": 8.000000661922968e-11,
+   "annual": {
+    "papr_world": {
+     "2025": 106.1171,
+     "2026": 101.8928,
+     "2027": 109.839
+    },
+    "copr_world": {
+     "2025": 78.8883,
+     "2026": 75.7246,
+     "2027": 81.3652
+    },
+    "world_nc": {
+     "2025": 27.2289,
+     "2026": 26.1682,
+     "2027": 28.4738
+    },
+    "patc_world": {
+     "2025": 103.998,
+     "2026": 102.7787,
+     "2027": 104.8077
+    },
+    "patc_oecd": {
+     "2025": 45.9224,
+     "2026": 45.5414,
+     "2027": 45.6256
+    },
+    "patc_non_oecd": {
+     "2025": 58.0756,
+     "2026": 57.2373,
+     "2027": 59.1821
+    },
+    "t3_stchange_world": {
+     "2025": -2.1191,
+     "2026": 0.8859,
+     "2027": -5.0313
+    },
+    "t3_stchange_us": {
+     "2025": -0.1915,
+     "2026": 0.4381,
+     "2027": -0.3764
+    },
+    "t3_stchange_ooecd": {
+     "2025": -0.096,
+     "2026": 0.536,
+     "2027": -1.0481
+    },
+    "t3_stchange_noecd": {
+     "2025": -1.8317,
+     "2026": -0.0881,
+     "2027": -3.6069
+    }
+   },
+   "derived_2027_share_of_world_build_in_other_inventory_draws_and_balance": 0.7169
+  },
+  "aug26": {
+   "file": "aug26_base.xlsx",
+   "forecast_date_in_file": "Thursday, August 6, 2026",
+   "max_abs_identity_residual_consumption_minus_production_vs_net_withdrawals": 6.599998769729609e-09,
+   "max_abs_component_residual_world_vs_sum_of_regions": 8.000011764153214e-11,
+   "annual": {
+    "papr_world": {
+     "2025": 106.1171,
+     "2026": 100.8234,
+     "2027": 109.7382
+    },
+    "copr_world": {
+     "2025": 78.8883,
+     "2026": 74.8931,
+     "2027": 81.27
+    },
+    "world_nc": {
+     "2025": 27.2289,
+     "2026": 25.9303,
+     "2027": 28.4682
+    },
+    "patc_world": {
+     "2025": 103.9827,
+     "2026": 102.7346,
+     "2027": 104.9601
+    },
+    "patc_oecd": {
+     "2025": 45.905,
+     "2026": 45.4959,
+     "2027": 45.8143
+    },
+    "patc_non_oecd": {
+     "2025": 58.0776,
+     "2026": 57.2386,
+     "2027": 59.1458
+    },
+    "t3_stchange_world": {
+     "2025": -2.1344,
+     "2026": 1.9112,
+     "2027": -4.7781
+    },
+    "t3_stchange_us": {
+     "2025": -0.1915,
+     "2026": 0.5412,
+     "2027": -0.5194
+    },
+    "t3_stchange_ooecd": {
+     "2025": -0.0959,
+     "2026": 0.7762,
+     "2027": -0.9369
+    },
+    "t3_stchange_noecd": {
+     "2025": -1.847,
+     "2026": 0.5938,
+     "2027": -3.3218
+    }
+   },
+   "derived_2027_share_of_world_build_in_other_inventory_draws_and_balance": 0.6952
+  },
+  "sep26": {
+   "file": "sep26_base.xlsx",
+   "forecast_date_in_file": "Thursday, September 3, 2026",
+   "max_abs_identity_residual_consumption_minus_production_vs_net_withdrawals": 8.999996081726636e-09,
+   "max_abs_component_residual_world_vs_sum_of_regions": 9.000000744663339e-11,
+   "annual": {
+    "papr_world": {
+     "2025": 106.2388,
+     "2026": 100.6245,
+     "2027": 109.8775
+    },
+    "copr_world": {
+     "2025": 78.9913,
+     "2026": 74.7774,
+     "2027": 81.4706
+    },
+    "world_nc": {
+     "2025": 27.2475,
+     "2026": 25.8471,
+     "2027": 28.4068
+    },
+    "patc_world": {
+     "2025": 104.2799,
+     "2026": 102.5911,
+     "2027": 104.9817
+    },
+    "patc_oecd": {
+     "2025": 46.1962,
+     "2026": 45.689,
+     "2027": 46.1561
+    },
+    "patc_non_oecd": {
+     "2025": 58.0837,
+     "2026": 56.9021,
+     "2027": 58.8257
+    },
+    "t3_stchange_world": {
+     "2025": -1.9589,
+     "2026": 1.9667,
+     "2027": -4.8957
+    },
+    "t3_stchange_us": {
+     "2025": -0.1915,
+     "2026": 0.5045,
+     "2027": -0.5395
+    },
+    "t3_stchange_ooecd": {
+     "2025": -0.0958,
+     "2026": 0.5698,
+     "2027": -0.9819
+    },
+    "t3_stchange_noecd": {
+     "2025": -1.6717,
+     "2026": 0.8923,
+     "2027": -3.3743
+    }
+   },
+   "derived_2027_share_of_world_build_in_other_inventory_draws_and_balance": 0.6892
+  },
+  "oct26": {
+   "file": "oct26_base.xlsx",
+   "forecast_date_in_file": "Thursday, October 1, 2026",
+   "max_abs_identity_residual_consumption_minus_production_vs_net_withdrawals": 8.399986928253611e-09,
+   "max_abs_component_residual_world_vs_sum_of_regions": 7.200018359299065e-11,
+   "annual": {
+    "papr_world": {
+     "2025": 106.2905,
+     "2026": 101.09,
+     "2027": 109.5504
+    },
+    "copr_world": {
+     "2025": 79.0019,
+     "2026": 75.4015,
+     "2027": 81.499
+    },
+    "world_nc": {
+     "2025": 27.2886,
+     "2026": 25.6885,
+     "2027": 28.0515
+    },
+    "patc_world": {
+     "2025": 104.4045,
+     "2026": 102.427,
+     "2027": 104.6439
+    },
+    "patc_oecd": {
+     "2025": 46.3252,
+     "2026": 45.6808,
+     "2027": 46.1671
+    },
+    "patc_non_oecd": {
+     "2025": 58.0793,
+     "2026": 56.7462,
+     "2027": 58.4768
+    },
+    "t3_stchange_world": {
+     "2025": -1.8859,
+     "2026": 1.3371,
+     "2027": -4.9065
+    },
+    "t3_stchange_us": {
+     "2025": -0.1985,
+     "2026": 0.5829,
+     "2027": -0.5481
+    },
+    "t3_stchange_ooecd": {
+     "2025": -0.0958,
+     "2026": 0.398,
+     "2027": -0.988
+    },
+    "t3_stchange_noecd": {
+     "2025": -1.5916,
+     "2026": 0.3562,
+     "2027": -3.3704
+    }
+   },
+   "derived_2027_share_of_world_build_in_other_inventory_draws_and_balance": 0.6869
+  },
+  "nov26": {
+   "file": "nov26_base.xlsx",
+   "forecast_date_in_file": "Thursday, November 5, 2026",
+   "max_abs_identity_residual_consumption_minus_production_vs_net_withdrawals": 9.699999914403179e-09,
+   "max_abs_component_residual_world_vs_sum_of_regions": 1.0999956501223096e-10,
+   "annual": {
+    "papr_world": {
+     "2025": 106.291,
+     "2026": 101.6885,
+     "2027": 108.4025
+    },
+    "copr_world": {
+     "2025": 79.0019,
+     "2026": 76.1001,
+     "2027": 80.8709
+    },
+    "world_nc": {
+     "2025": 27.2891,
+     "2026": 25.5884,
+     "2027": 27.5317
+    },
+    "patc_world": {
+     "2025": 104.412,
+     "2026": 102.3791,
+     "2027": 104.3525
+    },
+    "patc_oecd": {
+     "2025": 46.3252,
+     "2026": 45.6768,
+     "2027": 46.1666
+    },
+    "patc_non_oecd": {
+     "2025": 58.0868,
+     "2026": 56.7022,
+     "2027": 58.1859
+    },
+    "t3_stchange_world": {
+     "2025": -1.879,
+     "2026": 0.6906,
+     "2027": -4.05
+    },
+    "t3_stchange_us": {
+     "2025": -0.1985,
+     "2026": 0.6525,
+     "2027": -0.4919
+    },
+    "t3_stchange_ooecd": {
+     "2025": -0.0978,
+     "2026": 0.0561,
+     "2027": -0.7482
+    },
+    "t3_stchange_noecd": {
+     "2025": -1.5827,
+     "2026": -0.0181,
+     "2027": -2.8098
+    }
+   },
+   "derived_2027_share_of_world_build_in_other_inventory_draws_and_balance": 0.6938
+  }
+ }
+}

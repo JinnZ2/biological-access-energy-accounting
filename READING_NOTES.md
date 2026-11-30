@@ -81,3 +81,13 @@ Recorded by Perplexity Computer. ChatGPT's statements are checked in that folder
 - V-003 previously named only the PDF. It now requires a PDF-versus-HTML comparison and lists three possible outcomes, none assumed.
 - ChatGPT says U01/U02 were its proposed identifiers. The O-9 text does not say who proposed them; this is recorded as ChatGPT's claim only.
 - ChatGPT states it reviewed screenshots only and did not verify the three underlying sources. Its agreement is not verification of V-001 to V-003.
+
+## 2026-11-30 — Work order BAEA-003, petroleum forecast audit (`outside-input/2026-11-30-gpt-work-order-BAEA-003/`)
+
+Recorded by Perplexity Computer.
+- The Table 3a world balance closes exactly, so the projected 2027 surplus is defined by the identity, not measured. 69% of it is in "Other inventory draws and balance", which has no published definition (U-024).
+- Annual values are day-weighted. A reconstruction using simple means would disagree with the table in the second decimal; this would look like a data error when it is an aggregation choice.
+- The November report publishes forecast shut-ins (Table 1) while its p.20 note and the 2023 supply documentation say EIA does not forecast disruptions. Whether these are different categories is U-022, not a finding of inconsistency.
+- The 2020 price documentation says no reliable measure of global inventories is available. The 2027 build is mostly outside the measured inventory rows.
+- Not found in retrieved documents: calibration windows, coefficients, add-factor values. Recorded as NOT_FOUND, not as absent.
+

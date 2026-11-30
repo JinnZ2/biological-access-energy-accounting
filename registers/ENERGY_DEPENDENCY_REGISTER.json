@@ -139,6 +139,91 @@
    "measurement_obligation": "assumed-efficiency split (T-004)",
    "quantity": null,
    "quantity_status": "NOT_MEASURED"
+  },
+  {
+   "edge_id": "G-014",
+   "from": "A:crude oil extraction (aggregate, by region)",
+   "to": "A:world liquids supply",
+   "relation_type": "physical",
+   "candidate_sources": "STEO-2026-11-XLSX",
+   "measurement_obligation": "production by region with measurement dates (U-023)",
+   "quantity": null,
+   "quantity_status": "NOT_MEASURED",
+   "case_study": "BAEA-003",
+   "edge_status": "CANDIDATE (BAEA-003 §8: coupled dependency structure, not a quantitative model)"
+  },
+  {
+   "edge_id": "G-015",
+   "from": "C:export routes (pipelines, bypass routes, ports; aggregate)",
+   "to": "A:crude oil extraction (aggregate, by region)",
+   "relation_type": "physical",
+   "candidate_sources": "STEO-2026-11-PDF Table 1",
+   "measurement_obligation": "export availability vs shut-in (U-026)",
+   "quantity": null,
+   "quantity_status": "NOT_MEASURED",
+   "case_study": "BAEA-003",
+   "edge_status": "CANDIDATE (BAEA-003 §8: coupled dependency structure, not a quantitative model)"
+  },
+  {
+   "edge_id": "G-016",
+   "from": "C:seaborne tanker transport",
+   "to": "A:liquids available at point of consumption",
+   "relation_type": "physical",
+   "candidate_sources": "STEO-2026-11-PDF p.6",
+   "measurement_obligation": "operational fleet availability, not freight rates (U-026)",
+   "quantity": null,
+   "quantity_status": "NOT_MEASURED",
+   "case_study": "BAEA-003",
+   "edge_status": "CANDIDATE (BAEA-003 §8: coupled dependency structure, not a quantitative model)"
+  },
+  {
+   "edge_id": "G-017",
+   "from": "C:maintenance and repair capacity",
+   "to": "C:petroleum refining",
+   "relation_type": "physical",
+   "candidate_sources": "STEO-2026-11-PDF p.10",
+   "measurement_obligation": "deferred maintenance quantity (U-027)",
+   "quantity": null,
+   "quantity_status": "NOT_MEASURED",
+   "case_study": "BAEA-003",
+   "edge_status": "CANDIDATE (BAEA-003 §8: coupled dependency structure, not a quantitative model)"
+  },
+  {
+   "edge_id": "G-018",
+   "from": "C:materials and equipment manufacturing (steel, alloys, polymers, pumps, compressors, electrical, instrumentation)",
+   "to": "C:petroleum extraction, refining and transport",
+   "relation_type": "physical",
+   "candidate_sources": "none yet",
+   "measurement_obligation": "material and equipment requirements and lead times",
+   "quantity": null,
+   "quantity_status": "NOT_MEASURED",
+   "case_study": "BAEA-003",
+   "edge_status": "CANDIDATE (BAEA-003 §8: coupled dependency structure, not a quantitative model)"
+  },
+  {
+   "edge_id": "G-019",
+   "from": "A:world liquids production minus consumption",
+   "to": "C:inventories (commercial, strategic, non-OECD, on water)",
+   "relation_type": "physical",
+   "candidate_sources": "STEO-2026-11-XLSX",
+   "measurement_obligation": "stock change by location; residual composition (U-024, U-025)",
+   "quantity": null,
+   "quantity_status": "NOT_MEASURED",
+   "case_study": "BAEA-003",
+   "edge_status": "CANDIDATE (BAEA-003 §8: coupled dependency structure, not a quantitative model)"
+  },
+  {
+   "edge_id": "G-020",
+   "from": "C:petroleum refining (industrial fuels, chemical feedstocks)",
+   "to": "C:materials and equipment manufacturing",
+   "relation_type": "physical",
+   "candidate_sources": "none yet",
+   "measurement_obligation": "fuel and feedstock requirements; closes the G-018/G-020 recursion",
+   "quantity": null,
+   "quantity_status": "NOT_MEASURED",
+   "case_study": "BAEA-003",
+   "edge_status": "CANDIDATE (BAEA-003 §8: coupled dependency structure, not a quantitative model)"
   }
- ]
+ ],
+ "edges_note_2026-11-30": "G-014 to G-020 added for BAEA-003 at aggregate level; no quantities."
 }

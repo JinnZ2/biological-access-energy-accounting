@@ -418,6 +418,241 @@
     "2026-11-30: Decision O-9 (U02): the footnote inconsistency is preserved as observed. No correction made and no intended reference inferred. Note: T-003's earlier wording 'may be mis-rendered' is kept as written and is not adopted as a finding.",
     "2026-11-30: V-003 now requires comparing the NIST PDF with the HTML pages, to tell a source-document inconsistency from a rendering or transcription error. No outcome assumed. Source: ChatGPT note, outside-input/2026-11-30-chatgpt-verification-note/."
    ]
+  },
+  {
+   "unknown_id": "U-022",
+   "associated_node": "FA-004, FA-008",
+   "associated_relationship": "STEO Table 1 vs outage methodology",
+   "variable": "Whether Table 1 'forecast shut-ins' are a category distinct from the disruptions/unplanned outages EIA states it does not forecast",
+   "expected_units": "n.a.",
+   "reason_unknown": "Nov 2026 STEO p.6 publishes forecast shut-ins; p.20 note and HB-INTL-SUPPLY §6 say EIA does not forecast or publish disruptions. No reconciling definition found.",
+   "source_search_history": [
+    "2026-11-30 BAEA-003 phase 1 (EIA STEO Nov 2026, Oct 2026, Handbook of Energy Modeling Methods)"
+   ],
+   "known_lower_bound": null,
+   "known_upper_bound": null,
+   "dependent_calculations": [
+    "FA-004"
+   ],
+   "required_evidence": "EIA definition of Table 1 shut-ins",
+   "candidate_measurement_method": "n.a.",
+   "review_condition": "next BAEA-003 pass",
+   "resolution_status": "UNRESOLVED",
+   "dated_notes": [
+    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003)."
+   ]
+  },
+  {
+   "unknown_id": "U-023",
+   "associated_node": "CD-007",
+   "associated_relationship": "shut-in -> restoration",
+   "variable": "Effective production capacity of affected producers after the 2026 disruption (aggregate)",
+   "expected_units": "million b/d",
+   "reason_unknown": "Capacity is an EIA estimate from third-party sources; post-disruption value not published",
+   "source_search_history": [
+    "2026-11-30 BAEA-003 phase 1 (EIA STEO Nov 2026, Oct 2026, Handbook of Energy Modeling Methods)"
+   ],
+   "known_lower_bound": null,
+   "known_upper_bound": null,
+   "dependent_calculations": [
+    "FA-001",
+    "FA-004"
+   ],
+   "required_evidence": "Published aggregate capacity assessments with dates",
+   "candidate_measurement_method": "n.a.",
+   "review_condition": "next BAEA-003 pass",
+   "resolution_status": "UNRESOLVED",
+   "dated_notes": [
+    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003)."
+   ]
+  },
+  {
+   "unknown_id": "U-024",
+   "associated_node": "FA-016",
+   "associated_relationship": "Table 3a residual",
+   "variable": "Definition and composition of 'Other inventory draws and balance' in the forecast period",
+   "expected_units": "million b/d",
+   "reason_unknown": "No definition found in Table 3a notes or retrieved documentation",
+   "source_search_history": [
+    "2026-11-30 BAEA-003 phase 1 (EIA STEO Nov 2026, Oct 2026, Handbook of Energy Modeling Methods)"
+   ],
+   "known_lower_bound": null,
+   "known_upper_bound": null,
+   "dependent_calculations": [
+    "FA-015",
+    "CD-002",
+    "IS-005"
+   ],
+   "required_evidence": "EIA definition of row t3_stchange_noecd",
+   "candidate_measurement_method": "n.a.",
+   "review_condition": "next BAEA-003 pass",
+   "resolution_status": "UNRESOLVED",
+   "dated_notes": [
+    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003)."
+   ]
+  },
+  {
+   "unknown_id": "U-025",
+   "associated_node": "IS-005",
+   "associated_relationship": "build -> storage/transport",
+   "variable": "Physical storage and transport capacity available for the projected 2027 build outside the U.S. and Other OECD rows",
+   "expected_units": "million barrels",
+   "reason_unknown": "Not addressed in the forecast documentation retrieved",
+   "source_search_history": [
+    "2026-11-30 BAEA-003 phase 1 (EIA STEO Nov 2026, Oct 2026, Handbook of Energy Modeling Methods)"
+   ],
+   "known_lower_bound": null,
+   "known_upper_bound": null,
+   "dependent_calculations": [
+    "IS-005"
+   ],
+   "required_evidence": "Aggregate storage capacity and oil-on-water data with measurement dates",
+   "candidate_measurement_method": "n.a.",
+   "review_condition": "next BAEA-003 pass",
+   "resolution_status": "UNRESOLVED",
+   "dated_notes": [
+    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003)."
+   ]
+  },
+  {
+   "unknown_id": "U-026",
+   "associated_node": "FA-003, IS-002",
+   "associated_relationship": "export workarounds",
+   "variable": "Aggregate capacity of Middle East export workaround routes and available tanker capacity",
+   "expected_units": "million b/d; vessel count or dwt",
+   "reason_unknown": "Report gives qualitative statements only",
+   "source_search_history": [
+    "2026-11-30 BAEA-003 phase 1 (EIA STEO Nov 2026, Oct 2026, Handbook of Energy Modeling Methods)"
+   ],
+   "known_lower_bound": null,
+   "known_upper_bound": null,
+   "dependent_calculations": [
+    "FA-003",
+    "FA-004"
+   ],
+   "required_evidence": "Aggregate route capacity and fleet availability measurements",
+   "candidate_measurement_method": "n.a.",
+   "review_condition": "next BAEA-003 pass",
+   "resolution_status": "UNRESOLVED",
+   "dated_notes": [
+    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003)."
+   ]
+  },
+  {
+   "unknown_id": "U-027",
+   "associated_node": "FA-005, FA-014, IS-004",
+   "associated_relationship": "refining availability",
+   "variable": "International operable refining capacity and quantity of deferred maintenance",
+   "expected_units": "million b/d",
+   "reason_unknown": "U.S. method documented only; no quantity of deferred maintenance stated",
+   "source_search_history": [
+    "2026-11-30 BAEA-003 phase 1 (EIA STEO Nov 2026, Oct 2026, Handbook of Energy Modeling Methods)"
+   ],
+   "known_lower_bound": null,
+   "known_upper_bound": null,
+   "dependent_calculations": [
+    "FA-005"
+   ],
+   "required_evidence": "Aggregate operable capacity and turnaround schedules",
+   "candidate_measurement_method": "n.a.",
+   "review_condition": "next BAEA-003 pass",
+   "resolution_status": "UNRESOLVED",
+   "dated_notes": [
+    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003)."
+   ]
+  },
+  {
+   "unknown_id": "U-028",
+   "associated_node": "FA-006, CD-001",
+   "associated_relationship": "demand method",
+   "variable": "Whether HB-CRUDE-PRICE §5.1 (2020) describes the demand method used in the Nov 2026 vintage",
+   "expected_units": "n.a.",
+   "reason_unknown": "Documentation predates the vintage by six years; November text cites prices as a demand driver",
+   "source_search_history": [
+    "2026-11-30 BAEA-003 phase 1 (EIA STEO Nov 2026, Oct 2026, Handbook of Energy Modeling Methods)"
+   ],
+   "known_lower_bound": null,
+   "known_upper_bound": null,
+   "dependent_calculations": [
+    "FA-006"
+   ],
+   "required_evidence": "Current GSTOM demand documentation",
+   "candidate_measurement_method": "n.a.",
+   "review_condition": "next BAEA-003 pass",
+   "resolution_status": "UNRESOLVED",
+   "dated_notes": [
+    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003)."
+   ]
+  },
+  {
+   "unknown_id": "U-029",
+   "associated_node": "FA-010, FA-017, CD-003, CD-006",
+   "associated_relationship": "calibration",
+   "variable": "Calibration windows, coefficients and add-factor values for STIFS equations",
+   "expected_units": "n.a.",
+   "reason_unknown": "Not published in retrieved documents",
+   "source_search_history": [
+    "2026-11-30 BAEA-003 phase 1 (EIA STEO Nov 2026, Oct 2026, Handbook of Energy Modeling Methods)"
+   ],
+   "known_lower_bound": null,
+   "known_upper_bound": null,
+   "dependent_calculations": [
+    "CD-003",
+    "CD-006"
+   ],
+   "required_evidence": "Model documentation or EIA response",
+   "candidate_measurement_method": "n.a.",
+   "review_condition": "next BAEA-003 pass",
+   "resolution_status": "UNRESOLVED",
+   "dated_notes": [
+    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003)."
+   ]
+  },
+  {
+   "unknown_id": "U-030",
+   "associated_node": "FA-018",
+   "associated_relationship": "production boundary",
+   "variable": "Whether the Table 3a 'Crude oil' row includes lease condensate for all countries",
+   "expected_units": "n.a.",
+   "reason_unknown": "HB-INTL-SUPPLY defines crude excluding condensate; Table 3a note states delineation inconsistencies",
+   "source_search_history": [
+    "2026-11-30 BAEA-003 phase 1 (EIA STEO Nov 2026, Oct 2026, Handbook of Energy Modeling Methods)"
+   ],
+   "known_lower_bound": null,
+   "known_upper_bound": null,
+   "dependent_calculations": [
+    "FA-018"
+   ],
+   "required_evidence": "EIA definition by country",
+   "candidate_measurement_method": "n.a.",
+   "review_condition": "next BAEA-003 pass",
+   "resolution_status": "UNRESOLVED",
+   "dated_notes": [
+    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003)."
+   ]
+  },
+  {
+   "unknown_id": "U-031",
+   "associated_node": "IS-001",
+   "associated_relationship": "inventory -> continuity",
+   "variable": "Minimum operating inventory for U.S. commercial crude oil",
+   "expected_units": "million barrels",
+   "reason_unknown": "Not established in retrieved sources",
+   "source_search_history": [
+    "2026-11-30 BAEA-003 phase 1 (EIA STEO Nov 2026, Oct 2026, Handbook of Energy Modeling Methods)"
+   ],
+   "known_lower_bound": null,
+   "known_upper_bound": null,
+   "dependent_calculations": [
+    "IS-001"
+   ],
+   "required_evidence": "Documented operational minimum with source and conditions",
+   "candidate_measurement_method": "n.a.",
+   "review_condition": "next BAEA-003 pass",
+   "resolution_status": "UNRESOLVED",
+   "dated_notes": [
+    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003)."
+   ]
   }
  ]
 }

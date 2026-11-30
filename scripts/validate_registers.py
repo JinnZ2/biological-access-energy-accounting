@@ -120,8 +120,60 @@ for v in reg.get("verification_obligations", []):
     if v.get("per_institution_checks") and v["status"] == "CLOSED" and any(c["status"] != "CLOSED" for c in v["per_institution_checks"]):
         errors.append(f"{vid}: CLOSED while a per-institution check is open (MC-004)")
 
+# Case-study registers (BAEA-003 §4, §13, §21). Missing directory is allowed.
+CS = R.parent / "case_studies"
+gids = {e["edge_id"] for e in dep.get("edges", [])}
+cs_text, cs_ids = "", set()
+ID_KEYS = ("assumption_id", "relationship_id", "mechanism_id", "condition_id", "revision_id",
+           "measurement_id", "change_id", "revalidation_id")
+def walk(o, path, f):
+    if isinstance(o, dict):
+        for k, v in o.items():
+            if "probab" in k.lower():
+                errors.append(f"{f}: field {path}/{k} assigns a probability (BAEA-003 §13)")
+            walk(v, f"{path}/{k}", f)
+    elif isinstance(o, list):
+        for i, v in enumerate(o):
+            walk(v, f"{path}[{i}]", f)
+    elif o == 0 and not isinstance(o, bool):
+        errors.append(f"{f}: {path} is numeric 0; unknown or unmeasured quantities must not be 0")
+for f in sorted(CS.glob("*/registers/*.json")) if CS.exists() else []:
+    rel = f.relative_to(R.parent)
+    try:
+        d = json.loads(f.read_text())
+    except Exception as e:  # noqa: BLE001
+        errors.append(f"{rel}: {e}"); continue
+    cs_text += f.read_text()
+    walk(d, "", rel)
+    for recs in (v for v in d.values() if isinstance(v, list)):
+        for x in recs:
+            if isinstance(x, dict):
+                for k in ID_KEYS:
+                    if k in x:
+                        cs_ids.add(x[k])
+    for a in d.get("assumptions", []):
+        if a["assumption_class"] not in d.get("assumption_classes", {}):
+            errors.append(f"{a['assumption_id']}: class {a['assumption_class']} not declared")
+    for m in d.get("mechanisms", []):
+        if m["evidence_basis"] not in d.get("evidence_basis_vocabulary", []):
+            errors.append(f"{m['mechanism_id']}: evidence_basis {m['evidence_basis']} not in vocabulary")
+        if m.get("public_detail_level") != "AGGREGATE":
+            errors.append(f"{m['mechanism_id']}: public_detail_level must be AGGREGATE (BAEA-003 §13)")
+    tv = set(d.get("temporal_compatibility_vocabulary", []))
+    for x in d.get("measurements", []) + d.get("revalidations", []):
+        st = x.get("temporal_compatibility_status")
+        if st is not None and st not in tv:
+            errors.append(f"{rel}: status {st} not in temporal_compatibility_vocabulary")
+    for x in d.get("measurements", []):
+        if x.get("physical_measurement_interval") is not None and x.get("physical_measurement_interval") == x.get("publication_date"):
+            errors.append(f"{x['measurement_id']}: publication date substituted for measurement interval (BAEA-003-A §2)")
+for ref in set(re.findall(r"\bG-\d{3}\b", cs_text)) - gids:
+    errors.append(f"dangling dependency edge reference {ref}")
+for ref in set(re.findall(r"\b(?:FA|CD|IS|RC|FR|TP|CC|AR)-\d{3}\b", cs_text)) - cs_ids:
+    errors.append(f"dangling case-study reference {ref}")
+
 text = "".join((R / f).read_text() for f in sorted(p.name for p in R.glob("*.json")))
-for ref in set(re.findall(r"\bU-\d{3}\b", text)) - uids:
+for ref in set(re.findall(r"\bU-\d{3}\b", text + cs_text)) - uids:
     errors.append(f"dangling unknown reference {ref}")
 for ref in set(re.findall(r"\bT-\d{3}\b", text)) - tids:
     errors.append(f"dangling transformation reference {ref}")

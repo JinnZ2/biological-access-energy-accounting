@@ -71,6 +71,25 @@
     "tests/test_validator_catches_zero.py",
     "READING_NOTES.md"
    ]
+  },
+  {
+   "change_id": "MC-005",
+   "date": "2026-11-30",
+   "source": "outside-input/2026-11-30-gpt-work-order-BAEA-003/",
+   "accepted_by": "forwarded by the project originator without further text; implemented as work order BAEA-003 phase 1",
+   "implemented_by": "Perplexity Computer",
+   "summary": "Adds case_studies/petroleum_forecast_2027 (EIA STEO November 2026). Adds U-022 to U-031 and candidate edges G-014 to G-020 to the existing registers instead of new case-study copies. Validator now checks case-study registers: no probability fields, no numeric 0, AGGREGATE public detail, declared vocabularies, dangling G-/U-/case-study references. Adds open decision O-10.",
+   "files_changed": [
+    "case_studies/petroleum_forecast_2027/",
+    "registers/UNKNOWN_REGISTER.json",
+    "registers/ENERGY_DEPENDENCY_REGISTER.json",
+    "scripts/validate_registers.py",
+    "tests/test_case_study_validator.py",
+    ".github/workflows/checks.yml",
+    "PREREGISTRATION.md",
+    "READING_NOTES.md",
+    "reports/DISCOVERY_REPORT_BAEA-003_2026-11-30.md"
+   ]
   }
  ]
 }

@@ -7,7 +7,11 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
+      - run: pip install openpyxl
       - run: python scripts/build_source_register.py && git diff --exit-code registers/SOURCE_REGISTER.json
+      - run: python case_studies/petroleum_forecast_2027/scripts/reconstruct_steo_balance.py && git diff --exit-code case_studies/petroleum_forecast_2027/evidence/derived/
+      - run: cd case_studies/petroleum_forecast_2027/evidence/original && sha256sum -c SHA256SUMS
       - run: python scripts/validate_registers.py
       - run: python -m unittest discover -s tests -v
       - run: python -m unittest experiments/known_answer_tests/test_llnl_2024_balance.py -v
+      - run: python -m unittest case_studies/petroleum_forecast_2027/experiments/known_answer_tests/test_steo_nov2026_balance.py -v
