@@ -1,0 +1,423 @@
+{
+ "status_vocabulary": [
+  "UNKNOWN",
+  "NOT_MEASURED",
+  "NOT_REPORTED",
+  "INACCESSIBLE",
+  "EXCLUDED_BY_BOUNDARY",
+  "BELOW_DETECTION_FLOOR",
+  "INCOMPATIBLE",
+  "UNRESOLVED",
+  "NOT_TESTED"
+ ],
+ "rule": "Unknown quantities are null, never 0. A bound is not a measurement.",
+ "unknowns": [
+  {
+   "unknown_id": "U-001",
+   "associated_node": "S01-f, S01-b, S01-c (LLNL and EIA)",
+   "associated_relationship": "quad→J",
+   "variable": "Btu variant used by LLNL/EIA",
+   "expected_units": "J/Btu",
+   "reason_unknown": "Chart does not state Btu definition",
+   "source_search_history": [
+    "2026-11-30 discovery pass BAEA-001"
+   ],
+   "known_lower_bound": null,
+   "known_upper_bound": null,
+   "dependent_calculations": [
+    "T-002",
+    "T-003",
+    "KAT-LLNL-2024 SI conversion"
+   ],
+   "required_evidence": "EIA documentation of Btu definition",
+   "candidate_measurement_method": "n.a.",
+   "review_condition": "next discovery pass",
+   "resolution_status": "UNRESOLVED",
+   "dated_notes": [
+    "2026-11-30: Decision O-9 (U01): keep the EIA and LLNL Btu definitions UNRESOLVED until authoritative documentation establishes which definition applies. Status changed from NOT_REPORTED to UNRESOLVED.",
+    "2026-11-30: V-002 now requires the Btu definition to be verified separately for EIA and LLNL. EIA documentation alone does not resolve LLNL's definition; required_evidence above is kept as originally written. Source: ChatGPT note, outside-input/2026-11-30-chatgpt-verification-note/."
+   ]
+  },
+  {
+   "unknown_id": "U-002",
+   "associated_node": "Layer A",
+   "associated_relationship": "primary energy convention",
+   "variable": "Primary energy of noncombustible electricity",
+   "expected_units": "quads",
+   "reason_unknown": "Convention-dependent (T-006); IEA convention not verified this pass",
+   "source_search_history": [
+    "2026-11-30 discovery pass BAEA-001"
+   ],
+   "known_lower_bound": null,
+   "known_upper_bound": null,
+   "dependent_calculations": [
+    "P-001"
+   ],
+   "required_evidence": "IEA World Energy Balances methodology document",
+   "candidate_measurement_method": "n.a.",
+   "review_condition": "next discovery pass",
+   "resolution_status": "UNRESOLVED"
+  },
+  {
+   "unknown_id": "U-003",
+   "associated_node": "Layer B/end use",
+   "associated_relationship": "sector→services",
+   "variable": "Measured end-use useful energy by sector",
+   "expected_units": "quads",
+   "reason_unknown": "LLNL uses assumed efficiencies (T-004)",
+   "source_search_history": [
+    "2026-11-30 discovery pass BAEA-001"
+   ],
+   "known_lower_bound": null,
+   "known_upper_bound": null,
+   "dependent_calculations": [
+    "E07 additional consumption",
+    "any 'waste' claim"
+   ],
+   "required_evidence": "Measured sector useful-energy or exergy studies",
+   "candidate_measurement_method": "n.a.",
+   "review_condition": "next discovery pass",
+   "resolution_status": "NOT_MEASURED"
+  },
+  {
+   "unknown_id": "U-004",
+   "associated_node": "S01-a",
+   "associated_relationship": "toe→J",
+   "variable": "IEA tonne-of-oil-equivalent definition",
+   "expected_units": "GJ/toe",
+   "reason_unknown": "Not fetched this pass",
+   "source_search_history": [
+    "2026-11-30 discovery pass BAEA-001"
+   ],
+   "known_lower_bound": null,
+   "known_upper_bound": null,
+   "dependent_calculations": [
+    "P-001"
+   ],
+   "required_evidence": "IEA methodology page",
+   "candidate_measurement_method": "n.a.",
+   "review_condition": "next discovery pass",
+   "resolution_status": "NOT_TESTED"
+  },
+  {
+   "unknown_id": "U-005",
+   "associated_node": "S01-f",
+   "associated_relationship": "distributed electricity",
+   "variable": "Self-generated electricity",
+   "expected_units": "quads",
+   "reason_unknown": "LLNL: 'Distributed electricity represents only retail electricity sales and does not include self-generation.'",
+   "source_search_history": [
+    "2026-11-30 discovery pass BAEA-001"
+   ],
+   "known_lower_bound": null,
+   "known_upper_bound": null,
+   "dependent_calculations": [
+    "sector electricity totals"
+   ],
+   "required_evidence": "EIA self-generation statistics",
+   "candidate_measurement_method": "n.a.",
+   "review_condition": "next discovery pass",
+   "resolution_status": "EXCLUDED_BY_BOUNDARY"
+  },
+  {
+   "unknown_id": "U-006",
+   "associated_node": "S11",
+   "associated_relationship": "jurisdiction",
+   "variable": "Jurisdiction(s) whose access rules are investigated",
+   "expected_units": "n.a.",
+   "reason_unknown": "Originator has not declared jurisdiction; not inferred",
+   "source_search_history": [
+    "2026-11-30 discovery pass BAEA-001"
+   ],
+   "known_lower_bound": null,
+   "known_upper_bound": null,
+   "dependent_calculations": [],
+   "required_evidence": "Originator declaration",
+   "candidate_measurement_method": "n.a.",
+   "review_condition": "next discovery pass",
+   "resolution_status": "UNKNOWN"
+  },
+  {
+   "unknown_id": "U-007",
+   "associated_node": "S12",
+   "associated_relationship": "operational record",
+   "variable": "Quantified resource use of the originator's low-energy configuration",
+   "expected_units": "J, kg, L, h",
+   "reason_unknown": "No records supplied yet",
+   "source_search_history": [
+    "2026-11-30 discovery pass BAEA-001"
+   ],
+   "known_lower_bound": null,
+   "known_upper_bound": null,
+   "dependent_calculations": [],
+   "required_evidence": "Originator's direct operational records, with conditions and dependencies",
+   "candidate_measurement_method": "n.a.",
+   "review_condition": "next discovery pass",
+   "resolution_status": "NOT_MEASURED"
+  },
+  {
+   "unknown_id": "U-008",
+   "associated_node": "Layer D",
+   "associated_relationship": "E04 institutional mediation",
+   "variable": "Operational energy of administration, banking, certification at national scale",
+   "expected_units": "J/yr",
+   "reason_unknown": "No source located that measures it directly; corporate/ECB disclosures cover single organizations",
+   "source_search_history": [
+    "2026-11-30 discovery pass BAEA-001"
+   ],
+   "known_lower_bound": null,
+   "known_upper_bound": null,
+   "dependent_calculations": [],
+   "required_evidence": "Sector-level operational energy studies; aggregation method",
+   "candidate_measurement_method": "n.a.",
+   "review_condition": "next discovery pass",
+   "resolution_status": "UNKNOWN"
+  },
+  {
+   "unknown_id": "U-009",
+   "associated_node": "Layer D",
+   "associated_relationship": "E05 enforcement",
+   "variable": "Energy of monitoring and enforcement of access conditions",
+   "expected_units": "J/yr",
+   "reason_unknown": "No source searched or located this pass",
+   "source_search_history": [
+    "2026-11-30 discovery pass BAEA-001"
+   ],
+   "known_lower_bound": null,
+   "known_upper_bound": null,
+   "dependent_calculations": [],
+   "required_evidence": "Agency facility/fleet energy data",
+   "candidate_measurement_method": "n.a.",
+   "review_condition": "next discovery pass",
+   "resolution_status": "NOT_TESTED"
+  },
+  {
+   "unknown_id": "U-010",
+   "associated_node": "Layer D",
+   "associated_relationship": "E06 incentive maintenance",
+   "variable": "Energy of lobbying, marketing, IP administration",
+   "expected_units": "J/yr",
+   "reason_unknown": "No source searched or located this pass",
+   "source_search_history": [
+    "2026-11-30 discovery pass BAEA-001"
+   ],
+   "known_lower_bound": null,
+   "known_upper_bound": null,
+   "dependent_calculations": [],
+   "required_evidence": "n.a.",
+   "candidate_measurement_method": "n.a.",
+   "review_condition": "next discovery pass",
+   "resolution_status": "NOT_TESTED"
+  },
+  {
+   "unknown_id": "U-011",
+   "associated_node": "S02-a",
+   "associated_relationship": "allocation",
+   "variable": "Sensitivity of embodied energy to monetary allocation",
+   "expected_units": "J",
+   "reason_unknown": "Not tested",
+   "source_search_history": [
+    "2026-11-30 discovery pass BAEA-001"
+   ],
+   "known_lower_bound": null,
+   "known_upper_bound": null,
+   "dependent_calculations": [
+    "T-005"
+   ],
+   "required_evidence": "Comparison against process-based LCA for the same products",
+   "candidate_measurement_method": "n.a.",
+   "review_condition": "next discovery pass",
+   "resolution_status": "NOT_TESTED"
+  },
+  {
+   "unknown_id": "U-012",
+   "associated_node": "S05",
+   "associated_relationship": "rail energy",
+   "variable": "Rail energy consumption source",
+   "expected_units": "J or Btu",
+   "reason_unknown": "FRA page found is safety data",
+   "source_search_history": [
+    "2026-11-30 discovery pass BAEA-001"
+   ],
+   "known_lower_bound": null,
+   "known_upper_bound": null,
+   "dependent_calculations": [],
+   "required_evidence": "BTS NTS energy tables or EIA rail fuel data",
+   "candidate_measurement_method": "n.a.",
+   "review_condition": "next discovery pass",
+   "resolution_status": "UNRESOLVED"
+  },
+  {
+   "unknown_id": "U-013",
+   "associated_node": "S06-d",
+   "associated_relationship": "water→energy",
+   "variable": "Electricity per volume for water/wastewater",
+   "expected_units": "kWh/m3",
+   "reason_unknown": "EPRI 2013 report not retrieved (2008 report 1016460 found)",
+   "source_search_history": [
+    "2026-11-30 discovery pass BAEA-001"
+   ],
+   "known_lower_bound": null,
+   "known_upper_bound": null,
+   "dependent_calculations": [
+    "P-007"
+   ],
+   "required_evidence": "EPRI 3002001433 or equivalent measured study",
+   "candidate_measurement_method": "n.a.",
+   "review_condition": "next discovery pass",
+   "resolution_status": "INACCESSIBLE"
+  },
+  {
+   "unknown_id": "U-014",
+   "associated_node": "S01",
+   "associated_relationship": "national agencies",
+   "variable": "Which national statistical agencies to include",
+   "expected_units": "n.a.",
+   "reason_unknown": "Not enumerated this pass",
+   "source_search_history": [
+    "2026-11-30 discovery pass BAEA-001"
+   ],
+   "known_lower_bound": null,
+   "known_upper_bound": null,
+   "dependent_calculations": [],
+   "required_evidence": "Declared geographic scope",
+   "candidate_measurement_method": "n.a.",
+   "review_condition": "next discovery pass",
+   "resolution_status": "NOT_TESTED"
+  },
+  {
+   "unknown_id": "U-015",
+   "associated_node": "Layer E",
+   "associated_relationship": "ecological contributions",
+   "variable": "Physical measures of pollination, soil formation, decomposition",
+   "expected_units": "various",
+   "reason_unknown": "Only flux/NPP/hydrology/CO2 sources located",
+   "source_search_history": [
+    "2026-11-30 discovery pass BAEA-001"
+   ],
+   "known_lower_bound": null,
+   "known_upper_bound": null,
+   "dependent_calculations": [],
+   "required_evidence": "Physical ecological measurement studies",
+   "candidate_measurement_method": "n.a.",
+   "review_condition": "next discovery pass",
+   "resolution_status": "NOT_TESTED"
+  },
+  {
+   "unknown_id": "U-016",
+   "associated_node": "all landing-page sources",
+   "associated_relationship": "dataset fields",
+   "variable": "Dataset-level units, boundaries, methods, licences for sources marked n.a.",
+   "expected_units": "n.a.",
+   "reason_unknown": "Only landing pages read this pass",
+   "source_search_history": [
+    "2026-11-30 discovery pass BAEA-001"
+   ],
+   "known_lower_bound": null,
+   "known_upper_bound": null,
+   "dependent_calculations": [],
+   "required_evidence": "Dataset documentation for each source",
+   "candidate_measurement_method": "n.a.",
+   "review_condition": "next discovery pass",
+   "resolution_status": "NOT_TESTED"
+  },
+  {
+   "unknown_id": "U-017",
+   "associated_node": "MR-003",
+   "associated_relationship": "edition-to-edition",
+   "variable": "LLNL end-use efficiency values in earlier chart editions",
+   "expected_units": "dimensionless",
+   "reason_unknown": "Only the 2024 chart was read; a secondary article claims earlier constants differed, unverified",
+   "source_search_history": [
+    "2026-11-30 BAEA-002 implementation"
+   ],
+   "known_lower_bound": null,
+   "known_upper_bound": null,
+   "dependent_calculations": [
+    "any multi-year LLNL comparison"
+   ],
+   "required_evidence": "Earlier LLNL chart PDFs",
+   "candidate_measurement_method": "n.a.",
+   "review_condition": "next discovery pass",
+   "resolution_status": "NOT_TESTED"
+  },
+  {
+   "unknown_id": "U-018",
+   "associated_node": "MR-005",
+   "associated_relationship": "currency regime",
+   "variable": "Currency year and regime for each S08 monetary record",
+   "expected_units": "currency, year",
+   "reason_unknown": "Not recorded at landing-page depth",
+   "source_search_history": [
+    "2026-11-30 BAEA-002 implementation"
+   ],
+   "known_lower_bound": null,
+   "known_upper_bound": null,
+   "dependent_calculations": [],
+   "required_evidence": "Dataset-level metadata per record",
+   "candidate_measurement_method": "n.a.",
+   "review_condition": "next discovery pass",
+   "resolution_status": "NOT_REPORTED"
+  },
+  {
+   "unknown_id": "U-019",
+   "associated_node": "CL-001..CL-008",
+   "associated_relationship": "channel shares",
+   "variable": "Functional allocation of shared physical expenditures across channels",
+   "expected_units": "J",
+   "reason_unknown": "No allocation method declared (O-5); correspondence does not authorize aggregation",
+   "source_search_history": [
+    "2026-11-30 BAEA-002 implementation"
+   ],
+   "known_lower_bound": null,
+   "known_upper_bound": null,
+   "dependent_calculations": [
+    "any per-channel total"
+   ],
+   "required_evidence": "Declared allocation method plus measured usage data",
+   "candidate_measurement_method": "n.a.",
+   "review_condition": "next discovery pass",
+   "resolution_status": "UNRESOLVED"
+  },
+  {
+   "unknown_id": "U-020",
+   "associated_node": "S02-a",
+   "associated_relationship": "licensing",
+   "variable": "EXIOBASE licence terms for this project's use",
+   "expected_units": "n.a.",
+   "reason_unknown": "Only landing-page statement seen; BAEA-002 marks licensing verification NOT PERFORMED",
+   "source_search_history": [
+    "2026-11-30 BAEA-002 implementation"
+   ],
+   "known_lower_bound": null,
+   "known_upper_bound": null,
+   "dependent_calculations": [],
+   "required_evidence": "Licence text for the version used",
+   "candidate_measurement_method": "n.a.",
+   "review_condition": "next discovery pass",
+   "resolution_status": "NOT_TESTED"
+  },
+  {
+   "unknown_id": "U-021",
+   "associated_node": "T-003",
+   "associated_relationship": "NIST B.8 quad row",
+   "variable": "Which footnote applies to the quad row",
+   "expected_units": "n.a.",
+   "reason_unknown": "Marker 11 on B.8 resolves to a kilocalorie footnote on the footnotes page",
+   "source_search_history": [
+    "2026-11-30 NIST B.8 and footnotes pages"
+   ],
+   "known_lower_bound": null,
+   "known_upper_bound": null,
+   "dependent_calculations": [],
+   "required_evidence": "NIST SP 811 PDF",
+   "candidate_measurement_method": "n.a.",
+   "review_condition": "next pass",
+   "resolution_status": "UNRESOLVED",
+   "dated_notes": [
+    "2026-11-30: Decision O-9 (U02): the footnote inconsistency is preserved as observed. No correction made and no intended reference inferred. Note: T-003's earlier wording 'may be mis-rendered' is kept as written and is not adopted as a finding.",
+    "2026-11-30: V-003 now requires comparing the NIST PDF with the HTML pages, to tell a source-document inconsistency from a rendering or transcription error. No outcome assumed. Source: ChatGPT note, outside-input/2026-11-30-chatgpt-verification-note/."
+   ]
+  }
+ ]
+}

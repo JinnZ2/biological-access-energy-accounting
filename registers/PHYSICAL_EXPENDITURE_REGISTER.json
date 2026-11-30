@@ -1,0 +1,20 @@
+{
+ "rule": "Physical expenditures only (category A, or category C with its transformation). Each quantity appears once. Financial records and relational records are kept elsewhere.",
+ "expenditures": [
+  {
+   "expenditure_id": "PX-ILL-001",
+   "description": "Electricity consumed by a financial institution's computing infrastructure (BAEA-002 §8 illustration)",
+   "quantity": null,
+   "units": "J",
+   "evidence_category": "NOT_MEASURED",
+   "status": "ILLUSTRATIVE",
+   "referenced_by": [
+    "CL-009",
+    "CL-010",
+    "CL-011",
+    "CL-012",
+    "CL-013"
+   ]
+  }
+ ]
+}

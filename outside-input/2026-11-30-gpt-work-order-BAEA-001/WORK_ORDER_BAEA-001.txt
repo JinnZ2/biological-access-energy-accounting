@@ -1,0 +1,835 @@
+BIOLOGICAL ACCESS ENERGY ACCOUNTING
+
+Stage 0–3: Evidence Discovery, Energy Mapping and Common Denominator Investigation
+
+Date: November 30, 2026
+Repository: JinnZ2/biological-access-energy-accounting
+Work order: BAEA-001
+Research status: Proposed, exploratory and isolated
+Assigned investigation instrument: Perplexity
+
+⸻
+
+1. Initial objective
+
+Identify, accumulate and preserve existing physical measurements that could support a comprehensive investigation of the energy and material expenditure associated with biological requirements, institutional mediation, infrastructure dependencies and conditions of access.
+
+The immediate objective is not to establish a conclusion.
+
+It is to determine:
+
+* What has already been measured.
+* Where those measurements reside.
+* How those measurements were obtained.
+* Which boundaries they represent.
+* Which measurements share common denominators.
+* Which measurements can be reconciled through documented transformations.
+* Which relationships remain unmeasured.
+* Which apparent reductions represent expenditure transferred outside the reporting boundary.
+
+Unknowns must remain unknowns until sufficient evidence becomes available.
+
+⸻
+
+2. Investigative operating conditions
+
+Apply identical evidentiary requirements to all participating reasoning instruments, institutions, researchers and project contributors.
+
+Do not manufacture agreement or disagreement.
+
+Do not introduce opposing positions merely to produce apparent neutrality.
+
+Do not substitute statistical prevalence, institutional authority, economic convention or cultural acceptance for physical evidence.
+
+Comparative and hierarchical terminology creates a measurement obligation.
+
+For every comparative claim, identify the variable, units, reference condition, population, operating conditions, observation interval and uncertainty.
+
+Preserve different perspectives independently where convergence would erase information.
+
+⸻
+
+3. Preregistered research stages
+
+Stage 0 — Research contract
+
+Establish:
+
+* Research questions.
+* Terminology and operational definitions.
+* Measurement requirements.
+* Evidence acceptance conditions.
+* Hypotheses and alternative explanations.
+* Known limitations.
+* Unknown-handling requirements.
+* Methodological revision procedures.
+
+Artifact: PREREGISTRATION.md
+
+Stage 1 — Energy dependency mapping
+
+Map physical, ecological, institutional and infrastructural relationships before attempting numerical allocation.
+
+Artifact: ENERGY_DEPENDENCY_REGISTER.json
+
+Stage 2 — Evidence discovery
+
+Locate existing datasets, studies, public records, technical reports and measurement instruments.
+
+Preserve original source information independently of derived values.
+
+Artifact: SOURCE_REGISTER.json
+
+Stage 3 — Boundary and denominator registration
+
+Identify compatible, convertible and incompatible measurements.
+
+Preserve original units and measurement boundaries.
+
+Artifacts:
+
+* BOUNDARY_REGISTER.json
+* DENOMINATOR_REGISTER.json
+* TRANSFORMATION_REGISTER.json
+
+Stage 4 — Measurement and allocation
+
+Investigate physical resource accounting, shared infrastructure allocation, externalized expenditure, uncertainty propagation and double counting.
+
+Stage 5 — Biological access comparison
+
+Investigate physiological requirements, alternative resource pathways, access constraints and institutional mediation across organisms and populations.
+
+Stage 6 — Independent verification
+
+Conduct known-answer experiments, independent derivations, sensitivity analysis and cross-instrument verification.
+
+Stage 7 — Accumulation and revision
+
+Maintain expandable evidence records, unresolved variables, corrections and scoped conclusions.
+
+Stages may overlap. Unknowns do not prevent independent investigations from proceeding.
+
+⸻
+
+4. Initial energy dependency map
+
+Construct the map across the following independent but interacting layers.
+
+Layer A — Physical resource flows
+
+* Electricity.
+* Combustible fuels.
+* Solar radiation.
+* Thermal energy.
+* Mechanical energy.
+* Water.
+* Atmospheric resources.
+* Nutrients.
+* Raw materials.
+* Manufactured materials.
+* Waste streams.
+
+Layer B — Biological operations
+
+* Metabolism.
+* Hydration.
+* Nutrition.
+* Thermoregulation.
+* Excretion.
+* Rest and recovery.
+* Physiological maintenance.
+* Reproduction and development.
+* Resource acquisition.
+
+Layer C — Enabling infrastructure
+
+* Roads and bridges.
+* Railways.
+* Ports.
+* Electrical generation and transmission.
+* Water extraction and distribution.
+* Sewage and waste treatment.
+* Communications networks.
+* Computing infrastructure.
+* Buildings.
+* Construction equipment.
+* Maintenance systems.
+* Emergency services.
+* Supply chains.
+
+Include construction, operation, maintenance, replacement and decommissioning where measurements exist.
+
+Layer D — Institutional operations
+
+* Administration.
+* Financial transactions.
+* Banking infrastructure.
+* Insurance.
+* Certification.
+* Licensing.
+* Regulatory compliance.
+* Enforcement.
+* Legal proceedings.
+* Lobbying.
+* Marketing.
+* Research and development.
+* Evidence production.
+* Organizational maintenance.
+
+Layer E — Ecological enabling conditions
+
+* Watershed functions.
+* Atmospheric exchange.
+* Soil formation.
+* Nutrient cycling.
+* Biological decomposition.
+* Pollination.
+* Photosynthesis.
+* Natural thermal regulation.
+* Hydrological cycling.
+* Ecological regeneration.
+
+Absence of a monetary transaction does not establish absence of a physical contribution.
+
+Layer F — Financial distribution
+
+* Taxes.
+* Subsidies.
+* Tax exemptions.
+* Tax credits.
+* Preferential utility rates.
+* Public infrastructure financing.
+* Private infrastructure financing.
+* Grants.
+* Insurance transfers.
+* Debt servicing.
+* Direct payments.
+* Uncompensated contributions.
+
+Financial transfers must remain separate from physical resource flows.
+
+Layer G — Dependency relationships
+
+For each operation, identify:
+
+* What enables the operation.
+* Which external systems maintain those conditions.
+* Who bears the physical expenditure.
+* Who bears the financial expenditure.
+* Which dependencies are shared.
+* Which alternatives exist.
+* What happens when an enabling condition becomes unavailable.
+* Which relationships remain unknown.
+
+⸻
+
+5. Candidate evidence sources
+
+The following are starting points for source discovery, not previously validated datasets.
+
+Perplexity should verify availability, versions, coverage, licensing, methods and suitability.
+
+S01 — National and international energy balances
+
+Candidate sources:
+
+* International Energy Agency.
+* United States Energy Information Administration.
+* United Nations Energy Statistics.
+* Eurostat energy balances.
+* National statistical agencies.
+* Lawrence Livermore National Laboratory energy flow charts.
+
+Investigate:
+
+* Primary energy.
+* Final energy.
+* Energy transformation.
+* Sector-level consumption.
+* Conversion losses.
+* Electricity generation.
+* Imported and exported energy.
+
+S02 — Environmentally extended input-output accounting
+
+Candidate sources:
+
+* EXIOBASE.
+* Eora multi-region input-output database.
+* OECD inter-country input-output tables.
+* World Input-Output Database.
+* United States EPA USEEIO models.
+
+Investigate:
+
+* Embodied energy.
+* Upstream resource requirements.
+* Intersectoral dependencies.
+* International resource transfers.
+* Supply-chain boundaries.
+* Monetary allocation assumptions.
+
+Distinguish physically measured inputs from monetary-model-derived estimates.
+
+S03 — Material flow accounting
+
+Candidate sources:
+
+* United Nations International Resource Panel Global Material Flows Database.
+* Eurostat economy-wide material flow accounts.
+* United States Geological Survey.
+* National material flow inventories.
+
+Investigate:
+
+* Extraction.
+* Imports and exports.
+* Material accumulation.
+* Infrastructure stocks.
+* Waste generation.
+* Material displacement.
+
+S04 — Building and infrastructure energy
+
+Candidate sources:
+
+* Commercial Buildings Energy Consumption Survey.
+* Residential Energy Consumption Survey.
+* Manufacturing Energy Consumption Survey.
+* Public building energy disclosures.
+* Building life-cycle assessments.
+* Infrastructure construction and maintenance studies.
+
+Investigate operational energy independently of embodied construction and maintenance energy.
+
+S05 — Transportation infrastructure
+
+Candidate sources:
+
+* Bureau of Transportation Statistics.
+* Federal Highway Administration.
+* Federal Railroad Administration.
+* National transportation agencies.
+* State and municipal infrastructure inventories.
+* Transportation life-cycle assessments.
+
+Investigate:
+
+* Road construction and maintenance.
+* Railway construction and maintenance.
+* Freight transportation.
+* Passenger transportation.
+* Infrastructure financing.
+* Equipment manufacture.
+* Shared infrastructure dependencies.
+
+S06 — Water and wastewater
+
+Candidate sources:
+
+* United States Geological Survey water-use inventories.
+* United States Environmental Protection Agency.
+* FAO AQUASTAT.
+* Municipal water utilities.
+* Water and wastewater energy studies.
+
+Investigate:
+
+* Water extraction.
+* Pumping.
+* Treatment.
+* Distribution.
+* Wastewater collection.
+* Wastewater treatment.
+* Alternative sanitation configurations.
+* Utility rate structures.
+* Public financing.
+
+S07 — Financial and institutional infrastructure
+
+Candidate sources:
+
+* Corporate sustainability disclosures.
+* Bank operational disclosures.
+* Securities filings.
+* Central bank operational reports.
+* Government administrative expenditure records.
+* Financial-sector environmental studies.
+* Computing and telecommunications energy studies.
+
+Investigate:
+
+* Buildings.
+* Computing infrastructure.
+* Transaction processing.
+* Data storage.
+* Employee transportation.
+* Contracted services.
+* Equipment replacement.
+* Security and enforcement.
+* Upstream resource requirements.
+
+Explicitly register expenditures excluded from published institutional boundaries.
+
+Do not treat financed emissions as a direct measurement of financial-sector operational energy.
+
+S08 — Subsidies and financial transfers
+
+Candidate sources:
+
+* Government budget records.
+* Tax expenditure reports.
+* Public utility rate schedules.
+* Public utility commission filings.
+* OECD subsidy inventories.
+* IMF energy subsidy research.
+* State and municipal development agreements.
+* Public infrastructure grants.
+
+Distinguish:
+
+* Direct monetary transfers.
+* Foregone tax revenue.
+* Preferential pricing.
+* Publicly financed enabling infrastructure.
+* Estimated external costs.
+
+Do not combine these categories without an explicit accounting method.
+
+S09 — Biological energetics
+
+Candidate sources:
+
+* Comparative physiology research.
+* Ecological energetics.
+* Metabolic scaling studies.
+* Doubly labeled water studies.
+* Indirect calorimetry.
+* FAO and WHO physiological requirement research.
+* Species-specific nutritional studies.
+
+Investigate:
+
+* Basal and resting metabolic expenditure.
+* Activity expenditure.
+* Thermoregulatory expenditure.
+* Nutrient requirements.
+* Hydration requirements.
+* Resource acquisition expenditure.
+* Environmental operating conditions.
+
+Do not substitute conventional consumption patterns for physiological requirements.
+
+S10 — Ecological contributions
+
+Candidate sources:
+
+* Watershed studies.
+* Hydrological monitoring.
+* Atmospheric measurements.
+* Ecosystem metabolism studies.
+* Nutrient cycling research.
+* Soil formation studies.
+* Ecological productivity measurements.
+* United Nations System of Environmental-Economic Accounting ecosystem accounts.
+
+Preserve physical ecological measurements independently of monetary ecosystem valuations.
+
+S11 — Institutional access conditions
+
+Candidate sources:
+
+* Statutes.
+* Municipal ordinances.
+* Zoning regulations.
+* Building codes.
+* Utility connection requirements.
+* Licensing requirements.
+* Sanitation regulations.
+* Enforcement records.
+* Administrative decisions.
+
+Investigate permitted and excluded resource pathways.
+
+Distinguish written requirements from enforcement practices and observed consequences.
+
+S12 — Alternative operational configurations
+
+Candidate sources:
+
+* Field observations.
+* Direct operational records.
+* Historical resource-use studies.
+* Low-energy living configurations.
+* Traditional ecological practices.
+* Comparative infrastructure studies.
+* Independent technical demonstrations.
+
+Do not exclude operational evidence because it falls outside dominant institutional classifications.
+
+Record conditions, dependencies and limitations without automatically generalizing findings.
+
+⸻
+
+6. Candidate common denominators
+
+Do not assume a single denominator can represent every investigated relationship.
+
+Maintain a multidimensional measurement structure.
+
+Measurement dimension	Candidate units
+Energy	J, MJ, GJ, TJ
+Power	W, kW, MW
+Mass	kg, tonnes
+Water volume	L, m³
+Time	seconds, hours, years
+Area	m², hectares
+Transportation	tonne-km, passenger-km
+Biological exposure	organism-hours, organism-days
+Population	organism count
+Infrastructure service	Declared functional unit
+Financial transfers	Currency, currency year
+Emissions	Mass of specified substance
+Exergy	J, with reference environment
+
+Energy and exergy must remain distinguishable.
+
+Emissions must not be converted into energy without a documented, applicable physical model.
+
+Monetary values must not be converted into physical energy using an undeclared universal conversion factor.
+
+⸻
+
+7. Denominator compatibility classes
+
+D01 — Directly compatible
+
+Measurements share compatible physical units, boundaries, functional definitions and time intervals.
+
+D02 — Unit convertible
+
+Measurements differ only through a known unit transformation.
+
+Example: kilowatt-hours to megajoules.
+
+D03 — Conditionally convertible
+
+Conversion requires additional measured variables or explicitly declared assumptions.
+
+Example: fuel volume to energy using fuel composition, density and heating value.
+
+D04 — Model-derived
+
+Conversion depends on a mathematical or statistical representation of the physical system.
+
+Preserve model assumptions and uncertainty.
+
+D05 — Incompatible
+
+Measurements cannot presently be combined without erasing relevant distinctions.
+
+D06 — Unknown compatibility
+
+Available information is insufficient to determine compatibility.
+
+Incompatible and unknown measurements must remain in the research register.
+
+⸻
+
+8. Source hygiene requirements
+
+For every source, record:
+
+source_id
+source_title
+source_url
+publisher
+authors
+publication_date
+dataset_version
+retrieval_date
+original_units
+measurement_method
+measurement_period
+geographic_coverage
+population_coverage
+system_boundary
+functional_unit
+included_processes
+excluded_processes
+funding_provenance
+data_availability
+known_limitations
+uncertainty
+licensing
+independent_verification_status
+
+Where available, retain source checksums and version identifiers.
+
+Preserve original measurements before normalization.
+
+Do not silently overwrite historical source records when newer versions appear.
+
+⸻
+
+9. Boundary register
+
+Every measurement must identify applicable boundaries:
+
+* Physical.
+* Geographic.
+* Temporal.
+* Organizational.
+* Ownership.
+* Operational.
+* Supply-chain.
+* Infrastructure.
+* Ecological.
+* Population.
+* Institutional eligibility.
+* Financial.
+
+An organizational boundary must not automatically become the physical system boundary.
+
+For example, an institution’s reported electricity expenditure does not establish the total energy required for its continued operation.
+
+Register upstream and external dependencies separately.
+
+⸻
+
+10. Unknown register
+
+Every unresolved relationship should receive a persistent identifier.
+
+unknown_id
+associated_node
+associated_relationship
+variable
+expected_units
+reason_unknown
+source_search_history
+known_lower_bound
+known_upper_bound
+dependent_calculations
+required_evidence
+candidate_measurement_method
+review_condition
+resolution_status
+
+Suggested distinctions:
+
+* UNKNOWN
+* NOT_MEASURED
+* NOT_REPORTED
+* INACCESSIBLE
+* EXCLUDED_BY_BOUNDARY
+* BELOW_DETECTION_FLOOR
+* INCOMPATIBLE
+* UNRESOLVED
+* NOT_TESTED
+
+These conditions are not interchangeable.
+
+Unknown quantities must never be represented as numerical zero.
+
+A lower bound must not be presented as a complete measurement.
+
+⸻
+
+11. Shared infrastructure accounting
+
+Investigate alternative methods of allocating shared infrastructure expenditure.
+
+Candidate allocation variables:
+
+* Physical usage.
+* Mass transported.
+* Distance traveled.
+* Infrastructure occupancy.
+* Service duration.
+* Load contribution.
+* Incremental maintenance.
+* Capacity reservation.
+* Dependency on infrastructure availability.
+
+Do not select an allocation method merely because it is conventional.
+
+Preserve total infrastructure expenditure independently of allocated portions.
+
+Test for:
+
+* Double counting.
+* Unallocated expenditure.
+* Externalized expenditure.
+* Boundary overlap.
+* Nonlinear maintenance requirements.
+* Infrastructure availability costs.
+* Allocation sensitivity.
+
+Shared infrastructure allocation remains an open research problem.
+
+⸻
+
+12. Evidence and measurement status
+
+Maintain independent fields for:
+
+Evidence basis
+
+* OBSERVED
+* DERIVED
+* ESTIMATED
+
+Measurement validity
+
+* VALID
+* CONDITIONAL
+* INVALID
+* NOT_ASSESSED
+
+Investigation outcome
+
+* DETECTED
+* NOT_DETECTED — scoped to declared coverage
+* BELOW_DETECTION_FLOOR
+* UNRESOLVED
+* UNKNOWN
+* NOT_TESTED
+
+Do not collapse these fields into a single confidence score.
+
+⸻
+
+13. Permanent project registers
+
+Proposed initial repository structure:
+
+biological-access-energy-accounting/
+  README.md
+  PREREGISTRATION.md
+  RESEARCH_STAGES.md
+  TERMINOLOGY.md
+  METHODOLOGY.md
+  registers/
+    ENERGY_DEPENDENCY_REGISTER.json
+    SOURCE_REGISTER.json
+    BOUNDARY_REGISTER.json
+    DENOMINATOR_REGISTER.json
+    TRANSFORMATION_REGISTER.json
+    UNKNOWN_REGISTER.json
+    ASSUMPTION_REGISTER.json
+    EXCLUSION_REGISTER.json
+    INCENTIVE_REGISTER.json
+    INFRASTRUCTURE_REGISTER.json
+    ECOLOGICAL_CONTRIBUTION_REGISTER.json
+    FINANCIAL_TRANSFER_REGISTER.json
+    CONTRADICTION_REGISTER.json
+    UNCERTAINTY_REGISTER.json
+  evidence/
+    source_manifests/
+    original_measurements/
+    derived_measurements/
+  maps/
+    physical/
+    biological/
+    infrastructure/
+    ecological/
+    institutional/
+    financial/
+    dependencies/
+  experiments/
+    synthetic_fixtures/
+    known_answer_tests/
+    allocation_tests/
+    boundary_tests/
+  reviews/
+    independent_reviews/
+    unresolved_differences/
+  revisions/
+    CHANGELOG.md
+    METHOD_CHANGE_REGISTER.json
+
+This structure is proposed. Reconcile it against existing repository contents before creating files.
+
+Do not overwrite the original research proposal.
+
+⸻
+
+14. Initial work order for Perplexity
+
+Execute the following evidence-discovery sequence:
+
+1. Inspect the existing repository and preserve its current contents.
+2. Establish the preregistration and source-register structure.
+3. Investigate source families S01 through S12.
+4. Identify actual accessible datasets, their versions, documentation and measurement methods.
+5. Extract their original units, reporting boundaries and declared exclusions.
+6. Identify which datasets contain direct physical measurements and which contain model-derived estimates.
+7. Construct an initial denominator compatibility matrix.
+8. Map enabling infrastructure and external dependencies that are not captured within individual source boundaries.
+9. Register missing, inaccessible and incompatible measurements.
+10. Identify documented physical quantities that could support an initial known-answer accounting exercise.
+11. Preserve unresolved differences between sources.
+12. Produce a dated discovery report identifying completed work, incomplete coverage and proposed next investigations.
+
+Do not attempt to prove or disprove the central institutional energy hypothesis during this discovery phase.
+
+⸻
+
+15. Initial completion criteria
+
+The first accumulation phase is complete when the following artifacts exist, even if substantial unknowns remain:
+
+* A populated candidate source register.
+* An initial energy dependency map.
+* A source-boundary comparison.
+* A denominator compatibility matrix.
+* An initial unknown register.
+* A register of excluded and externalized resource flows.
+* A documented list of further measurement obligations.
+* A reproducible evidence retrieval and transformation record.
+
+Completion does not mean that the physical accounting is complete.
+
+It means that the available evidence and its limitations have been organized into an inspectable research structure.
+
+⸻
+
+16. Methodological safeguards
+
+* No forced agreement.
+* No forced disagreement.
+* No artificial evidentiary symmetry.
+* No undeclared hierarchy.
+* No unknown-to-zero conversion.
+* No monetary-to-energy substitution without an applicable model.
+* No silent boundary expansion or contraction.
+* No unregistered externalization.
+* No double counting.
+* No automatic priority for institutional sources.
+* No automatic rejection of institutional sources.
+* No exclusion of alternative operational configurations solely because they are uncommon.
+* No premature aggregate conclusions.
+
+All requirements apply equally to project contributors and AI-generated research.
+
+⸻
+
+17. Provenance and limitations
+
+The project originator contributed the biological access investigation, the identification of externalized institutional expenditures, the energy dependency mapping direction and the requirement for hygienic evidence accumulation.
+
+GPT-6.2 contributed the proposed source families, staged work order, register structure, denominator classifications and measurement safeguards.
+
+The source families listed here have not yet undergone live availability verification or dataset-level compatibility auditing.
+
+The current repository contents have not been inspected by GPT-6.2.
+
+No repository modifications have been performed by GPT-6.2.
+
+All proposed structures remain open to independently documented correction.
+
+The first objective is to map what can be known, what has been measured, what has been excluded, and what remains unknown — without requiring the evidence to produce a predetermined conclusion.
+
+End of initial work order.

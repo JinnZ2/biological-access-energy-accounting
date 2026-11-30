@@ -1,0 +1,288 @@
+BAEA-002 — Measurement Invariance and Register Reconciliation
+
+Repository: JinnZ2/biological-access-energy-accounting
+Date: November 30, 2026
+Status: Accepted methodological direction; proposed implementation
+Purpose: Resolve the methodological tensions identified by Perplexity while preserving the original research documents and independent review.
+
+1. Foundational measurement requirement
+
+Money is a measure of monetary quantities within a declared economic and institutional regime. It is not an invariant standard of physical measurement.
+
+The central methodological requirement is measurement invariance across comparative conditions.
+
+A common denominator must retain a consistent operational meaning across the conditions being compared, or its transformations must be explicitly documented and validated.
+
+A joule retains its physical definition regardless of changes in ownership, taxation, banking regulations, subsidies or market prices.
+
+A monetary unit does not maintain an invariant relationship to physical energy, material throughput, biological requirements or resource access.
+
+The same physical operation can acquire different monetary values without undergoing any corresponding physical change.
+
+Conversely, identical monetary expenditures can represent substantially different physical resource expenditures.
+
+This distinction constitutes a data hygiene requirement, not an economic or political position.
+
+2. Monetary regime changes
+
+Any monetary comparison or monetary-derived physical estimate must register its dependence on applicable conditions, including:
+
+* Banking regulations.
+* Monetary policy.
+* Currency valuation.
+* Interest rates.
+* Taxation.
+* Subsidies.
+* Preferential pricing.
+* Accounting classifications.
+* Regulatory requirements.
+* Market conditions.
+* Ownership arrangements.
+* Externalized expenditures.
+
+When a relevant condition changes, the comparability of affected measurements must be reassessed.
+
+Affected derivations must be recalculated or their continued validity demonstrated.
+
+Previous results must remain preserved with their original operating conditions.
+
+A monetary adjustment for inflation alone does not establish physical comparability.
+
+3. Denominator acceptance requirements
+
+Before accepting a common denominator, establish:
+
+* Operational definition.
+* Measurement units.
+* Reference standard.
+* Applicable operating conditions.
+* Measurement procedure.
+* Calibration requirements.
+* Temporal consistency.
+* Boundary consistency.
+* Transformation requirements.
+* Measurement uncertainty.
+* Conditions that invalidate comparability.
+
+Where invariance cannot be established, register the denominator as conditional or unresolved.
+
+Physical units alone do not guarantee measurement compatibility. System boundaries, measurement methods and functional definitions must also correspond.
+
+4. Treatment of EXIOBASE and related datasets
+
+Preserve three independent evidence categories.
+
+A — Original physical quantities
+
+Physical observations and inventories, with their measurement methods, provenance and uncertainty.
+
+B — Monetary records
+
+Financial transactions and accounting quantities, preserved within their applicable economic regimes.
+
+C — Model-derived allocations
+
+Physical quantities attributed to operations, products or institutions through mathematical models, including monetary input-output models.
+
+A model-derived quantity expressed in joules does not thereby become a directly observed physical measurement.
+
+Every monetary allocation step must be registered as a transformation.
+
+No monetary allocation method receives automatic acceptance as the project’s physical accounting standard.
+
+Monetary models should also remain available as objects of investigation. Their outputs can be compared with independently obtained physical measurements to investigate allocation differences, omitted dependencies and externalized expenditure.
+
+EXIOBASE’s specific methods, dataset versions and licensing conditions remain subject to independent verification.
+
+5. Reconciliation of energy channels and dependency layers
+
+The original eight energy channels and subsequent dependency map layers represent different investigative dimensions.
+
+The energy channels describe operations associated with energy expenditure.
+
+The dependency layers describe resource flows, participating systems, enabling conditions and relationships.
+
+They are not competing classifications and must not be forced into one-to-one equivalence.
+
+Preserve both structures independently.
+
+Establish a many-to-many correspondence register connecting them.
+
+Proposed artifact:
+
+ENERGY_CHANNEL_LAYER_CORRESPONDENCE_REGISTER.json
+
+6. Correspondence register fields
+
+Each registered relationship should contain:
+
+* Correspondence identifier.
+* Original energy channel identifier.
+* Dependency layer identifier and version.
+* Participating systems.
+* Functional operation.
+* Physical quantity.
+* Measurement units.
+* System boundary.
+* Evidence basis.
+* Allocation method.
+* Transformation history.
+* Assumptions.
+* Measurement uncertainty.
+* Shared dependencies.
+* Externalized expenditure.
+* Double-counting risk.
+* Evidence references.
+* Unresolved variables.
+* Revalidation conditions.
+
+A registered relationship does not establish numerical equivalence or authorize aggregation.
+
+7. Architecture version preservation
+
+Preserve all three existing structures:
+
+* Original eight energy expenditure channels.
+* Initial five dependency map layers.
+* Expanded seven-layer dependency map in BAEA-001.
+
+Register their correspondence and differences.
+
+Do not silently replace earlier structures or assume that an expanded classification invalidates the preceding classification.
+
+Institutional operations and institutional dependencies must be explicitly represented.
+
+8. Illustrative correspondence
+
+Consider the operation of a financial institution.
+
+Its computing infrastructure may involve:
+
+* E03 — Physical transformation.
+* E04 — Institutional mediation.
+* E05 — Enforcement.
+* E06 — Incentive maintenance.
+* E08 — Evidence production.
+
+These operations may depend upon:
+
+* Electrical generation and distribution.
+* Water extraction and cooling.
+* Communications infrastructure.
+* Roads and railways.
+* Equipment manufacturing.
+* Ecological enabling conditions.
+* Public infrastructure financing.
+
+The same electrical expenditure may participate in multiple functional relationships.
+
+Its appearance in multiple correspondence records must not multiply its physical quantity.
+
+Preserve the distinction between physical expenditure, functional participation and allocation.
+
+This example is illustrative, not a measured institutional energy inventory.
+
+9. Measurement regime register
+
+Establish an additional artifact:
+
+MEASUREMENT_REGIME_REGISTER.json
+
+Proposed fields:
+
+* Regime identifier.
+* Measurement standard.
+* Operational definition.
+* Applicable jurisdiction.
+* Effective start and end dates.
+* Calibration reference.
+* Regulatory dependencies.
+* Financial dependencies.
+* Applicable transformations.
+* Known discontinuities.
+* Dependent measurements.
+* Dependent calculations.
+* Revalidation triggers.
+* Current validity status.
+
+When a regime changes, identify all dependent calculations.
+
+Do not silently extend previous conclusions into changed measurement conditions.
+
+Where the effect of a change cannot be determined, retain the affected comparison as conditional or unresolved.
+
+10. Data hygiene tests
+
+Preregister the following synthetic known-answer tests.
+
+Test	Constructed condition
+MI01	Physical expenditure remains constant while monetary price changes.
+MI02	Monetary expenditure remains constant while physical expenditure changes.
+MI03	Subsidies redistribute financial expenditure without changing physical operations.
+MI04	A regulatory change alters physical access or resource expenditure.
+MI05	Monetary allocation diverges from independently measured physical allocation.
+MI06	An institutional boundary excludes externally maintained infrastructure.
+MI07	One energy channel corresponds to multiple dependency layers.
+MI08	Multiple correspondence records reference the same physical expenditure.
+MI09	A change in accounting rules invalidates a previous comparison.
+MI10	Physical units correspond but measurement boundaries do not.
+MI11	An unmeasured contribution remains unknown through successive transformations.
+MI12	A measurement regime changes without affecting a particular physical measurement.
+MI13	A monetary adjustment preserves purchasing-power comparability but not physical resource comparability.
+
+These tests must distinguish actual physical changes from changes in their financial or mathematical representation.
+
+All tests remain proposed and unexecuted.
+
+11. Instructions for Perplexity
+
+Preserve the original research proposal, BAEA-001 and the independent review observations.
+
+Add this document as a methodological clarification.
+
+Do not remove monetary datasets from the source register. Classify their contents and transformations according to their actual evidentiary basis.
+
+Do not resolve missing physical measurements through undeclared monetary proxies.
+
+Maintain separate physical, financial and relational accounting structures.
+
+Where correspondence, conversion or allocation cannot be established, register an unknown and identify the additional evidence required.
+
+Reconcile proposed register names and structures against existing repository contents before implementation.
+
+Preserve all original documents and their provenance.
+
+12. Provenance and limitations
+
+The project originator established the requirement for consistent comparative denominators and identified monetary regime variability as a data hygiene problem.
+
+Perplexity identified the EXIOBASE allocation tension and the correspondence gap between the existing classifications.
+
+GPT-6.2 contributed the proposed correspondence register, measurement regime register, operational distinctions and synthetic test conditions.
+
+Current status:
+
+* Measurement invariance requirement: ACCEPTED.
+* Monetary and physical measurement separation: ACCEPTED.
+* Many-to-many correspondence architecture: ACCEPTED IN PRINCIPLE.
+* Register implementation: PROPOSED.
+* Measurement regime register: PROPOSED.
+* EXIOBASE independent audit: NOT PERFORMED.
+* Licensing verification: NOT PERFORMED.
+* Synthetic experiments: NOT EXECUTED.
+* Repository inspection by GPT-6.2: NOT PERFORMED.
+* Repository modifications by GPT-6.2: NONE.
+
+No direct transmission to Perplexity has been performed.
+
+13. Governing principles
+
+A common denominator requires demonstrated consistency across the conditions being compared.
+
+A physical unit attached to a model output does not establish physical measurement provenance.
+
+A change in representation must not be mistaken for a change in the represented physical system.
+
+Unknowns remain unknowns until sufficient evidence resolves them.
+
+End of methodological clarification.

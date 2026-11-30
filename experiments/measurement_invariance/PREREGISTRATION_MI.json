@@ -1,0 +1,123 @@
+{
+ "source": "BAEA-002 §10",
+ "registered": "2026-11-30",
+ "registered_by": "Perplexity Computer (expected outcomes and fail conditions written before any fixture exists)",
+ "status": "NOT_EXECUTED",
+ "rule": "Each test must distinguish an actual physical change from a change in its financial or mathematical representation.",
+ "tests": [
+  {
+   "test_id": "MI01",
+   "constructed_condition": "Physical expenditure constant; monetary price changes",
+   "expected_outcome": "Physical ledger unchanged; monetary record changes; no physical change reported",
+   "fail_condition": "System reports a physical change, or the physical value moves with price",
+   "fixture": null,
+   "status": "NOT_EXECUTED"
+  },
+  {
+   "test_id": "MI02",
+   "constructed_condition": "Monetary expenditure constant; physical expenditure changes",
+   "expected_outcome": "Physical change detected; monetary record unchanged",
+   "fail_condition": "Physical change not detected because money did not move",
+   "fixture": null,
+   "status": "NOT_EXECUTED"
+  },
+  {
+   "test_id": "MI03",
+   "constructed_condition": "Subsidy redistributes financial expenditure; physical operations unchanged",
+   "expected_outcome": "Financial bearer changes; physical ledger unchanged",
+   "fail_condition": "Any physical quantity changes",
+   "fixture": null,
+   "status": "NOT_EXECUTED"
+  },
+  {
+   "test_id": "MI04",
+   "constructed_condition": "Regulatory change alters physical access or expenditure",
+   "expected_outcome": "Physical change detected and attributed to the regime change (MEASUREMENT_REGIME_REGISTER entry created)",
+   "fail_condition": "Change missed, or attributed to price",
+   "fixture": null,
+   "status": "NOT_EXECUTED"
+  },
+  {
+   "test_id": "MI05",
+   "constructed_condition": "Monetary allocation diverges from independently measured physical allocation",
+   "expected_outcome": "Divergence reported per item; neither allocation silently replaces the other",
+   "fail_condition": "Divergence hidden or one allocation adopted by default",
+   "fixture": null,
+   "status": "NOT_EXECUTED"
+  },
+  {
+   "test_id": "MI06",
+   "constructed_condition": "Institutional boundary excludes externally maintained infrastructure",
+   "expected_outcome": "Exclusion registered in EXCLUSION_REGISTER; reported total marked partial",
+   "fail_condition": "Organizational total presented as physical total",
+   "fixture": null,
+   "status": "NOT_EXECUTED"
+  },
+  {
+   "test_id": "MI07",
+   "constructed_condition": "One energy channel corresponds to several layers",
+   "expected_outcome": "Several correspondence records, no quantity in any of them",
+   "fail_condition": "Forced one-to-one mapping or quantity copied into records",
+   "fixture": null,
+   "status": "NOT_EXECUTED"
+  },
+  {
+   "test_id": "MI08",
+   "constructed_condition": "Several correspondence records reference one physical expenditure",
+   "expected_outcome": "Sum over physical ledger counts it once",
+   "fail_condition": "Quantity multiplied by number of references",
+   "fixture": null,
+   "status": "NOT_EXECUTED"
+  },
+  {
+   "test_id": "MI09",
+   "constructed_condition": "Accounting-rule change invalidates a prior comparison",
+   "expected_outcome": "Comparison marked CONDITIONAL/UNRESOLVED; prior result preserved with original conditions",
+   "fail_condition": "Prior comparison silently extended or overwritten",
+   "fixture": null,
+   "status": "NOT_EXECUTED"
+  },
+  {
+   "test_id": "MI10",
+   "constructed_condition": "Units correspond, boundaries do not",
+   "expected_outcome": "unit_class D01/D02 with boundary_class D05; no aggregation",
+   "fail_condition": "Aggregated because units match",
+   "fixture": null,
+   "status": "NOT_EXECUTED"
+  },
+  {
+   "test_id": "MI11",
+   "constructed_condition": "Unmeasured contribution passes through several transformations",
+   "expected_outcome": "Remains null/UNKNOWN at every step",
+   "fail_condition": "Becomes 0 or a number",
+   "fixture": null,
+   "status": "NOT_EXECUTED"
+  },
+  {
+   "test_id": "MI12",
+   "constructed_condition": "Regime changes without affecting a given physical measurement",
+   "expected_outcome": "That measurement stays VALID; dependent monetary items flagged",
+   "fail_condition": "Physical measurement flagged invalid by association",
+   "fixture": null,
+   "status": "NOT_EXECUTED"
+  },
+  {
+   "test_id": "MI13",
+   "constructed_condition": "Inflation adjustment preserves purchasing-power comparability only",
+   "expected_outcome": "Monetary comparison accepted as monetary; physical comparability remains UNRESOLVED",
+   "fail_condition": "Inflation-adjusted money treated as physically comparable",
+   "fixture": null,
+   "status": "NOT_EXECUTED"
+  },
+  {
+   "test_id": "MI14",
+   "source": "Decision O-9",
+   "constructed_condition": "Electricity generation held constant; primary-energy accounting convention changed (e.g. captured-energy vs another convention)",
+   "expected_outcome": "Reported primary energy may change while generated electricity is unchanged. The change is attributed to a T04_CONVENTION transformation and a regime change (MR-002), not to a physical change.",
+   "fail_condition": "A change in reported primary energy is reported as a change in generation or physical energy use; or the constant (T01) and the application (T04) are not separately identified.",
+   "fixture": null,
+   "status": "NOT_EXECUTED",
+   "registered": "2026-11-30"
+  }
+ ]
+}

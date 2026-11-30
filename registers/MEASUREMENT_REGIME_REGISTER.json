@@ -1,0 +1,231 @@
+{
+ "source": "BAEA-002 §9",
+ "rule": "When a regime changes, list every dependent calculation. Earlier results stay with their original conditions.",
+ "regimes": [
+  {
+   "regime_id": "MR-001",
+   "measurement_standard": "SI energy units and NIST SP 811 conversion factors",
+   "operational_definition": "kW·h = 3.6e6 J exact; Btu_IT and quad factors as listed, not marked exact",
+   "applicable_jurisdiction": "international (SI)",
+   "effective_start": "n.a. (SP 811 page dated 2016-02-01)",
+   "effective_end": null,
+   "calibration_reference": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+   "regulatory_dependencies": [],
+   "financial_dependencies": [],
+   "applicable_transformations": [
+    "T-001",
+    "T-002",
+    "T-003"
+   ],
+   "known_discontinuities": [],
+   "dependent_measurements": [
+    "evidence/original_measurements/llnl_us_energy_flow_2024.json (when converted)"
+   ],
+   "dependent_calculations": [
+    "KAT-LLNL-2024 SI conversion (held, U-001)"
+   ],
+   "revalidation_triggers": [
+    "Btu variant confirmed differently (U-001)"
+   ],
+   "current_validity_status": "VALID for T-001; CONDITIONAL for T-002/T-003 pending U-001",
+   "dated_notes": [
+    "2026-11-30: NIST footnote 9 gives Btu_IT = 1.055 055 852 62 kJ exactly; the 'not marked exact' wording above refers to the rounded B.8 table entry. T-002 and T-003 now store the exact factor. The status is still CONDITIONAL on U-001, because the Btu variant LLNL/EIA use is unknown."
+   ]
+  },
+  {
+   "regime_id": "MR-002",
+   "measurement_standard": "EIA primary-energy accounting, captured energy approach",
+   "operational_definition": "Noncombustible renewable electricity counted at 3,412 Btu/kWh",
+   "applicable_jurisdiction": "United States (EIA statistics)",
+   "effective_start": "October 2023 methodology update (per LLNL footnote)",
+   "effective_end": null,
+   "calibration_reference": "https://flowcharts.llnl.gov/sites/flowcharts/files/2026-08/energy-2024-united-states.pdf",
+   "regulatory_dependencies": [
+    "EIA methodology choice"
+   ],
+   "financial_dependencies": [],
+   "applicable_transformations": [
+    "T-006"
+   ],
+   "known_discontinuities": [
+    "Replaced the fossil fuel equivalency approach; primary totals before and after are not directly comparable"
+   ],
+   "dependent_measurements": [
+    "S01-b",
+    "S01-c",
+    "S01-f"
+   ],
+   "dependent_calculations": [
+    "KAT-LLNL-2024 test_1 (sources sum)",
+    "any multi-year primary-energy comparison crossing 2023"
+   ],
+   "revalidation_triggers": [
+    "further EIA methodology change",
+    "comparison with a source using another convention (U-002)"
+   ],
+   "current_validity_status": "CONDITIONAL: valid within the regime; cross-regime comparisons UNRESOLVED"
+  },
+  {
+   "regime_id": "MR-003",
+   "measurement_standard": "LLNL end-use efficiency assumptions",
+   "operational_definition": "services = sector input × 0.65 / 0.65 / 0.49 / 0.21",
+   "applicable_jurisdiction": "United States, 2024 chart",
+   "effective_start": "2024 chart (LLNL July 2026)",
+   "effective_end": null,
+   "calibration_reference": "https://flowcharts.llnl.gov/sites/flowcharts/files/2026-08/energy-2024-united-states.pdf",
+   "regulatory_dependencies": [],
+   "financial_dependencies": [],
+   "applicable_transformations": [
+    "T-004"
+   ],
+   "known_discontinuities": [
+    "Values in earlier chart editions not verified (U-017)"
+   ],
+   "dependent_measurements": [
+    "S01-f services and rejected values"
+   ],
+   "dependent_calculations": [
+    "KAT-LLNL-2024 test_6"
+   ],
+   "revalidation_triggers": [
+    "new chart edition",
+    "measured sector efficiency located (U-003)"
+   ],
+   "current_validity_status": "CONDITIONAL: assumed constants, not measurements"
+  },
+  {
+   "regime_id": "MR-004",
+   "measurement_standard": "EXIOBASE monetary core",
+   "operational_definition": "Inter-industry transactions in millions EUR at current basic prices (manifest, S02-a)",
+   "applicable_jurisdiction": "44 countries + 5 rest-of-world regions (Zenodo record seen in READING_NOTES)",
+   "effective_start": "n.a.",
+   "effective_end": null,
+   "calibration_reference": "https://zenodo.org/records/14869924",
+   "regulatory_dependencies": [
+    "national accounting classifications",
+    "taxation (basic prices exclude some taxes; not verified)"
+   ],
+   "financial_dependencies": [
+    "currency valuation",
+    "exchange rates",
+    "price levels",
+    "subsidies",
+    "preferential pricing"
+   ],
+   "applicable_transformations": [
+    "T-005"
+   ],
+   "known_discontinuities": [
+    "n.a. (not audited)"
+   ],
+   "dependent_measurements": [
+    "S02-a physical extensions"
+   ],
+   "dependent_calculations": [],
+   "revalidation_triggers": [
+    "any change in prices, exchange rates, subsidies or sector classification between compared years",
+    "new EXIOBASE version"
+   ],
+   "current_validity_status": "CONDITIONAL: monetary allocation regime; not a physical standard (BAEA-002 §4)"
+  },
+  {
+   "regime_id": "MR-005",
+   "measurement_standard": "Monetary records in USD (S08 sources)",
+   "operational_definition": "Currency amounts; currency year not yet recorded per record",
+   "applicable_jurisdiction": "per source",
+   "effective_start": "n.a.",
+   "effective_end": null,
+   "calibration_reference": "n.a.",
+   "regulatory_dependencies": [
+    "tax law",
+    "utility rate regulation"
+   ],
+   "financial_dependencies": [
+    "currency valuation",
+    "inflation",
+    "interest rates"
+   ],
+   "applicable_transformations": [],
+   "known_discontinuities": [
+    "n.a."
+   ],
+   "dependent_measurements": [
+    "S08-a",
+    "S08-b",
+    "S08-c",
+    "S08-d",
+    "S08-e",
+    "S08-f"
+   ],
+   "dependent_calculations": [],
+   "revalidation_triggers": [
+    "any comparison across years or jurisdictions"
+   ],
+   "current_validity_status": "UNRESOLVED: currency year and regime not recorded (U-018)"
+  }
+ ],
+ "verification_obligations": [
+  {
+   "obligation_id": "V-001",
+   "subject": "EIA captured-energy methodology document (October 2023 update)",
+   "why": "T-006 convention provenance currently rests on LLNL's description",
+   "status": "OPEN",
+   "closure_rule": "Remains OPEN until primary-source evidence supports closure. CLOSED requires closure_evidence naming the primary document(s), version or retrieval date, and location.",
+   "closure_evidence": [],
+   "dated_notes": [
+    "2026-11-30: closure rule added from outside-input/2026-11-30-chatgpt-verification-note/ (ChatGPT), added by Perplexity Computer."
+   ]
+  },
+  {
+   "obligation_id": "V-002",
+   "subject": "EIA and LLNL Btu definition",
+   "why": "U-001",
+   "status": "OPEN",
+   "closure_rule": "Remains OPEN until primary-source evidence supports closure. CLOSED requires closure_evidence naming the primary document(s), version or retrieval date, and location.",
+   "closure_evidence": [],
+   "dated_notes": [
+    "2026-11-30: per-institution requirement added from outside-input/2026-11-30-chatgpt-verification-note/ (ChatGPT), added by Perplexity Computer. V-002 closes only when both per-institution checks close."
+   ],
+   "per_institution_checks": [
+    {
+     "institution": "EIA",
+     "status": "OPEN",
+     "evidence": []
+    },
+    {
+     "institution": "LLNL",
+     "status": "OPEN",
+     "evidence": []
+    }
+   ],
+   "requirement": "Verify the Btu definition separately for EIA and for LLNL. Agreement of published conversion factors after rounding is not evidence that both use the same definition, and evidence about one institution does not close the other."
+  },
+  {
+   "obligation_id": "V-003",
+   "subject": "NIST SP 811 PDF footnote for the quad row",
+   "why": "U-021",
+   "status": "OPEN",
+   "closure_rule": "Remains OPEN until primary-source evidence supports closure. CLOSED requires closure_evidence naming the primary document(s), version or retrieval date, and location.",
+   "closure_evidence": [],
+   "dated_notes": [
+    "2026-11-30: PDF-versus-HTML comparison added from outside-input/2026-11-30-chatgpt-verification-note/ (ChatGPT), added by Perplexity Computer. No outcome is assumed."
+   ],
+   "requirement": "Compare the original NIST SP 811 PDF with the HTML pages (B.8 and footnotes) for the quad row's footnote marker and the footnote it resolves to.",
+   "documents_to_compare": [
+    {
+     "document": "NIST SP 811 PDF",
+     "status": "NOT_RETRIEVED"
+    },
+    {
+     "document": "NIST HTML B.8 and footnotes pages",
+     "status": "OBSERVED 2026-11-30 (U-021)"
+    }
+   ],
+   "possible_outcomes": [
+    "SOURCE_DOCUMENT_INCONSISTENCY (PDF shows the same mismatch)",
+    "RENDERING_OR_TRANSCRIPTION_ERROR (PDF differs from HTML)",
+    "UNDETERMINED"
+   ]
+  }
+ ]
+}

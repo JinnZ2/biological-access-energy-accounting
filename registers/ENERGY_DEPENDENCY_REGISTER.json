@@ -1,0 +1,144 @@
+{
+ "layers": {
+  "A": "Physical resource flows",
+  "B": "Biological operations",
+  "C": "Enabling infrastructure",
+  "D": "Institutional operations",
+  "E": "Ecological enabling conditions",
+  "F": "Financial distribution",
+  "G": "Dependency relationships"
+ },
+ "rule": "Relations are mapped before quantities. Every edge is a measurement obligation; no edge carries a number yet.",
+ "edges": [
+  {
+   "edge_id": "G-001",
+   "from": "B:hydration",
+   "to": "C:water extraction and distribution",
+   "relation_type": "physical",
+   "candidate_sources": "S06-a, S06-c",
+   "measurement_obligation": "energy per volume (U-013)",
+   "quantity": null,
+   "quantity_status": "NOT_MEASURED"
+  },
+  {
+   "edge_id": "G-002",
+   "from": "B:excretion",
+   "to": "C:sewage and waste treatment",
+   "relation_type": "physical",
+   "candidate_sources": "S06-c",
+   "measurement_obligation": "treatment energy per volume; alternative sanitation pathways (S11, S12)",
+   "quantity": null,
+   "quantity_status": "NOT_MEASURED"
+  },
+  {
+   "edge_id": "G-003",
+   "from": "B:thermoregulation",
+   "to": "A:electricity / combustible fuels",
+   "relation_type": "physical",
+   "candidate_sources": "S04-a, S04-b",
+   "measurement_obligation": "residential/commercial space conditioning energy",
+   "quantity": null,
+   "quantity_status": "NOT_MEASURED"
+  },
+  {
+   "edge_id": "G-004",
+   "from": "B:nutrition",
+   "to": "C:supply chains",
+   "relation_type": "physical",
+   "candidate_sources": "S02, S05",
+   "measurement_obligation": "embodied energy of food supply (T-005 caveat)",
+   "quantity": null,
+   "quantity_status": "NOT_MEASURED"
+  },
+  {
+   "edge_id": "G-005",
+   "from": "B:metabolism",
+   "to": "A:nutrients",
+   "relation_type": "biological",
+   "candidate_sources": "S09-a, S09-b",
+   "measurement_obligation": "organism energy expenditure; boundary incompatible with national balances (P-008)",
+   "quantity": null,
+   "quantity_status": "NOT_MEASURED"
+  },
+  {
+   "edge_id": "G-006",
+   "from": "C:water extraction and distribution",
+   "to": "E:watershed functions",
+   "relation_type": "ecological",
+   "candidate_sources": "S06-a, S10-c",
+   "measurement_obligation": "unpriced contribution (X-006)",
+   "quantity": null,
+   "quantity_status": "NOT_MEASURED"
+  },
+  {
+   "edge_id": "G-007",
+   "from": "C:all infrastructure",
+   "to": "A:raw and manufactured materials",
+   "relation_type": "physical",
+   "candidate_sources": "S03, S04-d",
+   "measurement_obligation": "embodied energy and material stocks",
+   "quantity": null,
+   "quantity_status": "NOT_MEASURED"
+  },
+  {
+   "edge_id": "G-008",
+   "from": "D:certification / licensing",
+   "to": "C:buildings / computing",
+   "relation_type": "physical",
+   "candidate_sources": "S07",
+   "measurement_obligation": "institutional operational energy (U-008)",
+   "quantity": null,
+   "quantity_status": "NOT_MEASURED"
+  },
+  {
+   "edge_id": "G-009",
+   "from": "D:enforcement",
+   "to": "A:fuels / electricity",
+   "relation_type": "physical",
+   "candidate_sources": "none located",
+   "measurement_obligation": "U-009",
+   "quantity": null,
+   "quantity_status": "NOT_MEASURED"
+  },
+  {
+   "edge_id": "G-010",
+   "from": "D:lobbying / marketing",
+   "to": "A:electricity / fuels",
+   "relation_type": "physical",
+   "candidate_sources": "none located",
+   "measurement_obligation": "U-010",
+   "quantity": null,
+   "quantity_status": "NOT_MEASURED"
+  },
+  {
+   "edge_id": "G-011",
+   "from": "F:subsidies / tax expenditures",
+   "to": "C:enabling infrastructure",
+   "relation_type": "financial",
+   "candidate_sources": "S08",
+   "measurement_obligation": "who bears financial cost; not an energy flow",
+   "quantity": null,
+   "quantity_status": "NOT_MEASURED"
+  },
+  {
+   "edge_id": "G-012",
+   "from": "D:access conditions",
+   "to": "B:all biological operations",
+   "relation_type": "institutional",
+   "candidate_sources": "S11",
+   "measurement_obligation": "which pathways are permitted/excluded (U-006)",
+   "quantity": null,
+   "quantity_status": "NOT_MEASURED"
+  },
+  {
+   "edge_id": "G-013",
+   "from": "A:electricity generation",
+   "to": "A:rejected energy",
+   "relation_type": "physical",
+   "candidate_sources": "S01-f",
+   "measurement_obligation": "assumed-efficiency split (T-004)",
+   "quantity": null,
+   "quantity_status": "NOT_MEASURED"
+  }
+ ]
+}

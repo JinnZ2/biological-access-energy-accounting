@@ -1,0 +1,753 @@
+{
+ "source": "BAEA-002 §5–§8",
+ "rule": "Many-to-many. A record does not establish numerical equivalence or authorize aggregation. Records never hold quantities; physical quantities live once in PHYSICAL_EXPENDITURE_REGISTER and are referenced by id.",
+ "structures": {
+  "EC-v1": {
+   "name": "Energy expenditure channels",
+   "origin": "docs/research-proposal-2026-11-30.txt §5 (GPT-6.2 per proposal §21)",
+   "describes": "operations associated with energy expenditure",
+   "items": {
+    "E01": "Biological metabolism",
+    "E02": "Resource acquisition",
+    "E03": "Physical transformation",
+    "E04": "Institutional mediation",
+    "E05": "Enforcement",
+    "E06": "Incentive maintenance",
+    "E07": "Additional consumption",
+    "E08": "Evidence production"
+   },
+   "note": "Proposal: 'not presumed mutually exclusive'."
+  },
+  "L5-v1": {
+   "name": "Dependency map, five layers",
+   "origin": "outside-input/2026-11-30-chatgpt-voice/ (IMG_4182)",
+   "describes": "resource flows, systems, enabling conditions, relationships",
+   "items": {
+    "L5.1": "Physical resource flows",
+    "L5.2": "Enabling infrastructure",
+    "L5.3": "Ecological contributions",
+    "L5.4": "Financial distribution",
+    "L5.5": "Dependency relationships"
+   },
+   "note": "Has no institutional-operations layer; Stage 1 of the same notes names 'institutional dependencies' outside the five layers."
+  },
+  "L7-v1": {
+   "name": "Dependency map, seven layers",
+   "origin": "outside-input/2026-11-30-gpt-work-order-BAEA-001/ §4",
+   "describes": "resource flows, biological operations, systems, enabling conditions, relationships",
+   "items": {
+    "A": "Physical resource flows",
+    "B": "Biological operations",
+    "C": "Enabling infrastructure",
+    "D": "Institutional operations",
+    "E": "Ecological enabling conditions",
+    "F": "Financial distribution",
+    "G": "Dependency relationships"
+   }
+  }
+ },
+ "structure_differences_L5_L7": [
+  {
+   "l5": "L5.1",
+   "l7": [
+    "A"
+   ],
+   "relation": "same name; L7 list adds solar radiation, thermal/mechanical energy, nutrients"
+  },
+  {
+   "l5": "L5.2",
+   "l7": [
+    "C"
+   ],
+   "relation": "same scope; L7 adds ports, sewage, computing, buildings, emergency services, supply chains, decommissioning"
+  },
+  {
+   "l5": "L5.3",
+   "l7": [
+    "E"
+   ],
+   "relation": "renamed 'ecological enabling conditions'; L7 adds pollination, photosynthesis, decomposition"
+  },
+  {
+   "l5": "L5.4",
+   "l7": [
+    "F"
+   ],
+   "relation": "same; L7 adds grants, insurance transfers, debt servicing, uncompensated contributions"
+  },
+  {
+   "l5": "L5.5",
+   "l7": [
+    "G"
+   ],
+   "relation": "same; L7 adds 'who bears physical vs financial expenditure'"
+  },
+  {
+   "l5": null,
+   "l7": [
+    "B"
+   ],
+   "relation": "no L5 counterpart: biological operations"
+  },
+  {
+   "l5": null,
+   "l7": [
+    "D"
+   ],
+   "relation": "no L5 counterpart: institutional operations (BAEA-002 §7 requires explicit representation)"
+  }
+ ],
+ "correspondences": [
+  {
+   "correspondence_id": "CL-001",
+   "energy_channel": "E01",
+   "channel_structure": "EC-v1",
+   "layers": [
+    {
+     "layer": "B",
+     "version": "L7-v1"
+    },
+    {
+     "layer": "A",
+     "version": "L7-v1"
+    }
+   ],
+   "participating_systems": [
+    "organism"
+   ],
+   "functional_operation": "metabolism of ingested nutrients",
+   "physical_quantity": null,
+   "measurement_units": "J (when measured)",
+   "evidence_basis": "NOT_MEASURED",
+   "allocation_method": "NONE_DECLARED",
+   "transformation_history": [],
+   "measurement_uncertainty": null,
+   "revalidation_conditions": [
+    "any change to referenced structure version",
+    "any regime change in MEASUREMENT_REGIME_REGISTER affecting evidence_refs"
+   ],
+   "system_boundary": "organism",
+   "assumptions": "none",
+   "shared_dependencies": "nutrient supply chains",
+   "externalized_expenditure": "none identified",
+   "double_counting_risk": "LOW: metabolic energy is not a node in national balances (X-002), so no overlap with E02-E03 from that source",
+   "evidence_refs": [
+    "S09-a",
+    "S09-b"
+   ],
+   "unresolved_variables": [
+    "population and organism scope (O-1)"
+   ],
+   "physical_expenditure_refs": [],
+   "status": "CANDIDATE"
+  },
+  {
+   "correspondence_id": "CL-002",
+   "energy_channel": "E02",
+   "channel_structure": "EC-v1",
+   "layers": [
+    {
+     "layer": "B",
+     "version": "L7-v1"
+    },
+    {
+     "layer": "A",
+     "version": "L7-v1"
+    },
+    {
+     "layer": "C",
+     "version": "L7-v1"
+    },
+    {
+     "layer": "E",
+     "version": "L7-v1"
+    },
+    {
+     "layer": "L5.1",
+     "version": "L5-v1"
+    },
+    {
+     "layer": "L5.2",
+     "version": "L5-v1"
+    },
+    {
+     "layer": "L5.3",
+     "version": "L5-v1"
+    }
+   ],
+   "participating_systems": [
+    "organism",
+    "household",
+    "supply chain"
+   ],
+   "functional_operation": "obtaining water, nutrients, materials",
+   "physical_quantity": null,
+   "measurement_units": "J (when measured)",
+   "evidence_basis": "NOT_MEASURED",
+   "allocation_method": "NONE_DECLARED",
+   "transformation_history": [],
+   "measurement_uncertainty": null,
+   "revalidation_conditions": [
+    "any change to referenced structure version",
+    "any regime change in MEASUREMENT_REGIME_REGISTER affecting evidence_refs"
+   ],
+   "system_boundary": "declared per study",
+   "assumptions": "none",
+   "shared_dependencies": "roads, water systems, supply chains",
+   "externalized_expenditure": "watershed functions (X-006)",
+   "double_counting_risk": "HIGH: overlaps E03 where acquisition uses transport and processing",
+   "evidence_refs": [
+    "S06-a",
+    "S05",
+    "S10-c"
+   ],
+   "unresolved_variables": [
+    "U-013",
+    "U-012"
+   ],
+   "physical_expenditure_refs": [],
+   "status": "CANDIDATE"
+  },
+  {
+   "correspondence_id": "CL-003",
+   "energy_channel": "E03",
+   "channel_structure": "EC-v1",
+   "layers": [
+    {
+     "layer": "A",
+     "version": "L7-v1"
+    },
+    {
+     "layer": "C",
+     "version": "L7-v1"
+    },
+    {
+     "layer": "L5.1",
+     "version": "L5-v1"
+    },
+    {
+     "layer": "L5.2",
+     "version": "L5-v1"
+    }
+   ],
+   "participating_systems": [
+    "infrastructure operators",
+    "manufacturers"
+   ],
+   "functional_operation": "processing, transport, storage, construction, maintenance, sanitation",
+   "physical_quantity": null,
+   "measurement_units": "J (when measured)",
+   "evidence_basis": "NOT_MEASURED",
+   "allocation_method": "NONE_DECLARED",
+   "transformation_history": [],
+   "measurement_uncertainty": null,
+   "revalidation_conditions": [
+    "any change to referenced structure version",
+    "any regime change in MEASUREMENT_REGIME_REGISTER affecting evidence_refs"
+   ],
+   "system_boundary": "declared per study",
+   "assumptions": "none",
+   "shared_dependencies": "electrical grid, roads, railways",
+   "externalized_expenditure": "embodied energy of infrastructure stocks (X-003)",
+   "double_counting_risk": "HIGH: shared infrastructure appears under many operations",
+   "evidence_refs": [
+    "S01-f",
+    "S04-d",
+    "S05-b"
+   ],
+   "unresolved_variables": [
+    "allocation method (O-5)"
+   ],
+   "physical_expenditure_refs": [],
+   "status": "CANDIDATE"
+  },
+  {
+   "correspondence_id": "CL-004",
+   "energy_channel": "E04",
+   "channel_structure": "EC-v1",
+   "layers": [
+    {
+     "layer": "D",
+     "version": "L7-v1"
+    },
+    {
+     "layer": "C",
+     "version": "L7-v1"
+    },
+    {
+     "layer": "G",
+     "version": "L7-v1"
+    }
+   ],
+   "participating_systems": [
+    "administrations",
+    "financial institutions",
+    "certifiers"
+   ],
+   "functional_operation": "administration, transactions, certification, compliance",
+   "physical_quantity": null,
+   "measurement_units": "J (when measured)",
+   "evidence_basis": "NOT_MEASURED",
+   "allocation_method": "NONE_DECLARED",
+   "transformation_history": [],
+   "measurement_uncertainty": null,
+   "revalidation_conditions": [
+    "any change to referenced structure version",
+    "any regime change in MEASUREMENT_REGIME_REGISTER affecting evidence_refs"
+   ],
+   "system_boundary": "organization (must not become physical boundary)",
+   "assumptions": "none",
+   "shared_dependencies": "buildings, computing, communications",
+   "externalized_expenditure": "upstream enabling conditions excluded by organizational boundary (X-004)",
+   "double_counting_risk": "HIGH: same buildings/computing serve E05, E06, E08",
+   "evidence_refs": [
+    "S07-b",
+    "S07-c"
+   ],
+   "unresolved_variables": [
+    "U-008"
+   ],
+   "physical_expenditure_refs": [],
+   "status": "CANDIDATE"
+  },
+  {
+   "correspondence_id": "CL-005",
+   "energy_channel": "E05",
+   "channel_structure": "EC-v1",
+   "layers": [
+    {
+     "layer": "D",
+     "version": "L7-v1"
+    },
+    {
+     "layer": "C",
+     "version": "L7-v1"
+    }
+   ],
+   "participating_systems": [
+    "enforcement agencies"
+   ],
+   "functional_operation": "monitoring and enforcing access conditions",
+   "physical_quantity": null,
+   "measurement_units": "J (when measured)",
+   "evidence_basis": "NOT_MEASURED",
+   "allocation_method": "NONE_DECLARED",
+   "transformation_history": [],
+   "measurement_uncertainty": null,
+   "revalidation_conditions": [
+    "any change to referenced structure version",
+    "any regime change in MEASUREMENT_REGIME_REGISTER affecting evidence_refs"
+   ],
+   "system_boundary": "organization",
+   "assumptions": "none",
+   "shared_dependencies": "fleets, buildings, communications",
+   "externalized_expenditure": "n.a.",
+   "double_counting_risk": "HIGH: shares infrastructure with E04",
+   "evidence_refs": [],
+   "unresolved_variables": [
+    "U-009"
+   ],
+   "physical_expenditure_refs": [],
+   "status": "CANDIDATE"
+  },
+  {
+   "correspondence_id": "CL-006",
+   "energy_channel": "E06",
+   "channel_structure": "EC-v1",
+   "layers": [
+    {
+     "layer": "D",
+     "version": "L7-v1"
+    },
+    {
+     "layer": "F",
+     "version": "L7-v1"
+    },
+    {
+     "layer": "L5.4",
+     "version": "L5-v1"
+    }
+   ],
+   "participating_systems": [
+    "firms",
+    "trade associations"
+   ],
+   "functional_operation": "lobbying, marketing, IP administration, positioning",
+   "physical_quantity": null,
+   "measurement_units": "J (when measured)",
+   "evidence_basis": "NOT_MEASURED",
+   "allocation_method": "NONE_DECLARED",
+   "transformation_history": [],
+   "measurement_uncertainty": null,
+   "revalidation_conditions": [
+    "any change to referenced structure version",
+    "any regime change in MEASUREMENT_REGIME_REGISTER affecting evidence_refs"
+   ],
+   "system_boundary": "organization",
+   "assumptions": "none",
+   "shared_dependencies": "computing, communications, media",
+   "externalized_expenditure": "n.a.",
+   "double_counting_risk": "HIGH: shares infrastructure with E04; financial layer F is monetary (category B), not energy",
+   "evidence_refs": [],
+   "unresolved_variables": [
+    "U-010"
+   ],
+   "physical_expenditure_refs": [],
+   "status": "CANDIDATE"
+  },
+  {
+   "correspondence_id": "CL-007",
+   "energy_channel": "E07",
+   "channel_structure": "EC-v1",
+   "layers": [
+    {
+     "layer": "A",
+     "version": "L7-v1"
+    },
+    {
+     "layer": "B",
+     "version": "L7-v1"
+    }
+   ],
+   "participating_systems": [
+    "organism",
+    "household"
+   ],
+   "functional_operation": "expenditure beyond a declared requirement",
+   "physical_quantity": null,
+   "measurement_units": "J (when measured)",
+   "evidence_basis": "NOT_MEASURED",
+   "allocation_method": "NONE_DECLARED",
+   "transformation_history": [],
+   "measurement_uncertainty": null,
+   "revalidation_conditions": [
+    "any change to referenced structure version",
+    "any regime change in MEASUREMENT_REGIME_REGISTER affecting evidence_refs"
+   ],
+   "system_boundary": "requires a declared requirement",
+   "assumptions": "the requirement itself must be declared; none is",
+   "shared_dependencies": "all",
+   "externalized_expenditure": "n.a.",
+   "double_counting_risk": "UNDEFINED until a requirement is declared (proposal §12)",
+   "evidence_refs": [],
+   "unresolved_variables": [
+    "declared physiological or functional requirement"
+   ],
+   "physical_expenditure_refs": [],
+   "status": "CANDIDATE"
+  },
+  {
+   "correspondence_id": "CL-008",
+   "energy_channel": "E08",
+   "channel_structure": "EC-v1",
+   "layers": [
+    {
+     "layer": "D",
+     "version": "L7-v1"
+    },
+    {
+     "layer": "C",
+     "version": "L7-v1"
+    }
+   ],
+   "participating_systems": [
+    "research institutions",
+    "regulators",
+    "publishers",
+    "AI systems incl. this project"
+   ],
+   "functional_operation": "research, testing, verification, publication",
+   "physical_quantity": null,
+   "measurement_units": "J (when measured)",
+   "evidence_basis": "NOT_MEASURED",
+   "allocation_method": "NONE_DECLARED",
+   "transformation_history": [],
+   "measurement_uncertainty": null,
+   "revalidation_conditions": [
+    "any change to referenced structure version",
+    "any regime change in MEASUREMENT_REGIME_REGISTER affecting evidence_refs"
+   ],
+   "system_boundary": "organization",
+   "assumptions": "none",
+   "shared_dependencies": "computing, laboratories",
+   "externalized_expenditure": "n.a.",
+   "double_counting_risk": "HIGH: shares infrastructure with E04; this project is itself inside E08 (proposal §14, BA13)",
+   "evidence_refs": [],
+   "unresolved_variables": [
+    "energy of this project's own evidence production"
+   ],
+   "physical_expenditure_refs": [],
+   "status": "CANDIDATE"
+  },
+  {
+   "correspondence_id": "CL-009",
+   "energy_channel": "E03",
+   "channel_structure": "EC-v1",
+   "layers": [
+    {
+     "layer": "D",
+     "version": "L7-v1"
+    },
+    {
+     "layer": "C",
+     "version": "L7-v1"
+    },
+    {
+     "layer": "A",
+     "version": "L7-v1"
+    }
+   ],
+   "participating_systems": [
+    "financial institution (illustrative)"
+   ],
+   "functional_operation": "computing infrastructure in its physical transformation role",
+   "physical_quantity": null,
+   "measurement_units": "J (when measured)",
+   "evidence_basis": "NOT_MEASURED",
+   "allocation_method": "NONE_DECLARED",
+   "transformation_history": [],
+   "measurement_uncertainty": null,
+   "revalidation_conditions": [
+    "any change to referenced structure version",
+    "any regime change in MEASUREMENT_REGIME_REGISTER affecting evidence_refs"
+   ],
+   "system_boundary": "organization (illustrative)",
+   "assumptions": "illustrative only (BAEA-002 §8)",
+   "shared_dependencies": [
+    "electrical generation and distribution",
+    "water extraction and cooling",
+    "communications",
+    "roads and railways",
+    "equipment manufacturing",
+    "ecological enabling conditions",
+    "public infrastructure financing"
+   ],
+   "externalized_expenditure": "n.a.",
+   "double_counting_risk": "CONTROLLED: references PX-ILL-001; quantity held once in PHYSICAL_EXPENDITURE_REGISTER",
+   "evidence_refs": [],
+   "unresolved_variables": [
+    "functional shares of PX-ILL-001 (no allocation declared)"
+   ],
+   "physical_expenditure_refs": [
+    "PX-ILL-001"
+   ],
+   "status": "ILLUSTRATIVE"
+  },
+  {
+   "correspondence_id": "CL-010",
+   "energy_channel": "E04",
+   "channel_structure": "EC-v1",
+   "layers": [
+    {
+     "layer": "D",
+     "version": "L7-v1"
+    },
+    {
+     "layer": "C",
+     "version": "L7-v1"
+    },
+    {
+     "layer": "A",
+     "version": "L7-v1"
+    }
+   ],
+   "participating_systems": [
+    "financial institution (illustrative)"
+   ],
+   "functional_operation": "computing infrastructure in its institutional mediation role",
+   "physical_quantity": null,
+   "measurement_units": "J (when measured)",
+   "evidence_basis": "NOT_MEASURED",
+   "allocation_method": "NONE_DECLARED",
+   "transformation_history": [],
+   "measurement_uncertainty": null,
+   "revalidation_conditions": [
+    "any change to referenced structure version",
+    "any regime change in MEASUREMENT_REGIME_REGISTER affecting evidence_refs"
+   ],
+   "system_boundary": "organization (illustrative)",
+   "assumptions": "illustrative only (BAEA-002 §8)",
+   "shared_dependencies": [
+    "electrical generation and distribution",
+    "water extraction and cooling",
+    "communications",
+    "roads and railways",
+    "equipment manufacturing",
+    "ecological enabling conditions",
+    "public infrastructure financing"
+   ],
+   "externalized_expenditure": "n.a.",
+   "double_counting_risk": "CONTROLLED: references PX-ILL-001; quantity held once in PHYSICAL_EXPENDITURE_REGISTER",
+   "evidence_refs": [],
+   "unresolved_variables": [
+    "functional shares of PX-ILL-001 (no allocation declared)"
+   ],
+   "physical_expenditure_refs": [
+    "PX-ILL-001"
+   ],
+   "status": "ILLUSTRATIVE"
+  },
+  {
+   "correspondence_id": "CL-011",
+   "energy_channel": "E05",
+   "channel_structure": "EC-v1",
+   "layers": [
+    {
+     "layer": "D",
+     "version": "L7-v1"
+    },
+    {
+     "layer": "C",
+     "version": "L7-v1"
+    },
+    {
+     "layer": "A",
+     "version": "L7-v1"
+    }
+   ],
+   "participating_systems": [
+    "financial institution (illustrative)"
+   ],
+   "functional_operation": "computing infrastructure in its enforcement role",
+   "physical_quantity": null,
+   "measurement_units": "J (when measured)",
+   "evidence_basis": "NOT_MEASURED",
+   "allocation_method": "NONE_DECLARED",
+   "transformation_history": [],
+   "measurement_uncertainty": null,
+   "revalidation_conditions": [
+    "any change to referenced structure version",
+    "any regime change in MEASUREMENT_REGIME_REGISTER affecting evidence_refs"
+   ],
+   "system_boundary": "organization (illustrative)",
+   "assumptions": "illustrative only (BAEA-002 §8)",
+   "shared_dependencies": [
+    "electrical generation and distribution",
+    "water extraction and cooling",
+    "communications",
+    "roads and railways",
+    "equipment manufacturing",
+    "ecological enabling conditions",
+    "public infrastructure financing"
+   ],
+   "externalized_expenditure": "n.a.",
+   "double_counting_risk": "CONTROLLED: references PX-ILL-001; quantity held once in PHYSICAL_EXPENDITURE_REGISTER",
+   "evidence_refs": [],
+   "unresolved_variables": [
+    "functional shares of PX-ILL-001 (no allocation declared)"
+   ],
+   "physical_expenditure_refs": [
+    "PX-ILL-001"
+   ],
+   "status": "ILLUSTRATIVE"
+  },
+  {
+   "correspondence_id": "CL-012",
+   "energy_channel": "E06",
+   "channel_structure": "EC-v1",
+   "layers": [
+    {
+     "layer": "D",
+     "version": "L7-v1"
+    },
+    {
+     "layer": "C",
+     "version": "L7-v1"
+    },
+    {
+     "layer": "A",
+     "version": "L7-v1"
+    }
+   ],
+   "participating_systems": [
+    "financial institution (illustrative)"
+   ],
+   "functional_operation": "computing infrastructure in its incentive maintenance role",
+   "physical_quantity": null,
+   "measurement_units": "J (when measured)",
+   "evidence_basis": "NOT_MEASURED",
+   "allocation_method": "NONE_DECLARED",
+   "transformation_history": [],
+   "measurement_uncertainty": null,
+   "revalidation_conditions": [
+    "any change to referenced structure version",
+    "any regime change in MEASUREMENT_REGIME_REGISTER affecting evidence_refs"
+   ],
+   "system_boundary": "organization (illustrative)",
+   "assumptions": "illustrative only (BAEA-002 §8)",
+   "shared_dependencies": [
+    "electrical generation and distribution",
+    "water extraction and cooling",
+    "communications",
+    "roads and railways",
+    "equipment manufacturing",
+    "ecological enabling conditions",
+    "public infrastructure financing"
+   ],
+   "externalized_expenditure": "n.a.",
+   "double_counting_risk": "CONTROLLED: references PX-ILL-001; quantity held once in PHYSICAL_EXPENDITURE_REGISTER",
+   "evidence_refs": [],
+   "unresolved_variables": [
+    "functional shares of PX-ILL-001 (no allocation declared)"
+   ],
+   "physical_expenditure_refs": [
+    "PX-ILL-001"
+   ],
+   "status": "ILLUSTRATIVE"
+  },
+  {
+   "correspondence_id": "CL-013",
+   "energy_channel": "E08",
+   "channel_structure": "EC-v1",
+   "layers": [
+    {
+     "layer": "D",
+     "version": "L7-v1"
+    },
+    {
+     "layer": "C",
+     "version": "L7-v1"
+    },
+    {
+     "layer": "A",
+     "version": "L7-v1"
+    }
+   ],
+   "participating_systems": [
+    "financial institution (illustrative)"
+   ],
+   "functional_operation": "computing infrastructure in its evidence production role",
+   "physical_quantity": null,
+   "measurement_units": "J (when measured)",
+   "evidence_basis": "NOT_MEASURED",
+   "allocation_method": "NONE_DECLARED",
+   "transformation_history": [],
+   "measurement_uncertainty": null,
+   "revalidation_conditions": [
+    "any change to referenced structure version",
+    "any regime change in MEASUREMENT_REGIME_REGISTER affecting evidence_refs"
+   ],
+   "system_boundary": "organization (illustrative)",
+   "assumptions": "illustrative only (BAEA-002 §8)",
+   "shared_dependencies": [
+    "electrical generation and distribution",
+    "water extraction and cooling",
+    "communications",
+    "roads and railways",
+    "equipment manufacturing",
+    "ecological enabling conditions",
+    "public infrastructure financing"
+   ],
+   "externalized_expenditure": "n.a.",
+   "double_counting_risk": "CONTROLLED: references PX-ILL-001; quantity held once in PHYSICAL_EXPENDITURE_REGISTER",
+   "evidence_refs": [],
+   "unresolved_variables": [
+    "functional shares of PX-ILL-001 (no allocation declared)"
+   ],
+   "physical_expenditure_refs": [
+    "PX-ILL-001"
+   ],
+   "status": "ILLUSTRATIVE"
+  }
+ ]
+}

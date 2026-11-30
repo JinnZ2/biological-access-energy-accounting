@@ -1,0 +1,207 @@
+[
+ {
+  "transformation_id": "T-001",
+  "from": "kW·h",
+  "to": "J",
+  "factor": 3600000.0,
+  "class": "D02",
+  "exact": true,
+  "source_url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+  "note": "NIST SP 811 Appendix B.8 marks this factor exact.",
+  "conversion_basis": "EXACT",
+  "nist_reference": {
+   "publication": "NIST Special Publication 811, Guide for the Use of the SI (online Extended Contents)",
+   "edition": "n.a. on page; Appendix B stated to be essentially the same as Appendix B of the 1995 Edition (footnotes page)",
+   "page_dates": "B.8 page created 2016-02-01, updated 2025-08-18",
+   "retrieved": "2026-11-30",
+   "table": "Appendix B.8",
+   "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+   "quoted": "kilowatt hour (kW·h) → joule (J): 3.6 E+06, boldface (exact)"
+  },
+  "precision": "exact",
+  "conversion_constant_classification": "T01_EXACT",
+  "conversion_constant_provenance": "NIST SP 811 B.8 (boldface = exact)",
+  "application_classification": "NONE",
+  "accounting_convention_provenance": "n.a. (pure unit conversion; no application step)",
+  "applicable_energy_source": "any",
+  "convention_version_and_effective_dates": "n.a.",
+  "physical_quantities_represented": "energy quantity unchanged; units only",
+  "physical_quantities_excluded": "none",
+  "rounding_uncertainty": "none (exact)",
+  "revalidation_conditions": [
+   "NIST revises SI conversion tables"
+  ],
+  "dated_notes": [
+   "2026-11-30: Decision O-9 fields added. conversion_basis kept as recorded; superseded by conversion_constant_classification and application_classification."
+  ]
+ },
+ {
+  "transformation_id": "T-002",
+  "from": "Btu_IT",
+  "to": "J",
+  "factor": 1055.05585262,
+  "class": "D02",
+  "exact": true,
+  "source_url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+  "note": "Exact for Btu_IT. Whether LLNL/EIA use Btu_IT or another Btu (e.g. Btu_th, based on cal_th = 4.184 J exactly per the same footnote) is still unknown (U-001). The conversion is exact only once the variant is fixed. Corrected 2026-11-30: the earlier entry stored the rounded listed factor and was marked exact: false.",
+  "factor_listed_by_nist": 1055.056,
+  "conversion_basis": "EXACT",
+  "precision": "exact by definition; B.8 lists rounded 1.055 056 E+03",
+  "nist_reference": {
+   "publication": "NIST Special Publication 811, Guide for the Use of the SI (online Extended Contents)",
+   "edition": "n.a. on page; Appendix B stated to be essentially the same as Appendix B of the 1995 Edition (footnotes page)",
+   "page_dates": "B.8 page created 2016-02-01, updated 2025-08-18",
+   "retrieved": "2026-11-30",
+   "table": "Appendix B.8 row + footnote 9",
+   "url": [
+    "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+    "https://www.nist.gov/pml/special-publication-811/nist-guide-si-footnotes"
+   ],
+   "quoted": "Footnote 9: 'the exact conversion factor for the International Table Btu is 1.055 055 852 62 kJ' (IT calorie = 4.1868 J, 1956)."
+  },
+  "conversion_constant_classification": "T01_EXACT",
+  "conversion_constant_provenance": "NIST SP 811 B.8 row and footnote 9 (Btu_IT via IT calorie 4.1868 J)",
+  "application_classification": "NONE",
+  "accounting_convention_provenance": "n.a. (pure unit conversion; no application step)",
+  "applicable_energy_source": "any",
+  "convention_version_and_effective_dates": "n.a.",
+  "physical_quantities_represented": "energy quantity unchanged; units only",
+  "physical_quantities_excluded": "none",
+  "rounding_uncertainty": "none for Btu_IT. If the source uses another Btu definition the factor differs; magnitude unknown until U-001 is resolved",
+  "revalidation_conditions": [
+   "U-001 resolved"
+  ],
+  "dated_notes": [
+   "2026-11-30: Decision O-9 fields added. conversion_basis kept as recorded; superseded by conversion_constant_classification and application_classification."
+  ]
+ },
+ {
+  "transformation_id": "T-003",
+  "from": "quad (1e15 Btu_IT)",
+  "to": "J",
+  "factor": 1.05505585262e+18,
+  "class": "D02",
+  "exact": true,
+  "source_url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+  "note": "Inherits T-002 and U-001. The B.8 quad row carries footnote marker 11; footnote 11 on the footnotes page concerns the kilocalorie, so the marker may be mis-rendered (U-021). Corrected 2026-11-30: factor changed from rounded to exact.",
+  "factor_listed_by_nist": 1.055056e+18,
+  "conversion_basis": "EXACT",
+  "precision": "exact given Btu_IT; quad = 1e15 Btu_IT (B.8 row label)",
+  "nist_reference": {
+   "publication": "NIST Special Publication 811, Guide for the Use of the SI (online Extended Contents)",
+   "edition": "n.a. on page; Appendix B stated to be essentially the same as Appendix B of the 1995 Edition (footnotes page)",
+   "page_dates": "B.8 page created 2016-02-01, updated 2025-08-18",
+   "retrieved": "2026-11-30",
+   "table": "Appendix B.8",
+   "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+   "quoted": "quad (10^15 Btu_IT) → joule: 1.055 056 E+18"
+  },
+  "conversion_constant_classification": "T01_EXACT",
+  "conversion_constant_provenance": "NIST SP 811 B.8 row label 'quad (10^15 Btu_IT)'; footnote marker inconsistency preserved as U-021",
+  "application_classification": "NONE",
+  "accounting_convention_provenance": "n.a. (pure unit conversion; no application step)",
+  "applicable_energy_source": "any",
+  "convention_version_and_effective_dates": "n.a.",
+  "physical_quantities_represented": "energy quantity unchanged; units only",
+  "physical_quantities_excluded": "none",
+  "rounding_uncertainty": "as T-002",
+  "revalidation_conditions": [
+   "U-001 resolved",
+   "U-021 resolved"
+  ],
+  "dated_notes": [
+   "2026-11-30: Decision O-9 fields added. conversion_basis kept as recorded; superseded by conversion_constant_classification and application_classification."
+  ]
+ },
+ {
+  "transformation_id": "T-004",
+  "from": "sector end-use energy (quads)",
+  "to": "energy services / rejected energy (quads)",
+  "factor": {
+   "residential": 0.65,
+   "commercial": 0.65,
+   "industrial": 0.49,
+   "transportation": 0.21
+  },
+  "class": "D04",
+  "exact": false,
+  "source_url": "https://flowcharts.llnl.gov/sites/flowcharts/files/2026-08/energy-2024-united-states.pdf",
+  "note": "LLNL footnote: 'End use efficiency is estimated as 65% for the residential sector, 65% for the commercial sector, 49% for the industrial sector, and 21% for the transportation sector.' The services/rejected split for end-use sectors is therefore an assumed constant, not a measurement (U-003).",
+  "conversion_basis": "MODEL_DERIVED",
+  "nist_reference": null,
+  "conversion_constant_classification": "T03_MODEL_DERIVED",
+  "conversion_constant_provenance": "LLNL 2024 chart footnote (assumed end-use efficiencies)",
+  "application_classification": "T03_MODEL_DERIVED",
+  "accounting_convention_provenance": "n.a.",
+  "applicable_energy_source": "residential, commercial, industrial, transportation end use",
+  "convention_version_and_effective_dates": "2024 chart (LLNL July 2026); earlier editions U-017",
+  "physical_quantities_represented": "sector input split into 'services' and 'rejected' by fixed ratios",
+  "physical_quantities_excluded": "any measured variation in end-use efficiency (U-003)",
+  "rounding_uncertainty": "values printed to 0.01 quad",
+  "revalidation_conditions": [
+   "new LLNL edition",
+   "measured efficiencies located (U-003)"
+  ],
+  "dated_notes": [
+   "2026-11-30: Decision O-9 fields added. conversion_basis kept as recorded; superseded by conversion_constant_classification and application_classification."
+  ]
+ },
+ {
+  "transformation_id": "T-005",
+  "from": "monetary inter-industry transactions (M EUR)",
+  "to": "embodied energy/material per product",
+  "factor": "model",
+  "class": "D04",
+  "exact": false,
+  "source_url": "https://exiobase.eu/about-exiobase/",
+  "note": "Environmentally extended input-output allocation follows monetary flows. Using it imports monetary allocation into physical accounts; must be declared, never a default (proposal §5).",
+  "conversion_basis": "MODEL_DERIVED",
+  "nist_reference": null,
+  "conversion_constant_classification": "T03_MODEL_DERIVED",
+  "conversion_constant_provenance": "EXIOBASE input-output structure (not audited, U-016)",
+  "application_classification": "T03_MODEL_DERIVED",
+  "accounting_convention_provenance": "n.a.",
+  "applicable_energy_source": "all sectors in EXIOBASE",
+  "convention_version_and_effective_dates": "version not fixed (S02-a, U-020)",
+  "physical_quantities_represented": "physical extensions attributed to products along monetary flows",
+  "physical_quantities_excluded": "physical flows not mirrored by monetary transactions (X-006)",
+  "rounding_uncertainty": "n.a.",
+  "revalidation_conditions": [
+   "new EXIOBASE version",
+   "price, exchange-rate or subsidy change between compared years (MR-004)"
+  ],
+  "dated_notes": [
+   "2026-11-30: Decision O-9 fields added. conversion_basis kept as recorded; superseded by conversion_constant_classification and application_classification."
+  ]
+ },
+ {
+  "transformation_id": "T-006",
+  "from": "noncombustible renewable electricity (kWh)",
+  "to": "primary energy (Btu)",
+  "factor": 3412,
+  "class": "D03",
+  "exact": false,
+  "source_url": "https://flowcharts.llnl.gov/sites/flowcharts/files/2026-08/energy-2024-united-states.pdf",
+  "note": "EIA 'captured energy approach' (3,412 Btu/kWh), per LLNL footnote. A convention choice: other primary-energy conventions give different primary totals for the same physical flow (U-002).",
+  "conversion_basis": "UNRESOLVED",
+  "nist_reference": null,
+  "basis_note": "Two layers. The number is the exact kWh→Btu_IT conversion, rounded: 3.6e6 / 1055.05585262 = 3412.14 Btu/kWh (T-001, T-002). Treating that value as the 'primary energy' of wind, solar, hydro and geothermal electricity is an accounting convention chosen by EIA (MR-002), which is neither exact, empirical nor model-derived. Recorded as open decision O-9.",
+  "conversion_constant_classification": "T01_EXACT",
+  "conversion_constant_provenance": "kWh→Btu: T-001 and T-002. 3.6e6 J / 1055.05585262 J = 3412.1416 Btu_IT/kWh; EIA value 3,412 per LLNL footnote. Exact only for Btu_IT; the Btu definition EIA uses is unresolved (U-001)",
+  "application_classification": "T04_CONVENTION",
+  "accounting_convention_provenance": "EIA 'captured energy approach', as reported in the LLNL 2024 chart footnote ('Per the October 2023 methodology update…'). The EIA methodology document itself has not been retrieved (verification obligation V-001)",
+  "applicable_energy_source": "noncombustible renewable electricity generation: hydro, wind, geothermal, solar (per LLNL footnote)",
+  "convention_version_and_effective_dates": "EIA October 2023 methodology update, per LLNL; end date none known; prior convention: 'fossil fuel equivalency approach' (MR-002)",
+  "physical_quantities_represented": "heat content of the electricity generated, as stated in the convention ('the heat content of electricity')",
+  "physical_quantities_excluded": "By the convention's stated definition, energy not converted to electricity is not represented as primary energy. Under the prior fossil-fuel-equivalency convention, the same electricity was represented differently. Which physical quantities that convention represented is not verified here (V-001).",
+  "rounding_uncertainty": "constant: 3,412 vs 3,412.1416 → 0.1416 Btu/kWh, relative 4.15e-5, if Btu_IT applies; otherwise unknown (U-001)",
+  "revalidation_conditions": [
+   "EIA methodology change",
+   "U-001 resolved",
+   "comparison with a source using another primary-energy convention (U-002)"
+  ],
+  "dated_notes": [
+   "2026-11-30: Decision O-9 resolves the earlier conversion_basis UNRESOLVED. The constant is T01_EXACT (with rounding recorded) and the application is T04_CONVENTION. The conversion_basis field is kept as it was recorded."
+  ]
+ }
+]

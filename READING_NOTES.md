@@ -19,3 +19,65 @@ Tensions to resolve. These are recorded, not settled.
 - **EXIOBASE allocates by money.** An input-output table assigns energy and materials to products along monetary transactions between sectors. ChatGPT names it as a first source and in the same notes says "we should not adopt conventional financial allocation as the default." The founding proposal (§5) says "Money must not be substituted directly for energy." Using EXIOBASE would therefore need its monetary allocation registered as a declared transformation, not taken as a neutral input. EXIOBASE 3.9+ also carries a non-commercial CC BY-NC-SA-derived licence ([XIO](https://www.xio-sa.com/exiobase)).
 - **Two decompositions.** ChatGPT's five map layers (physical flows, enabling infrastructure, ecological contributions, financial distribution, dependency relationships) do not line up with the proposal's energy channels E01–E08. Stage 1 also adds "institutional dependencies", which is not one of the five layers. Neither decomposition replaces the other until a mapping is declared.
 - **Attribution.** "Your observation about externalized costs" is ChatGPT's paraphrase. The user's own words are not in the screenshots and are not attributed here.
+
+## 2026-11-30 — GPT work order BAEA-001 (`outside-input/2026-11-30-gpt-work-order-BAEA-001/`)
+
+Written by Perplexity Computer.
+
+- The candidate sources the work order names were located at live URLs for S01–S11 (49 entries; `registers/SOURCE_REGISTER.json`). The work order itself states they were not validated, and this pass checks only that they exist and what their landing pages say.
+- The FRA candidate under S05 resolved to safety data, not energy data (U-012).
+- The work order's own rules are consistent with the earlier EXIOBASE tension (S02: "Distinguish physically measured inputs from monetary-model-derived estimates").
+- The work order's Layers A–G and the proposal's E01–E08 are a third decomposition alongside ChatGPT's five layers. No correspondence has been declared yet; it is recorded as open decision O-6 in `PREREGISTRATION.md`.
+- §13 asks that the proposed structure be reconciled against the existing repository before files are created. Only files with content were created; the rest are listed in the discovery report.
+
+## 2026-11-30 — GPT clarification BAEA-002 (`outside-input/2026-11-30-gpt-clarification-BAEA-002/`)
+
+Written by Perplexity Computer.
+
+| # | Claim (BAEA-002) | Status | Check |
+|---|---|---|---|
+| 1 | "Perplexity identified the EXIOBASE allocation tension and the correspondence gap" | Holds | The ChatGPT-notes entry above, rows under "Tensions to resolve" |
+| 2 | "Initial five dependency map layers" exist as a structure to preserve | Holds | `outside-input/2026-11-30-chatgpt-voice/TRANSCRIPT.md`, IMG_4182; now registered as L5-v1 |
+| 3 | "Licensing verification: NOT PERFORMED" | Holds | Only the Zenodo landing-page statement for EXIOBASE was seen (S02-a); now U-020 |
+| 4 | "EXIOBASE independent audit: NOT PERFORMED" | Holds | No dataset-level audit in pass 1 (U-016) |
+| 5 | "No direct transmission to Perplexity has been performed" | Accurate for GPT; the text reached Perplexity Computer through the originator | PROVENANCE.md in the BAEA-002 folder |
+
+Reconciling §11 against existing contents:
+- The work order §13 list had no physical-expenditure register. One was added (`PHYSICAL_EXPENDITURE_REGISTER.json`) so that each quantity is stored once and referenced by id, which is what §8 and MI08 require.
+- `FINANCIAL_TRANSFER_REGISTER.json` from the §13 list is still not created, because no financial records have been extracted yet. Monetary sources stay in the source register as category B.
+
+## 2026-11-30 — ChatGPT note on conversion types (`outside-input/2026-11-30-chatgpt-conversion-note/`)
+
+Written by Perplexity Computer.
+
+| # | Claim (ChatGPT) | Status | Check |
+|---|---|---|---|
+| 1 | Exact, empirical and model-derived conversions should be kept separate | Partly already present | The denominator classes D02, D03 and D04 cover the same ground for unit pairs, and BAEA-001's own D03 example is fuel volume to energy. What was missing was a per-conversion field. That field is now `conversion_basis` in `TRANSFORMATION_REGISTER.json`. |
+| 2 | "1 kWh = 3.6 MJ" is exact | Holds | NIST SP 811 B.8 boldface (exact) |
+| 3 | Record the NIST publication version | Done, with a limit | The pages state no SP 811 edition. Recorded: page dates (B.8 created 2016-02-01, updated 2025-08-18) and the footnotes page's statement that Appendix B is essentially the 1995 Edition's |
+| 4 | "I haven't independently verified the specific constants" | Accurate for ChatGPT | Perplexity Computer checked the constants against the NIST pages; see below |
+
+Correction found while checking (an error by Perplexity Computer):
+- T-002 and T-003 stored the rounded B.8 factor (1.055 056) and were marked `exact: false`. NIST footnote 9 states the IT Btu is exactly 1.055 055 852 62 kJ. Both entries now store the exact factor and keep the listed rounded value beside it.
+- The Btu variant is still unknown (U-001), so the conversion is exact only once the variant is fixed.
+
+Not fitted:
+- T-006 (3,412 Btu/kWh) is the exact kWh→Btu_IT conversion, rounded (3,412.14). It is used as a primary-energy accounting convention, which is none of the three types. Left UNRESOLVED as O-9.
+
+## 2026-11-30 — Decision O-9 (`decisions/O-9_2026-11-30.md`)
+
+Written by Perplexity Computer.
+
+- The decision's provenance line, "Perplexity identified the classification gap," holds: see the conversion-note entry above (T-006, "Not fitted").
+- The class codes T01–T04 collide visually with the record IDs T-001–T-006. The classes are stored as `T01_EXACT`, `T02_EMPIRICAL`, `T03_MODEL_DERIVED` and `T04_CONVENTION`.
+- U01 and U02 in the decision are the existing U-001 and U-021.
+- The T-006 field `physical_quantities_excluded` is derived from the convention's stated definition as LLNL reports it. It is not drawn from EIA's own document, which has not been retrieved (V-001).
+- No T02_EMPIRICAL transformation exists yet. The first one will come from conditionally convertible pairs such as fuel volume to energy.
+
+## 2026-11-30 — ChatGPT note on verification obligations (`outside-input/2026-11-30-chatgpt-verification-note/`)
+
+Recorded by Perplexity Computer. ChatGPT's statements are checked in that folder's `PROVENANCE.md`.
+- V-002 previously allowed one EIA document to close the Btu question for LLNL as well (U-001's required evidence names EIA only). It now has separate EIA and LLNL checks, and the validator rejects V-002 CLOSED while either is open.
+- V-003 previously named only the PDF. It now requires a PDF-versus-HTML comparison and lists three possible outcomes, none assumed.
+- ChatGPT says U01/U02 were its proposed identifiers. The O-9 text does not say who proposed them; this is recorded as ChatGPT's claim only.
+- ChatGPT states it reviewed screenshots only and did not verify the three underlying sources. Its agreement is not verification of V-001 to V-003.
