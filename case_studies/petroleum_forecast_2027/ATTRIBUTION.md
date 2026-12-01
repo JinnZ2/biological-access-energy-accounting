@@ -31,3 +31,9 @@ Perplexity Computer.
 - Perplexity checked each R15–R19 finding against the code at 482a87e before implementing. That check is the implementer's own, and it is not independent confirmation (R2 §5). R2's statement and Perplexity's check are two AI outputs, so neither confirms the other (R14).
 - New in R2 and attributed to Perplexity as implementation decisions: contract v2, the unknown-bound contract, the evidence-record schema, the migration and its field names, the duplicate-series classification rules, and the R12 correction above. The vocabulary choices are listed for review in `reports/REVIEW_PACKAGE_BAEA-003-R2/VOCABULARY_DECISIONS_FOR_REVIEW.md`.
 - The underlying research material stays in place.
+
+## Note 2026-11-30 (GPT review of R2)
+
+Perplexity Computer. GPT's review of R2 (`outside-input/2026-11-30-gpt-review-BAEA-003-R2/`) states that GPT "can confirm directly from this conversation" that the originator identified the requirements in D §13 and F §19, and that GPT contributed "their formal classifications, register structures and experimental designs". This is recorded as GPT's statement.
+
+GPT also wrote D and F, so the statement comes from the system that produced the attribution, not from an independent source. It does not change the status. D §13 and F §19 remain UNRESOLVED until the originator confirms in their own words. When the originator does confirm, that confirmation will be recorded here as a separate entry. The underlying research material stays.

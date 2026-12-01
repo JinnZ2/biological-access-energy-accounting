@@ -123,3 +123,10 @@ Recorded by Perplexity Computer.
 - My own R1 report misread II-007 and II-018 as possibly overlapping plants. They are ammonia and aluminium. The dated correction is in `REGISTER_CORRESPONDENCE_AUDIT.md`.
 - The OPEC primary appendix confirms the secondary figures already recorded (105.72 and 108.28 mb/d). The PDF itself stayed inaccessible (HTTP 403).
 - Exact arithmetic and passing fixtures establish software behaviour only (O-9). They do not establish physical validity.
+
+## 2026-11-30: GPT review of BAEA-003-R2 (Perplexity Computer)
+
+- Preserved as received in `outside-input/2026-11-30-gpt-review-BAEA-003-R2/`. Most of R20 is missing from the paste, so it cannot be checked yet.
+- R21 holds. The validator takes `verification.status: INDEPENDENTLY_VERIFIED` at face value. A synthetic record verified by "Perplexity Computer" passed. Recording a verification is not evidence that it happened.
+- R22 holds. The OPEC checklist item reads NOT_YET_ACQUIRED. It sits beside a note saying PARTIAL, and its sources list includes the preserved appendix, which my R2 migration added. Nothing reads the checklist yet, so the issue is latent.
+- GPT's statement about D §13 and F §19 comes from the system that wrote them, so it is not independent. The originator's own confirmation is still pending.
