@@ -137,3 +137,12 @@ Recorded by Perplexity Computer.
 - No real-data case: the 55 repeated sheet-code pairs have identical fills, month by month. The only difference is whole-row bold on sheets whose note names shading as the marker.
 - My own R1 note was wrong. Gray shading does run through 2027, from the release month to 2027-12.
 - The corrective pass awaits the originator's authorization (R3 §6).
+
+## 2026-11-30: corrective pass BAEA-003-R3 (Perplexity Computer)
+
+- Building the checklist validator caught my own first design: it treated a reclassification as a conflict, because it carries the same timestamp as the original. A reclassification corrects a reading; it is not a second state at the same moment. The rule now says so and requires a basis.
+- Inspecting all 16 checklist items, not only OPEC, found five more where status text, sources list and manifest disagree. The worst was the Handbook: "ACQUIRED" covered 6 of the 38 documents its own preserved index links.
+- My read-only R20 check misfiled 3etab under the bold/italic note; it declares shading. Corrected beside the check, not in it.
+- Requiring verification events broke four R2 must-accept fixtures, which is intended. It also risked hiding whether R2 must-reject fixtures still failed for their own reasons. Re-running all of them with event-backed evidence showed no R21 failures, so they still do.
+- On 3atab the declared marker (bold/italics) never varies, so a duplicate comparison on it cannot detect a break there. The label says what was compared; whether that is adequate is submitted for review (V-8).
+- An event named "Perplexity Computer" with independent declarations passes. Names are not read, and declarations are not audited. That is the limit of the check, and it is stated as such.

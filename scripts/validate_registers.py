@@ -4,7 +4,7 @@ Fails if: a register is not valid JSON; a source record lacks a §8 field;
 an unknown or unmeasured quantity is stored as 0; a class or status is outside
 its declared vocabulary; a cross-reference points at a missing id.
 """
-import json, math, pathlib, re, sys
+import hashlib, json, math, pathlib, re, sys
 
 R = pathlib.Path(__file__).resolve().parents[1] / "registers"
 SRC_FIELDS = ["source_id", "source_title", "source_url", "publisher", "authors", "publication_date",
@@ -166,7 +166,7 @@ for v in reg.get("verification_obligations", []):
 # independently versioned contract, never from the register being validated (R1 R02, R10).
 import datetime
 CS = R.parent / "case_studies"
-CONTRACT_PATH = R.parent / "contracts" / "BAEA-003_VALIDATION_CONTRACT_v2.json"
+CONTRACT_PATH = R.parent / "contracts" / "BAEA-003_VALIDATION_CONTRACT_v3.json"  # v2 until BAEA-003-R3
 gids = {e["edge_id"] for e in dep.get("edges", [])}
 cs_text = ""
 ID_RE = re.compile(r"^([A-Z]{1,2})-\d{3}$")
@@ -180,6 +180,92 @@ CV = contract.get("vocabularies", {})
 ZS = contract.get("zero_semantics", {})
 ZERO_ST, NULL_ST = set(ZS.get("zero_statuses", [])), set(ZS.get("null_statuses", []))
 QSV = set(CV.get("quantity_status_vocabulary", []))
+
+# Verification events (BAEA-003-R3 R21). An evidence record may claim INDEPENDENTLY_VERIFIED only by pointing to
+# an event record whose declared relationship to the implementation meets the contract's independence rule. The
+# rule reads declared dimensions only; it never looks at a reviewer's name or model label. A structurally valid
+# event does not prove that its declarations are true: they are recorded as DECLARED_NOT_AUDITED.
+VES = contract.get("verification_event_schema", {})
+ve_events, ve_used_sources = {}, []
+ISO_DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+if VES:
+    vp = R.parent / VES.get("register", "registers/VERIFICATION_EVENT_REGISTER.json")
+    try:
+        vreg = json.loads(vp.read_text())
+    except Exception as e:  # noqa: BLE001
+        errors.append(f"verification event register {vp.name}: {e} (R3 R21)"); vreg = {}
+    dims = VES.get("relationship_dimensions", {})
+    for i, ev_ in enumerate(vreg.get("events", []) if isinstance(vreg.get("events", []), list) else []):
+        eid = ev_.get("event_id") if isinstance(ev_, dict) else None
+        where = f"verification event {eid or i}"
+        if not isinstance(ev_, dict) or not re.fullmatch(r"VE-\d{3}", str(eid)):
+            errors.append(f"{where}: needs an event_id VE-NNN (R3 R21)"); continue
+        if eid in ve_events:
+            errors.append(f"{where}: duplicate event_id (R3 R21)"); continue
+        miss = [k for k in VES.get("required_keys", []) if k not in ev_]
+        if miss:
+            errors.append(f"{where}: missing {miss} (R3 R21)"); continue
+        rel = ev_.get("relationship_to_implementation")
+        if not isinstance(rel, dict):
+            errors.append(f"{where}: relationship_to_implementation must be an object of declared dimensions (R3 R21)"); continue
+        for dk in dims:
+            if rel.get(dk) not in VES.get("dimension_values", []):
+                errors.append(f"{where}: relationship dimension {dk} is {rel.get(dk)!r}, not one of {VES.get('dimension_values')} (R3 R21)")
+        if ev_.get("result") not in VES.get("result_vocabulary", []):
+            errors.append(f"{where}: result {ev_.get('result')!r} not in result_vocabulary (R3 R21)")
+        if not (isinstance(ev_.get("date"), str) and ISO_DATE.match(ev_["date"])):
+            errors.append(f"{where}: date must be YYYY-MM-DD (R3 R21)")
+        for k in ("reviewer_or_instrument", "claim_examined", "method", "scope"):
+            if not (isinstance(ev_.get(k), str) and ev_[k].strip()):
+                errors.append(f"{where}: {k} must be non-empty text (R3 R21)")
+        for k in ("exclusions", "unresolved_conditions"):
+            if not isinstance(ev_.get(k), list):
+                errors.append(f"{where}: {k} must be a list (may be empty) (R3 R21)")
+        sv = ev_.get("source_version")
+        if not isinstance(sv, dict) or not isinstance(sv.get("source_ref"), str) or "sha256" not in sv:
+            errors.append(f"{where}: source_version needs source_ref and sha256 (null only with sha256_status NOT_AVAILABLE) (R3 R21)")
+        elif sv.get("sha256") is None and sv.get("sha256_status") != "NOT_AVAILABLE":
+            errors.append(f"{where}: source_version sha256 null without sha256_status NOT_AVAILABLE (R3 R21)")
+        else:
+            ve_used_sources.append((eid, sv))
+        vr = ev_.get("verification_record")
+        if not isinstance(vr, dict) or not isinstance(vr.get("path"), str) or not isinstance(vr.get("sha256"), str):
+            errors.append(f"{where}: verification_record needs path and sha256 of the preserved record (R3 R21)")
+        else:
+            fp_ = (R.parent / vr["path"])
+            if not fp_.is_file():
+                errors.append(f"{where}: preserved verification record {vr['path']} not found (R3 R21)")
+            elif hashlib.sha256(fp_.read_bytes()).hexdigest() != vr["sha256"]:
+                errors.append(f"{where}: preserved verification record {vr['path']} does not match its sha256 (R3 R21)")
+        ve_events[eid] = ev_
+
+def event_independent(ev_):
+    """Declared independence per the contract rule; (True, '') or (False, reason). Names are never read."""
+    rel = ev_.get("relationship_to_implementation") or {}
+    bad = [f"{k}={rel.get(k)}" for k, want in VES.get("independence_rule", {}).items() if rel.get(k) != want]
+    return (not bad, "declared relationship does not meet the independence rule: " + ", ".join(bad) if bad else "")
+
+def event_supports(r):
+    """Does the evidence record's INDEPENDENTLY_VERIFIED rest on a resolvable, matching, independent event? (R3 R21)"""
+    v = r.get("verification") or {}
+    ref = v.get("event_ref")
+    if not VES:
+        return True, ""
+    if not isinstance(ref, str) or ref not in ve_events:
+        return False, f"event_ref {ref!r} does not resolve to a verification event"
+    ev_ = ve_events[ref]
+    ok, why = event_independent(ev_)
+    if not ok:
+        return False, f"{ref}: {why}"
+    if ev_.get("result") != "CONFIRMED":
+        return False, f"{ref}: result {ev_.get('result')}, not CONFIRMED"
+    for a, b, lab in ((ev_.get("claim_examined"), r.get("supported_claim"), "claim_examined differs from supported_claim"),
+                      ((ev_.get("source_version") or {}).get("source_ref"), r.get("source_ref"), "source_version.source_ref differs from source_ref"),
+                      (ev_.get("reviewer_or_instrument"), v.get("verified_by"), "reviewer_or_instrument differs from verified_by"),
+                      (ev_.get("date"), v.get("date"), "date differs from verification date")):
+        if a != b:
+            return False, f"{ref}: {lab}"
+    return True, ""
 
 def walk(o, path, f):
     """Probability fields and zero/unknown semantics (R01)."""
@@ -248,6 +334,128 @@ def as_list(v):
     return v if isinstance(v, list) else [v] if isinstance(v, str) else []
 
 src_ids = {s.get("source_id") for s in src}
+all_sources_seen, manifest_sha = set(src_ids), {}
+
+# Acquisition checklist (BAEA-003-R3 R22). The original free-text status is kept and never rewritten. Status
+# events, acquisition scope, outstanding requirements and an effective status at a declared time sit beside it.
+ACS = contract.get("acquisition_checklist_schema", {})
+
+def computed_effective(statuses):
+    s_ = set(statuses)
+    if not s_:
+        return None
+    for cond, out in ACS.get("effective_status_derivation", []):
+        if cond == "ANY_CONFLICTING" and "CONFLICTING" in s_: return out
+        if cond == "ALL_ACQUIRED_PRESERVED" and s_ == {"ACQUIRED_PRESERVED"}: return out
+        if cond == "ANY_ACQUIRED_PRESERVED" and "ACQUIRED_PRESERVED" in s_: return out
+        if cond == "ANY_ACCESSED_NOT_PRESERVED" and "ACCESSED_NOT_PRESERVED" in s_: return out
+        if cond == "ALL_NOT_FOUND_IN_SEARCHED_SOURCES" and s_ == {"NOT_FOUND_IN_SEARCHED_SOURCES"}: return out
+        if cond == "ANY_UNRESOLVED" and "UNRESOLVED" in s_: return out
+        if cond == "OTHERWISE": return out
+    return None
+
+def check_checklist(cs_name, raw, manifest, web_declared, key):
+    items = raw.get(key)
+    if not isinstance(items, list) or not items:
+        errors.append(f"{cs_name}: manifest {key} missing or empty (R3 R22)"); return
+    EVS, CPS = set(CV.get("acquisition_effective_status_vocabulary", [])), set(CV.get("acquisition_component_status_vocabulary", []))
+    seen_ids = set()
+    for n, it in enumerate(items):
+        iid = it.get("item_id") if isinstance(it, dict) else None
+        w = f"{cs_name} checklist {iid or n}"
+        if not isinstance(it, dict):
+            errors.append(f"{w}: not an object (R3 R22)"); continue
+        miss = [k for k in ACS.get("required_keys", []) if k not in it]
+        if miss:
+            errors.append(f"{w}: missing {miss}; the effective status is not retrievable (R3 R22)"); continue
+        if iid in seen_ids:
+            errors.append(f"{w}: duplicate item_id (R3 R22)")
+        seen_ids.add(iid)
+        evs = it["status_events"]
+        if not isinstance(evs, list) or not evs or not all(isinstance(e, dict) for e in evs):
+            errors.append(f"{w}: status_events must be a non-empty list of objects (R3 R22)"); continue
+        first = evs[0]
+        if first.get("kind") != "ORIGINAL_RECORD" or first.get("recorded_status_text") != it.get("status"):
+            errors.append(f"{w}: first status event must be ORIGINAL_RECORD with recorded_status_text equal to the preserved status; the original status must not be overwritten (R3 R22)")
+        prev, prev_at, conflict = None, None, False
+        for e in evs:
+            st, at = e.get("status"), e.get("at")
+            if st not in EVS:
+                errors.append(f"{w}: event {e.get('event_seq')} status {st!r} not in acquisition_effective_status_vocabulary (R3 R22)")
+            if e.get("kind") not in CV.get("acquisition_event_kind_vocabulary", []):
+                errors.append(f"{w}: event {e.get('event_seq')} kind {e.get('kind')!r} not in acquisition_event_kind_vocabulary (R3 R22)")
+            try:
+                t = datetime.datetime.fromisoformat(str(at).replace("Z", "+00:00"))
+            except ValueError:
+                errors.append(f"{w}: event {e.get('event_seq')} at {at!r} is not an ISO timestamp (R3 R22)"); t = None
+            if t and prev_at:
+                if t < prev_at:
+                    errors.append(f"{w}: status events out of time order at event {e.get('event_seq')} (R3 R22)")
+                elif t == prev_at and st != prev and e.get("kind") != "RECLASSIFICATION":
+                    conflict = True
+            if e.get("kind") == "RECLASSIFICATION" and not str(e.get("basis") or "").strip():
+                errors.append(f"{w}: RECLASSIFICATION event {e.get('event_seq')} without a basis (R3 R22)")
+            if prev is not None and st != prev:
+                te = e.get("transition_evidence")
+                if not isinstance(te, list) or not te:
+                    errors.append(f"{w}: transition {prev} -> {st} at event {e.get('event_seq')} without transition_evidence (R3 R22)")
+                else:
+                    for x in te:
+                        if x not in manifest and x not in web_declared and x not in src_ids:
+                            errors.append(f"{w}: transition_evidence {x!r} does not resolve to a source (R3 R22)")
+            prev, prev_at = st, t or prev_at
+        last = evs[-1]
+        eff = it["effective_status"]
+        if not isinstance(eff, dict) or eff.get("status") != last.get("status") or eff.get("as_of") != last.get("at") or eff.get("as_of_event_seq") != last.get("event_seq"):
+            errors.append(f"{w}: effective_status must equal the last status event (status, as_of, as_of_event_seq) (R3 R22)")
+        if conflict and (eff or {}).get("status") != "CONFLICTING_UNRESOLVED":
+            errors.append(f"{w}: status events at the same time disagree; effective status must be CONFLICTING_UNRESOLVED (R3 R22)")
+        comps = (it["acquisition_scope"] or {}).get("components") if isinstance(it["acquisition_scope"], dict) else None
+        if not isinstance(comps, list) or not comps:
+            errors.append(f"{w}: acquisition_scope.components must be a non-empty list (R3 R22)"); continue
+        named = set()
+        for c in comps:
+            cst, cn = c.get("status"), c.get("component")
+            if cst not in CPS:
+                errors.append(f"{w}: component {cn!r} status {cst!r} not in acquisition_component_status_vocabulary (R3 R22)"); continue
+            srcs = c.get("sources", [])
+            if not isinstance(srcs, list):
+                errors.append(f"{w}: component {cn!r} sources must be a list (R3 R22)"); srcs = []
+            named.update(x for x in srcs if isinstance(x, str))
+            ss = c.get("sources_searched")
+            if isinstance(ss, list):
+                named.update(x for x in ss if isinstance(x, str))
+            if cst == "ACQUIRED_PRESERVED":
+                if not srcs or any(not (manifest.get(x) or {}).get("preserved_file") for x in srcs):
+                    errors.append(f"{w}: component {cn!r} ACQUIRED_PRESERVED needs manifest sources with a preserved file (R3 R22)")
+            elif cst == "ACCESSED_NOT_PRESERVED":
+                if not srcs or any(x not in web_declared for x in srcs):
+                    errors.append(f"{w}: component {cn!r} ACCESSED_NOT_PRESERVED needs declared web sources (R3 R22)")
+            elif cst == "NOT_FOUND_IN_SEARCHED_SOURCES":
+                if not ((isinstance(ss, list) and ss) or ss == "NOT_RECORDED"):
+                    errors.append(f"{w}: component {cn!r} NOT_FOUND_IN_SEARCHED_SOURCES needs sources_searched (a list, or NOT_RECORDED) (R3 R22)")
+                elif isinstance(ss, list) and any(x not in manifest and x not in web_declared for x in ss):
+                    errors.append(f"{w}: component {cn!r} sources_searched does not resolve (R3 R22)")
+                if srcs:
+                    errors.append(f"{w}: component {cn!r} is not found but lists acquired sources (R3 R22)")
+            elif cst in ("NOT_ACQUIRED", "INACCESSIBLE") and srcs:
+                errors.append(f"{w}: component {cn!r} {cst} lists acquired sources (R3 R22)")
+            if cst == "INACCESSIBLE" and not str(c.get("access_attempt") or "").strip():
+                errors.append(f"{w}: component {cn!r} INACCESSIBLE without access_attempt (R3 R22)")
+            if cst in ("UNRESOLVED", "CONFLICTING") and not str(c.get("note") or "").strip():
+                errors.append(f"{w}: component {cn!r} {cst} without a note stating what is unresolved (R3 R22)")
+        want = computed_effective([c.get("status") for c in comps])
+        if conflict:
+            want = "CONFLICTING_UNRESOLVED"
+        if (eff or {}).get("status") != want:
+            errors.append(f"{w}: effective status {(eff or {}).get('status')} but components give {want}; partial acquisition must not be promoted (R3 R22)")
+        outst = [c.get("component") for c in comps if c.get("status") != "ACQUIRED_PRESERVED"]
+        if it["outstanding_requirements"] != outst:
+            errors.append(f"{w}: outstanding_requirements must list every component not ACQUIRED_PRESERVED, in order: {outst} (R3 R22)")
+        lost = [x for x in it.get("sources", []) if x not in named]
+        if lost:
+            errors.append(f"{w}: original sources {lost} are not placed in any component (R3 R22)")
+
 for cs_name, spec in contract.get("case_studies", {}).items():
     cdir = CS / cs_name
     if not cdir.exists():
@@ -270,8 +478,10 @@ for cs_name, spec in contract.get("case_studies", {}).items():
         cs_text += fp.read_text()
     manifest = {}
     mp = cdir / "SOURCE_MANIFEST.json"
+    manifest_raw = {}
     if mp.exists():
-        manifest = {s["source_id"]: s for s in json.loads(mp.read_text()).get("sources", [])}
+        manifest_raw = json.loads(mp.read_text())
+        manifest = {s["source_id"]: s for s in manifest_raw.get("sources", [])}
     sums = cdir / spec.get("manifest_checksums", "evidence/original/SHA256SUMS")
     if manifest and sums.exists():
         listed = {}
@@ -348,6 +558,9 @@ for cs_name, spec in contract.get("case_studies", {}).items():
         elif (web_declared[ct["source_ref"]][1].get("corresponds_to") or {}).get("source_ref") != sid:
             errors.append(f"{fname_}: web source {sid} corresponds_to {ct['source_ref']}, which does not point back (R2 R11)")
     all_src = src_ids | set(manifest) | set(web_declared)
+    all_sources_seen.update(all_src); manifest_sha.update({k: v.get("sha256") for k, v in manifest.items()})
+    if spec.get("acquisition_checklist"):
+        check_checklist(cs_name, manifest_raw, manifest, web_declared, spec["acquisition_checklist"])
     cs_ids = set(declared)
     prefixes = {rs["id_prefix"] for rs in spec.get("registers", {}).values()}
 
@@ -482,6 +695,12 @@ for cs_name, spec in contract.get("case_studies", {}).items():
                 errors.append(f"{where}: evidence[{i}] verification must be an object with {EV_VKEYS} (R2 R16)"); continue
             if ver.get("status") not in CV.get("evidence_verification_vocabulary", []):
                 errors.append(f"{where}: evidence[{i}] verification status {ver.get('status')} not in vocabulary (R2 R16)")
+            if ver.get("status") == "INDEPENDENTLY_VERIFIED":
+                ok_, why_ = event_supports(r)
+                if not ok_:
+                    errors.append(f"{where}: evidence[{i}] INDEPENDENTLY_VERIFIED is not backed by an independent verification event: {why_} (R3 R21)")
+            elif "event_ref" in ver and ver["event_ref"] not in ve_events:
+                errors.append(f"{where}: evidence[{i}] event_ref {ver['event_ref']!r} does not resolve (R3 R21)")
             if r.get("correspondence") == "SUPPORTS" and not supports(r):
                 errors.append(f"{where}: evidence[{i}] SUPPORTS without locator, supported_claim, applicable_boundary and an accessible source (R2 R16)")
             out.append(r)
@@ -495,7 +714,8 @@ for cs_name, spec in contract.get("case_studies", {}).items():
 
     def independently_verified(r):
         v = r.get("verification") or {}
-        return supports(r) and v.get("status") == "INDEPENDENTLY_VERIFIED" and all(str(v.get(k) or "").strip() for k in ("verified_by", "date", "method"))
+        return (supports(r) and v.get("status") == "INDEPENDENTLY_VERIFIED" and all(str(v.get(k) or "").strip() for k in ("verified_by", "date", "method"))
+                and event_supports(r)[0])  # BAEA-003-R3 R21
 
     def has_support(recs):
         return any(supports(r) for r in recs)
@@ -719,6 +939,12 @@ for cs_name, spec in contract.get("case_studies", {}).items():
     top_text = "".join(p_.read_text() for p_ in sorted(R.glob("*.json")))
     for ref in set(re.findall(r"\b(?:" + "|".join(sorted(prefixes)) + r")-\d{3}\b", cs_text + top_text)) - cs_ids:
         errors.append(f"dangling case-study reference {ref}")
+for eid, sv in ve_used_sources:  # BAEA-003-R3 R21: the event's source and version must resolve
+    if sv["source_ref"] not in all_sources_seen:
+        errors.append(f"verification event {eid}: source_version.source_ref {sv['source_ref']} does not resolve (R3 R21)")
+    elif manifest_sha.get(sv["source_ref"]) and sv.get("sha256") != manifest_sha[sv["source_ref"]]:
+        errors.append(f"verification event {eid}: source_version.sha256 differs from the manifest checksum of {sv['source_ref']} (R3 R21)")
+n_declared = sum(1 for e in ve_events.values() if event_independent(e)[0])
 for d_ in sorted(p for p in CS.glob("*") if p.is_dir()) if CS.exists() else []:
     if d_.name not in contract.get("case_studies", {}):
         errors.append(f"case study {d_.name} is not in the validation contract (R1 R10)")
@@ -733,5 +959,6 @@ for ref in set(re.findall(r"\bT-\d{3}\b", text)) - tids:
 
 for e in errors:
     print("FAIL", e)
-print(f"{len(errors)} problem(s); {len(src)} sources, {len(uids)} unknowns, {len(tids)} transformations")
+print(f"{len(errors)} problem(s); {len(src)} sources, {len(uids)} unknowns, {len(tids)} transformations; "
+      f"{len(ve_events)} verification events, {n_declared} declaring independence (declarations not audited, R3 R21)")
 sys.exit(1 if errors else 0)

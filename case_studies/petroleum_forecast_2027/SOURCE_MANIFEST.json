@@ -285,7 +285,49 @@
    "sources": [
     "STEO-2026-11-PDF",
     "STEO-2026-11-XLSX"
-   ]
+   ],
+   "item_id": "ACQ-01",
+   "status_events": [
+    {
+     "event_seq": 1,
+     "kind": "ORIGINAL_RECORD",
+     "at": "2026-11-30T23:41:33Z",
+     "recorded_at": "2026-11-30 (e00efe5, BAEA-003)",
+     "status": "ACQUIRED",
+     "transition_evidence": [],
+     "work_order": "BAEA-003",
+     "basis": "Text reads ACQUIRED.",
+     "classified_by": "Perplexity Computer (implementer; not independent)",
+     "recorded_status_text": "ACQUIRED"
+    }
+   ],
+   "effective_status": {
+    "status": "ACQUIRED",
+    "as_of": "2026-11-30T23:41:33Z",
+    "as_of_event_seq": 1,
+    "declared_in": "2026-11-30 (BAEA-003-R3)",
+    "note": "Effective at as_of. The original status above is kept as written."
+   },
+   "acquisition_scope": {
+    "declared_scope": "The November 2026 STEO report and its data workbook.",
+    "components": [
+     {
+      "component": "November 2026 STEO report",
+      "status": "ACQUIRED_PRESERVED",
+      "sources": [
+       "STEO-2026-11-PDF"
+      ]
+     },
+     {
+      "component": "November 2026 STEO data tables",
+      "status": "ACQUIRED_PRESERVED",
+      "sources": [
+       "STEO-2026-11-XLSX"
+      ]
+     }
+    ]
+   },
+   "outstanding_requirements": []
   },
   {
    "item": "Historical forecast revisions",
@@ -293,6 +335,73 @@
    "sources": [
     "STEO-2026-01-XLSX",
     "STEO-2026-10-PDF"
+   ],
+   "item_id": "ACQ-02",
+   "status_events": [
+    {
+     "event_seq": 1,
+     "kind": "ORIGINAL_RECORD",
+     "at": "2026-11-30T23:41:33Z",
+     "recorded_at": "2026-11-30 (e00efe5, BAEA-003)",
+     "status": "PARTIALLY_ACQUIRED",
+     "transition_evidence": [],
+     "work_order": "BAEA-003",
+     "basis": "Text reads PARTIAL.",
+     "classified_by": "Perplexity Computer (implementer; not independent)",
+     "recorded_status_text": "PARTIAL: all 2026 base workbooks Jan-Nov and the October PDF acquired; earlier years not acquired"
+    }
+   ],
+   "effective_status": {
+    "status": "PARTIALLY_ACQUIRED",
+    "as_of": "2026-11-30T23:41:33Z",
+    "as_of_event_seq": 1,
+    "declared_in": "2026-11-30 (BAEA-003-R3)",
+    "note": "Effective at as_of. The original status above is kept as written."
+   },
+   "acquisition_scope": {
+    "declared_scope": "Earlier STEO vintages needed to trace revisions to the 2027 forecast.",
+    "components": [
+     {
+      "component": "2026 base workbooks, January to November",
+      "status": "ACQUIRED_PRESERVED",
+      "sources": [
+       "STEO-2026-01-XLSX",
+       "STEO-2026-02-XLSX",
+       "STEO-2026-03-XLSX",
+       "STEO-2026-04-XLSX",
+       "STEO-2026-05-XLSX",
+       "STEO-2026-06-XLSX",
+       "STEO-2026-07-XLSX",
+       "STEO-2026-08-XLSX",
+       "STEO-2026-09-XLSX",
+       "STEO-2026-10-XLSX",
+       "STEO-2026-11-XLSX"
+      ],
+      "note": "Of the eleven workbooks, the original sources list names only STEO-2026-01-XLSX, although the status text says all eleven were acquired. All eleven are in the manifest with preserved files."
+     },
+     {
+      "component": "October 2026 STEO report",
+      "status": "ACQUIRED_PRESERVED",
+      "sources": [
+       "STEO-2026-10-PDF"
+      ]
+     },
+     {
+      "component": "2026 STEO report texts other than October and November",
+      "status": "NOT_ACQUIRED",
+      "sources": [],
+      "note": "Not named in the original status; recorded because stated causes of revisions come from report text."
+     },
+     {
+      "component": "STEO vintages before 2026",
+      "status": "NOT_ACQUIRED",
+      "sources": []
+     }
+    ]
+   },
+   "outstanding_requirements": [
+    "2026 STEO report texts other than October and November",
+    "STEO vintages before 2026"
    ]
   },
   {
@@ -300,6 +409,74 @@
    "status": "ACQUIRED (index page and six STIFS module documents)",
    "sources": [
     "HB-INDEX"
+   ],
+   "item_id": "ACQ-03",
+   "status_events": [
+    {
+     "event_seq": 1,
+     "kind": "ORIGINAL_RECORD",
+     "at": "2026-11-30T23:41:33Z",
+     "recorded_at": "2026-11-30 (e00efe5, BAEA-003)",
+     "status": "ACQUIRED",
+     "transition_evidence": [],
+     "work_order": "BAEA-003",
+     "basis": "Text reads ACQUIRED, qualified as the index page and six STIFS module documents.",
+     "classified_by": "Perplexity Computer (implementer; not independent)",
+     "recorded_status_text": "ACQUIRED (index page and six STIFS module documents)"
+    },
+    {
+     "event_seq": 2,
+     "kind": "RECLASSIFICATION",
+     "at": "2026-11-30T23:41:33Z",
+     "recorded_at": "2026-11-30 (BAEA-003-R3)",
+     "status": "PARTIALLY_ACQUIRED",
+     "transition_evidence": [
+      "HB-INDEX"
+     ],
+     "work_order": "BAEA-003-R3",
+     "classified_by": "Perplexity Computer (implementer; not independent)",
+     "basis": "The preserved index page links 38 PDF documents. Six are preserved. ACQUIRED described the six, not the Handbook. No new source was obtained; the record is reclassified, effective from when it was made."
+    }
+   ],
+   "effective_status": {
+    "status": "PARTIALLY_ACQUIRED",
+    "as_of": "2026-11-30T23:41:33Z",
+    "as_of_event_seq": 2,
+    "declared_in": "2026-11-30 (BAEA-003-R3)",
+    "note": "Effective at as_of. The original status above is kept as written."
+   },
+   "acquisition_scope": {
+    "declared_scope": "The Handbook of Energy Modeling Methods as listed on the preserved index page (38 linked PDF documents).",
+    "components": [
+     {
+      "component": "Handbook index page",
+      "status": "ACQUIRED_PRESERVED",
+      "sources": [
+       "HB-INDEX"
+      ]
+     },
+     {
+      "component": "Six STIFS module documents named in the original status",
+      "status": "ACQUIRED_PRESERVED",
+      "sources": [
+       "HB-OVERVIEW",
+       "HB-INTL-SUPPLY",
+       "HB-CRUDE-PRICE",
+       "HB-REFINING",
+       "HB-BIOFUELS",
+       "HB-HGL"
+      ]
+     },
+     {
+      "component": "The other 32 PDF documents linked from the preserved index page",
+      "status": "NOT_ACQUIRED",
+      "sources": [],
+      "note": "Includes the STEO jet fuel, motor gasoline, petroleum product price and macroeconomic modules and the Part B methods sections. Whether each is needed for this case study is not assessed here."
+     }
+    ]
+   },
+   "outstanding_requirements": [
+    "The other 32 PDF documents linked from the preserved index page"
    ]
   },
   {
@@ -308,6 +485,58 @@
    "sources": [
     "HB-INTL-SUPPLY",
     "HB-CRUDE-PRICE"
+   ],
+   "item_id": "ACQ-04",
+   "status_events": [
+    {
+     "event_seq": 1,
+     "kind": "ORIGINAL_RECORD",
+     "at": "2026-11-30T23:41:33Z",
+     "recorded_at": "2026-11-30 (e00efe5, BAEA-003)",
+     "status": "PARTIALLY_ACQUIRED",
+     "transition_evidence": [],
+     "work_order": "BAEA-003",
+     "basis": "Text reads PARTIAL.",
+     "classified_by": "Perplexity Computer (implementer; not independent)",
+     "recorded_status_text": "PARTIAL: international supply (2023) and price-section summary (2020); no U.S. crude production module documentation found in the retrieved index"
+    }
+   ],
+   "effective_status": {
+    "status": "PARTIALLY_ACQUIRED",
+    "as_of": "2026-11-30T23:41:33Z",
+    "as_of_event_seq": 1,
+    "declared_in": "2026-11-30 (BAEA-003-R3)",
+    "note": "Effective at as_of. The original status above is kept as written."
+   },
+   "acquisition_scope": {
+    "declared_scope": "Documentation of the models producing the petroleum production forecast.",
+    "components": [
+     {
+      "component": "International supply documentation (2023)",
+      "status": "ACQUIRED_PRESERVED",
+      "sources": [
+       "HB-INTL-SUPPLY"
+      ]
+     },
+     {
+      "component": "Price-section summary (2020)",
+      "status": "ACQUIRED_PRESERVED",
+      "sources": [
+       "HB-CRUDE-PRICE"
+      ]
+     },
+     {
+      "component": "U.S. crude oil production module documentation",
+      "status": "NOT_FOUND_IN_SEARCHED_SOURCES",
+      "sources": [],
+      "sources_searched": [
+       "HB-INDEX"
+      ]
+     }
+    ]
+   },
+   "outstanding_requirements": [
+    "U.S. crude oil production module documentation"
    ]
   },
   {
@@ -317,17 +546,164 @@
     "HB-INTL-SUPPLY",
     "HB-CRUDE-PRICE",
     "HB-OVERVIEW"
+   ],
+   "item_id": "ACQ-05",
+   "status_events": [
+    {
+     "event_seq": 1,
+     "kind": "ORIGINAL_RECORD",
+     "at": "2026-11-30T23:41:33Z",
+     "recorded_at": "2026-11-30 (e00efe5, BAEA-003)",
+     "status": "PARTIALLY_ACQUIRED",
+     "transition_evidence": [],
+     "work_order": "BAEA-003",
+     "basis": "Text reads PARTIAL.",
+     "classified_by": "Perplexity Computer (implementer; not independent)",
+     "recorded_status_text": "PARTIAL: supply documented; GSTOM demand documented only as a summary in HB-CRUDE-PRICE \u00a75.1; HB-OVERVIEW says GSTOM documentation will be released separately"
+    }
+   ],
+   "effective_status": {
+    "status": "PARTIALLY_ACQUIRED",
+    "as_of": "2026-11-30T23:41:33Z",
+    "as_of_event_seq": 1,
+    "declared_in": "2026-11-30 (BAEA-003-R3)",
+    "note": "Effective at as_of. The original status above is kept as written."
+   },
+   "acquisition_scope": {
+    "declared_scope": "Documentation of the international supply model and the GSTOM demand model.",
+    "components": [
+     {
+      "component": "International supply documentation",
+      "status": "ACQUIRED_PRESERVED",
+      "sources": [
+       "HB-INTL-SUPPLY"
+      ]
+     },
+     {
+      "component": "GSTOM demand summary (HB-CRUDE-PRICE section 5.1)",
+      "status": "ACQUIRED_PRESERVED",
+      "sources": [
+       "HB-CRUDE-PRICE"
+      ]
+     },
+     {
+      "component": "Full GSTOM documentation",
+      "status": "NOT_FOUND_IN_SEARCHED_SOURCES",
+      "sources": [],
+      "sources_searched": [
+       "HB-INDEX",
+       "HB-OVERVIEW"
+      ],
+      "note": "HB-OVERVIEW says GSTOM documentation will be released separately."
+     }
+    ]
+   },
+   "outstanding_requirements": [
+    "Full GSTOM documentation"
    ]
   },
   {
    "item": "Regression equations and coefficients",
    "status": "NOT_OBTAINED: documents name independent variables; no coefficients found for GSTOM",
-   "sources": []
+   "sources": [],
+   "item_id": "ACQ-06",
+   "status_events": [
+    {
+     "event_seq": 1,
+     "kind": "ORIGINAL_RECORD",
+     "at": "2026-11-30T23:41:33Z",
+     "recorded_at": "2026-11-30 (e00efe5, BAEA-003)",
+     "status": "NOT_ACQUIRED",
+     "transition_evidence": [],
+     "work_order": "BAEA-003",
+     "basis": "Text reads NOT_OBTAINED.",
+     "classified_by": "Perplexity Computer (implementer; not independent)",
+     "recorded_status_text": "NOT_OBTAINED: documents name independent variables; no coefficients found for GSTOM"
+    },
+    {
+     "event_seq": 2,
+     "kind": "RECLASSIFICATION",
+     "at": "2026-11-30T23:41:33Z",
+     "recorded_at": "2026-11-30 (BAEA-003-R3)",
+     "status": "UNRESOLVED",
+     "transition_evidence": [
+      "HB-INDEX"
+     ],
+     "work_order": "BAEA-003-R3",
+     "classified_by": "Perplexity Computer (implementer; not independent)",
+     "basis": "The original text says documents name the independent variables, which is partial content, but it does not record which documents. Until that is traced, whether the equations were partly obtained is UNRESOLVED. HB-INDEX is cited as the record of the documents retrieved, not as the location of the variables."
+    }
+   ],
+   "effective_status": {
+    "status": "UNRESOLVED",
+    "as_of": "2026-11-30T23:41:33Z",
+    "as_of_event_seq": 2,
+    "declared_in": "2026-11-30 (BAEA-003-R3)",
+    "note": "Effective at as_of. The original status above is kept as written."
+   },
+   "acquisition_scope": {
+    "declared_scope": "Regression equations (functional form and independent variables) and their coefficients.",
+    "components": [
+     {
+      "component": "Regression equations: functional form and independent variables",
+      "status": "UNRESOLVED",
+      "sources": [],
+      "note": "The original status says documents name the independent variables but does not say which documents. Not traced in this pass."
+     },
+     {
+      "component": "Regression coefficients (GSTOM)",
+      "status": "NOT_FOUND_IN_SEARCHED_SOURCES",
+      "sources": [],
+      "sources_searched": "NOT_RECORDED"
+     }
+    ]
+   },
+   "outstanding_requirements": [
+    "Regression equations: functional form and independent variables",
+    "Regression coefficients (GSTOM)"
+   ]
   },
   {
    "item": "Historical calibration periods",
    "status": "NOT_OBTAINED: NOT_FOUND_IN_RETRIEVED_DOCUMENTS (absence of disclosure is not evidence of absence)",
-   "sources": []
+   "sources": [],
+   "item_id": "ACQ-07",
+   "status_events": [
+    {
+     "event_seq": 1,
+     "kind": "ORIGINAL_RECORD",
+     "at": "2026-11-30T23:41:33Z",
+     "recorded_at": "2026-11-30 (e00efe5, BAEA-003)",
+     "status": "NOT_FOUND_IN_SEARCHED_SOURCES",
+     "transition_evidence": [],
+     "work_order": "BAEA-003",
+     "basis": "Text reads NOT_OBTAINED: NOT_FOUND_IN_RETRIEVED_DOCUMENTS.",
+     "classified_by": "Perplexity Computer (implementer; not independent)",
+     "recorded_status_text": "NOT_OBTAINED: NOT_FOUND_IN_RETRIEVED_DOCUMENTS (absence of disclosure is not evidence of absence)"
+    }
+   ],
+   "effective_status": {
+    "status": "NOT_FOUND_IN_SEARCHED_SOURCES",
+    "as_of": "2026-11-30T23:41:33Z",
+    "as_of_event_seq": 1,
+    "declared_in": "2026-11-30 (BAEA-003-R3)",
+    "note": "Effective at as_of. The original status above is kept as written."
+   },
+   "acquisition_scope": {
+    "declared_scope": "Calibration periods of the forecast's estimated relationships.",
+    "components": [
+     {
+      "component": "Calibration periods",
+      "status": "NOT_FOUND_IN_SEARCHED_SOURCES",
+      "sources": [],
+      "sources_searched": "NOT_RECORDED",
+      "note": "The original says 'retrieved documents' without listing them. Absence of disclosure is not evidence of absence."
+     }
+    ]
+   },
+   "outstanding_requirements": [
+    "Calibration periods"
+   ]
   },
   {
    "item": "Externally supplied variables",
@@ -335,6 +711,49 @@
    "sources": [
     "HB-CRUDE-PRICE",
     "STEO-2026-11-PDF"
+   ],
+   "item_id": "ACQ-08",
+   "status_events": [
+    {
+     "event_seq": 1,
+     "kind": "ORIGINAL_RECORD",
+     "at": "2026-11-30T23:41:33Z",
+     "recorded_at": "2026-11-30 (e00efe5, BAEA-003)",
+     "status": "PARTIALLY_ACQUIRED",
+     "transition_evidence": [],
+     "work_order": "BAEA-003",
+     "basis": "Text reads PARTIAL.",
+     "classified_by": "Perplexity Computer (implementer; not independent)",
+     "recorded_status_text": "PARTIAL: Oxford Economics international GDP, S&P Global U.S. macro model, Vortexa ship tracking, Refinitiv prices, commercial data providers named; values not obtained"
+    }
+   ],
+   "effective_status": {
+    "status": "PARTIALLY_ACQUIRED",
+    "as_of": "2026-11-30T23:41:33Z",
+    "as_of_event_seq": 1,
+    "declared_in": "2026-11-30 (BAEA-003-R3)",
+    "note": "Effective at as_of. The original status above is kept as written."
+   },
+   "acquisition_scope": {
+    "declared_scope": "The externally supplied inputs: who supplies them and their values.",
+    "components": [
+     {
+      "component": "Names of external data providers",
+      "status": "ACQUIRED_PRESERVED",
+      "sources": [
+       "HB-CRUDE-PRICE",
+       "STEO-2026-11-PDF"
+      ]
+     },
+     {
+      "component": "Values of the externally supplied variables",
+      "status": "NOT_ACQUIRED",
+      "sources": []
+     }
+    ]
+   },
+   "outstanding_requirements": [
+    "Values of the externally supplied variables"
    ]
   },
   {
@@ -343,6 +762,49 @@
    "sources": [
     "HB-OVERVIEW",
     "HB-INTL-SUPPLY"
+   ],
+   "item_id": "ACQ-09",
+   "status_events": [
+    {
+     "event_seq": 1,
+     "kind": "ORIGINAL_RECORD",
+     "at": "2026-11-30T23:41:33Z",
+     "recorded_at": "2026-11-30 (e00efe5, BAEA-003)",
+     "status": "PARTIALLY_ACQUIRED",
+     "transition_evidence": [],
+     "work_order": "BAEA-003",
+     "basis": "Text reads EXISTENCE_DOCUMENTED, VALUES_NOT_OBTAINED: one part obtained, one not.",
+     "classified_by": "Perplexity Computer (implementer; not independent)",
+     "recorded_status_text": "EXISTENCE_DOCUMENTED, VALUES_NOT_OBTAINED: add factors stored in an Eviews database (HB-OVERVIEW); analyst judgment in GSTOM supply, OPEC, price"
+    }
+   ],
+   "effective_status": {
+    "status": "PARTIALLY_ACQUIRED",
+    "as_of": "2026-11-30T23:41:33Z",
+    "as_of_event_seq": 1,
+    "declared_in": "2026-11-30 (BAEA-003-R3)",
+    "note": "Effective at as_of. The original status above is kept as written."
+   },
+   "acquisition_scope": {
+    "declared_scope": "Whether analyst adjustments exist, and their values.",
+    "components": [
+     {
+      "component": "Documentation that add factors and analyst judgment are used",
+      "status": "ACQUIRED_PRESERVED",
+      "sources": [
+       "HB-OVERVIEW",
+       "HB-INTL-SUPPLY"
+      ]
+     },
+     {
+      "component": "Add-factor values and adjustment records",
+      "status": "NOT_ACQUIRED",
+      "sources": []
+     }
+    ]
+   },
+   "outstanding_requirements": [
+    "Add-factor values and adjustment records"
    ]
   },
   {
@@ -350,13 +812,90 @@
    "status": "ACQUIRED as stated text (FA-001 to FA-004)",
    "sources": [
     "STEO-2026-11-PDF"
-   ]
+   ],
+   "item_id": "ACQ-10",
+   "status_events": [
+    {
+     "event_seq": 1,
+     "kind": "ORIGINAL_RECORD",
+     "at": "2026-11-30T23:41:33Z",
+     "recorded_at": "2026-11-30 (e00efe5, BAEA-003)",
+     "status": "ACQUIRED",
+     "transition_evidence": [],
+     "work_order": "BAEA-003",
+     "basis": "Text reads ACQUIRED as stated text.",
+     "classified_by": "Perplexity Computer (implementer; not independent)",
+     "recorded_status_text": "ACQUIRED as stated text (FA-001 to FA-004)"
+    }
+   ],
+   "effective_status": {
+    "status": "ACQUIRED",
+    "as_of": "2026-11-30T23:41:33Z",
+    "as_of_event_seq": 1,
+    "declared_in": "2026-11-30 (BAEA-003-R3)",
+    "note": "Effective at as_of. The original status above is kept as written."
+   },
+   "acquisition_scope": {
+    "declared_scope": "The assumptions as stated in the report (FA-001 to FA-004). The evidence for or against each assumption is tracked in the assumption registers, not here.",
+    "components": [
+     {
+      "component": "Stated text of the geopolitical recovery assumptions",
+      "status": "ACQUIRED_PRESERVED",
+      "sources": [
+       "STEO-2026-11-PDF"
+      ]
+     }
+    ]
+   },
+   "outstanding_requirements": []
   },
   {
    "item": "Transportation assumptions",
    "status": "PARTIAL: qualitative statements only (tanker availability, longer routes, bypass routes)",
    "sources": [
     "STEO-2026-11-PDF"
+   ],
+   "item_id": "ACQ-11",
+   "status_events": [
+    {
+     "event_seq": 1,
+     "kind": "ORIGINAL_RECORD",
+     "at": "2026-11-30T23:41:33Z",
+     "recorded_at": "2026-11-30 (e00efe5, BAEA-003)",
+     "status": "PARTIALLY_ACQUIRED",
+     "transition_evidence": [],
+     "work_order": "BAEA-003",
+     "basis": "Text reads PARTIAL.",
+     "classified_by": "Perplexity Computer (implementer; not independent)",
+     "recorded_status_text": "PARTIAL: qualitative statements only (tanker availability, longer routes, bypass routes)"
+    }
+   ],
+   "effective_status": {
+    "status": "PARTIALLY_ACQUIRED",
+    "as_of": "2026-11-30T23:41:33Z",
+    "as_of_event_seq": 1,
+    "declared_in": "2026-11-30 (BAEA-003-R3)",
+    "note": "Effective at as_of. The original status above is kept as written."
+   },
+   "acquisition_scope": {
+    "declared_scope": "The transportation assumptions behind the forecast.",
+    "components": [
+     {
+      "component": "Qualitative statements (tanker availability, longer routes, bypass routes)",
+      "status": "ACQUIRED_PRESERVED",
+      "sources": [
+       "STEO-2026-11-PDF"
+      ]
+     },
+     {
+      "component": "Quantitative transportation assumptions",
+      "status": "NOT_ACQUIRED",
+      "sources": []
+     }
+    ]
+   },
+   "outstanding_requirements": [
+    "Quantitative transportation assumptions"
    ]
   },
   {
@@ -364,6 +903,51 @@
    "status": "PARTIAL: U.S. only (HB-REFINING; Nov text p.10); international refinery throughput method not found",
    "sources": [
     "HB-REFINING"
+   ],
+   "item_id": "ACQ-12",
+   "status_events": [
+    {
+     "event_seq": 1,
+     "kind": "ORIGINAL_RECORD",
+     "at": "2026-11-30T23:41:33Z",
+     "recorded_at": "2026-11-30 (e00efe5, BAEA-003)",
+     "status": "PARTIALLY_ACQUIRED",
+     "transition_evidence": [],
+     "work_order": "BAEA-003",
+     "basis": "Text reads PARTIAL.",
+     "classified_by": "Perplexity Computer (implementer; not independent)",
+     "recorded_status_text": "PARTIAL: U.S. only (HB-REFINING; Nov text p.10); international refinery throughput method not found"
+    }
+   ],
+   "effective_status": {
+    "status": "PARTIALLY_ACQUIRED",
+    "as_of": "2026-11-30T23:41:33Z",
+    "as_of_event_seq": 1,
+    "declared_in": "2026-11-30 (BAEA-003-R3)",
+    "note": "Effective at as_of. The original status above is kept as written."
+   },
+   "acquisition_scope": {
+    "declared_scope": "Refinery throughput assumptions, U.S. and international.",
+    "components": [
+     {
+      "component": "U.S. refinery throughput method",
+      "status": "ACQUIRED_PRESERVED",
+      "sources": [
+       "HB-REFINING",
+       "STEO-2026-11-PDF"
+      ],
+      "note": "STEO-2026-11-PDF is the 'Nov text p.10' of the original status; it was not in the original sources list."
+     },
+     {
+      "component": "International refinery throughput method",
+      "status": "NOT_FOUND_IN_SEARCHED_SOURCES",
+      "sources": [],
+      "sources_searched": "NOT_RECORDED"
+     }
+    ]
+   },
+   "outstanding_requirements": [
+    "International refinery throughput method"
    ]
   },
   {
@@ -371,6 +955,49 @@
    "status": "PARTIAL: identity and row labels only; definition of 'Other inventory draws and balance' not found (U-024)",
    "sources": [
     "STEO-2026-11-XLSX"
+   ],
+   "item_id": "ACQ-13",
+   "status_events": [
+    {
+     "event_seq": 1,
+     "kind": "ORIGINAL_RECORD",
+     "at": "2026-11-30T23:41:33Z",
+     "recorded_at": "2026-11-30 (e00efe5, BAEA-003)",
+     "status": "PARTIALLY_ACQUIRED",
+     "transition_evidence": [],
+     "work_order": "BAEA-003",
+     "basis": "Text reads PARTIAL.",
+     "classified_by": "Perplexity Computer (implementer; not independent)",
+     "recorded_status_text": "PARTIAL: identity and row labels only; definition of 'Other inventory draws and balance' not found (U-024)"
+    }
+   ],
+   "effective_status": {
+    "status": "PARTIALLY_ACQUIRED",
+    "as_of": "2026-11-30T23:41:33Z",
+    "as_of_event_seq": 1,
+    "declared_in": "2026-11-30 (BAEA-003-R3)",
+    "note": "Effective at as_of. The original status above is kept as written."
+   },
+   "acquisition_scope": {
+    "declared_scope": "How the balance accounts for inventories.",
+    "components": [
+     {
+      "component": "Balance identity and row labels",
+      "status": "ACQUIRED_PRESERVED",
+      "sources": [
+       "STEO-2026-11-XLSX"
+      ]
+     },
+     {
+      "component": "Definition of 'Other inventory draws and balance' (U-024)",
+      "status": "NOT_FOUND_IN_SEARCHED_SOURCES",
+      "sources": [],
+      "sources_searched": "NOT_RECORDED"
+     }
+    ]
+   },
+   "outstanding_requirements": [
+    "Definition of 'Other inventory draws and balance' (U-024)"
    ]
   },
   {
@@ -378,12 +1005,107 @@
    "status": "NOT_FOUND in the November 2026 report text for the world balance (searched: scenario, confidence, uncertain, probability, interval)",
    "sources": [
     "STEO-2026-11-PDF"
+   ],
+   "item_id": "ACQ-14",
+   "status_events": [
+    {
+     "event_seq": 1,
+     "kind": "ORIGINAL_RECORD",
+     "at": "2026-11-30T23:41:33Z",
+     "recorded_at": "2026-11-30 (e00efe5, BAEA-003)",
+     "status": "NOT_FOUND_IN_SEARCHED_SOURCES",
+     "transition_evidence": [],
+     "work_order": "BAEA-003",
+     "basis": "Text reads NOT_FOUND in the November 2026 report text.",
+     "classified_by": "Perplexity Computer (implementer; not independent)",
+     "recorded_status_text": "NOT_FOUND in the November 2026 report text for the world balance (searched: scenario, confidence, uncertain, probability, interval)"
+    }
+   ],
+   "effective_status": {
+    "status": "NOT_FOUND_IN_SEARCHED_SOURCES",
+    "as_of": "2026-11-30T23:41:33Z",
+    "as_of_event_seq": 1,
+    "declared_in": "2026-11-30 (BAEA-003-R3)",
+    "note": "Effective at as_of. The original status above is kept as written."
+   },
+   "acquisition_scope": {
+    "declared_scope": "Alternative scenarios or uncertainty estimates for the world balance.",
+    "components": [
+     {
+      "component": "Alternative scenarios or uncertainty estimates for the world balance",
+      "status": "NOT_FOUND_IN_SEARCHED_SOURCES",
+      "sources": [],
+      "sources_searched": [
+       "STEO-2026-11-PDF"
+      ],
+      "note": "Searched terms: scenario, confidence, uncertain, probability, interval. The original sources list holds this searched source, not an acquired one."
+     }
+    ]
+   },
+   "outstanding_requirements": [
+    "Alternative scenarios or uncertainty estimates for the world balance"
    ]
   },
   {
    "item": "IEA forecast (\u00a72, subsequent)",
    "status": "NOT_YET_ACQUIRED",
-   "sources": []
+   "sources": [],
+   "item_id": "ACQ-15",
+   "status_events": [
+    {
+     "event_seq": 1,
+     "kind": "ORIGINAL_RECORD",
+     "at": "2026-11-30T23:41:33Z",
+     "recorded_at": "2026-11-30 (e00efe5, BAEA-003)",
+     "status": "NOT_ACQUIRED",
+     "transition_evidence": [],
+     "work_order": "BAEA-003",
+     "basis": "Text reads NOT_YET_ACQUIRED.",
+     "classified_by": "Perplexity Computer (implementer; not independent)",
+     "recorded_status_text": "NOT_YET_ACQUIRED"
+    },
+    {
+     "event_seq": 2,
+     "kind": "ACCESS",
+     "at": "2026-11-30T23:58:20Z",
+     "recorded_at": "2026-11-30 (BAEA-003-R3)",
+     "status": "ACCESSED_NOT_PRESERVED",
+     "transition_evidence": [
+      "IEA-OMR-2026-11"
+     ],
+     "work_order": "BAEA-003-A",
+     "classified_by": "Perplexity Computer (implementer; not independent)",
+     "basis": "Commit 9115cca declared IEA-OMR-2026-11 as a web source read on 2026-11-30 and not preserved. The checklist was not updated then; this event records that change."
+    }
+   ],
+   "effective_status": {
+    "status": "ACCESSED_NOT_PRESERVED",
+    "as_of": "2026-11-30T23:58:20Z",
+    "as_of_event_seq": 2,
+    "declared_in": "2026-11-30 (BAEA-003-R3)",
+    "note": "Effective at as_of. The original status above is kept as written."
+   },
+   "acquisition_scope": {
+    "declared_scope": "The IEA November 2026 forecast: report text and forecast tables, preserved.",
+    "components": [
+     {
+      "component": "IEA Oil Market Report, November 2026, text read on the web",
+      "status": "ACCESSED_NOT_PRESERVED",
+      "sources": [
+       "IEA-OMR-2026-11"
+      ]
+     },
+     {
+      "component": "Preserved copy of the IEA report and its forecast tables",
+      "status": "NOT_ACQUIRED",
+      "sources": []
+     }
+    ]
+   },
+   "outstanding_requirements": [
+    "IEA Oil Market Report, November 2026, text read on the web",
+    "Preserved copy of the IEA report and its forecast tables"
+   ]
   },
   {
    "item": "OPEC forecast (\u00a72, subsequent)",
@@ -391,7 +1113,86 @@
    "sources": [
     "OPEC-MOMR-2026-11-APPENDIX-XLSX"
    ],
-   "status_note_2026-11-30_BAEA-003-R2": "PARTIAL: OPEC appendix workbook preserved (OPEC-MOMR-2026-11-APPENDIX-XLSX); full MOMR PDF not obtained from OPEC (HTTP 403). Original status kept above."
+   "status_note_2026-11-30_BAEA-003-R2": "PARTIAL: OPEC appendix workbook preserved (OPEC-MOMR-2026-11-APPENDIX-XLSX); full MOMR PDF not obtained from OPEC (HTTP 403). Original status kept above.",
+   "item_id": "ACQ-16",
+   "status_events": [
+    {
+     "event_seq": 1,
+     "kind": "ORIGINAL_RECORD",
+     "at": "2026-11-30T23:41:33Z",
+     "recorded_at": "2026-11-30 (e00efe5, BAEA-003)",
+     "status": "NOT_ACQUIRED",
+     "transition_evidence": [],
+     "work_order": "BAEA-003",
+     "basis": "Text reads NOT_YET_ACQUIRED.",
+     "classified_by": "Perplexity Computer (implementer; not independent)",
+     "recorded_status_text": "NOT_YET_ACQUIRED"
+    },
+    {
+     "event_seq": 2,
+     "kind": "ACCESS",
+     "at": "2026-11-30T23:58:20Z",
+     "recorded_at": "2026-11-30 (BAEA-003-R3)",
+     "status": "ACCESSED_NOT_PRESERVED",
+     "transition_evidence": [
+      "OPEC-MOMR-2026-11",
+      "OPEC-MOMR-2026-11-COPY"
+     ],
+     "work_order": "BAEA-003-A",
+     "classified_by": "Perplexity Computer (implementer; not independent)",
+     "basis": "Commit 9115cca declared the IEF summary (secondary) and a third-party copy of the report as web sources, read and not preserved."
+    },
+    {
+     "event_seq": 3,
+     "kind": "ACQUISITION",
+     "at": "2026-12-01T01:20:36Z",
+     "recorded_at": "2026-11-30 (59238d5, BAEA-003-R2; structured in BAEA-003-R3)",
+     "status": "PARTIALLY_ACQUIRED",
+     "transition_evidence": [
+      "OPEC-MOMR-2026-11-APPENDIX-XLSX"
+     ],
+     "work_order": "BAEA-003-R2",
+     "classified_by": "Perplexity Computer (implementer; not independent)",
+     "basis": "The appendix workbook was preserved; the full report from OPEC returned HTTP 403. This is the change the R2 note status_note_2026-11-30_BAEA-003-R2 records. One preserved source does not make the item ACQUIRED."
+    }
+   ],
+   "effective_status": {
+    "status": "PARTIALLY_ACQUIRED",
+    "as_of": "2026-12-01T01:20:36Z",
+    "as_of_event_seq": 3,
+    "declared_in": "2026-11-30 (BAEA-003-R3)",
+    "note": "Effective at as_of. The original status above is kept as written."
+   },
+   "acquisition_scope": {
+    "declared_scope": "The OPEC November 2026 forecast: full report and appendix tables, preserved from OPEC.",
+    "components": [
+     {
+      "component": "Appendix tables 11-1 to 11-5",
+      "status": "ACQUIRED_PRESERVED",
+      "sources": [
+       "OPEC-MOMR-2026-11-APPENDIX-XLSX"
+      ]
+     },
+     {
+      "component": "Full Monthly Oil Market Report from OPEC",
+      "status": "INACCESSIBLE",
+      "sources": [],
+      "access_attempt": "https://momr.opec.org/pdf-download/ returned HTTP 403 on 2026-11-30."
+     },
+     {
+      "component": "Report content via the IEF summary and a third-party copy",
+      "status": "ACCESSED_NOT_PRESERVED",
+      "sources": [
+       "OPEC-MOMR-2026-11",
+       "OPEC-MOMR-2026-11-COPY"
+      ]
+     }
+    ]
+   },
+   "outstanding_requirements": [
+    "Full Monthly Oil Market Report from OPEC",
+    "Report content via the IEF summary and a third-party copy"
+   ]
   }
  ]
 }

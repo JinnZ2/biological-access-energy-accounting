@@ -1,5 +1,14 @@
 # Contract changelog
 
+## BAEA-003_VALIDATION_CONTRACT_v3.json (3.0.0), 2026-11-30, BAEA-003-R3
+
+v3 is generated from v2 by `contracts/derivations/build_v3_from_v2.py`. Running `--check` confirms the committed file matches. v2 is kept byte-for-byte (sha256 `57f18a49…8b0d4`) and v1 is unchanged (`fa5d9148…6dc10aa`). The validator now reads v3. The 59238d5 baseline validator reads v2, and the R3 fixture matrix uses that.
+
+- R20: `duplicate_series_classification_vocabulary` is now IDENTICAL_WITHIN_COMPARISON_SCOPE, NUMERICALLY_IDENTICAL_METADATA_UNRESOLVED, NUMERICALLY_IDENTICAL_FORMATTING_NOT_COMPARED, NUMERICALLY_IDENTICAL_DECLARED_MARKER_CONFLICT and CONFLICTING. The v2 list, with VERIFIED_DUPLICATE, is kept as `duplicate_series_classification_vocabulary_v2`. `duplicate_series_rules` maps the two break-note phrases found in the preserved workbooks to the formatting property each names. Only that property decides the classification. Other formatting differences are recorded and decide nothing.
+- R21: `verification_event_schema`. INDEPENDENTLY_VERIFIED on an evidence record needs `verification.event_ref` to an event in `registers/VERIFICATION_EVENT_REGISTER.json`. The event must declare five relationship dimensions that meet the independence rule. Its claim, source, reviewer and date must match the record, its result must be CONFIRMED, its preserved verification record must exist and match its sha256, and its source checksum must match the manifest. Independence is read from the declared dimensions only, never from a name. Declarations are DECLARED_NOT_AUDITED. `evidence_verification_vocabulary` gains UNRESOLVED.
+- R22: `acquisition_checklist_schema`, with effective-status, component-status and event-kind vocabularies. The original status text is kept and classified by an ORIGINAL_RECORD event. Later events need transition evidence. The effective status must equal both the last event and the status derived from the components, so one acquired source cannot make an item ACQUIRED while another component is outstanding. A RECLASSIFICATION event corrects how an earlier record was read; it needs a basis and evidence. The case study declares `acquisition_checklist: acquisition_checklist_section_2`.
+- The dimension names, vocabularies and derivation order are Perplexity's implementation of ChatGPT's proposed structures (R3 §9). They are submitted for review (V-8 to V-10 in `reports/REVIEW_PACKAGE_BAEA-003-R3/VOCABULARY_DECISIONS_FOR_REVIEW.md`).
+
 ## UNKNOWN_BOUND_SEMANTICS_v1.json (1.0.0), 2026-11-30, BAEA-003-R2 R19
 
 - This is new and applies to `registers/UNKNOWN_REGISTER.json` (top level).

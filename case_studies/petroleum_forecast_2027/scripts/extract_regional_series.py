@@ -18,10 +18,20 @@ R07/R08 changes: annual values come from steo_common.annual_mean (exactly twelve
 values; incomplete years recorded as partial periods); expected Saudi and Russia series must be present;
 repeated series codes must be identical and are recorded; each sheet title must state million barrels
 per day; source checksums are recorded.
+
+Correction 2026-11-30 (BAEA-003-R3 R20), beside the R1 correction above, which is kept: "gray shading covers only
+the 2026 months from the release month onward and none of 2027" is wrong. Read through the theme colour, the gray
+fill (theme 0, tint about -0.05) runs from the release month to 2027-12 in every vintage, on every sheet inspected
+(evidence/derived/inspections/r20_duplicate_row_formatting.json). On 3ctab, 3dtab and 3etab, whose notes name
+shading as the marker, the formatting therefore does carry the approximate break. The break is still not
+extracted as a date here, and the month of the latest value is still not a measurement date.
+
+R3 R20 change: rows are read with their formatting (steo_common.read_sheet), each sheet's note is mapped to its
+declared marker (steo_common.declared_marker), and repeated codes are classified against that marker.
 """
 import json, pathlib, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from steo_common import ExtractionError, annual_mean, parse_dates, require_text, select_rows, sha256, value  # noqa: E402
+from steo_common import ExtractionError, annual_mean, declared_marker, parse_dates, read_sheet, require_text, select_rows, sha256, value  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 ORIG = ROOT / "evidence/original/eia_steo"
@@ -43,8 +53,8 @@ def annual(vals, dates, year):
     a = annual_mean(vals, dates, year)[0]
     return None if a is None else round(a, 4)
 
-def sheet_rows(rows, sh, want, source_file=None):
-    """Checked rows for one sheet: title, unit, dates, expected and duplicate series (R08)."""
+def sheet_rows(rows, sh, want, source_file=None, formats=None):
+    """Checked rows for one sheet: title, unit, dates, expected and duplicate series (R08; R3 R20)."""
     title = require_text(rows, TITLE[sh], sh, max_rows=2)
     if "(million barrels per day)" not in title:
         raise ExtractionError(f"{sh}: title does not state million barrels per day: {title!r}")
@@ -56,8 +66,8 @@ def sheet_rows(rows, sh, want, source_file=None):
     codes = set(want) if want is not None else {r[0] for r in rows if isinstance(r[0], str) and r[0].startswith("patc_")}
     if want is None and not codes:
         raise ExtractionError(f"{sh}: no consumption series found")
-    chosen, dups = select_rows(rows, codes, sh, width, source_file)
     note = require_text(rows, BREAK_NOTE, sh)
+    chosen, dups = select_rows(rows, codes, sh, width, source_file, formats=formats, marker=declared_marker(note))
     return title, d, chosen, dups, note
 
 def main():
@@ -65,15 +75,17 @@ def main():
            "note": "A null annual value means at least one month in that year is blank or '-' in the workbook (EIA does not publish that series for that year).",
            "annual_rule": "annual value only for a calendar year with exactly twelve distinct months, each with a finite value; otherwise null and the months present are listed under partial_periods (BAEA-003-R1 R07)",
            "historical_forecast_break": "Stated in each sheet's note (recorded per vintage below) but not carried by the cell formatting of the preserved files; not extracted and not inferred (BAEA-003-R1 R08).",
+           "historical_forecast_break_correction_2026-11-30_BAEA-003-R3": "The sentence above is kept as written in R1. It is wrong for shading: the gray fill runs from the release month to 2027-12 in every vintage, and on 3ctab, 3dtab and 3etab the notes name shading as the marker, so the formatting carries the approximate break there (evidence/derived/inspections/r20_duplicate_row_formatting.json). The break is still not extracted as a date. Repeated series are now compared on the declared marker (R3 R20).",
            "extraction_by_vintage": {}, "vintages": {}}
     for v in VINTAGES:
         import openpyxl  # extraction-only dependency, pinned in requirements-extract.txt
         wb = openpyxl.load_workbook(ORIG / f"{v}26_base.xlsx", read_only=True, data_only=True)
         vo, meta = {}, {"source_sha256": sha256(ORIG / f"{v}26_base.xlsx"), "sheets": {}}
         for sh, want in WANT.items():
-            rows = list(wb[sh].iter_rows(values_only=True))
-            title, d, chosen, dups, note = sheet_rows(rows, sh, want, f"evidence/original/eia_steo/{v}26_base.xlsx")
+            rows, formats = read_sheet(wb[sh])
+            title, d, chosen, dups, note = sheet_rows(rows, sh, want, f"evidence/original/eia_steo/{v}26_base.xlsx", formats)
             meta["sheets"][sh] = {"title": title, "duplicate_series_rows": dups, "historical_forecast_break_note": note,
+                                  "declared_break_marker": declared_marker(note),
                                   "date_columns": f"{d[0][0]}-{d[0][1]:02d} to {d[-1][0]}-{d[-1][1]:02d}"}
             for code in sorted(chosen, key=lambda c: rows.index(chosen[c])):
                 r = chosen[code]; label = r[1]

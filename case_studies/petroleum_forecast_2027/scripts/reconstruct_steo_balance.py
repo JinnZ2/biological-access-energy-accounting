@@ -9,10 +9,15 @@ twelve distinct months with finite values and records incomplete years separatel
 Expected series must all be present; a repeated series code is accepted only if the repeated rows are
 identical, and the repeat is recorded in the output. Each selected row must sit under a section header
 stating million barrels per day. Source and dependency checksums are written to the output.
+
+BAEA-003-R3 R20 (2026-11-30): rows are read with their formatting, the 3atab note is mapped to its declared
+break marker (bold and italics), and repeated series are classified against that marker. The 3atab note's
+convention is not carried by the formatting of the preserved files (no italic value cell; series rows bold in
+every month), so the comparison shows only that both occurrences are formatted alike, not where the break falls.
 """
 import json, pathlib, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from steo_common import ExtractionError, annual_mean, parse_dates, select_rows, sha256, value  # noqa: E402
+from steo_common import ExtractionError, annual_mean, declared_marker, parse_dates, read_sheet, require_text, select_rows, sha256, value  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 ORIG = ROOT / "evidence/original/eia_steo"
@@ -60,16 +65,18 @@ def check_rows(rows, dates, data, sheet="3atab"):
 def read(path):
     import openpyxl  # extraction-only dependency, pinned in requirements-extract.txt
     ws = openpyxl.load_workbook(path, read_only=True, data_only=True)["3atab"]
-    rows = list(ws.iter_rows(values_only=True))
+    rows, formats = read_sheet(ws)
     dates = parse_dates(rows[2][2:], rows[3][2:])
     width = len(dates)
     while width and dates[width - 1] is None:
         width -= 1
     dates = dates[:width]
-    chosen, dups = select_rows(rows, set(SERIES), "3atab", width, "evidence/original/eia_steo/" + pathlib.Path(path).name)
+    note = require_text(rows, "approximate break between historical and forecast", "3atab")
+    chosen, dups = select_rows(rows, set(SERIES), "3atab", width, "evidence/original/eia_steo/" + pathlib.Path(path).name,
+                               formats=formats, marker=declared_marker(note))
     data = {k: list(r[2:2 + width]) for k, r in chosen.items()}
     units = check_rows(rows, dates, data)
-    read.last = {"duplicate_series_rows": dups, "units": units}
+    read.last = {"duplicate_series_rows": dups, "units": units, "break_note": note, "declared_break_marker": declared_marker(note)}
     return rows[3][0], dates, data
 
 def annual(vals, dates, year):
@@ -103,6 +110,8 @@ def main():
             "file": f.name, "source_sha256": sha256(f), "forecast_date_in_file": fd,
             "date_columns": f"{dates[0][0]}-{dates[0][1]:02d} to {dates[-1][0]}-{dates[-1][1]:02d} ({len(dates)} months)",
             "duplicate_series_rows": read.last["duplicate_series_rows"],
+            "historical_forecast_break_note": read.last["break_note"],
+            "declared_break_marker": read.last["declared_break_marker"],
             "units_section_by_series": read.last["units"],
             "partial_periods": partial,
             "max_abs_identity_residual_consumption_minus_production_vs_net_withdrawals": ident,

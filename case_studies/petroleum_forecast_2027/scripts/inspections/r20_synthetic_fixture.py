@@ -10,6 +10,12 @@ The workbook is read the way the extraction scripts read it (openpyxl read_only,
 to steo_common.select_rows. The script prints the classification it returns.
 Exit 0 if that classification is VERIFIED_DUPLICATE, meaning the difference was not detected (R20 holds),
 and exit 1 otherwise. Requires openpyxl.
+
+Note 2026-11-30 (BAEA-003-R3, Perplexity Computer): this script checks the implementation at 59238d5, where
+select_rows took no formatting. It was run against that commit before the R3 correction (exit 0, R20 holds) and
+is kept as that record. It is not a test of the corrected code: run now, select_rows raises ExtractionError with
+NUMERICALLY_IDENTICAL_FORMATTING_NOT_COMPARED, because the call passes no formatting and no marker. The corrected
+behaviour is covered by tests/test_r3_regressions.py (SelectRowsFixtures, WorkbookFixtures).
 """
 import pathlib, sys, tempfile
 import openpyxl

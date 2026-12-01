@@ -34,11 +34,24 @@
       10
      ],
      "values_identical": true,
-     "classification": "VERIFIED_DUPLICATE",
-     "classification_reason": "values and all compared metadata identical",
+     "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+     "classification_reason": "values, metadata and declared marker (BOLD_ITALIC) identical",
      "selected_for_extraction": true,
      "selected_occurrence_row_1_based": 6,
-     "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+     "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (BOLD_ITALIC: bold, italic), which decides the classification, and the other formatting properties (fill, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+     "formatting_comparison": {
+      "declared_marker": "BOLD_ITALIC",
+      "formatting_compared": true,
+      "declared_marker_properties": [
+       "bold",
+       "italic"
+      ],
+      "declared_marker_differing_columns": [],
+      "undeclared_formatting_differences": {
+       "fill": 0,
+       "number_format": 0
+      }
+     },
      "occurrences": [
       {
        "locator": {
@@ -52,7 +65,8 @@
        "footnote_markers": [
         "a"
        ],
-       "values_sha256": "c63a6266a8cfaa48ee4119d44b27f0bb926484bcf56dce153bb24c2467c8d8ad"
+       "values_sha256": "c63a6266a8cfaa48ee4119d44b27f0bb926484bcf56dce153bb24c2467c8d8ad",
+       "format_signature_sha256": "e32ffcfcef002b46d7b350b17be3a59837e280921b25c4ede23f67a24777dc3e"
       },
       {
        "locator": {
@@ -66,11 +80,14 @@
        "footnote_markers": [
         "a"
        ],
-       "values_sha256": "c63a6266a8cfaa48ee4119d44b27f0bb926484bcf56dce153bb24c2467c8d8ad"
+       "values_sha256": "c63a6266a8cfaa48ee4119d44b27f0bb926484bcf56dce153bb24c2467c8d8ad",
+       "format_signature_sha256": "e32ffcfcef002b46d7b350b17be3a59837e280921b25c4ede23f67a24777dc3e"
       }
      ]
     }
    },
+   "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data printed in bold; estimates and forecasts in italics.",
+   "declared_break_marker": "BOLD_ITALIC",
    "units_section_by_series": {
     "papr_world": "Production (million barrels per day) (a)",
     "copr_world": "Production (million barrels per day) (a)",
@@ -152,11 +169,24 @@
       10
      ],
      "values_identical": true,
-     "classification": "VERIFIED_DUPLICATE",
-     "classification_reason": "values and all compared metadata identical",
+     "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+     "classification_reason": "values, metadata and declared marker (BOLD_ITALIC) identical",
      "selected_for_extraction": true,
      "selected_occurrence_row_1_based": 6,
-     "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+     "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (BOLD_ITALIC: bold, italic), which decides the classification, and the other formatting properties (fill, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+     "formatting_comparison": {
+      "declared_marker": "BOLD_ITALIC",
+      "formatting_compared": true,
+      "declared_marker_properties": [
+       "bold",
+       "italic"
+      ],
+      "declared_marker_differing_columns": [],
+      "undeclared_formatting_differences": {
+       "fill": 0,
+       "number_format": 0
+      }
+     },
      "occurrences": [
       {
        "locator": {
@@ -170,7 +200,8 @@
        "footnote_markers": [
         "a"
        ],
-       "values_sha256": "79e5a1a0549a58cdbd48116b5163b98bc81b565fd56e68eebfa801405c03b98e"
+       "values_sha256": "79e5a1a0549a58cdbd48116b5163b98bc81b565fd56e68eebfa801405c03b98e",
+       "format_signature_sha256": "82c02a5d7a038ecf22695d3f141ab23dbdb9cbfcff5d1ddab3452693e4ad661c"
       },
       {
        "locator": {
@@ -184,11 +215,14 @@
        "footnote_markers": [
         "a"
        ],
-       "values_sha256": "79e5a1a0549a58cdbd48116b5163b98bc81b565fd56e68eebfa801405c03b98e"
+       "values_sha256": "79e5a1a0549a58cdbd48116b5163b98bc81b565fd56e68eebfa801405c03b98e",
+       "format_signature_sha256": "82c02a5d7a038ecf22695d3f141ab23dbdb9cbfcff5d1ddab3452693e4ad661c"
       }
      ]
     }
    },
+   "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data printed in bold; estimates and forecasts in italics.",
+   "declared_break_marker": "BOLD_ITALIC",
    "units_section_by_series": {
     "papr_world": "Production (million barrels per day) (a)",
     "copr_world": "Production (million barrels per day) (a)",
@@ -270,11 +304,24 @@
       10
      ],
      "values_identical": true,
-     "classification": "VERIFIED_DUPLICATE",
-     "classification_reason": "values and all compared metadata identical",
+     "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+     "classification_reason": "values, metadata and declared marker (BOLD_ITALIC) identical",
      "selected_for_extraction": true,
      "selected_occurrence_row_1_based": 6,
-     "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+     "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (BOLD_ITALIC: bold, italic), which decides the classification, and the other formatting properties (fill, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+     "formatting_comparison": {
+      "declared_marker": "BOLD_ITALIC",
+      "formatting_compared": true,
+      "declared_marker_properties": [
+       "bold",
+       "italic"
+      ],
+      "declared_marker_differing_columns": [],
+      "undeclared_formatting_differences": {
+       "fill": 0,
+       "number_format": 0
+      }
+     },
      "occurrences": [
       {
        "locator": {
@@ -288,7 +335,8 @@
        "footnote_markers": [
         "a"
        ],
-       "values_sha256": "d01fda22d1cfd3e69b892ac7f880b923306cd2368be65627c10f316538d0db41"
+       "values_sha256": "d01fda22d1cfd3e69b892ac7f880b923306cd2368be65627c10f316538d0db41",
+       "format_signature_sha256": "7a24eba0e002b2466646e833588055ac330072504ea581b3f8c0a3b220e95166"
       },
       {
        "locator": {
@@ -302,11 +350,14 @@
        "footnote_markers": [
         "a"
        ],
-       "values_sha256": "d01fda22d1cfd3e69b892ac7f880b923306cd2368be65627c10f316538d0db41"
+       "values_sha256": "d01fda22d1cfd3e69b892ac7f880b923306cd2368be65627c10f316538d0db41",
+       "format_signature_sha256": "7a24eba0e002b2466646e833588055ac330072504ea581b3f8c0a3b220e95166"
       }
      ]
     }
    },
+   "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data printed in bold; estimates and forecasts in italics.",
+   "declared_break_marker": "BOLD_ITALIC",
    "units_section_by_series": {
     "papr_world": "Production (million barrels per day) (a)",
     "copr_world": "Production (million barrels per day) (a)",
@@ -388,11 +439,24 @@
       10
      ],
      "values_identical": true,
-     "classification": "VERIFIED_DUPLICATE",
-     "classification_reason": "values and all compared metadata identical",
+     "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+     "classification_reason": "values, metadata and declared marker (BOLD_ITALIC) identical",
      "selected_for_extraction": true,
      "selected_occurrence_row_1_based": 6,
-     "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+     "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (BOLD_ITALIC: bold, italic), which decides the classification, and the other formatting properties (fill, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+     "formatting_comparison": {
+      "declared_marker": "BOLD_ITALIC",
+      "formatting_compared": true,
+      "declared_marker_properties": [
+       "bold",
+       "italic"
+      ],
+      "declared_marker_differing_columns": [],
+      "undeclared_formatting_differences": {
+       "fill": 0,
+       "number_format": 0
+      }
+     },
      "occurrences": [
       {
        "locator": {
@@ -406,7 +470,8 @@
        "footnote_markers": [
         "a"
        ],
-       "values_sha256": "879923c43d4472958719d060c08ff2eef7e456f56177feb86b029f3410aaa77e"
+       "values_sha256": "879923c43d4472958719d060c08ff2eef7e456f56177feb86b029f3410aaa77e",
+       "format_signature_sha256": "340d5e0c768df298e6419f7bf63f9eeaf39289bca004ae284ad5df3f5c97d399"
       },
       {
        "locator": {
@@ -420,11 +485,14 @@
        "footnote_markers": [
         "a"
        ],
-       "values_sha256": "879923c43d4472958719d060c08ff2eef7e456f56177feb86b029f3410aaa77e"
+       "values_sha256": "879923c43d4472958719d060c08ff2eef7e456f56177feb86b029f3410aaa77e",
+       "format_signature_sha256": "340d5e0c768df298e6419f7bf63f9eeaf39289bca004ae284ad5df3f5c97d399"
       }
      ]
     }
    },
+   "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data printed in bold; estimates and forecasts in italics.",
+   "declared_break_marker": "BOLD_ITALIC",
    "units_section_by_series": {
     "papr_world": "Production (million barrels per day) (a)",
     "copr_world": "Production (million barrels per day) (a)",
@@ -506,11 +574,24 @@
       10
      ],
      "values_identical": true,
-     "classification": "VERIFIED_DUPLICATE",
-     "classification_reason": "values and all compared metadata identical",
+     "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+     "classification_reason": "values, metadata and declared marker (BOLD_ITALIC) identical",
      "selected_for_extraction": true,
      "selected_occurrence_row_1_based": 6,
-     "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+     "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (BOLD_ITALIC: bold, italic), which decides the classification, and the other formatting properties (fill, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+     "formatting_comparison": {
+      "declared_marker": "BOLD_ITALIC",
+      "formatting_compared": true,
+      "declared_marker_properties": [
+       "bold",
+       "italic"
+      ],
+      "declared_marker_differing_columns": [],
+      "undeclared_formatting_differences": {
+       "fill": 0,
+       "number_format": 0
+      }
+     },
      "occurrences": [
       {
        "locator": {
@@ -524,7 +605,8 @@
        "footnote_markers": [
         "a"
        ],
-       "values_sha256": "a06b440080801a8e392158d9ea07ef164c31eb01c6dd9833c0754ed6ac1a58a5"
+       "values_sha256": "a06b440080801a8e392158d9ea07ef164c31eb01c6dd9833c0754ed6ac1a58a5",
+       "format_signature_sha256": "b22774c306ae3ea33024e6a175ed89009c4fb71f980a56b58f82aa50ae3a0e2c"
       },
       {
        "locator": {
@@ -538,11 +620,14 @@
        "footnote_markers": [
         "a"
        ],
-       "values_sha256": "a06b440080801a8e392158d9ea07ef164c31eb01c6dd9833c0754ed6ac1a58a5"
+       "values_sha256": "a06b440080801a8e392158d9ea07ef164c31eb01c6dd9833c0754ed6ac1a58a5",
+       "format_signature_sha256": "b22774c306ae3ea33024e6a175ed89009c4fb71f980a56b58f82aa50ae3a0e2c"
       }
      ]
     }
    },
+   "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data printed in bold; estimates and forecasts in italics.",
+   "declared_break_marker": "BOLD_ITALIC",
    "units_section_by_series": {
     "papr_world": "Production (million barrels per day) (a)",
     "copr_world": "Production (million barrels per day) (a)",
@@ -624,11 +709,24 @@
       10
      ],
      "values_identical": true,
-     "classification": "VERIFIED_DUPLICATE",
-     "classification_reason": "values and all compared metadata identical",
+     "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+     "classification_reason": "values, metadata and declared marker (BOLD_ITALIC) identical",
      "selected_for_extraction": true,
      "selected_occurrence_row_1_based": 6,
-     "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+     "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (BOLD_ITALIC: bold, italic), which decides the classification, and the other formatting properties (fill, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+     "formatting_comparison": {
+      "declared_marker": "BOLD_ITALIC",
+      "formatting_compared": true,
+      "declared_marker_properties": [
+       "bold",
+       "italic"
+      ],
+      "declared_marker_differing_columns": [],
+      "undeclared_formatting_differences": {
+       "fill": 0,
+       "number_format": 0
+      }
+     },
      "occurrences": [
       {
        "locator": {
@@ -642,7 +740,8 @@
        "footnote_markers": [
         "a"
        ],
-       "values_sha256": "a0affde8e8b247ca75b172ec33a00b0d01e8d465199536d3a2735eab6a8c42c0"
+       "values_sha256": "a0affde8e8b247ca75b172ec33a00b0d01e8d465199536d3a2735eab6a8c42c0",
+       "format_signature_sha256": "dec59f1eb60c4b0e6cf7e9e5f5346ec1f558865f1b7bba30300c7732a01e6d6e"
       },
       {
        "locator": {
@@ -656,11 +755,14 @@
        "footnote_markers": [
         "a"
        ],
-       "values_sha256": "a0affde8e8b247ca75b172ec33a00b0d01e8d465199536d3a2735eab6a8c42c0"
+       "values_sha256": "a0affde8e8b247ca75b172ec33a00b0d01e8d465199536d3a2735eab6a8c42c0",
+       "format_signature_sha256": "dec59f1eb60c4b0e6cf7e9e5f5346ec1f558865f1b7bba30300c7732a01e6d6e"
       }
      ]
     }
    },
+   "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data printed in bold; estimates and forecasts in italics.",
+   "declared_break_marker": "BOLD_ITALIC",
    "units_section_by_series": {
     "papr_world": "Production (million barrels per day) (a)",
     "copr_world": "Production (million barrels per day) (a)",
@@ -742,11 +844,24 @@
       10
      ],
      "values_identical": true,
-     "classification": "VERIFIED_DUPLICATE",
-     "classification_reason": "values and all compared metadata identical",
+     "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+     "classification_reason": "values, metadata and declared marker (BOLD_ITALIC) identical",
      "selected_for_extraction": true,
      "selected_occurrence_row_1_based": 6,
-     "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+     "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (BOLD_ITALIC: bold, italic), which decides the classification, and the other formatting properties (fill, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+     "formatting_comparison": {
+      "declared_marker": "BOLD_ITALIC",
+      "formatting_compared": true,
+      "declared_marker_properties": [
+       "bold",
+       "italic"
+      ],
+      "declared_marker_differing_columns": [],
+      "undeclared_formatting_differences": {
+       "fill": 0,
+       "number_format": 0
+      }
+     },
      "occurrences": [
       {
        "locator": {
@@ -760,7 +875,8 @@
        "footnote_markers": [
         "a"
        ],
-       "values_sha256": "44177aa9a3d00335035a94b68020f55df462b52e7b7545384efb42d42ab59d82"
+       "values_sha256": "44177aa9a3d00335035a94b68020f55df462b52e7b7545384efb42d42ab59d82",
+       "format_signature_sha256": "85ae2d9e60cb1002aaa23cbdd958788e0f77744cf0b78756dba559fa07a9881d"
       },
       {
        "locator": {
@@ -774,11 +890,14 @@
        "footnote_markers": [
         "a"
        ],
-       "values_sha256": "44177aa9a3d00335035a94b68020f55df462b52e7b7545384efb42d42ab59d82"
+       "values_sha256": "44177aa9a3d00335035a94b68020f55df462b52e7b7545384efb42d42ab59d82",
+       "format_signature_sha256": "85ae2d9e60cb1002aaa23cbdd958788e0f77744cf0b78756dba559fa07a9881d"
       }
      ]
     }
    },
+   "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data printed in bold; estimates and forecasts in italics.",
+   "declared_break_marker": "BOLD_ITALIC",
    "units_section_by_series": {
     "papr_world": "Production (million barrels per day) (a)",
     "copr_world": "Production (million barrels per day) (a)",
@@ -860,11 +979,24 @@
       10
      ],
      "values_identical": true,
-     "classification": "VERIFIED_DUPLICATE",
-     "classification_reason": "values and all compared metadata identical",
+     "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+     "classification_reason": "values, metadata and declared marker (BOLD_ITALIC) identical",
      "selected_for_extraction": true,
      "selected_occurrence_row_1_based": 6,
-     "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+     "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (BOLD_ITALIC: bold, italic), which decides the classification, and the other formatting properties (fill, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+     "formatting_comparison": {
+      "declared_marker": "BOLD_ITALIC",
+      "formatting_compared": true,
+      "declared_marker_properties": [
+       "bold",
+       "italic"
+      ],
+      "declared_marker_differing_columns": [],
+      "undeclared_formatting_differences": {
+       "fill": 0,
+       "number_format": 0
+      }
+     },
      "occurrences": [
       {
        "locator": {
@@ -878,7 +1010,8 @@
        "footnote_markers": [
         "a"
        ],
-       "values_sha256": "e02bb5ee150c58b51a6635799f32231b65c23a5f5993d51e3a97c49ceec8fefb"
+       "values_sha256": "e02bb5ee150c58b51a6635799f32231b65c23a5f5993d51e3a97c49ceec8fefb",
+       "format_signature_sha256": "31be9b25b043d7fb334fb979fca88f7dfec8766a50fbe1915bd1f8fed96844ed"
       },
       {
        "locator": {
@@ -892,11 +1025,14 @@
        "footnote_markers": [
         "a"
        ],
-       "values_sha256": "e02bb5ee150c58b51a6635799f32231b65c23a5f5993d51e3a97c49ceec8fefb"
+       "values_sha256": "e02bb5ee150c58b51a6635799f32231b65c23a5f5993d51e3a97c49ceec8fefb",
+       "format_signature_sha256": "31be9b25b043d7fb334fb979fca88f7dfec8766a50fbe1915bd1f8fed96844ed"
       }
      ]
     }
    },
+   "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data printed in bold; estimates and forecasts in italics.",
+   "declared_break_marker": "BOLD_ITALIC",
    "units_section_by_series": {
     "papr_world": "Production (million barrels per day) (a)",
     "copr_world": "Production (million barrels per day) (a)",
@@ -978,11 +1114,24 @@
       10
      ],
      "values_identical": true,
-     "classification": "VERIFIED_DUPLICATE",
-     "classification_reason": "values and all compared metadata identical",
+     "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+     "classification_reason": "values, metadata and declared marker (BOLD_ITALIC) identical",
      "selected_for_extraction": true,
      "selected_occurrence_row_1_based": 6,
-     "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+     "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (BOLD_ITALIC: bold, italic), which decides the classification, and the other formatting properties (fill, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+     "formatting_comparison": {
+      "declared_marker": "BOLD_ITALIC",
+      "formatting_compared": true,
+      "declared_marker_properties": [
+       "bold",
+       "italic"
+      ],
+      "declared_marker_differing_columns": [],
+      "undeclared_formatting_differences": {
+       "fill": 0,
+       "number_format": 0
+      }
+     },
      "occurrences": [
       {
        "locator": {
@@ -996,7 +1145,8 @@
        "footnote_markers": [
         "a"
        ],
-       "values_sha256": "449e2fbe959a16fdf8251015a0ae8ef092b8fe7a903819d35bcaea94fa4781c5"
+       "values_sha256": "449e2fbe959a16fdf8251015a0ae8ef092b8fe7a903819d35bcaea94fa4781c5",
+       "format_signature_sha256": "4543d99980325bfbbe3342ab44866bc910ad2557736bd7ac1b2846aca232e69e"
       },
       {
        "locator": {
@@ -1010,11 +1160,14 @@
        "footnote_markers": [
         "a"
        ],
-       "values_sha256": "449e2fbe959a16fdf8251015a0ae8ef092b8fe7a903819d35bcaea94fa4781c5"
+       "values_sha256": "449e2fbe959a16fdf8251015a0ae8ef092b8fe7a903819d35bcaea94fa4781c5",
+       "format_signature_sha256": "4543d99980325bfbbe3342ab44866bc910ad2557736bd7ac1b2846aca232e69e"
       }
      ]
     }
    },
+   "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data printed in bold; estimates and forecasts in italics.",
+   "declared_break_marker": "BOLD_ITALIC",
    "units_section_by_series": {
     "papr_world": "Production (million barrels per day) (a)",
     "copr_world": "Production (million barrels per day) (a)",
@@ -1096,11 +1249,24 @@
       10
      ],
      "values_identical": true,
-     "classification": "VERIFIED_DUPLICATE",
-     "classification_reason": "values and all compared metadata identical",
+     "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+     "classification_reason": "values, metadata and declared marker (BOLD_ITALIC) identical",
      "selected_for_extraction": true,
      "selected_occurrence_row_1_based": 6,
-     "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+     "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (BOLD_ITALIC: bold, italic), which decides the classification, and the other formatting properties (fill, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+     "formatting_comparison": {
+      "declared_marker": "BOLD_ITALIC",
+      "formatting_compared": true,
+      "declared_marker_properties": [
+       "bold",
+       "italic"
+      ],
+      "declared_marker_differing_columns": [],
+      "undeclared_formatting_differences": {
+       "fill": 0,
+       "number_format": 0
+      }
+     },
      "occurrences": [
       {
        "locator": {
@@ -1114,7 +1280,8 @@
        "footnote_markers": [
         "a"
        ],
-       "values_sha256": "cf988d3212a59c4143d81455be77833ee0559cf0e0192d9eec01bafc47a8347b"
+       "values_sha256": "cf988d3212a59c4143d81455be77833ee0559cf0e0192d9eec01bafc47a8347b",
+       "format_signature_sha256": "f9c0fa086e60e61c919e7f72028be547beb7c35e576dc7bcee3c90649f211392"
       },
       {
        "locator": {
@@ -1128,11 +1295,14 @@
        "footnote_markers": [
         "a"
        ],
-       "values_sha256": "cf988d3212a59c4143d81455be77833ee0559cf0e0192d9eec01bafc47a8347b"
+       "values_sha256": "cf988d3212a59c4143d81455be77833ee0559cf0e0192d9eec01bafc47a8347b",
+       "format_signature_sha256": "f9c0fa086e60e61c919e7f72028be547beb7c35e576dc7bcee3c90649f211392"
       }
      ]
     }
    },
+   "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data printed in bold; estimates and forecasts in italics.",
+   "declared_break_marker": "BOLD_ITALIC",
    "units_section_by_series": {
     "papr_world": "Production (million barrels per day) (a)",
     "copr_world": "Production (million barrels per day) (a)",
@@ -1214,11 +1384,24 @@
       10
      ],
      "values_identical": true,
-     "classification": "VERIFIED_DUPLICATE",
-     "classification_reason": "values and all compared metadata identical",
+     "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+     "classification_reason": "values, metadata and declared marker (BOLD_ITALIC) identical",
      "selected_for_extraction": true,
      "selected_occurrence_row_1_based": 6,
-     "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+     "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (BOLD_ITALIC: bold, italic), which decides the classification, and the other formatting properties (fill, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+     "formatting_comparison": {
+      "declared_marker": "BOLD_ITALIC",
+      "formatting_compared": true,
+      "declared_marker_properties": [
+       "bold",
+       "italic"
+      ],
+      "declared_marker_differing_columns": [],
+      "undeclared_formatting_differences": {
+       "fill": 0,
+       "number_format": 0
+      }
+     },
      "occurrences": [
       {
        "locator": {
@@ -1232,7 +1415,8 @@
        "footnote_markers": [
         "a"
        ],
-       "values_sha256": "a0429c1b5e74f04d8bd78c6a1e575d4df04f89dede63629d0b1da817d6c0563a"
+       "values_sha256": "a0429c1b5e74f04d8bd78c6a1e575d4df04f89dede63629d0b1da817d6c0563a",
+       "format_signature_sha256": "5a631e97b92a9ab9bd6cb1f36b823afcf4fcca596d74cbb6b0f651faddf3ee0e"
       },
       {
        "locator": {
@@ -1246,11 +1430,14 @@
        "footnote_markers": [
         "a"
        ],
-       "values_sha256": "a0429c1b5e74f04d8bd78c6a1e575d4df04f89dede63629d0b1da817d6c0563a"
+       "values_sha256": "a0429c1b5e74f04d8bd78c6a1e575d4df04f89dede63629d0b1da817d6c0563a",
+       "format_signature_sha256": "5a631e97b92a9ab9bd6cb1f36b823afcf4fcca596d74cbb6b0f651faddf3ee0e"
       }
      ]
     }
    },
+   "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data printed in bold; estimates and forecasts in italics.",
+   "declared_break_marker": "BOLD_ITALIC",
    "units_section_by_series": {
     "papr_world": "Production (million barrels per day) (a)",
     "copr_world": "Production (million barrels per day) (a)",

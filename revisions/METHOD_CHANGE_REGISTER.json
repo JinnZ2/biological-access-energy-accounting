@@ -186,6 +186,29 @@
     "README.md",
     "READING_NOTES.md"
    ]
+  },
+  {
+   "change_id": "MC-011",
+   "date": "2026-11-30",
+   "source": "outside-input/2026-11-30-gpt-corrective-work-order-BAEA-003-R3/",
+   "accepted_by": "forwarded by the project originator as corrective work order BAEA-003-R3; the corrective pass was authorized by the originator in the Perplexity conversation on 2026-11-30",
+   "implemented_by": "Perplexity Computer",
+   "summary": "Third corrective pass on PR #3 (reviewed commit 59238d5). R20, verified before implementation: VERIFIED_DUPLICATE claimed more than was compared. Repeated series are now compared on the formatting property each sheet's own note names as the historical/forecast marker, and labelled IDENTICAL_WITHIN_COMPARISON_SCOPE, NUMERICALLY_IDENTICAL_FORMATTING_NOT_COMPARED or NUMERICALLY_IDENTICAL_DECLARED_MARKER_CONFLICT; other formatting differences are recorded and decide nothing. The R1 docstring claim that shading covers none of 2027 is corrected by dated notes. R21: INDEPENDENTLY_VERIFIED needs a verification event whose declared relationship dimensions meet the independence rule; names are never read; declarations are not audited; the event register is empty because no independent verification has been recorded. R22: the 16 checklist items keep their original status text and gain status events, an effective status, components and outstanding requirements; OPEC is PARTIALLY_ACQUIRED, and the Handbook, Regression equations, IEA and Historical revisions items were also found inconsistent and restructured. Contract v3 derived from frozen v2. 90 fixtures (R3 against 59238d5; R2 re-run as written and event-backed), 0 mismatches. FSA11 to FSA39 remain NOT_EXECUTED; BAEA-003-F remains PENDING. Status HOLD MERGE — corrective pass submitted; independent review incomplete.",
+   "files_changed": [
+    "contracts/",
+    "scripts/validate_registers.py",
+    "scripts/run_fixture_matrix_r3.py",
+    "tests/",
+    ".github/workflows/checks.yml",
+    "registers/VERIFICATION_EVENT_REGISTER.json",
+    "revisions/METHOD_CHANGE_REGISTER.json",
+    "case_studies/petroleum_forecast_2027/",
+    "outside-input/2026-11-30-gpt-corrective-work-order-BAEA-003-R3/",
+    "reports/REVIEW_PACKAGE_BAEA-003-R3/",
+    "reports/REVIEW_PACKAGE_BAEA-003-R2/README.md",
+    "README.md",
+    "READING_NOTES.md"
+   ]
   }
  ]
 }

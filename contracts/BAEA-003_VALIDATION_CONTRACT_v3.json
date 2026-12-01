@@ -1,0 +1,1477 @@
+{
+ "contract_id": "BAEA-003_VALIDATION_CONTRACT",
+ "contract_version": "3.0.0",
+ "effective_date": "2026-11-30",
+ "work_order": "BAEA-003-R3 R20, R21, R22 (v2: BAEA-003-R2 R15-R18; v1: BAEA-003-R1 R02, R04, R10)",
+ "authority": "This file, not the registers, defines mandatory correspondences, joint conditions, vocabularies, required registers and required fields. A register that removes or edits its own copy fails validation. Changing this file requires a new contract_version and a METHOD_CHANGE_REGISTER entry.",
+ "bootstrap": "Vocabularies and required_fields were copied once from the registers at commit 8dfed608856bdd31336bc789357a9e0863c920f6, after the R1 field additions, by /home/user/workspace/baea3/build_contract.py (scratch, not in the repository) and then reviewed; the new SERVICE_COMPLETION and SPATIOTEMPORAL fields are additions under R05/R06. v2 is derived from v1 by contracts/derivations/build_v2_from_v1.py (in the repository); see contracts/CHANGELOG.md. v3 is derived from v2 by contracts/derivations/build_v3_from_v2.py; see contracts/CHANGELOG.md.",
+ "case_studies": {
+  "petroleum_forecast_2027": {
+   "required": true,
+   "implemented_work_orders": [
+    "BAEA-003",
+    "BAEA-003-A",
+    "BAEA-003-B",
+    "BAEA-003-C",
+    "BAEA-003-D",
+    "BAEA-003-E",
+    "BAEA-003-R2",
+    "BAEA-003-R3"
+   ],
+   "pending_work_orders": [
+    "BAEA-003-F"
+   ],
+   "registers": {
+    "FORECAST_ASSUMPTION_REGISTER.json": {
+     "introduced_by": "BAEA-003",
+     "collection": "assumptions",
+     "id_key": "assumption_id",
+     "id_prefix": "FA",
+     "min_records": 1,
+     "required_fields": [
+      "affected_model_component",
+      "applicable_geography",
+      "applicable_time_interval",
+      "assumption_class",
+      "assumption_id",
+      "contradictory_evidence",
+      "dependent_variables",
+      "forecast_id",
+      "historical_calibration_period",
+      "known_regime_changes",
+      "measurement_basis",
+      "original_statement",
+      "physical_dependencies",
+      "revalidation_conditions",
+      "source_reference",
+      "supporting_evidence",
+      "uncertainty",
+      "unresolved_variables",
+      "verification_status"
+     ]
+    },
+    "CALIBRATION_DOMAIN_REGISTER.json": {
+     "introduced_by": "BAEA-003",
+     "collection": "relationships",
+     "id_key": "relationship_id",
+     "id_prefix": "CD",
+     "min_records": 1,
+     "required_fields": [
+      "current_conditions",
+      "documented_method",
+      "forecast_response_documented",
+      "historical_calibration_period",
+      "parameter_provenance",
+      "relationship",
+      "relationship_id",
+      "revalidation_required",
+      "source_reference",
+      "unknowns",
+      "within_calibration_domain"
+     ]
+    },
+    "INDUSTRIAL_STABILITY_REGISTER.json": {
+     "introduced_by": "BAEA-003",
+     "collection": "mechanisms",
+     "id_key": "mechanism_id",
+     "id_prefix": "IS",
+     "min_records": 1,
+     "required_fields": [
+      "affected_operation",
+      "dependency_references",
+      "disturbance_magnitude",
+      "evidence_basis",
+      "measured_difference",
+      "measurement_validity",
+      "mechanism",
+      "mechanism_id",
+      "observed_conditions",
+      "propagation_conditions",
+      "public_detail_level",
+      "recovery_conditions",
+      "required_operating_conditions",
+      "time_to_functional_constraint",
+      "uncertainty",
+      "unknowns"
+     ]
+    },
+    "RECOVERY_CONDITION_REGISTER.json": {
+     "introduced_by": "BAEA-003",
+     "collection": "conditions",
+     "id_key": "condition_id",
+     "id_prefix": "RC",
+     "min_records": 1,
+     "required_fields": [
+      "additional_dependencies_introduced",
+      "condition",
+      "condition_id",
+      "constraint_addressed",
+      "expected_measurable_consequences",
+      "independently_observed_consequences",
+      "operation_supported",
+      "resources_required",
+      "source_reference",
+      "status"
+     ]
+    },
+    "FORECAST_REVISION_REGISTER.json": {
+     "introduced_by": "BAEA-003",
+     "collection": "revisions",
+     "id_key": "revision_id",
+     "id_prefix": "FR",
+     "min_records": 1,
+     "required_fields": [
+      "cause_categories_section_16",
+      "changes",
+      "from_vintage",
+      "relationship_to_observed_outcomes",
+      "revision_id",
+      "stated_causes",
+      "to_vintage",
+      "undetermined"
+     ],
+     "secondary_collections": {
+      "vintage_series": {
+       "id_key": "vintage",
+       "required_fields": [
+        "vintage",
+        "forecast_date_in_file",
+        "quantity_status"
+       ]
+      }
+     }
+    },
+    "TEMPORAL_PROVENANCE_REGISTER.json": {
+     "introduced_by": "BAEA-003-A",
+     "collection": "measurements",
+     "id_key": "measurement_id",
+     "id_prefix": "TP",
+     "min_records": 1,
+     "required_fields": [
+      "dependent_forecast_variables",
+      "expiry_condition",
+      "forecast_applicability_interval",
+      "forecast_execution_date",
+      "historical_calibration_interval",
+      "last_independently_verified_conditions",
+      "measurement_id",
+      "measurement_interval_basis",
+      "measurement_interval_basis_class",
+      "model_ingestion_date",
+      "original_reporting_date",
+      "physical_measurement_interval",
+      "publication_date",
+      "quantity",
+      "revalidation_evidence",
+      "revalidation_required",
+      "source_reference",
+      "status_basis",
+      "subsequent_condition_changes",
+      "temporal_compatibility_status",
+      "value_as_published"
+     ]
+    },
+    "CONDITION_CHANGE_REGISTER.json": {
+     "introduced_by": "BAEA-003-A",
+     "collection": "changes",
+     "id_key": "change_id",
+     "id_prefix": "CC",
+     "min_records": 1,
+     "required_fields": [
+      "aggregate_description",
+      "change_id",
+      "change_type",
+      "confirmation_status",
+      "documented_aggregate_effect",
+      "event_date_or_interval",
+      "linked_records",
+      "public_detail_level",
+      "region",
+      "relation_to_eia_nov_2026_cutoff",
+      "source_references",
+      "unknowns"
+     ],
+     "source_collection": "web_sources"
+    },
+    "ASSUMPTION_REVALIDATION_REGISTER.json": {
+     "introduced_by": "BAEA-003-A",
+     "collection": "revalidations",
+     "id_key": "revalidation_id",
+     "id_prefix": "AR",
+     "min_records": 1,
+     "required_fields": [
+      "assumption_reference",
+      "forecast_incorporates_changes",
+      "independently_revalidated",
+      "original_supporting_conditions",
+      "remaining_uncertainty",
+      "revalidation_id",
+      "subsequent_changes",
+      "temporal_compatibility_status",
+      "when_conditions_measured"
+     ]
+    },
+    "PETROLEUM_UTILIZATION_REGISTER.json": {
+     "introduced_by": "BAEA-003-B",
+     "collection": "utilization",
+     "id_key": "utilization_id",
+     "id_prefix": "PU",
+     "min_records": 1,
+     "required_fields": [
+      "allocation_basis",
+      "allocation_basis_note",
+      "categories",
+      "consumption_definition",
+      "forecast",
+      "headline_2027_change",
+      "institution",
+      "source_reference",
+      "utilization_id"
+     ]
+    },
+    "SPECIALIZED_POLYMER_REGISTER.json": {
+     "introduced_by": "BAEA-003-B",
+     "collection": "categories",
+     "id_key": "polymer_id",
+     "id_prefix": "SP",
+     "min_records": 1,
+     "required_fields": [
+      "catalyst_requirements",
+      "chemical_precursor_availability",
+      "documented_changes_in_operating_conditions",
+      "evidence_basis",
+      "feedstock_requirements",
+      "inventory_conditions",
+      "manufacturing_and_delivery_intervals",
+      "manufacturing_energy_requirements",
+      "material_category",
+      "material_substitution_constraints",
+      "operational_manufacturing_capacity",
+      "polymer_id",
+      "public_detail_level",
+      "qualification_and_certification_requirements",
+      "stage_boundary",
+      "unknowns",
+      "water_requirements"
+     ]
+    },
+    "RARE_EARTH_TRANSFORMATION_REGISTER.json": {
+     "introduced_by": "BAEA-003-B",
+     "collection": "stages",
+     "id_key": "stage_id",
+     "id_prefix": "RE",
+     "min_records": 1,
+     "required_fields": [
+      "chemical_requirements",
+      "documented_conditions",
+      "element_resolution",
+      "energy_requirements",
+      "evidence_basis",
+      "manufacturing_requirements",
+      "operational_capacity",
+      "output",
+      "public_detail_level",
+      "stage",
+      "stage_id",
+      "transportation_requirements",
+      "unknowns",
+      "water_requirements"
+     ]
+    },
+    "CHEMICAL_INTERMEDIATE_REGISTER.json": {
+     "introduced_by": "BAEA-003-C",
+     "collection": "chemicals",
+     "id_key": "chemical_id",
+     "id_prefix": "CI",
+     "min_records": 1,
+     "required_fields": [
+      "allocation_basis",
+      "calibration_interval",
+      "chemical_id",
+      "chemical_species",
+      "dependency_references",
+      "energy_requirements",
+      "evidence_basis",
+      "expiry_condition",
+      "feedstock_requirements",
+      "forecast_representation",
+      "functional_applications",
+      "functional_grade",
+      "inventory_status",
+      "measurement_interval",
+      "measurement_unit",
+      "measurement_validity",
+      "observed_production",
+      "operational_capacity",
+      "production_boundary",
+      "source_references",
+      "substitution_conditions",
+      "temporal_compatibility",
+      "transformation_requirements",
+      "uncertainty",
+      "unknowns"
+     ]
+    },
+    "INDUSTRIAL_INTERRUPTION_REGISTER.json": {
+     "introduced_by": "BAEA-003-E",
+     "collection": "records",
+     "id_key": "record_id",
+     "id_prefix": "II",
+     "min_records": 1,
+     "required_fields": [
+      "affected_capacity",
+      "aggregate_geographic_boundary",
+      "availability_status",
+      "capability_loss",
+      "capacity_status",
+      "capacity_status_basis",
+      "capacity_status_verification",
+      "cause_note",
+      "completion_status",
+      "dependency_references",
+      "evidence_basis",
+      "expiry_condition",
+      "forecast_representation",
+      "functional_compatibility",
+      "functional_requirement",
+      "historical_calibration_interval",
+      "industrial_category",
+      "last_verified_conditions",
+      "measurement_interval",
+      "measurement_validity",
+      "operating_status",
+      "physical_requirements",
+      "public_detail_level",
+      "record_id",
+      "reported_causes",
+      "revalidation_conditions",
+      "source_references",
+      "uncertainty",
+      "unknowns"
+     ],
+     "source_collection": "web_sources"
+    },
+    "SPECIALTY_MAINTENANCE_REGISTER.json": {
+     "introduced_by": "BAEA-003-E",
+     "collection": "records",
+     "id_key": "record_id",
+     "id_prefix": "SM",
+     "min_records": 1,
+     "required_fields": [
+      "aggregate_geographic_boundary",
+      "availability_status",
+      "completion_status",
+      "dependency_references",
+      "evidence_basis",
+      "expiry_condition",
+      "forecast_representation",
+      "functional_compatibility",
+      "functional_requirement",
+      "general_availability",
+      "general_vs_grade",
+      "historical_calibration_interval",
+      "industrial_category",
+      "last_verified_conditions",
+      "measurement_interval",
+      "measurement_validity",
+      "operating_status",
+      "physical_requirements",
+      "public_detail_level",
+      "record_id",
+      "required_grade_availability",
+      "revalidation_conditions",
+      "source_references",
+      "uncertainty",
+      "unknowns"
+     ]
+    },
+    "REPLACEMENT_COMPONENT_REGISTER.json": {
+     "introduced_by": "BAEA-003-E",
+     "collection": "records",
+     "id_key": "record_id",
+     "id_prefix": "CP",
+     "min_records": 1,
+     "required_fields": [
+      "aggregate_geographic_boundary",
+      "availability_status",
+      "completion_status",
+      "dependency_references",
+      "discontinuation_or_conversion_effects",
+      "evidence_basis",
+      "expiry_condition",
+      "forecast_representation",
+      "functional_compatibility",
+      "functional_requirement",
+      "historical_calibration_interval",
+      "industrial_category",
+      "last_verified_conditions",
+      "measurement_interval",
+      "measurement_validity",
+      "operating_status",
+      "physical_requirements",
+      "public_detail_level",
+      "record_id",
+      "revalidation_conditions",
+      "source_references",
+      "standardization_class",
+      "uncertainty",
+      "unknowns"
+     ]
+    },
+    "SERVICE_COMPLETION_REGISTER.json": {
+     "introduced_by": "BAEA-003-E",
+     "collection": "records",
+     "id_key": "record_id",
+     "id_prefix": "SC",
+     "min_records": 1,
+     "required_fields": [
+      "aggregate_geographic_boundary",
+      "availability_status",
+      "completion_status",
+      "dependency_references",
+      "evidence_basis",
+      "expiry_condition",
+      "forecast_representation",
+      "functional_compatibility",
+      "functional_requirement",
+      "historical_calibration_interval",
+      "industrial_category",
+      "joint_compatibility",
+      "joint_conditions",
+      "joint_correspondence",
+      "last_verified_conditions",
+      "measurement_interval",
+      "measurement_validity",
+      "note",
+      "operating_status",
+      "physical_requirements",
+      "public_detail_level",
+      "record_id",
+      "revalidation_conditions",
+      "source_references",
+      "uncertainty",
+      "unknowns",
+      "verification_outcome"
+     ]
+    },
+    "MAINTENANCE_ACCUMULATION_REGISTER.json": {
+     "introduced_by": "BAEA-003-E",
+     "collection": "records",
+     "id_key": "record_id",
+     "id_prefix": "MA",
+     "min_records": 1,
+     "required_fields": [
+      "accumulation_direction",
+      "aggregate_geographic_boundary",
+      "availability_status",
+      "completion_status",
+      "dependency_references",
+      "evidence_basis",
+      "expiry_condition",
+      "forecast_representation",
+      "functional_compatibility",
+      "functional_requirement",
+      "historical_calibration_interval",
+      "industrial_category",
+      "last_verified_conditions",
+      "measurement_interval",
+      "measurement_validity",
+      "obligations_completed",
+      "obligations_identified",
+      "operating_status",
+      "physical_requirements",
+      "public_detail_level",
+      "record_id",
+      "revalidation_conditions",
+      "source_references",
+      "uncertainty",
+      "unknowns"
+     ]
+    },
+    "SPATIOTEMPORAL_CAPABILITY_REGISTER.json": {
+     "introduced_by": "BAEA-003-D",
+     "collection": "records",
+     "id_key": "capability_id",
+     "id_prefix": "ST",
+     "min_records": 1,
+     "required_fields": [
+      "aggregate_geographic_boundary",
+      "calibration_interval",
+      "capability_id",
+      "capacity_status_verification",
+      "construction_commitments",
+      "correspondence_evidence",
+      "current_verified_capacity",
+      "dependency_references",
+      "energy_requirements",
+      "evidence_basis",
+      "expiry_condition",
+      "forecast_representation",
+      "functional_availability",
+      "functional_correspondence",
+      "functional_specification",
+      "geographic_correspondence",
+      "historical_capacity",
+      "historical_capacity_basis",
+      "industrial_category",
+      "joint_correspondence",
+      "last_verified_conditions",
+      "material_requirements",
+      "measurement_interval",
+      "measurement_validity",
+      "note",
+      "operating_status",
+      "public_detail_level",
+      "replacement_requirements",
+      "resource_correspondence",
+      "restoration_requirements",
+      "source_references",
+      "temporal_correspondence",
+      "transformation_correspondence",
+      "transformation_requirements",
+      "transportation_requirements",
+      "uncertainty",
+      "unknowns",
+      "verification_outcome"
+     ],
+     "source_collection": "web_sources"
+    },
+    "METALLURGICAL_TRANSFORMATION_REGISTER.json": {
+     "introduced_by": "BAEA-003-D",
+     "collection": "stages",
+     "id_key": "stage_id",
+     "id_prefix": "MT",
+     "min_records": 1,
+     "required_fields": [
+      "actual_production",
+      "aggregate_geographic_boundary",
+      "dependency_references",
+      "energy_inputs",
+      "installed_capacity",
+      "material_inputs",
+      "measurement_interval",
+      "note",
+      "operational_capacity",
+      "public_detail_level",
+      "source_references",
+      "specification_compliant_output",
+      "stage_id",
+      "transformation_stage",
+      "unknowns"
+     ],
+     "source_collection": "web_sources"
+    }
+   },
+   "required_correspondences": {
+    "register": "SPATIOTEMPORAL_CAPABILITY_REGISTER.json",
+    "source": "BAEA-003-D §7",
+    "items": [
+     "resource_correspondence",
+     "transformation_correspondence",
+     "geographic_correspondence",
+     "temporal_correspondence",
+     "functional_correspondence"
+    ]
+   },
+   "required_lists_in_registers": {
+    "SPATIOTEMPORAL_CAPABILITY_REGISTER.json": {
+     "correspondences_required": "required_correspondences"
+    },
+    "SERVICE_COMPLETION_REGISTER.json": {
+     "joint_conditions_required": "required_joint_conditions"
+    }
+   },
+   "required_joint_conditions": {
+    "register": "SERVICE_COMPLETION_REGISTER.json",
+    "source": "BAEA-003-E §5",
+    "items": [
+     "qualified_personnel",
+     "compatible_replacement_components",
+     "required_maintenance_consumables",
+     "appropriate_tools_and_equipment",
+     "required_operating_access",
+     "sufficient_energy_and_time",
+     "successful_verification"
+    ]
+   },
+   "declared_vocabularies": {
+    "FORECAST_ASSUMPTION_REGISTER.json": [
+     "assumption_classes"
+    ],
+    "INDUSTRIAL_STABILITY_REGISTER.json": [
+     "evidence_basis_vocabulary"
+    ],
+    "TEMPORAL_PROVENANCE_REGISTER.json": [
+     "temporal_compatibility_vocabulary",
+     "measurement_interval_basis_vocabulary"
+    ],
+    "ASSUMPTION_REVALIDATION_REGISTER.json": [
+     "temporal_compatibility_vocabulary"
+    ],
+    "CHEMICAL_INTERMEDIATE_REGISTER.json": [
+     "temporal_compatibility_vocabulary"
+    ],
+    "CONDITION_CHANGE_REGISTER.json": [
+     "confirmation_status_vocabulary",
+     "cutoff_relation_vocabulary"
+    ],
+    "PETROLEUM_UTILIZATION_REGISTER.json": [
+     "allocation_basis_vocabulary"
+    ],
+    "INDUSTRIAL_INTERRUPTION_REGISTER.json": [
+     "operating_status_vocabulary",
+     "cause_vocabulary",
+     "capacity_status_vocabulary"
+    ],
+    "REPLACEMENT_COMPONENT_REGISTER.json": [
+     "standardization_class_vocabulary"
+    ],
+    "SERVICE_COMPLETION_REGISTER.json": [
+     "completion_stage_vocabulary"
+    ],
+    "SPATIOTEMPORAL_CAPABILITY_REGISTER.json": [
+     "correspondence_vocabulary",
+     "restoration_type_vocabulary",
+     "functional_availability_vocabulary",
+     "historical_capacity_basis_vocabulary",
+     "operating_status_vocabulary"
+    ]
+   },
+   "declared_vocabulary_aliases": {
+    "INDUSTRIAL_INTERRUPTION_REGISTER.json": {
+     "operating_status_vocabulary": "interruption_status_vocabulary"
+    },
+    "SPATIOTEMPORAL_CAPABILITY_REGISTER.json": {
+     "operating_status_vocabulary": "operating_status_vocabulary"
+    }
+   },
+   "field_vocabularies": [
+    [
+     "FORECAST_ASSUMPTION_REGISTER.json",
+     "assumption_class",
+     "assumption_classes",
+     false
+    ],
+    [
+     "INDUSTRIAL_STABILITY_REGISTER.json",
+     "evidence_basis",
+     "evidence_basis_vocabulary",
+     false
+    ],
+    [
+     "TEMPORAL_PROVENANCE_REGISTER.json",
+     "temporal_compatibility_status",
+     "temporal_compatibility_vocabulary",
+     false
+    ],
+    [
+     "TEMPORAL_PROVENANCE_REGISTER.json",
+     "measurement_interval_basis_class",
+     "measurement_interval_basis_vocabulary",
+     false
+    ],
+    [
+     "ASSUMPTION_REVALIDATION_REGISTER.json",
+     "temporal_compatibility_status",
+     "temporal_compatibility_vocabulary",
+     false
+    ],
+    [
+     "CHEMICAL_INTERMEDIATE_REGISTER.json",
+     "temporal_compatibility",
+     "temporal_compatibility_vocabulary",
+     false
+    ],
+    [
+     "CONDITION_CHANGE_REGISTER.json",
+     "confirmation_status",
+     "confirmation_status_vocabulary",
+     false
+    ],
+    [
+     "CONDITION_CHANGE_REGISTER.json",
+     "relation_to_eia_nov_2026_cutoff",
+     "cutoff_relation_vocabulary",
+     false
+    ],
+    [
+     "PETROLEUM_UTILIZATION_REGISTER.json",
+     "allocation_basis",
+     "allocation_basis_vocabulary",
+     false
+    ],
+    [
+     "INDUSTRIAL_INTERRUPTION_REGISTER.json",
+     "operating_status",
+     "interruption_status_vocabulary",
+     false
+    ],
+    [
+     "INDUSTRIAL_INTERRUPTION_REGISTER.json",
+     "reported_causes",
+     "cause_vocabulary",
+     true
+    ],
+    [
+     "INDUSTRIAL_INTERRUPTION_REGISTER.json",
+     "capacity_status",
+     "capacity_status_vocabulary",
+     false
+    ],
+    [
+     "REPLACEMENT_COMPONENT_REGISTER.json",
+     "standardization_class",
+     "standardization_class_vocabulary",
+     false
+    ],
+    [
+     "SERVICE_COMPLETION_REGISTER.json",
+     "completion_status",
+     "completion_stage_vocabulary",
+     false
+    ],
+    [
+     "SERVICE_COMPLETION_REGISTER.json",
+     "joint_compatibility",
+     "joint_compatibility_vocabulary",
+     false
+    ],
+    [
+     "SERVICE_COMPLETION_REGISTER.json",
+     "verification_outcome",
+     "verification_outcome_vocabulary",
+     false
+    ],
+    [
+     "SPATIOTEMPORAL_CAPABILITY_REGISTER.json",
+     "operating_status",
+     "operating_status_vocabulary",
+     false
+    ],
+    [
+     "SPATIOTEMPORAL_CAPABILITY_REGISTER.json",
+     "functional_availability",
+     "functional_availability_vocabulary",
+     false
+    ],
+    [
+     "SPATIOTEMPORAL_CAPABILITY_REGISTER.json",
+     "verification_outcome",
+     "verification_outcome_vocabulary",
+     false
+    ],
+    [
+     "SPATIOTEMPORAL_CAPABILITY_REGISTER.json",
+     "historical_capacity_basis",
+     "historical_capacity_basis_vocabulary",
+     false
+    ],
+    [
+     "SPATIOTEMPORAL_CAPABILITY_REGISTER.json",
+     "resource_correspondence",
+     "correspondence_vocabulary",
+     false
+    ],
+    [
+     "SPATIOTEMPORAL_CAPABILITY_REGISTER.json",
+     "transformation_correspondence",
+     "correspondence_vocabulary",
+     false
+    ],
+    [
+     "SPATIOTEMPORAL_CAPABILITY_REGISTER.json",
+     "geographic_correspondence",
+     "correspondence_vocabulary",
+     false
+    ],
+    [
+     "SPATIOTEMPORAL_CAPABILITY_REGISTER.json",
+     "temporal_correspondence",
+     "correspondence_vocabulary",
+     false
+    ],
+    [
+     "SPATIOTEMPORAL_CAPABILITY_REGISTER.json",
+     "functional_correspondence",
+     "correspondence_vocabulary",
+     false
+    ]
+   ],
+   "web_source_fields": {
+    "source_id": null,
+    "title": null,
+    "url": null,
+    "retrieval_date": null,
+    "preserved_copy": null,
+    "preservation": "source_preservation_vocabulary",
+    "reporting_level": "source_reporting_level_vocabulary",
+    "content_class": "source_content_class_vocabulary",
+    "independent_verification": "source_verification_vocabulary"
+   },
+   "manifest_checksums": "evidence/original/SHA256SUMS",
+   "capacity_status_rules": {
+    "source": "BAEA-003-R2 R16",
+    "claim_statuses": [
+     "OPERATIONAL",
+     "PARTIALLY_OPERATIONAL"
+    ],
+    "verification_field": "capacity_status_verification",
+    "verification_vocabulary": "evidence_verification_vocabulary",
+    "evidence_field": "capacity_status_evidence",
+    "rule": "A record in a claim status needs capacity_status_evidence records whose source_ref resolves, plus last_verified_conditions. The status is a reported status until capacity_status_verification is INDEPENDENTLY_VERIFIED, which needs a SUPPORTS evidence record with independent verification."
+   },
+   "reference_fields": {
+    "unknowns": {
+     "kind": "STRUCTURED",
+     "allowed": [
+      "U"
+     ]
+    },
+    "unresolved_variables": {
+     "kind": "STRUCTURED",
+     "allowed": [
+      "U"
+     ]
+    },
+    "subsequent_changes": {
+     "kind": "STRUCTURED",
+     "allowed": [
+      "CC"
+     ]
+    },
+    "subsequent_condition_changes": {
+     "kind": "STRUCTURED",
+     "allowed": [
+      "CC"
+     ]
+    },
+    "documented_conditions": {
+     "kind": "STRUCTURED",
+     "allowed": [
+      "CC"
+     ]
+    },
+    "documented_changes_in_operating_conditions": {
+     "kind": "STRUCTURED",
+     "allowed": [
+      "CC"
+     ]
+    },
+    "assumption_reference": {
+     "kind": "STRUCTURED",
+     "allowed": [
+      "FA",
+      "RC",
+      "CD"
+     ],
+     "v1_allowed": [
+      "FA"
+     ],
+     "note": "v1 allowed FA only, but v1 never checked comma-joined strings such as 'FA-003, RC-001' (an R17 bypass). AR-002, AR-006 and AR-007 have referenced RC and CD records since commit 9115cca. v2 permits the classes in use; whether an assumption revalidation may target RC and CD records is submitted for review (BAEA-003-R2 §4)."
+    },
+    "related_chemicals": {
+     "kind": "STRUCTURED",
+     "allowed": [
+      "CI"
+     ]
+    },
+    "same_material_as": {
+     "kind": "STRUCTURED",
+     "allowed": [
+      "SP",
+      "CI"
+     ]
+    },
+    "constraint_addressed": {
+     "kind": "STRUCTURED",
+     "allowed": [
+      "IS"
+     ]
+    },
+    "additional_dependencies_introduced": {
+     "kind": "STRUCTURED",
+     "allowed": [
+      "G"
+     ]
+    },
+    "dependency_references": {
+     "kind": "STRUCTURED",
+     "allowed": [
+      "CS",
+      "G"
+     ]
+    },
+    "linked_records": {
+     "kind": "STRUCTURED",
+     "allowed": [
+      "CS",
+      "G"
+     ]
+    },
+    "dependent_forecast_variables": {
+     "kind": "MIXED_PROSE",
+     "allowed": [
+      "CS"
+     ],
+     "v1_allowed": [
+      "CS"
+     ],
+     "note": "Holds prose and identifiers together in the registers. Every identifier-shaped token must be well formed and resolve; prose is not parsed further."
+    },
+    "revalidation_conditions": {
+     "kind": "MIXED_PROSE",
+     "allowed": [
+      "CD",
+      "CS"
+     ],
+     "v1_allowed": [
+      "CD"
+     ],
+     "note": "Holds prose and identifiers together in the registers. Every identifier-shaped token must be well formed and resolve; prose is not parsed further."
+    }
+   },
+   "reference_kinds": {
+    "STRUCTURED": "A list of strings, or one string of identifiers separated by ',' or ';'. Every element must match ^[A-Z]{1,2}-\\d{3}$ and resolve to an allowed record class. Any other type (object, number, boolean, nested list) fails.",
+    "MIXED_PROSE": "A string or list of strings. Every token matching \\b[A-Za-z]{1,3}-\\d{1,4}\\b must match ^[A-Z]{1,2}-\\d{3}$ and resolve to an allowed record class."
+   },
+   "source_reference_fields": {
+    "source_references": {
+     "kind": "SOURCE_ID_LIST",
+     "rule": "List of strings; every element must exactly be a resolvable source id. Record ids are not sources."
+    },
+    "source_reference": {
+     "kind": "LOCATED_SOURCE_STRING",
+     "rule": "String of ';'-separated entries; each entry starts with a resolvable source id, optionally followed by locator text. An entry that is a record id is accepted only where record_indirection_permitted lists the register and class, and only if that record itself carries a resolvable source."
+    }
+   },
+   "record_indirection_permitted": {
+    "RECOVERY_CONDITION_REGISTER.json": {
+     "source_reference": [
+      "FA"
+     ],
+     "note": "RC-001, RC-002 and RC-003 give an FA record id as their source_reference; their evidence is the evidence of that assumption. v1 accepted any record id silently. v2 accepts only FA ids here and checks that the FA record has a resolvable source. Submitted for review."
+    }
+   },
+   "empty_source_reference_policy": {
+    "source": "BAEA-003-R2 R17",
+    "rule": "Source reference fields must be non-empty, except where the record declares that no evidence was acquired or the register is listed as undeclared.",
+    "permitted_empty_when_evidence_basis": [
+     "NONE_ACQUIRED",
+     "NOT_ACQUIRED"
+    ],
+    "registers_with_undeclared_empty_sources": {
+     "METALLURGICAL_TRANSFORMATION_REGISTER.json": "7 stages have empty source_references and the register has no evidence_basis field. Submitted for review (BAEA-003-R2 §4); no field was added because the choice between NONE_ACQUIRED and NOT_ACQUIRED is itself unresolved."
+    }
+   },
+   "edition_reference_fields": {
+    "forecast_id": {
+     "source": "BAEA-003-R2 §4",
+     "kind": "FORECAST_EDITION",
+     "rule": "Must be a non-empty string that is either an edition prefix of a manifest source id (e.g. STEO-2026-11 for STEO-2026-11-PDF and STEO-2026-11-XLSX) or a declared non-manifest label.",
+     "declared_non_manifest_labels": [
+      "STIFS method"
+     ]
+    }
+   },
+   "acquisition_checklist": "acquisition_checklist_section_2"
+  }
+ },
+ "vocabularies": {
+  "evidence_basis_vocabulary": [
+   "OBSERVED",
+   "OBSERVED_QUALITATIVE",
+   "MODEL_DERIVED",
+   "HYPOTHETICAL"
+  ],
+  "temporal_compatibility_vocabulary": [
+   "COMPATIBLE",
+   "CONDITIONALLY_COMPATIBLE",
+   "REVALIDATION_REQUIRED",
+   "INCOMPATIBLE",
+   "UNKNOWN"
+  ],
+  "measurement_interval_basis_vocabulary": [
+   "SOURCE_STATED_PRIMARY",
+   "SOURCE_STATED_SECONDARY",
+   "INFERRED_FROM_SOURCE_TEXT",
+   "NOT_APPLICABLE",
+   "UNKNOWN"
+  ],
+  "confirmation_status_vocabulary": [
+   "CONFIRMED_BY_AUTHORITY",
+   "CLAIMED_BY_PARTY",
+   "REPORTED_BY_INDUSTRY_SOURCES",
+   "MEASURED_BY_THIRD_PARTY",
+   "STATED_BY_OPERATOR",
+   "OFFICIAL_ACT"
+  ],
+  "cutoff_relation_vocabulary": [
+   "BEFORE_CUTOFF",
+   "AFTER_CUTOFF",
+   "STRADDLES_CUTOFF"
+  ],
+  "allocation_basis_vocabulary": [
+   "DIRECTLY_MEASURED",
+   "STATISTICALLY_ESTIMATED",
+   "ECONOMICALLY_MODELED",
+   "EXTERNALLY_ASSUMED",
+   "NOT_REPRESENTED",
+   "UNKNOWN"
+  ],
+  "cause_vocabulary": [
+   "PHYSICAL_ENERGY_SHORTAGE",
+   "ENERGY_COST",
+   "FEEDSTOCK_SHORTAGE",
+   "INTERMEDIATE_CHEMICAL_SHORTAGE",
+   "TRANSPORTATION_INTERRUPTION",
+   "EQUIPMENT_DEGRADATION",
+   "REPLACEMENT_COMPONENT_UNAVAILABILITY",
+   "MAINTENANCE_PRODUCT_UNAVAILABILITY",
+   "QUALIFIED_PERSONNEL_UNAVAILABILITY",
+   "REDUCED_ECONOMIC_DEMAND",
+   "PHYSICAL_DAMAGE",
+   "UNKNOWN"
+  ],
+  "capacity_status_vocabulary": [
+   "OPERATIONAL",
+   "PARTIALLY_OPERATIONAL",
+   "TEMPORARILY_IDLED",
+   "MOTHBALLED",
+   "REPURPOSED",
+   "DECOMMISSIONED",
+   "DISMANTLED",
+   "UNDER_CONSTRUCTION",
+   "UNDER_RESTORATION",
+   "UNKNOWN"
+  ],
+  "standardization_class_vocabulary": [
+   "STANDARDIZED",
+   "MANUFACTURER_SPECIFIC",
+   "SPECIALIZED_OR_CERTIFIED",
+   "MIXED",
+   "UNKNOWN"
+  ],
+  "completion_stage_vocabulary": [
+   "MAINTENANCE_IDENTIFIED",
+   "MAINTENANCE_SCHEDULED",
+   "CONTRACTOR_AVAILABLE",
+   "CONTRACTOR_MOBILIZED",
+   "COMPONENTS_AVAILABLE",
+   "PRODUCTS_AVAILABLE",
+   "TOOLS_AVAILABLE",
+   "MAINTENANCE_PERFORMED",
+   "TESTING_COMPLETED",
+   "FUNCTIONAL_OPERATION_VERIFIED",
+   "DEFERRED",
+   "UNKNOWN"
+  ],
+  "correspondence_vocabulary": [
+   "SATISFIED",
+   "PARTIALLY_SATISFIED",
+   "NOT_SATISFIED",
+   "UNKNOWN"
+  ],
+  "restoration_type_vocabulary": [
+   "RESUME_EXISTING_PRODUCTION",
+   "REPAIR_EXISTING_EQUIPMENT",
+   "RECOMMISSION_IDLED_FACILITY",
+   "REVERSE_CONVERSION",
+   "REPLACE_DISCONTINUED_EQUIPMENT",
+   "CONSTRUCT_NEW_CAPACITY",
+   "REESTABLISH_WORKFORCE_CAPABILITY"
+  ],
+  "functional_availability_vocabulary": [
+   "ESTABLISHED",
+   "CONDITIONALLY_ESTABLISHED",
+   "NOT_ESTABLISHED"
+  ],
+  "historical_capacity_basis_vocabulary": [
+   "PHYSICAL_CAPACITY",
+   "PHYSICAL_OUTPUT",
+   "MONETARY_PRODUCTION_VALUE",
+   "POINTER",
+   "UNKNOWN"
+  ],
+  "assumption_classes": [
+   "EXPLICITLY_DOCUMENTED",
+   "INFERRED",
+   "MATHEMATICALLY_DERIVED",
+   "UNKNOWN"
+  ],
+  "quantity_status_vocabulary": [
+   "MEASURED",
+   "DERIVED",
+   "ESTIMATED",
+   "MEASURED_ZERO",
+   "DERIVED_ZERO",
+   "ESTIMATED_ZERO",
+   "UNKNOWN",
+   "UNMEASURED",
+   "NOT_APPLICABLE",
+   "BELOW_DETECTION_FLOOR"
+  ],
+  "verification_outcome_vocabulary": [
+   "NOT_VERIFIED",
+   "VERIFIED_WITHIN_SCOPE",
+   "CONTRADICTED",
+   "UNKNOWN"
+  ],
+  "joint_compatibility_vocabulary": [
+   "JOINTLY_COMPATIBLE",
+   "CONDITIONALLY_COMPATIBLE",
+   "NOT_COMPATIBLE",
+   "UNKNOWN"
+  ],
+  "source_preservation_vocabulary": [
+   "PRESERVED_ORIGINAL",
+   "REPRODUCIBLE_EXTRACTION",
+   "UNPRESERVED_WEB"
+  ],
+  "source_reporting_level_vocabulary": [
+   "PRIMARY",
+   "THIRD_PARTY_COPY_OF_PRIMARY",
+   "SECONDARY_REPORTING"
+  ],
+  "source_content_class_vocabulary": [
+   "PUBLISHED_STATISTIC",
+   "PUBLISHED_ESTIMATES_AND_FORECASTS",
+   "MODEL_ESTIMATE",
+   "OFFICIAL_STATEMENT_OR_ACT",
+   "OPERATOR_STATEMENT",
+   "TRADE_ASSOCIATION_STATEMENT",
+   "PARTY_CLAIM",
+   "NEWS_REPORTING",
+   "INDUSTRY_PRESS_REPORTING",
+   "ANALYSIS_OR_COMMENTARY",
+   "RELEASE_METADATA"
+  ],
+  "source_verification_vocabulary": [
+   "NOT_INDEPENDENTLY_VERIFIED",
+   "CROSS_CHECKED_AGAINST_PRIMARY",
+   "CONTRADICTED"
+  ],
+  "joint_condition_status_vocabulary": [
+   "SATISFIED",
+   "PARTIALLY_SATISFIED",
+   "NOT_SATISFIED",
+   "UNKNOWN"
+  ],
+  "interruption_status_vocabulary": [
+   "TEMPORARY_PRODUCTION_REDUCTION",
+   "OPERATIONAL_SUSPENSION",
+   "MOTHBALLING",
+   "PERMANENT_CLOSURE",
+   "REPURPOSING",
+   "DISMANTLING",
+   "NO_INTERRUPTION_DOCUMENTED",
+   "UNKNOWN"
+  ],
+  "operating_status_vocabulary": [
+   "OPERATIONAL",
+   "PARTIALLY_OPERATIONAL",
+   "TEMPORARILY_IDLED",
+   "MOTHBALLED",
+   "REPURPOSED",
+   "DECOMMISSIONED",
+   "DISMANTLED",
+   "UNDER_CONSTRUCTION",
+   "UNDER_RESTORATION",
+   "UNKNOWN"
+  ],
+  "evidence_accessibility_vocabulary": [
+   "PRESERVED_ORIGINAL",
+   "ACCESSIBLE_AT_RETRIEVAL",
+   "INACCESSIBLE",
+   "NOT_CHECKED"
+  ],
+  "evidence_correspondence_vocabulary": [
+   "SUPPORTS",
+   "PARTIALLY_SUPPORTS",
+   "DOES_NOT_SUPPORT",
+   "UNRESOLVED"
+  ],
+  "evidence_verification_vocabulary": [
+   "NOT_INDEPENDENTLY_VERIFIED",
+   "CHECKED_BY_IMPLEMENTER",
+   "INDEPENDENTLY_VERIFIED",
+   "CONTRADICTED",
+   "UNRESOLVED"
+  ],
+  "boundary_correspondence_vocabulary": [
+   "ESTABLISHED",
+   "NOT_ESTABLISHED",
+   "INCOMPATIBLE",
+   "UNRESOLVED"
+  ],
+  "condition_compatibility_vocabulary": [
+   "COMPATIBLE",
+   "INCOMPATIBLE",
+   "UNRESOLVED"
+  ],
+  "temporal_overlap_vocabulary": [
+   "OVERLAPPING",
+   "NON_OVERLAPPING",
+   "UNRESOLVED"
+  ],
+  "duplicate_series_classification_vocabulary": [
+   "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+   "NUMERICALLY_IDENTICAL_METADATA_UNRESOLVED",
+   "NUMERICALLY_IDENTICAL_FORMATTING_NOT_COMPARED",
+   "NUMERICALLY_IDENTICAL_DECLARED_MARKER_CONFLICT",
+   "CONFLICTING"
+  ],
+  "duplicate_series_classification_vocabulary_v2": [
+   "VERIFIED_DUPLICATE",
+   "NUMERICALLY_IDENTICAL_METADATA_UNRESOLVED",
+   "CONFLICTING"
+  ],
+  "acquisition_effective_status_vocabulary": [
+   "ACQUIRED",
+   "PARTIALLY_ACQUIRED",
+   "ACCESSED_NOT_PRESERVED",
+   "NOT_ACQUIRED",
+   "NOT_FOUND_IN_SEARCHED_SOURCES",
+   "CONFLICTING_UNRESOLVED",
+   "UNRESOLVED"
+  ],
+  "acquisition_component_status_vocabulary": [
+   "ACQUIRED_PRESERVED",
+   "ACCESSED_NOT_PRESERVED",
+   "NOT_ACQUIRED",
+   "INACCESSIBLE",
+   "NOT_FOUND_IN_SEARCHED_SOURCES",
+   "CONFLICTING",
+   "UNRESOLVED"
+  ],
+  "acquisition_event_kind_vocabulary": [
+   "ORIGINAL_RECORD",
+   "ACQUISITION",
+   "ACCESS",
+   "RECLASSIFICATION",
+   "CONFLICT_RECORDED"
+  ]
+ },
+ "zero_semantics": {
+  "source": "BAEA-003-R1 R01",
+  "rule": "Every number in a case-study register needs a quantity status, given as a sibling '<field>_status' or in a 'quantity_status' map on the same object. Numeric 0 requires MEASURED_ZERO, DERIVED_ZERO or ESTIMATED_ZERO. UNKNOWN, UNMEASURED, NOT_APPLICABLE and BELOW_DETECTION_FLOOR require the value to be null; BELOW_DETECTION_FLOOR also requires '<field>_detection_floor' > 0. A *_ZERO status requires the value to be 0.",
+  "zero_statuses": [
+   "MEASURED_ZERO",
+   "DERIVED_ZERO",
+   "ESTIMATED_ZERO"
+  ],
+  "null_statuses": [
+   "UNKNOWN",
+   "UNMEASURED",
+   "NOT_APPLICABLE",
+   "BELOW_DETECTION_FLOOR"
+  ]
+ },
+ "supersedes": {
+  "contract_version": "2.0.0",
+  "file": "contracts/BAEA-003_VALIDATION_CONTRACT_v2.json",
+  "status": "FROZEN; retained unmodified as the BAEA-003-R2 baseline (59238d5)",
+  "earlier": {
+   "contract_version": "1.0.0",
+   "file": "contracts/BAEA-003_VALIDATION_CONTRACT_v1.json",
+   "status": "FROZEN; retained unmodified as the BAEA-003-R1 baseline"
+  }
+ },
+ "evidence_record_schema": {
+  "source": "BAEA-003-R2 R16; BAEA-003-R3 R21",
+  "required_keys": [
+   "source_ref",
+   "accessibility",
+   "locator",
+   "supported_claim",
+   "applicable_boundary",
+   "correspondence",
+   "verification"
+  ],
+  "verification_required_keys": [
+   "status",
+   "verified_by",
+   "date",
+   "method"
+  ],
+  "rules": [
+   "Every 'evidence' list in a case-study register holds evidence records, never bare identifiers. A bare identifier fails as a type error (R17).",
+   "source_ref must resolve to a manifest, register or web source. Resolution alone establishes only that the identifier exists.",
+   "A record SUPPORTS a claim only with a non-empty locator other than NOT_RECORDED, a non-empty supported_claim, a non-empty applicable_boundary and accessibility PRESERVED_ORIGINAL or ACCESSIBLE_AT_RETRIEVAL.",
+   "A condition or correspondence may be SATISFIED only if at least one of its evidence records SUPPORTS it.",
+   "VERIFIED_WITHIN_SCOPE, ESTABLISHED, JOINTLY_COMPATIBLE and capacity_status_verification INDEPENDENTLY_VERIFIED additionally need verification.status INDEPENDENTLY_VERIFIED with verified_by, date and method. CHECKED_BY_IMPLEMENTER does not qualify: the implementer is not independent of the claim.",
+   "BAEA-003-R3 R21: verification.status INDEPENDENTLY_VERIFIED also needs verification.event_ref resolving to a verification event that meets independence_rule, has result CONFIRMED, and matches the evidence record's source_ref, supported_claim, verified_by and date. Without it the record fails, whether or not it supports a claim.",
+   "BAEA-003-R3 R21: UNRESOLVED, NOT_INDEPENDENTLY_VERIFIED and CHECKED_BY_IMPLEMENTER need no event. An event_ref given with any status must resolve."
+  ],
+  "accessibility_vocabulary": "evidence_accessibility_vocabulary",
+  "correspondence_vocabulary": "evidence_correspondence_vocabulary",
+  "verification_vocabulary": "evidence_verification_vocabulary",
+  "verification_optional_keys": [
+   "event_ref"
+  ]
+ },
+ "joint_correspondence_schema": {
+  "source": "BAEA-003-R2 R15",
+  "applies_to": {
+   "SPATIOTEMPORAL_CAPABILITY_REGISTER.json": "functional_availability",
+   "SERVICE_COMPLETION_REGISTER.json": "joint_compatibility"
+  },
+  "components": {
+   "boundary_correspondence": "boundary_correspondence_vocabulary",
+   "operating_condition_compatibility": "condition_compatibility_vocabulary",
+   "temporal_overlap": "temporal_overlap_vocabulary",
+   "joint_functional_compatibility": "condition_compatibility_vocabulary"
+  },
+  "component_keys": [
+   "status",
+   "operation",
+   "evidence"
+  ],
+  "rules": [
+   "Boundary presence is computed by the validator from the conditions or correspondences; it is not a correspondence status.",
+   "Identical boundary labels do not establish correspondence. Different boundary labels do not establish incompatibility. The validator never compares labels to decide either.",
+   "ESTABLISHED, COMPATIBLE, INCOMPATIBLE, NOT_ESTABLISHED and NON_OVERLAPPING each need a documented operation (non-empty text) or at least one evidence record; UNRESOLVED needs neither.",
+   "ESTABLISHED or COMPATIBLE needs boundary information present on every component condition or correspondence.",
+   "A declared OVERLAPPING or NON_OVERLAPPING must agree with the overlap computed from the component intervals, and needs every interval to parse. UNRESOLVED is always permitted, so a record that claims nothing is not forced to declare an overlap.",
+   "functional_availability ESTABLISHED (ST) and joint_compatibility JOINTLY_COMPATIBLE (SC) need boundary_correspondence ESTABLISHED, operating_condition_compatibility COMPATIBLE, temporal_overlap OVERLAPPING and joint_functional_compatibility COMPATIBLE, each with independently verified supporting evidence.",
+   "Any INCOMPATIBLE or NON_OVERLAPPING component forbids ESTABLISHED, CONDITIONALLY_ESTABLISHED and JOINTLY_COMPATIBLE."
+  ]
+ },
+ "verification_event_schema": {
+  "source": "BAEA-003-R3 R21 (structure proposed by ChatGPT; dimension names chosen by Perplexity; submitted for review)",
+  "register": "registers/VERIFICATION_EVENT_REGISTER.json",
+  "collection": "events",
+  "id_pattern": "VE-NNN",
+  "required_keys": [
+   "event_id",
+   "reviewer_or_instrument",
+   "relationship_to_implementation",
+   "source_version",
+   "claim_examined",
+   "method",
+   "scope",
+   "exclusions",
+   "date",
+   "result",
+   "unresolved_conditions",
+   "verification_record"
+  ],
+  "relationship_dimensions": {
+   "implemented_or_modified_the_examined_code_or_records": "Did the reviewer write or change the code, registers or derived files examined?",
+   "authored_the_examined_claim": "Did the reviewer write the claim, record or summary being checked?",
+   "operated_by_or_instructed_by_the_implementer": "Was the review run by the implementer, or under the implementer's instructions on what to find?",
+   "relied_on_a_summary_instead_of_the_source": "Did the reviewer rely on an implementer's or another AI system's summary in place of the source?",
+   "examined_the_declared_source_version": "Did the reviewer examine the source version named in source_version?"
+  },
+  "dimension_values": [
+   "YES",
+   "NO",
+   "UNDECLARED"
+  ],
+  "independence_rule": {
+   "implemented_or_modified_the_examined_code_or_records": "NO",
+   "authored_the_examined_claim": "NO",
+   "operated_by_or_instructed_by_the_implementer": "NO",
+   "relied_on_a_summary_instead_of_the_source": "NO",
+   "examined_the_declared_source_version": "YES"
+  },
+  "result_vocabulary": [
+   "CONFIRMED",
+   "PARTIALLY_CONFIRMED",
+   "CONTRADICTED",
+   "UNRESOLVED"
+  ],
+  "declaration_status": "DECLARED_NOT_AUDITED",
+  "rules": [
+   "Independence is read from the declared dimensions only. The validator never reads reviewer_or_instrument to decide independence, so neither a name nor a model label can make an event independent or dependent.",
+   "UNDECLARED on any dimension fails the independence rule.",
+   "source_version holds source_ref, a version or retrieval description, and sha256. sha256 may be null only with sha256_status NOT_AVAILABLE. If the source is in a manifest with a checksum, the event's sha256 must equal it.",
+   "verification_record holds the repository path and sha256 of the preserved record of the verification itself. The file must exist and match.",
+   "A structurally valid event does not prove that its declarations are true. Events meeting the rule are counted as declaring independence, with declarations not audited."
+  ]
+ },
+ "acquisition_checklist_schema": {
+  "source": "BAEA-003-R3 R22 (structure proposed by ChatGPT; vocabularies and derivation chosen by Perplexity; submitted for review)",
+  "required_keys": [
+   "item_id",
+   "item",
+   "status",
+   "sources",
+   "status_events",
+   "effective_status",
+   "acquisition_scope",
+   "outstanding_requirements"
+  ],
+  "status_event_keys": [
+   "event_seq",
+   "kind",
+   "at",
+   "recorded_at",
+   "status",
+   "transition_evidence",
+   "work_order",
+   "basis"
+  ],
+  "effective_status_derivation": [
+   [
+    "ANY_CONFLICTING",
+    "CONFLICTING_UNRESOLVED"
+   ],
+   [
+    "ALL_ACQUIRED_PRESERVED",
+    "ACQUIRED"
+   ],
+   [
+    "ANY_ACQUIRED_PRESERVED",
+    "PARTIALLY_ACQUIRED"
+   ],
+   [
+    "ANY_ACCESSED_NOT_PRESERVED",
+    "ACCESSED_NOT_PRESERVED"
+   ],
+   [
+    "ALL_NOT_FOUND_IN_SEARCHED_SOURCES",
+    "NOT_FOUND_IN_SEARCHED_SOURCES"
+   ],
+   [
+    "ANY_UNRESOLVED",
+    "UNRESOLVED"
+   ],
+   [
+    "OTHERWISE",
+    "NOT_ACQUIRED"
+   ]
+  ],
+  "rules": [
+   "status is the original free-text status and is never rewritten. The first status event is ORIGINAL_RECORD, and its recorded_status_text equals status exactly. Its status field is a classification of that text, with the basis stated.",
+   "Status events are in time order. 'at' is when the state took effect (a commit time where that is the evidence); 'recorded_at' is when the event was written into this record.",
+   "Every change of status between consecutive events needs transition_evidence: source ids that resolve to the manifest, a register web source or the source register.",
+   "Two events at the same time with different statuses force the effective status to CONFLICTING_UNRESOLVED, unless the later one is a RECLASSIFICATION. A RECLASSIFICATION corrects how an earlier record was read, effective from the same time; it needs a basis and transition_evidence, and the earlier event stays in the list.",
+   "effective_status equals the last event (status, as_of = its 'at', as_of_event_seq).",
+   "The effective status must equal the status derived from the acquisition_scope components by effective_status_derivation, first matching row wins. One acquired source therefore cannot make an item ACQUIRED while another component is outstanding.",
+   "ACQUIRED_PRESERVED components cite manifest sources with a preserved file. ACCESSED_NOT_PRESERVED components cite declared web sources. NOT_FOUND_IN_SEARCHED_SOURCES components list sources_searched, or say NOT_RECORDED when the original did not record them. NOT_ACQUIRED and INACCESSIBLE components cite no acquired source; INACCESSIBLE states the access attempt. UNRESOLVED and CONFLICTING components carry a note.",
+   "outstanding_requirements lists, in order, every component that is not ACQUIRED_PRESERVED.",
+   "Every id in the original sources list must appear in some component's sources or sources_searched, so no recorded source is dropped."
+  ]
+ },
+ "duplicate_series_rules": {
+  "source": "BAEA-003-R3 R20",
+  "declared_marker_phrases": {
+   "historical data with no shading; estimates and forecasts are shaded gray": "SHADING",
+   "historical data printed in bold; estimates and forecasts in italics": "BOLD_ITALIC"
+  },
+  "marker_properties": {
+   "SHADING": [
+    "fill"
+   ],
+   "BOLD_ITALIC": [
+    "bold",
+    "italic"
+   ]
+  },
+  "rules": [
+   "A selected repeated series is extracted only if IDENTICAL_WITHIN_COMPARISON_SCOPE. That label states what was compared; it is not a claim that the rows are the same series beyond that scope.",
+   "Only the formatting property the sheet's own note names as the historical/forecast marker decides the classification. Other formatting differences are recorded and decide nothing, because the note gives them no meaning.",
+   "A note that matches no declared phrase, or matches more than one, is UNRECOGNIZED, and selected repeats on that sheet fail as NUMERICALLY_IDENTICAL_FORMATTING_NOT_COMPARED."
+  ]
+ }
+}

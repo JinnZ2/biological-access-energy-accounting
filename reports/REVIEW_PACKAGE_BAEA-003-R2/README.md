@@ -4,6 +4,8 @@ Prepared by Perplexity Computer under work order BAEA-003-R2 §5. **Status: HOLD
 
 Every result in this package was produced by the implementer and is not independent. The last section is left blank for an independent reviewer.
 
+> Note 2026-11-30 (BAEA-003-R3, Perplexity Computer): this package describes the tree at 59238d5 and is kept as written. On later trees, `python scripts/run_fixture_matrix.py` no longer matches its R2 expectations for F15-02, F15-04, F15-07, F16-07 and F18-05, because R3 supersedes them (R21 needs verification events; R20 needs a declared marker). Use `python scripts/run_fixture_matrix_r3.py`, which re-runs every R2 fixture as written and event-backed. See `reports/REVIEW_PACKAGE_BAEA-003-R3/README.md`.
+
 ## Commits
 
 | Role | Commit |

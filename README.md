@@ -21,6 +21,8 @@ Governing principle (from the proposal): a comparative term is not a measurement
 
 2026-11-30 note: the case-study row above describes the state after R1. Corrective pass BAEA-003-R2 has since been applied on PR #3: contract v2, top-level unknown-bound contract v1, and a review package in `reports/REVIEW_PACKAGE_BAEA-003-R2/`. Status: HOLD MERGE — submitted for independent review. PR #3 is not merged. FSA11–FSA39 remain NOT_EXECUTED and BAEA-003-F remains PENDING.
 
+2026-11-30 note (BAEA-003-R3): corrective pass BAEA-003-R3 has been applied on PR #3: contract v3, a verification event register (empty), structured acquisition checklist, and a review package in `reports/REVIEW_PACKAGE_BAEA-003-R3/`. Status: HOLD MERGE — corrective pass submitted; independent review incomplete. PR #3 is not merged. FSA11–FSA39 remain NOT_EXECUTED and BAEA-003-F remains PENDING.
+
 This repository makes no quantitative claims yet about institutional energy expenditure, how it is distributed across populations, whether regulation works, or how pharmaceutical institutions behave.
 
 ## Contents

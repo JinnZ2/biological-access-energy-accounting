@@ -4,6 +4,7 @@
  "note": "A null annual value means at least one month in that year is blank or '-' in the workbook (EIA does not publish that series for that year).",
  "annual_rule": "annual value only for a calendar year with exactly twelve distinct months, each with a finite value; otherwise null and the months present are listed under partial_periods (BAEA-003-R1 R07)",
  "historical_forecast_break": "Stated in each sheet's note (recorded per vintage below) but not carried by the cell formatting of the preserved files; not extracted and not inferred (BAEA-003-R1 R08).",
+ "historical_forecast_break_correction_2026-11-30_BAEA-003-R3": "The sentence above is kept as written in R1. It is wrong for shading: the gray fill runs from the release month to 2027-12 in every vintage, and on 3ctab, 3dtab and 3etab the notes name shading as the marker, so the formatting carries the approximate break there (evidence/derived/inspections/r20_duplicate_row_formatting.json). The break is still not extracted as a date. Repeated series are now compared on the declared marker (R3 R20).",
  "extraction_by_vintage": {
   "jan26": {
    "source_sha256": "8844e274c26c6d3906bab78c027019e4c39a42322b7a9b911fbe4e19e133f99c",
@@ -17,11 +18,24 @@
         25
        ],
        "values_identical": true,
-       "classification": "VERIFIED_DUPLICATE",
-       "classification_reason": "values and all compared metadata identical",
+       "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+       "classification_reason": "values, metadata and declared marker (SHADING) identical",
        "selected_for_extraction": false,
        "selected_occurrence_row_1_based": null,
-       "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+       "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (SHADING: fill), which decides the classification, and the other formatting properties (bold, italic, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+       "formatting_comparison": {
+        "declared_marker": "SHADING",
+        "formatting_compared": true,
+        "declared_marker_properties": [
+         "fill"
+        ],
+        "declared_marker_differing_columns": [],
+        "undeclared_formatting_differences": {
+         "bold": 72,
+         "italic": 0,
+         "number_format": 0
+        }
+       },
        "occurrences": [
         {
          "locator": {
@@ -36,7 +50,8 @@
           "a",
           "b"
          ],
-         "values_sha256": "91990e57cdb57f2a8e1971adcf4c3ca61b5b0dc0300fc1e4c47fa7857622123f"
+         "values_sha256": "91990e57cdb57f2a8e1971adcf4c3ca61b5b0dc0300fc1e4c47fa7857622123f",
+         "format_signature_sha256": "d446f476ba6f4e3c142ab5a70ef7e304416801a9569ec048dcc3e00c70f7fad3"
         },
         {
          "locator": {
@@ -51,12 +66,14 @@
           "a",
           "b"
          ],
-         "values_sha256": "91990e57cdb57f2a8e1971adcf4c3ca61b5b0dc0300fc1e4c47fa7857622123f"
+         "values_sha256": "91990e57cdb57f2a8e1971adcf4c3ca61b5b0dc0300fc1e4c47fa7857622123f",
+         "format_signature_sha256": "e32ffcfcef002b46d7b350b17be3a59837e280921b25c4ede23f67a24777dc3e"
         }
        ]
       }
      },
      "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
+     "declared_break_marker": "SHADING",
      "date_columns": "2022-01 to 2027-12"
     },
     "3dtab": {
@@ -68,11 +85,24 @@
         25
        ],
        "values_identical": true,
-       "classification": "VERIFIED_DUPLICATE",
-       "classification_reason": "values and all compared metadata identical",
+       "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+       "classification_reason": "values, metadata and declared marker (SHADING) identical",
        "selected_for_extraction": false,
        "selected_occurrence_row_1_based": null,
-       "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+       "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (SHADING: fill), which decides the classification, and the other formatting properties (bold, italic, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+       "formatting_comparison": {
+        "declared_marker": "SHADING",
+        "formatting_compared": true,
+        "declared_marker_properties": [
+         "fill"
+        ],
+        "declared_marker_differing_columns": [],
+        "undeclared_formatting_differences": {
+         "bold": 72,
+         "italic": 0,
+         "number_format": 0
+        }
+       },
        "occurrences": [
         {
          "locator": {
@@ -87,7 +117,8 @@
           "a",
           "b"
          ],
-         "values_sha256": "f01cfd805d49e3ae16146378f5911c229485882dfe9e1a4b5fbcdcf8ceb6e0fe"
+         "values_sha256": "f01cfd805d49e3ae16146378f5911c229485882dfe9e1a4b5fbcdcf8ceb6e0fe",
+         "format_signature_sha256": "d446f476ba6f4e3c142ab5a70ef7e304416801a9569ec048dcc3e00c70f7fad3"
         },
         {
          "locator": {
@@ -102,12 +133,14 @@
           "a",
           "b"
          ],
-         "values_sha256": "f01cfd805d49e3ae16146378f5911c229485882dfe9e1a4b5fbcdcf8ceb6e0fe"
+         "values_sha256": "f01cfd805d49e3ae16146378f5911c229485882dfe9e1a4b5fbcdcf8ceb6e0fe",
+         "format_signature_sha256": "e32ffcfcef002b46d7b350b17be3a59837e280921b25c4ede23f67a24777dc3e"
         }
        ]
       }
      },
      "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
+     "declared_break_marker": "SHADING",
      "date_columns": "2022-01 to 2027-12"
     },
     "3etab": {
@@ -119,11 +152,24 @@
         10
        ],
        "values_identical": true,
-       "classification": "VERIFIED_DUPLICATE",
-       "classification_reason": "values and all compared metadata identical",
+       "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+       "classification_reason": "values, metadata and declared marker (SHADING) identical",
        "selected_for_extraction": true,
        "selected_occurrence_row_1_based": 6,
-       "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+       "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (SHADING: fill), which decides the classification, and the other formatting properties (bold, italic, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+       "formatting_comparison": {
+        "declared_marker": "SHADING",
+        "formatting_compared": true,
+        "declared_marker_properties": [
+         "fill"
+        ],
+        "declared_marker_differing_columns": [],
+        "undeclared_formatting_differences": {
+         "bold": 0,
+         "italic": 0,
+         "number_format": 0
+        }
+       },
        "occurrences": [
         {
          "locator": {
@@ -137,7 +183,8 @@
          "footnote_markers": [
           "a"
          ],
-         "values_sha256": "20a79c37d4eaf2a92b225b33a1ea854873b1927d96b9e910b979a029da2f62ad"
+         "values_sha256": "20a79c37d4eaf2a92b225b33a1ea854873b1927d96b9e910b979a029da2f62ad",
+         "format_signature_sha256": "e32ffcfcef002b46d7b350b17be3a59837e280921b25c4ede23f67a24777dc3e"
         },
         {
          "locator": {
@@ -151,12 +198,14 @@
          "footnote_markers": [
           "a"
          ],
-         "values_sha256": "20a79c37d4eaf2a92b225b33a1ea854873b1927d96b9e910b979a029da2f62ad"
+         "values_sha256": "20a79c37d4eaf2a92b225b33a1ea854873b1927d96b9e910b979a029da2f62ad",
+         "format_signature_sha256": "e32ffcfcef002b46d7b350b17be3a59837e280921b25c4ede23f67a24777dc3e"
         }
        ]
       }
      },
      "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
+     "declared_break_marker": "SHADING",
      "date_columns": "2022-01 to 2027-12"
     }
    }
@@ -173,11 +222,24 @@
         25
        ],
        "values_identical": true,
-       "classification": "VERIFIED_DUPLICATE",
-       "classification_reason": "values and all compared metadata identical",
+       "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+       "classification_reason": "values, metadata and declared marker (SHADING) identical",
        "selected_for_extraction": false,
        "selected_occurrence_row_1_based": null,
-       "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+       "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (SHADING: fill), which decides the classification, and the other formatting properties (bold, italic, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+       "formatting_comparison": {
+        "declared_marker": "SHADING",
+        "formatting_compared": true,
+        "declared_marker_properties": [
+         "fill"
+        ],
+        "declared_marker_differing_columns": [],
+        "undeclared_formatting_differences": {
+         "bold": 72,
+         "italic": 0,
+         "number_format": 0
+        }
+       },
        "occurrences": [
         {
          "locator": {
@@ -192,7 +254,8 @@
           "a",
           "b"
          ],
-         "values_sha256": "579e035b6a4001df58190e983e8996f1a6a31a07365eb20fd06fc577944fdd3c"
+         "values_sha256": "579e035b6a4001df58190e983e8996f1a6a31a07365eb20fd06fc577944fdd3c",
+         "format_signature_sha256": "82c1b852f8b0022af854e4db6c9a5a8088061426613986fc1a105cc6b5cff1d7"
         },
         {
          "locator": {
@@ -207,12 +270,14 @@
           "a",
           "b"
          ],
-         "values_sha256": "579e035b6a4001df58190e983e8996f1a6a31a07365eb20fd06fc577944fdd3c"
+         "values_sha256": "579e035b6a4001df58190e983e8996f1a6a31a07365eb20fd06fc577944fdd3c",
+         "format_signature_sha256": "82c02a5d7a038ecf22695d3f141ab23dbdb9cbfcff5d1ddab3452693e4ad661c"
         }
        ]
       }
      },
      "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
+     "declared_break_marker": "SHADING",
      "date_columns": "2022-01 to 2027-12"
     },
     "3dtab": {
@@ -224,11 +289,24 @@
         25
        ],
        "values_identical": true,
-       "classification": "VERIFIED_DUPLICATE",
-       "classification_reason": "values and all compared metadata identical",
+       "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+       "classification_reason": "values, metadata and declared marker (SHADING) identical",
        "selected_for_extraction": false,
        "selected_occurrence_row_1_based": null,
-       "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+       "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (SHADING: fill), which decides the classification, and the other formatting properties (bold, italic, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+       "formatting_comparison": {
+        "declared_marker": "SHADING",
+        "formatting_compared": true,
+        "declared_marker_properties": [
+         "fill"
+        ],
+        "declared_marker_differing_columns": [],
+        "undeclared_formatting_differences": {
+         "bold": 72,
+         "italic": 0,
+         "number_format": 0
+        }
+       },
        "occurrences": [
         {
          "locator": {
@@ -243,7 +321,8 @@
           "a",
           "b"
          ],
-         "values_sha256": "2f9685e397d9abe1699342e257fec5abc7e9e4ca80d1720b8ecc2910e6ad47d4"
+         "values_sha256": "2f9685e397d9abe1699342e257fec5abc7e9e4ca80d1720b8ecc2910e6ad47d4",
+         "format_signature_sha256": "82c1b852f8b0022af854e4db6c9a5a8088061426613986fc1a105cc6b5cff1d7"
         },
         {
          "locator": {
@@ -258,12 +337,14 @@
           "a",
           "b"
          ],
-         "values_sha256": "2f9685e397d9abe1699342e257fec5abc7e9e4ca80d1720b8ecc2910e6ad47d4"
+         "values_sha256": "2f9685e397d9abe1699342e257fec5abc7e9e4ca80d1720b8ecc2910e6ad47d4",
+         "format_signature_sha256": "82c02a5d7a038ecf22695d3f141ab23dbdb9cbfcff5d1ddab3452693e4ad661c"
         }
        ]
       }
      },
      "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
+     "declared_break_marker": "SHADING",
      "date_columns": "2022-01 to 2027-12"
     },
     "3etab": {
@@ -275,11 +356,24 @@
         10
        ],
        "values_identical": true,
-       "classification": "VERIFIED_DUPLICATE",
-       "classification_reason": "values and all compared metadata identical",
+       "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+       "classification_reason": "values, metadata and declared marker (SHADING) identical",
        "selected_for_extraction": true,
        "selected_occurrence_row_1_based": 6,
-       "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+       "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (SHADING: fill), which decides the classification, and the other formatting properties (bold, italic, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+       "formatting_comparison": {
+        "declared_marker": "SHADING",
+        "formatting_compared": true,
+        "declared_marker_properties": [
+         "fill"
+        ],
+        "declared_marker_differing_columns": [],
+        "undeclared_formatting_differences": {
+         "bold": 0,
+         "italic": 0,
+         "number_format": 0
+        }
+       },
        "occurrences": [
         {
          "locator": {
@@ -293,7 +387,8 @@
          "footnote_markers": [
           "a"
          ],
-         "values_sha256": "dc97ef11139227a27a0184a87cc7a60a236ed435af06c44f9b95cee15f731ed5"
+         "values_sha256": "dc97ef11139227a27a0184a87cc7a60a236ed435af06c44f9b95cee15f731ed5",
+         "format_signature_sha256": "82c02a5d7a038ecf22695d3f141ab23dbdb9cbfcff5d1ddab3452693e4ad661c"
         },
         {
          "locator": {
@@ -307,12 +402,14 @@
          "footnote_markers": [
           "a"
          ],
-         "values_sha256": "dc97ef11139227a27a0184a87cc7a60a236ed435af06c44f9b95cee15f731ed5"
+         "values_sha256": "dc97ef11139227a27a0184a87cc7a60a236ed435af06c44f9b95cee15f731ed5",
+         "format_signature_sha256": "82c02a5d7a038ecf22695d3f141ab23dbdb9cbfcff5d1ddab3452693e4ad661c"
         }
        ]
       }
      },
      "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
+     "declared_break_marker": "SHADING",
      "date_columns": "2022-01 to 2027-12"
     }
    }
@@ -329,11 +426,24 @@
         25
        ],
        "values_identical": true,
-       "classification": "VERIFIED_DUPLICATE",
-       "classification_reason": "values and all compared metadata identical",
+       "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+       "classification_reason": "values, metadata and declared marker (SHADING) identical",
        "selected_for_extraction": false,
        "selected_occurrence_row_1_based": null,
-       "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+       "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (SHADING: fill), which decides the classification, and the other formatting properties (bold, italic, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+       "formatting_comparison": {
+        "declared_marker": "SHADING",
+        "formatting_compared": true,
+        "declared_marker_properties": [
+         "fill"
+        ],
+        "declared_marker_differing_columns": [],
+        "undeclared_formatting_differences": {
+         "bold": 72,
+         "italic": 0,
+         "number_format": 0
+        }
+       },
        "occurrences": [
         {
          "locator": {
@@ -348,7 +458,8 @@
           "a",
           "b"
          ],
-         "values_sha256": "21ca3cb3380cdbb6088cfd85c9325832d16d60b69cd87ead13d9297f283a8eae"
+         "values_sha256": "21ca3cb3380cdbb6088cfd85c9325832d16d60b69cd87ead13d9297f283a8eae",
+         "format_signature_sha256": "f689f62a618864ba9ef4addc99f4003632a5d2e306d57f22ecef7e3f3293960c"
         },
         {
          "locator": {
@@ -363,12 +474,14 @@
           "a",
           "b"
          ],
-         "values_sha256": "21ca3cb3380cdbb6088cfd85c9325832d16d60b69cd87ead13d9297f283a8eae"
+         "values_sha256": "21ca3cb3380cdbb6088cfd85c9325832d16d60b69cd87ead13d9297f283a8eae",
+         "format_signature_sha256": "7a24eba0e002b2466646e833588055ac330072504ea581b3f8c0a3b220e95166"
         }
        ]
       }
      },
      "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
+     "declared_break_marker": "SHADING",
      "date_columns": "2022-01 to 2027-12"
     },
     "3dtab": {
@@ -380,11 +493,24 @@
         25
        ],
        "values_identical": true,
-       "classification": "VERIFIED_DUPLICATE",
-       "classification_reason": "values and all compared metadata identical",
+       "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+       "classification_reason": "values, metadata and declared marker (SHADING) identical",
        "selected_for_extraction": false,
        "selected_occurrence_row_1_based": null,
-       "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+       "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (SHADING: fill), which decides the classification, and the other formatting properties (bold, italic, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+       "formatting_comparison": {
+        "declared_marker": "SHADING",
+        "formatting_compared": true,
+        "declared_marker_properties": [
+         "fill"
+        ],
+        "declared_marker_differing_columns": [],
+        "undeclared_formatting_differences": {
+         "bold": 72,
+         "italic": 0,
+         "number_format": 0
+        }
+       },
        "occurrences": [
         {
          "locator": {
@@ -399,7 +525,8 @@
           "a",
           "b"
          ],
-         "values_sha256": "de37c39be2c41eefee7c2ea420ad67ff4f45481bc828f76692a47ad7776eff05"
+         "values_sha256": "de37c39be2c41eefee7c2ea420ad67ff4f45481bc828f76692a47ad7776eff05",
+         "format_signature_sha256": "f689f62a618864ba9ef4addc99f4003632a5d2e306d57f22ecef7e3f3293960c"
         },
         {
          "locator": {
@@ -414,12 +541,14 @@
           "a",
           "b"
          ],
-         "values_sha256": "de37c39be2c41eefee7c2ea420ad67ff4f45481bc828f76692a47ad7776eff05"
+         "values_sha256": "de37c39be2c41eefee7c2ea420ad67ff4f45481bc828f76692a47ad7776eff05",
+         "format_signature_sha256": "7a24eba0e002b2466646e833588055ac330072504ea581b3f8c0a3b220e95166"
         }
        ]
       }
      },
      "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
+     "declared_break_marker": "SHADING",
      "date_columns": "2022-01 to 2027-12"
     },
     "3etab": {
@@ -431,11 +560,24 @@
         10
        ],
        "values_identical": true,
-       "classification": "VERIFIED_DUPLICATE",
-       "classification_reason": "values and all compared metadata identical",
+       "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+       "classification_reason": "values, metadata and declared marker (SHADING) identical",
        "selected_for_extraction": true,
        "selected_occurrence_row_1_based": 6,
-       "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+       "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (SHADING: fill), which decides the classification, and the other formatting properties (bold, italic, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+       "formatting_comparison": {
+        "declared_marker": "SHADING",
+        "formatting_compared": true,
+        "declared_marker_properties": [
+         "fill"
+        ],
+        "declared_marker_differing_columns": [],
+        "undeclared_formatting_differences": {
+         "bold": 0,
+         "italic": 0,
+         "number_format": 0
+        }
+       },
        "occurrences": [
         {
          "locator": {
@@ -449,7 +591,8 @@
          "footnote_markers": [
           "a"
          ],
-         "values_sha256": "db3793467b57792110650bce76cea3a0c31e4b4d79a95d26b1795f771e8c74d3"
+         "values_sha256": "db3793467b57792110650bce76cea3a0c31e4b4d79a95d26b1795f771e8c74d3",
+         "format_signature_sha256": "7a24eba0e002b2466646e833588055ac330072504ea581b3f8c0a3b220e95166"
         },
         {
          "locator": {
@@ -463,12 +606,14 @@
          "footnote_markers": [
           "a"
          ],
-         "values_sha256": "db3793467b57792110650bce76cea3a0c31e4b4d79a95d26b1795f771e8c74d3"
+         "values_sha256": "db3793467b57792110650bce76cea3a0c31e4b4d79a95d26b1795f771e8c74d3",
+         "format_signature_sha256": "7a24eba0e002b2466646e833588055ac330072504ea581b3f8c0a3b220e95166"
         }
        ]
       }
      },
      "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
+     "declared_break_marker": "SHADING",
      "date_columns": "2022-01 to 2027-12"
     }
    }
@@ -485,11 +630,24 @@
         25
        ],
        "values_identical": true,
-       "classification": "VERIFIED_DUPLICATE",
-       "classification_reason": "values and all compared metadata identical",
+       "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+       "classification_reason": "values, metadata and declared marker (SHADING) identical",
        "selected_for_extraction": false,
        "selected_occurrence_row_1_based": null,
-       "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+       "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (SHADING: fill), which decides the classification, and the other formatting properties (bold, italic, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+       "formatting_comparison": {
+        "declared_marker": "SHADING",
+        "formatting_compared": true,
+        "declared_marker_properties": [
+         "fill"
+        ],
+        "declared_marker_differing_columns": [],
+        "undeclared_formatting_differences": {
+         "bold": 72,
+         "italic": 0,
+         "number_format": 0
+        }
+       },
        "occurrences": [
         {
          "locator": {
@@ -504,7 +662,8 @@
           "a",
           "b"
          ],
-         "values_sha256": "9f2f4dccee5c48685071a278139455f467e888d621f3bcde40ee6378a594bb4c"
+         "values_sha256": "9f2f4dccee5c48685071a278139455f467e888d621f3bcde40ee6378a594bb4c",
+         "format_signature_sha256": "139cfd91a9239313abe56c885be2a2ff42c43db4b972ff793e81bd2b986e4591"
         },
         {
          "locator": {
@@ -519,12 +678,14 @@
           "a",
           "b"
          ],
-         "values_sha256": "9f2f4dccee5c48685071a278139455f467e888d621f3bcde40ee6378a594bb4c"
+         "values_sha256": "9f2f4dccee5c48685071a278139455f467e888d621f3bcde40ee6378a594bb4c",
+         "format_signature_sha256": "fed90b60819033a5a8c185102d14183a0f461469f26e826889b429284a0d3d5a"
         }
        ]
       }
      },
      "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
+     "declared_break_marker": "SHADING",
      "date_columns": "2022-01 to 2027-12"
     },
     "3dtab": {
@@ -536,11 +697,24 @@
         25
        ],
        "values_identical": true,
-       "classification": "VERIFIED_DUPLICATE",
-       "classification_reason": "values and all compared metadata identical",
+       "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+       "classification_reason": "values, metadata and declared marker (SHADING) identical",
        "selected_for_extraction": false,
        "selected_occurrence_row_1_based": null,
-       "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+       "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (SHADING: fill), which decides the classification, and the other formatting properties (bold, italic, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+       "formatting_comparison": {
+        "declared_marker": "SHADING",
+        "formatting_compared": true,
+        "declared_marker_properties": [
+         "fill"
+        ],
+        "declared_marker_differing_columns": [],
+        "undeclared_formatting_differences": {
+         "bold": 72,
+         "italic": 0,
+         "number_format": 0
+        }
+       },
        "occurrences": [
         {
          "locator": {
@@ -555,7 +729,8 @@
           "a",
           "b"
          ],
-         "values_sha256": "2dba4c21d7ec2ac6780a3912ebe8dcd16ff8804a8d62bee8acc441bd0d87a4fd"
+         "values_sha256": "2dba4c21d7ec2ac6780a3912ebe8dcd16ff8804a8d62bee8acc441bd0d87a4fd",
+         "format_signature_sha256": "139cfd91a9239313abe56c885be2a2ff42c43db4b972ff793e81bd2b986e4591"
         },
         {
          "locator": {
@@ -570,12 +745,14 @@
           "a",
           "b"
          ],
-         "values_sha256": "2dba4c21d7ec2ac6780a3912ebe8dcd16ff8804a8d62bee8acc441bd0d87a4fd"
+         "values_sha256": "2dba4c21d7ec2ac6780a3912ebe8dcd16ff8804a8d62bee8acc441bd0d87a4fd",
+         "format_signature_sha256": "fed90b60819033a5a8c185102d14183a0f461469f26e826889b429284a0d3d5a"
         }
        ]
       }
      },
      "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
+     "declared_break_marker": "SHADING",
      "date_columns": "2022-01 to 2027-12"
     },
     "3etab": {
@@ -587,11 +764,24 @@
         10
        ],
        "values_identical": true,
-       "classification": "VERIFIED_DUPLICATE",
-       "classification_reason": "values and all compared metadata identical",
+       "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+       "classification_reason": "values, metadata and declared marker (SHADING) identical",
        "selected_for_extraction": true,
        "selected_occurrence_row_1_based": 6,
-       "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+       "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (SHADING: fill), which decides the classification, and the other formatting properties (bold, italic, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+       "formatting_comparison": {
+        "declared_marker": "SHADING",
+        "formatting_compared": true,
+        "declared_marker_properties": [
+         "fill"
+        ],
+        "declared_marker_differing_columns": [],
+        "undeclared_formatting_differences": {
+         "bold": 0,
+         "italic": 0,
+         "number_format": 0
+        }
+       },
        "occurrences": [
         {
          "locator": {
@@ -605,7 +795,8 @@
          "footnote_markers": [
           "a"
          ],
-         "values_sha256": "f3edff4c3c48a90991a285a17a0da969fcf5ab7dc53b108f03561bf92805d928"
+         "values_sha256": "f3edff4c3c48a90991a285a17a0da969fcf5ab7dc53b108f03561bf92805d928",
+         "format_signature_sha256": "fed90b60819033a5a8c185102d14183a0f461469f26e826889b429284a0d3d5a"
         },
         {
          "locator": {
@@ -619,12 +810,14 @@
          "footnote_markers": [
           "a"
          ],
-         "values_sha256": "f3edff4c3c48a90991a285a17a0da969fcf5ab7dc53b108f03561bf92805d928"
+         "values_sha256": "f3edff4c3c48a90991a285a17a0da969fcf5ab7dc53b108f03561bf92805d928",
+         "format_signature_sha256": "fed90b60819033a5a8c185102d14183a0f461469f26e826889b429284a0d3d5a"
         }
        ]
       }
      },
      "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
+     "declared_break_marker": "SHADING",
      "date_columns": "2022-01 to 2027-12"
     }
    }
@@ -641,11 +834,24 @@
         24
        ],
        "values_identical": true,
-       "classification": "VERIFIED_DUPLICATE",
-       "classification_reason": "values and all compared metadata identical",
+       "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+       "classification_reason": "values, metadata and declared marker (SHADING) identical",
        "selected_for_extraction": false,
        "selected_occurrence_row_1_based": null,
-       "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+       "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (SHADING: fill), which decides the classification, and the other formatting properties (bold, italic, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+       "formatting_comparison": {
+        "declared_marker": "SHADING",
+        "formatting_compared": true,
+        "declared_marker_properties": [
+         "fill"
+        ],
+        "declared_marker_differing_columns": [],
+        "undeclared_formatting_differences": {
+         "bold": 72,
+         "italic": 0,
+         "number_format": 0
+        }
+       },
        "occurrences": [
         {
          "locator": {
@@ -660,7 +866,8 @@
           "a",
           "b"
          ],
-         "values_sha256": "b43f36c41c82214f0687830a6139457f7bca563b7c10cf097c180da7e9039456"
+         "values_sha256": "b43f36c41c82214f0687830a6139457f7bca563b7c10cf097c180da7e9039456",
+         "format_signature_sha256": "9c9ad6b19f455a85b9e0de5aeebcee0bfc71ce2923f535cb9c606e49456e44d1"
         },
         {
          "locator": {
@@ -675,12 +882,14 @@
           "a",
           "b"
          ],
-         "values_sha256": "b43f36c41c82214f0687830a6139457f7bca563b7c10cf097c180da7e9039456"
+         "values_sha256": "b43f36c41c82214f0687830a6139457f7bca563b7c10cf097c180da7e9039456",
+         "format_signature_sha256": "e8829711c1b63b89befa649791119c04a69558acc88c5e2c94e8fe9816a841db"
         }
        ]
       }
      },
      "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
+     "declared_break_marker": "SHADING",
      "date_columns": "2022-01 to 2027-12"
     },
     "3dtab": {
@@ -692,11 +901,24 @@
         24
        ],
        "values_identical": true,
-       "classification": "VERIFIED_DUPLICATE",
-       "classification_reason": "values and all compared metadata identical",
+       "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+       "classification_reason": "values, metadata and declared marker (SHADING) identical",
        "selected_for_extraction": false,
        "selected_occurrence_row_1_based": null,
-       "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+       "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (SHADING: fill), which decides the classification, and the other formatting properties (bold, italic, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+       "formatting_comparison": {
+        "declared_marker": "SHADING",
+        "formatting_compared": true,
+        "declared_marker_properties": [
+         "fill"
+        ],
+        "declared_marker_differing_columns": [],
+        "undeclared_formatting_differences": {
+         "bold": 72,
+         "italic": 0,
+         "number_format": 0
+        }
+       },
        "occurrences": [
         {
          "locator": {
@@ -711,7 +933,8 @@
           "a",
           "b"
          ],
-         "values_sha256": "4d9e3bf76f7f411e34af39c99d443a8a28713fa0cc238646e74efcdff935c584"
+         "values_sha256": "4d9e3bf76f7f411e34af39c99d443a8a28713fa0cc238646e74efcdff935c584",
+         "format_signature_sha256": "9c9ad6b19f455a85b9e0de5aeebcee0bfc71ce2923f535cb9c606e49456e44d1"
         },
         {
          "locator": {
@@ -726,12 +949,14 @@
           "a",
           "b"
          ],
-         "values_sha256": "4d9e3bf76f7f411e34af39c99d443a8a28713fa0cc238646e74efcdff935c584"
+         "values_sha256": "4d9e3bf76f7f411e34af39c99d443a8a28713fa0cc238646e74efcdff935c584",
+         "format_signature_sha256": "e8829711c1b63b89befa649791119c04a69558acc88c5e2c94e8fe9816a841db"
         }
        ]
       }
      },
      "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
+     "declared_break_marker": "SHADING",
      "date_columns": "2022-01 to 2027-12"
     },
     "3etab": {
@@ -743,11 +968,24 @@
         10
        ],
        "values_identical": true,
-       "classification": "VERIFIED_DUPLICATE",
-       "classification_reason": "values and all compared metadata identical",
+       "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+       "classification_reason": "values, metadata and declared marker (SHADING) identical",
        "selected_for_extraction": true,
        "selected_occurrence_row_1_based": 6,
-       "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+       "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (SHADING: fill), which decides the classification, and the other formatting properties (bold, italic, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+       "formatting_comparison": {
+        "declared_marker": "SHADING",
+        "formatting_compared": true,
+        "declared_marker_properties": [
+         "fill"
+        ],
+        "declared_marker_differing_columns": [],
+        "undeclared_formatting_differences": {
+         "bold": 0,
+         "italic": 0,
+         "number_format": 0
+        }
+       },
        "occurrences": [
         {
          "locator": {
@@ -761,7 +999,8 @@
          "footnote_markers": [
           "a"
          ],
-         "values_sha256": "d7f02294cab9224259993e8bc97c0a374d29e39cb9c465e238183ff4e832cdbf"
+         "values_sha256": "d7f02294cab9224259993e8bc97c0a374d29e39cb9c465e238183ff4e832cdbf",
+         "format_signature_sha256": "e8829711c1b63b89befa649791119c04a69558acc88c5e2c94e8fe9816a841db"
         },
         {
          "locator": {
@@ -775,12 +1014,14 @@
          "footnote_markers": [
           "a"
          ],
-         "values_sha256": "d7f02294cab9224259993e8bc97c0a374d29e39cb9c465e238183ff4e832cdbf"
+         "values_sha256": "d7f02294cab9224259993e8bc97c0a374d29e39cb9c465e238183ff4e832cdbf",
+         "format_signature_sha256": "e8829711c1b63b89befa649791119c04a69558acc88c5e2c94e8fe9816a841db"
         }
        ]
       }
      },
      "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
+     "declared_break_marker": "SHADING",
      "date_columns": "2022-01 to 2027-12"
     }
    }
@@ -797,11 +1038,24 @@
         24
        ],
        "values_identical": true,
-       "classification": "VERIFIED_DUPLICATE",
-       "classification_reason": "values and all compared metadata identical",
+       "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+       "classification_reason": "values, metadata and declared marker (SHADING) identical",
        "selected_for_extraction": false,
        "selected_occurrence_row_1_based": null,
-       "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+       "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (SHADING: fill), which decides the classification, and the other formatting properties (bold, italic, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+       "formatting_comparison": {
+        "declared_marker": "SHADING",
+        "formatting_compared": true,
+        "declared_marker_properties": [
+         "fill"
+        ],
+        "declared_marker_differing_columns": [],
+        "undeclared_formatting_differences": {
+         "bold": 72,
+         "italic": 0,
+         "number_format": 0
+        }
+       },
        "occurrences": [
         {
          "locator": {
@@ -816,7 +1070,8 @@
           "a",
           "b"
          ],
-         "values_sha256": "568c5088c7e8cc6b1858e7edcdf103b2ed30cfcf2519551e15b4847de4b7ec09"
+         "values_sha256": "568c5088c7e8cc6b1858e7edcdf103b2ed30cfcf2519551e15b4847de4b7ec09",
+         "format_signature_sha256": "5823d61057ad22a92aec1c7d2ed1c78f75128c282baed14b2f15ee09dda32dec"
         },
         {
          "locator": {
@@ -831,12 +1086,14 @@
           "a",
           "b"
          ],
-         "values_sha256": "568c5088c7e8cc6b1858e7edcdf103b2ed30cfcf2519551e15b4847de4b7ec09"
+         "values_sha256": "568c5088c7e8cc6b1858e7edcdf103b2ed30cfcf2519551e15b4847de4b7ec09",
+         "format_signature_sha256": "42ea9e1f6eb125454f14e5bdc635ef84ed8244c369e099230631fa1b089f10d6"
         }
        ]
       }
      },
      "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
+     "declared_break_marker": "SHADING",
      "date_columns": "2022-01 to 2027-12"
     },
     "3dtab": {
@@ -848,11 +1105,24 @@
         24
        ],
        "values_identical": true,
-       "classification": "VERIFIED_DUPLICATE",
-       "classification_reason": "values and all compared metadata identical",
+       "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+       "classification_reason": "values, metadata and declared marker (SHADING) identical",
        "selected_for_extraction": false,
        "selected_occurrence_row_1_based": null,
-       "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+       "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (SHADING: fill), which decides the classification, and the other formatting properties (bold, italic, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+       "formatting_comparison": {
+        "declared_marker": "SHADING",
+        "formatting_compared": true,
+        "declared_marker_properties": [
+         "fill"
+        ],
+        "declared_marker_differing_columns": [],
+        "undeclared_formatting_differences": {
+         "bold": 72,
+         "italic": 0,
+         "number_format": 0
+        }
+       },
        "occurrences": [
         {
          "locator": {
@@ -867,7 +1137,8 @@
           "a",
           "b"
          ],
-         "values_sha256": "312fa201dbd1a93e4dba099961171f7946a48b3affc9cb11fd905716451caa21"
+         "values_sha256": "312fa201dbd1a93e4dba099961171f7946a48b3affc9cb11fd905716451caa21",
+         "format_signature_sha256": "5823d61057ad22a92aec1c7d2ed1c78f75128c282baed14b2f15ee09dda32dec"
         },
         {
          "locator": {
@@ -882,12 +1153,14 @@
           "a",
           "b"
          ],
-         "values_sha256": "312fa201dbd1a93e4dba099961171f7946a48b3affc9cb11fd905716451caa21"
+         "values_sha256": "312fa201dbd1a93e4dba099961171f7946a48b3affc9cb11fd905716451caa21",
+         "format_signature_sha256": "42ea9e1f6eb125454f14e5bdc635ef84ed8244c369e099230631fa1b089f10d6"
         }
        ]
       }
      },
      "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
+     "declared_break_marker": "SHADING",
      "date_columns": "2022-01 to 2027-12"
     },
     "3etab": {
@@ -899,11 +1172,24 @@
         10
        ],
        "values_identical": true,
-       "classification": "VERIFIED_DUPLICATE",
-       "classification_reason": "values and all compared metadata identical",
+       "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+       "classification_reason": "values, metadata and declared marker (SHADING) identical",
        "selected_for_extraction": true,
        "selected_occurrence_row_1_based": 6,
-       "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+       "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (SHADING: fill), which decides the classification, and the other formatting properties (bold, italic, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+       "formatting_comparison": {
+        "declared_marker": "SHADING",
+        "formatting_compared": true,
+        "declared_marker_properties": [
+         "fill"
+        ],
+        "declared_marker_differing_columns": [],
+        "undeclared_formatting_differences": {
+         "bold": 0,
+         "italic": 0,
+         "number_format": 0
+        }
+       },
        "occurrences": [
         {
          "locator": {
@@ -917,7 +1203,8 @@
          "footnote_markers": [
           "a"
          ],
-         "values_sha256": "035f537566287a5da101c6948e7bc91e0861810c416c67906e5e60e51eb611db"
+         "values_sha256": "035f537566287a5da101c6948e7bc91e0861810c416c67906e5e60e51eb611db",
+         "format_signature_sha256": "42ea9e1f6eb125454f14e5bdc635ef84ed8244c369e099230631fa1b089f10d6"
         },
         {
          "locator": {
@@ -931,12 +1218,14 @@
          "footnote_markers": [
           "a"
          ],
-         "values_sha256": "035f537566287a5da101c6948e7bc91e0861810c416c67906e5e60e51eb611db"
+         "values_sha256": "035f537566287a5da101c6948e7bc91e0861810c416c67906e5e60e51eb611db",
+         "format_signature_sha256": "42ea9e1f6eb125454f14e5bdc635ef84ed8244c369e099230631fa1b089f10d6"
         }
        ]
       }
      },
      "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
+     "declared_break_marker": "SHADING",
      "date_columns": "2022-01 to 2027-12"
     }
    }
@@ -953,11 +1242,24 @@
         24
        ],
        "values_identical": true,
-       "classification": "VERIFIED_DUPLICATE",
-       "classification_reason": "values and all compared metadata identical",
+       "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+       "classification_reason": "values, metadata and declared marker (SHADING) identical",
        "selected_for_extraction": false,
        "selected_occurrence_row_1_based": null,
-       "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+       "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (SHADING: fill), which decides the classification, and the other formatting properties (bold, italic, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+       "formatting_comparison": {
+        "declared_marker": "SHADING",
+        "formatting_compared": true,
+        "declared_marker_properties": [
+         "fill"
+        ],
+        "declared_marker_differing_columns": [],
+        "undeclared_formatting_differences": {
+         "bold": 72,
+         "italic": 0,
+         "number_format": 0
+        }
+       },
        "occurrences": [
         {
          "locator": {
@@ -972,7 +1274,8 @@
           "a",
           "b"
          ],
-         "values_sha256": "70fdea1630f86f29eff4a27b5343c74fd4048befc1524a7fca09d242e5dec3f6"
+         "values_sha256": "70fdea1630f86f29eff4a27b5343c74fd4048befc1524a7fca09d242e5dec3f6",
+         "format_signature_sha256": "c9f5a8c074e9397d09308902e6f0c5d7afaf196e6bb70da5d1085d93640efe2b"
         },
         {
          "locator": {
@@ -987,12 +1290,14 @@
           "a",
           "b"
          ],
-         "values_sha256": "70fdea1630f86f29eff4a27b5343c74fd4048befc1524a7fca09d242e5dec3f6"
+         "values_sha256": "70fdea1630f86f29eff4a27b5343c74fd4048befc1524a7fca09d242e5dec3f6",
+         "format_signature_sha256": "27e3cafc863413b6e57ab6c2d86a057be7a5a5e1a48f44da9c3ed92513adba98"
         }
        ]
       }
      },
      "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
+     "declared_break_marker": "SHADING",
      "date_columns": "2022-01 to 2027-12"
     },
     "3dtab": {
@@ -1004,11 +1309,24 @@
         24
        ],
        "values_identical": true,
-       "classification": "VERIFIED_DUPLICATE",
-       "classification_reason": "values and all compared metadata identical",
+       "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+       "classification_reason": "values, metadata and declared marker (SHADING) identical",
        "selected_for_extraction": false,
        "selected_occurrence_row_1_based": null,
-       "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+       "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (SHADING: fill), which decides the classification, and the other formatting properties (bold, italic, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+       "formatting_comparison": {
+        "declared_marker": "SHADING",
+        "formatting_compared": true,
+        "declared_marker_properties": [
+         "fill"
+        ],
+        "declared_marker_differing_columns": [],
+        "undeclared_formatting_differences": {
+         "bold": 72,
+         "italic": 0,
+         "number_format": 0
+        }
+       },
        "occurrences": [
         {
          "locator": {
@@ -1023,7 +1341,8 @@
           "a",
           "b"
          ],
-         "values_sha256": "0cd6676edc5b6dee6d4d9562c4c11a15c87599dacf85a6dfdbb8de41eeca4ba1"
+         "values_sha256": "0cd6676edc5b6dee6d4d9562c4c11a15c87599dacf85a6dfdbb8de41eeca4ba1",
+         "format_signature_sha256": "c9f5a8c074e9397d09308902e6f0c5d7afaf196e6bb70da5d1085d93640efe2b"
         },
         {
          "locator": {
@@ -1038,12 +1357,14 @@
           "a",
           "b"
          ],
-         "values_sha256": "0cd6676edc5b6dee6d4d9562c4c11a15c87599dacf85a6dfdbb8de41eeca4ba1"
+         "values_sha256": "0cd6676edc5b6dee6d4d9562c4c11a15c87599dacf85a6dfdbb8de41eeca4ba1",
+         "format_signature_sha256": "27e3cafc863413b6e57ab6c2d86a057be7a5a5e1a48f44da9c3ed92513adba98"
         }
        ]
       }
      },
      "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
+     "declared_break_marker": "SHADING",
      "date_columns": "2022-01 to 2027-12"
     },
     "3etab": {
@@ -1055,11 +1376,24 @@
         10
        ],
        "values_identical": true,
-       "classification": "VERIFIED_DUPLICATE",
-       "classification_reason": "values and all compared metadata identical",
+       "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+       "classification_reason": "values, metadata and declared marker (SHADING) identical",
        "selected_for_extraction": true,
        "selected_occurrence_row_1_based": 6,
-       "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+       "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (SHADING: fill), which decides the classification, and the other formatting properties (bold, italic, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+       "formatting_comparison": {
+        "declared_marker": "SHADING",
+        "formatting_compared": true,
+        "declared_marker_properties": [
+         "fill"
+        ],
+        "declared_marker_differing_columns": [],
+        "undeclared_formatting_differences": {
+         "bold": 0,
+         "italic": 0,
+         "number_format": 0
+        }
+       },
        "occurrences": [
         {
          "locator": {
@@ -1073,7 +1407,8 @@
          "footnote_markers": [
           "a"
          ],
-         "values_sha256": "6439e987971bc0ac658da0c1c66864e24a4859f8e33f497ce28f73f9ab6f177e"
+         "values_sha256": "6439e987971bc0ac658da0c1c66864e24a4859f8e33f497ce28f73f9ab6f177e",
+         "format_signature_sha256": "27e3cafc863413b6e57ab6c2d86a057be7a5a5e1a48f44da9c3ed92513adba98"
         },
         {
          "locator": {
@@ -1087,12 +1422,14 @@
          "footnote_markers": [
           "a"
          ],
-         "values_sha256": "6439e987971bc0ac658da0c1c66864e24a4859f8e33f497ce28f73f9ab6f177e"
+         "values_sha256": "6439e987971bc0ac658da0c1c66864e24a4859f8e33f497ce28f73f9ab6f177e",
+         "format_signature_sha256": "27e3cafc863413b6e57ab6c2d86a057be7a5a5e1a48f44da9c3ed92513adba98"
         }
        ]
       }
      },
      "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
+     "declared_break_marker": "SHADING",
      "date_columns": "2022-01 to 2027-12"
     }
    }
@@ -1109,11 +1446,24 @@
         24
        ],
        "values_identical": true,
-       "classification": "VERIFIED_DUPLICATE",
-       "classification_reason": "values and all compared metadata identical",
+       "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+       "classification_reason": "values, metadata and declared marker (SHADING) identical",
        "selected_for_extraction": false,
        "selected_occurrence_row_1_based": null,
-       "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+       "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (SHADING: fill), which decides the classification, and the other formatting properties (bold, italic, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+       "formatting_comparison": {
+        "declared_marker": "SHADING",
+        "formatting_compared": true,
+        "declared_marker_properties": [
+         "fill"
+        ],
+        "declared_marker_differing_columns": [],
+        "undeclared_formatting_differences": {
+         "bold": 72,
+         "italic": 0,
+         "number_format": 0
+        }
+       },
        "occurrences": [
         {
          "locator": {
@@ -1128,7 +1478,8 @@
           "a",
           "b"
          ],
-         "values_sha256": "b72c47c6c06ab6adb5854e33febe4305b29c3795503bedacda19dd9c5ee557b9"
+         "values_sha256": "b72c47c6c06ab6adb5854e33febe4305b29c3795503bedacda19dd9c5ee557b9",
+         "format_signature_sha256": "3882440515dcfc34f139f0708d1a5263d861e7a50dffceaa40f128c63714b490"
         },
         {
          "locator": {
@@ -1143,12 +1494,14 @@
           "a",
           "b"
          ],
-         "values_sha256": "b72c47c6c06ab6adb5854e33febe4305b29c3795503bedacda19dd9c5ee557b9"
+         "values_sha256": "b72c47c6c06ab6adb5854e33febe4305b29c3795503bedacda19dd9c5ee557b9",
+         "format_signature_sha256": "2bedcea195b37767d70d32ef24c07c444a0995e7876e33295c9705d9984a5bdf"
         }
        ]
       }
      },
      "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
+     "declared_break_marker": "SHADING",
      "date_columns": "2022-01 to 2027-12"
     },
     "3dtab": {
@@ -1160,11 +1513,24 @@
         24
        ],
        "values_identical": true,
-       "classification": "VERIFIED_DUPLICATE",
-       "classification_reason": "values and all compared metadata identical",
+       "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+       "classification_reason": "values, metadata and declared marker (SHADING) identical",
        "selected_for_extraction": false,
        "selected_occurrence_row_1_based": null,
-       "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+       "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (SHADING: fill), which decides the classification, and the other formatting properties (bold, italic, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+       "formatting_comparison": {
+        "declared_marker": "SHADING",
+        "formatting_compared": true,
+        "declared_marker_properties": [
+         "fill"
+        ],
+        "declared_marker_differing_columns": [],
+        "undeclared_formatting_differences": {
+         "bold": 72,
+         "italic": 0,
+         "number_format": 0
+        }
+       },
        "occurrences": [
         {
          "locator": {
@@ -1179,7 +1545,8 @@
           "a",
           "b"
          ],
-         "values_sha256": "f8f8f7e91262aafbc5feb53ebfe4e9f4e1dcdead749441e8a198cfb5d061816d"
+         "values_sha256": "f8f8f7e91262aafbc5feb53ebfe4e9f4e1dcdead749441e8a198cfb5d061816d",
+         "format_signature_sha256": "3882440515dcfc34f139f0708d1a5263d861e7a50dffceaa40f128c63714b490"
         },
         {
          "locator": {
@@ -1194,12 +1561,14 @@
           "a",
           "b"
          ],
-         "values_sha256": "f8f8f7e91262aafbc5feb53ebfe4e9f4e1dcdead749441e8a198cfb5d061816d"
+         "values_sha256": "f8f8f7e91262aafbc5feb53ebfe4e9f4e1dcdead749441e8a198cfb5d061816d",
+         "format_signature_sha256": "2bedcea195b37767d70d32ef24c07c444a0995e7876e33295c9705d9984a5bdf"
         }
        ]
       }
      },
      "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
+     "declared_break_marker": "SHADING",
      "date_columns": "2022-01 to 2027-12"
     },
     "3etab": {
@@ -1211,11 +1580,24 @@
         10
        ],
        "values_identical": true,
-       "classification": "VERIFIED_DUPLICATE",
-       "classification_reason": "values and all compared metadata identical",
+       "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+       "classification_reason": "values, metadata and declared marker (SHADING) identical",
        "selected_for_extraction": true,
        "selected_occurrence_row_1_based": 6,
-       "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+       "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (SHADING: fill), which decides the classification, and the other formatting properties (bold, italic, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+       "formatting_comparison": {
+        "declared_marker": "SHADING",
+        "formatting_compared": true,
+        "declared_marker_properties": [
+         "fill"
+        ],
+        "declared_marker_differing_columns": [],
+        "undeclared_formatting_differences": {
+         "bold": 0,
+         "italic": 0,
+         "number_format": 0
+        }
+       },
        "occurrences": [
         {
          "locator": {
@@ -1229,7 +1611,8 @@
          "footnote_markers": [
           "a"
          ],
-         "values_sha256": "012a3a1c20481680ff243c9e11651512b1fe87e3d87a33726b24c197af334dae"
+         "values_sha256": "012a3a1c20481680ff243c9e11651512b1fe87e3d87a33726b24c197af334dae",
+         "format_signature_sha256": "2bedcea195b37767d70d32ef24c07c444a0995e7876e33295c9705d9984a5bdf"
         },
         {
          "locator": {
@@ -1243,12 +1626,14 @@
          "footnote_markers": [
           "a"
          ],
-         "values_sha256": "012a3a1c20481680ff243c9e11651512b1fe87e3d87a33726b24c197af334dae"
+         "values_sha256": "012a3a1c20481680ff243c9e11651512b1fe87e3d87a33726b24c197af334dae",
+         "format_signature_sha256": "2bedcea195b37767d70d32ef24c07c444a0995e7876e33295c9705d9984a5bdf"
         }
        ]
       }
      },
      "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
+     "declared_break_marker": "SHADING",
      "date_columns": "2022-01 to 2027-12"
     }
    }
@@ -1265,11 +1650,24 @@
         24
        ],
        "values_identical": true,
-       "classification": "VERIFIED_DUPLICATE",
-       "classification_reason": "values and all compared metadata identical",
+       "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+       "classification_reason": "values, metadata and declared marker (SHADING) identical",
        "selected_for_extraction": false,
        "selected_occurrence_row_1_based": null,
-       "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+       "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (SHADING: fill), which decides the classification, and the other formatting properties (bold, italic, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+       "formatting_comparison": {
+        "declared_marker": "SHADING",
+        "formatting_compared": true,
+        "declared_marker_properties": [
+         "fill"
+        ],
+        "declared_marker_differing_columns": [],
+        "undeclared_formatting_differences": {
+         "bold": 72,
+         "italic": 0,
+         "number_format": 0
+        }
+       },
        "occurrences": [
         {
          "locator": {
@@ -1284,7 +1682,8 @@
           "a",
           "b"
          ],
-         "values_sha256": "ff24cafbb84a8e6933816d57288a7d9ee2a79543087f5f28d7eb5584cf4b985a"
+         "values_sha256": "ff24cafbb84a8e6933816d57288a7d9ee2a79543087f5f28d7eb5584cf4b985a",
+         "format_signature_sha256": "061f6efafeff46da5915f43bfa052806dbdf655900bc25d32c71488ccd906097"
         },
         {
          "locator": {
@@ -1299,12 +1698,14 @@
           "a",
           "b"
          ],
-         "values_sha256": "ff24cafbb84a8e6933816d57288a7d9ee2a79543087f5f28d7eb5584cf4b985a"
+         "values_sha256": "ff24cafbb84a8e6933816d57288a7d9ee2a79543087f5f28d7eb5584cf4b985a",
+         "format_signature_sha256": "a769348da464f00cbdbdb5a9c5bbbfbca2159cbad7a5193a21ec188ff4e193f6"
         }
        ]
       }
      },
      "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
+     "declared_break_marker": "SHADING",
      "date_columns": "2022-01 to 2027-12"
     },
     "3dtab": {
@@ -1316,11 +1717,24 @@
         24
        ],
        "values_identical": true,
-       "classification": "VERIFIED_DUPLICATE",
-       "classification_reason": "values and all compared metadata identical",
+       "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+       "classification_reason": "values, metadata and declared marker (SHADING) identical",
        "selected_for_extraction": false,
        "selected_occurrence_row_1_based": null,
-       "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+       "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (SHADING: fill), which decides the classification, and the other formatting properties (bold, italic, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+       "formatting_comparison": {
+        "declared_marker": "SHADING",
+        "formatting_compared": true,
+        "declared_marker_properties": [
+         "fill"
+        ],
+        "declared_marker_differing_columns": [],
+        "undeclared_formatting_differences": {
+         "bold": 72,
+         "italic": 0,
+         "number_format": 0
+        }
+       },
        "occurrences": [
         {
          "locator": {
@@ -1335,7 +1749,8 @@
           "a",
           "b"
          ],
-         "values_sha256": "9cbd10ec3bd1d6d36e65fde1a5e7c50edfb9be6b109d59a24d355f3dc6f82657"
+         "values_sha256": "9cbd10ec3bd1d6d36e65fde1a5e7c50edfb9be6b109d59a24d355f3dc6f82657",
+         "format_signature_sha256": "061f6efafeff46da5915f43bfa052806dbdf655900bc25d32c71488ccd906097"
         },
         {
          "locator": {
@@ -1350,12 +1765,14 @@
           "a",
           "b"
          ],
-         "values_sha256": "9cbd10ec3bd1d6d36e65fde1a5e7c50edfb9be6b109d59a24d355f3dc6f82657"
+         "values_sha256": "9cbd10ec3bd1d6d36e65fde1a5e7c50edfb9be6b109d59a24d355f3dc6f82657",
+         "format_signature_sha256": "a769348da464f00cbdbdb5a9c5bbbfbca2159cbad7a5193a21ec188ff4e193f6"
         }
        ]
       }
      },
      "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
+     "declared_break_marker": "SHADING",
      "date_columns": "2022-01 to 2027-12"
     },
     "3etab": {
@@ -1367,11 +1784,24 @@
         10
        ],
        "values_identical": true,
-       "classification": "VERIFIED_DUPLICATE",
-       "classification_reason": "values and all compared metadata identical",
+       "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+       "classification_reason": "values, metadata and declared marker (SHADING) identical",
        "selected_for_extraction": true,
        "selected_occurrence_row_1_based": 6,
-       "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+       "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (SHADING: fill), which decides the classification, and the other formatting properties (bold, italic, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+       "formatting_comparison": {
+        "declared_marker": "SHADING",
+        "formatting_compared": true,
+        "declared_marker_properties": [
+         "fill"
+        ],
+        "declared_marker_differing_columns": [],
+        "undeclared_formatting_differences": {
+         "bold": 0,
+         "italic": 0,
+         "number_format": 0
+        }
+       },
        "occurrences": [
         {
          "locator": {
@@ -1385,7 +1815,8 @@
          "footnote_markers": [
           "a"
          ],
-         "values_sha256": "5e882770148e318df1225ebbc753e4ee1da11015e5134912df5bd28222a6343f"
+         "values_sha256": "5e882770148e318df1225ebbc753e4ee1da11015e5134912df5bd28222a6343f",
+         "format_signature_sha256": "a769348da464f00cbdbdb5a9c5bbbfbca2159cbad7a5193a21ec188ff4e193f6"
         },
         {
          "locator": {
@@ -1399,12 +1830,14 @@
          "footnote_markers": [
           "a"
          ],
-         "values_sha256": "5e882770148e318df1225ebbc753e4ee1da11015e5134912df5bd28222a6343f"
+         "values_sha256": "5e882770148e318df1225ebbc753e4ee1da11015e5134912df5bd28222a6343f",
+         "format_signature_sha256": "a769348da464f00cbdbdb5a9c5bbbfbca2159cbad7a5193a21ec188ff4e193f6"
         }
        ]
       }
      },
      "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
+     "declared_break_marker": "SHADING",
      "date_columns": "2022-01 to 2027-12"
     }
    }
@@ -1421,11 +1854,24 @@
         24
        ],
        "values_identical": true,
-       "classification": "VERIFIED_DUPLICATE",
-       "classification_reason": "values and all compared metadata identical",
+       "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+       "classification_reason": "values, metadata and declared marker (SHADING) identical",
        "selected_for_extraction": false,
        "selected_occurrence_row_1_based": null,
-       "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+       "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (SHADING: fill), which decides the classification, and the other formatting properties (bold, italic, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+       "formatting_comparison": {
+        "declared_marker": "SHADING",
+        "formatting_compared": true,
+        "declared_marker_properties": [
+         "fill"
+        ],
+        "declared_marker_differing_columns": [],
+        "undeclared_formatting_differences": {
+         "bold": 72,
+         "italic": 0,
+         "number_format": 0
+        }
+       },
        "occurrences": [
         {
          "locator": {
@@ -1440,7 +1886,8 @@
           "a",
           "b"
          ],
-         "values_sha256": "2784f35e31f419e6d367e830809a3e6071a5cf44044dee366873c83459186c6d"
+         "values_sha256": "2784f35e31f419e6d367e830809a3e6071a5cf44044dee366873c83459186c6d",
+         "format_signature_sha256": "b641984c26d000a1f254a3d4942608592142bb01561ef85b3918e8264a90a988"
         },
         {
          "locator": {
@@ -1455,12 +1902,14 @@
           "a",
           "b"
          ],
-         "values_sha256": "2784f35e31f419e6d367e830809a3e6071a5cf44044dee366873c83459186c6d"
+         "values_sha256": "2784f35e31f419e6d367e830809a3e6071a5cf44044dee366873c83459186c6d",
+         "format_signature_sha256": "561da72278573efe1bcd061c53bd91c36c3e8395ce0d67fe2de6637157970caf"
         }
        ]
       }
      },
      "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
+     "declared_break_marker": "SHADING",
      "date_columns": "2022-01 to 2027-12"
     },
     "3dtab": {
@@ -1472,11 +1921,24 @@
         24
        ],
        "values_identical": true,
-       "classification": "VERIFIED_DUPLICATE",
-       "classification_reason": "values and all compared metadata identical",
+       "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+       "classification_reason": "values, metadata and declared marker (SHADING) identical",
        "selected_for_extraction": false,
        "selected_occurrence_row_1_based": null,
-       "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+       "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (SHADING: fill), which decides the classification, and the other formatting properties (bold, italic, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+       "formatting_comparison": {
+        "declared_marker": "SHADING",
+        "formatting_compared": true,
+        "declared_marker_properties": [
+         "fill"
+        ],
+        "declared_marker_differing_columns": [],
+        "undeclared_formatting_differences": {
+         "bold": 72,
+         "italic": 0,
+         "number_format": 0
+        }
+       },
        "occurrences": [
         {
          "locator": {
@@ -1491,7 +1953,8 @@
           "a",
           "b"
          ],
-         "values_sha256": "d52a7a8416351aff3c0cb0f5d4f3844f145bd930f8d0b69f623b86103ae5e8b7"
+         "values_sha256": "d52a7a8416351aff3c0cb0f5d4f3844f145bd930f8d0b69f623b86103ae5e8b7",
+         "format_signature_sha256": "b641984c26d000a1f254a3d4942608592142bb01561ef85b3918e8264a90a988"
         },
         {
          "locator": {
@@ -1506,12 +1969,14 @@
           "a",
           "b"
          ],
-         "values_sha256": "d52a7a8416351aff3c0cb0f5d4f3844f145bd930f8d0b69f623b86103ae5e8b7"
+         "values_sha256": "d52a7a8416351aff3c0cb0f5d4f3844f145bd930f8d0b69f623b86103ae5e8b7",
+         "format_signature_sha256": "561da72278573efe1bcd061c53bd91c36c3e8395ce0d67fe2de6637157970caf"
         }
        ]
       }
      },
      "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
+     "declared_break_marker": "SHADING",
      "date_columns": "2022-01 to 2027-12"
     },
     "3etab": {
@@ -1523,11 +1988,24 @@
         10
        ],
        "values_identical": true,
-       "classification": "VERIFIED_DUPLICATE",
-       "classification_reason": "values and all compared metadata identical",
+       "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+       "classification_reason": "values, metadata and declared marker (SHADING) identical",
        "selected_for_extraction": true,
        "selected_occurrence_row_1_based": 6,
-       "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+       "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (SHADING: fill), which decides the classification, and the other formatting properties (bold, italic, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+       "formatting_comparison": {
+        "declared_marker": "SHADING",
+        "formatting_compared": true,
+        "declared_marker_properties": [
+         "fill"
+        ],
+        "declared_marker_differing_columns": [],
+        "undeclared_formatting_differences": {
+         "bold": 0,
+         "italic": 0,
+         "number_format": 0
+        }
+       },
        "occurrences": [
         {
          "locator": {
@@ -1541,7 +2019,8 @@
          "footnote_markers": [
           "a"
          ],
-         "values_sha256": "8ed4c50b54f7a8955841312b9ce362c4365386a02006d0743d04aa581f699c16"
+         "values_sha256": "8ed4c50b54f7a8955841312b9ce362c4365386a02006d0743d04aa581f699c16",
+         "format_signature_sha256": "561da72278573efe1bcd061c53bd91c36c3e8395ce0d67fe2de6637157970caf"
         },
         {
          "locator": {
@@ -1555,12 +2034,14 @@
          "footnote_markers": [
           "a"
          ],
-         "values_sha256": "8ed4c50b54f7a8955841312b9ce362c4365386a02006d0743d04aa581f699c16"
+         "values_sha256": "8ed4c50b54f7a8955841312b9ce362c4365386a02006d0743d04aa581f699c16",
+         "format_signature_sha256": "561da72278573efe1bcd061c53bd91c36c3e8395ce0d67fe2de6637157970caf"
         }
        ]
       }
      },
      "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
+     "declared_break_marker": "SHADING",
      "date_columns": "2022-01 to 2027-12"
     }
    }
@@ -1577,11 +2058,24 @@
         24
        ],
        "values_identical": true,
-       "classification": "VERIFIED_DUPLICATE",
-       "classification_reason": "values and all compared metadata identical",
+       "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+       "classification_reason": "values, metadata and declared marker (SHADING) identical",
        "selected_for_extraction": false,
        "selected_occurrence_row_1_based": null,
-       "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+       "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (SHADING: fill), which decides the classification, and the other formatting properties (bold, italic, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+       "formatting_comparison": {
+        "declared_marker": "SHADING",
+        "formatting_compared": true,
+        "declared_marker_properties": [
+         "fill"
+        ],
+        "declared_marker_differing_columns": [],
+        "undeclared_formatting_differences": {
+         "bold": 72,
+         "italic": 0,
+         "number_format": 0
+        }
+       },
        "occurrences": [
         {
          "locator": {
@@ -1596,7 +2090,8 @@
           "a",
           "b"
          ],
-         "values_sha256": "d44787c07bd2970d67f8d2f01f53368cc13d8266899dcb02299b2aab4af994ca"
+         "values_sha256": "d44787c07bd2970d67f8d2f01f53368cc13d8266899dcb02299b2aab4af994ca",
+         "format_signature_sha256": "22e78bafb7fbcbe985dbc0f63b46dfb6d50b0d544f514503a5625c21543a4205"
         },
         {
          "locator": {
@@ -1611,12 +2106,14 @@
           "a",
           "b"
          ],
-         "values_sha256": "d44787c07bd2970d67f8d2f01f53368cc13d8266899dcb02299b2aab4af994ca"
+         "values_sha256": "d44787c07bd2970d67f8d2f01f53368cc13d8266899dcb02299b2aab4af994ca",
+         "format_signature_sha256": "146f8ed999af1375573caec25717b58ee0a9e86ffc4f5b26bd7994855b18eab4"
         }
        ]
       }
      },
      "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
+     "declared_break_marker": "SHADING",
      "date_columns": "2022-01 to 2027-12"
     },
     "3dtab": {
@@ -1628,11 +2125,24 @@
         24
        ],
        "values_identical": true,
-       "classification": "VERIFIED_DUPLICATE",
-       "classification_reason": "values and all compared metadata identical",
+       "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+       "classification_reason": "values, metadata and declared marker (SHADING) identical",
        "selected_for_extraction": false,
        "selected_occurrence_row_1_based": null,
-       "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+       "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (SHADING: fill), which decides the classification, and the other formatting properties (bold, italic, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+       "formatting_comparison": {
+        "declared_marker": "SHADING",
+        "formatting_compared": true,
+        "declared_marker_properties": [
+         "fill"
+        ],
+        "declared_marker_differing_columns": [],
+        "undeclared_formatting_differences": {
+         "bold": 72,
+         "italic": 0,
+         "number_format": 0
+        }
+       },
        "occurrences": [
         {
          "locator": {
@@ -1647,7 +2157,8 @@
           "a",
           "b"
          ],
-         "values_sha256": "91de81ee326b49cbf003d46e44308121faafb6938afa2d00946162244ab5f100"
+         "values_sha256": "91de81ee326b49cbf003d46e44308121faafb6938afa2d00946162244ab5f100",
+         "format_signature_sha256": "22e78bafb7fbcbe985dbc0f63b46dfb6d50b0d544f514503a5625c21543a4205"
         },
         {
          "locator": {
@@ -1662,12 +2173,14 @@
           "a",
           "b"
          ],
-         "values_sha256": "91de81ee326b49cbf003d46e44308121faafb6938afa2d00946162244ab5f100"
+         "values_sha256": "91de81ee326b49cbf003d46e44308121faafb6938afa2d00946162244ab5f100",
+         "format_signature_sha256": "146f8ed999af1375573caec25717b58ee0a9e86ffc4f5b26bd7994855b18eab4"
         }
        ]
       }
      },
      "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
+     "declared_break_marker": "SHADING",
      "date_columns": "2022-01 to 2027-12"
     },
     "3etab": {
@@ -1679,11 +2192,24 @@
         10
        ],
        "values_identical": true,
-       "classification": "VERIFIED_DUPLICATE",
-       "classification_reason": "values and all compared metadata identical",
+       "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+       "classification_reason": "values, metadata and declared marker (SHADING) identical",
        "selected_for_extraction": true,
        "selected_occurrence_row_1_based": 6,
-       "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+       "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (SHADING: fill), which decides the classification, and the other formatting properties (bold, italic, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+       "formatting_comparison": {
+        "declared_marker": "SHADING",
+        "formatting_compared": true,
+        "declared_marker_properties": [
+         "fill"
+        ],
+        "declared_marker_differing_columns": [],
+        "undeclared_formatting_differences": {
+         "bold": 0,
+         "italic": 0,
+         "number_format": 0
+        }
+       },
        "occurrences": [
         {
          "locator": {
@@ -1697,7 +2223,8 @@
          "footnote_markers": [
           "a"
          ],
-         "values_sha256": "9e5c14961fcd3fb4dd6c8a3033c58fa29c8c39d70c1bc0340e931dc95716e11d"
+         "values_sha256": "9e5c14961fcd3fb4dd6c8a3033c58fa29c8c39d70c1bc0340e931dc95716e11d",
+         "format_signature_sha256": "146f8ed999af1375573caec25717b58ee0a9e86ffc4f5b26bd7994855b18eab4"
         },
         {
          "locator": {
@@ -1711,12 +2238,14 @@
          "footnote_markers": [
           "a"
          ],
-         "values_sha256": "9e5c14961fcd3fb4dd6c8a3033c58fa29c8c39d70c1bc0340e931dc95716e11d"
+         "values_sha256": "9e5c14961fcd3fb4dd6c8a3033c58fa29c8c39d70c1bc0340e931dc95716e11d",
+         "format_signature_sha256": "146f8ed999af1375573caec25717b58ee0a9e86ffc4f5b26bd7994855b18eab4"
         }
        ]
       }
      },
      "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
+     "declared_break_marker": "SHADING",
      "date_columns": "2022-01 to 2027-12"
     }
    }
