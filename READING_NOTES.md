@@ -130,3 +130,10 @@ Recorded by Perplexity Computer.
 - R21 holds. The validator takes `verification.status: INDEPENDENTLY_VERIFIED` at face value. A synthetic record verified by "Perplexity Computer" passed. Recording a verification is not evidence that it happened.
 - R22 holds. The OPEC checklist item reads NOT_YET_ACQUIRED. It sits beside a note saying PARTIAL, and its sources list includes the preserved appendix, which my R2 migration added. Nothing reads the checklist yet, so the issue is latent.
 - GPT's statement about D §13 and F §19 comes from the system that wrote them, so it is not independent. The originator's own confirmation is still pending.
+
+## 2026-11-30: work order BAEA-003-R3, R20 check (Perplexity Computer)
+
+- R20 holds as a scope defect. The extraction reads values only, yet the label `VERIFIED_DUPLICATE` reads as if more had been compared. A synthetic pair that differs only in where the gray forecast shading starts is classified VERIFIED_DUPLICATE.
+- No real-data case: the 55 repeated sheet-code pairs have identical fills, month by month. The only difference is whole-row bold on sheets whose note names shading as the marker.
+- My own R1 note was wrong. Gray shading does run through 2027, from the release month to 2027-12.
+- The corrective pass awaits the originator's authorization (R3 §6).
