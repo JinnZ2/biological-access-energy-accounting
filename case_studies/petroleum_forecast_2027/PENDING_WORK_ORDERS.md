@@ -3,8 +3,32 @@
 | Work order | Received | Preserved at | Status | Blocking condition |
 |---|---|---|---|---|
 | BAEA-003-D | not received | n.a. | MISSING | Referenced by BAEA-003-E; FSA26–FSA32 unassigned |
-| BAEA-003-F | 2026-11-30 | `outside-input/2026-11-30-gpt-work-order-BAEA-003-F/` | PENDING, not started | "do not begin execution until the preceding work orders are completed" (verbatim) |
+| BAEA-003-F | 2026-11-30: short version (screenshot), then full text | `outside-input/2026-11-30-gpt-work-order-BAEA-003-F/` | PENDING, not started | §1: preceding work orders must reach "their documented completion or review boundaries" (verbatim); the originator decides when that is met |
 
-BAEA-003-F scope, summarized from the work order and not yet implemented: an assumed-service continuity register covering infrastructure, biological access, computation and connectivity. For each service a forecast assumes stays continuously available, it records the measured operating interval, calibration interval, last-valid conditions and sustaining physical conditions. It separates physical availability from usable service, and physical housing availability from housing accessibility to the workforce. It records no motive or intent, separates measured instability from hypothetical vulnerability, and preserves independent findings.
+## BAEA-003-F: Regional Reconstruction, Assumed Externalities and Coupled Service Continuity
 
-Before implementing, reconcile it with the existing `INDUSTRIAL_STABILITY_REGISTER.json`, `RECOVERY_CONDITION_REGISTER.json`, `TEMPORAL_PROVENANCE_REGISTER.json` and `SERVICE_COMPLETION_REGISTER.json` so that no duplicate records are created.
+Scope, summarized and not implemented:
+- A four-stage regional reconstruction: 2023 reference, 2024–2025 changes, 2026 measured conditions, 2027 EIA projection.
+- A boundary audit of assumed services.
+- Infrastructure, biological and workforce continuity, economic access, and computation and connectivity.
+- Regenerative continuity.
+- Proposed layers L01–L10.
+- Two proposed registers.
+- Experiments FSA40–FSA48.
+
+FSA40–FSA48 are not yet entered in `PREREGISTRATION.md`. They will be added as NOT_EXECUTED when F begins.
+
+## Reconciliation to do before implementation (§14, §18)
+
+These are checks to make, not decisions.
+
+- **Layer labels.** `registers/ENERGY_CHANNEL_LAYER_CORRESPONDENCE_REGISTER.json` already uses "L5" and "L7" to name layer structures (for example L7-v1, layers A, B, ...). F's L01–L10 could be mistaken for those. One option is to record F's layers as a separately versioned structure, for example a hypothetical "CL-F-v1", to be decided at implementation.
+- **Assumed-service fields.** Overlaps exist with these registers:
+  - `INDUSTRIAL_STABILITY_REGISTER.json` and `RECOVERY_CONDITION_REGISTER.json` (stability and recovery conditions)
+  - `TEMPORAL_PROVENANCE_REGISTER.json` and `ASSUMPTION_REVALIDATION_REGISTER.json` (measurement interval, temporal_compatibility, expiry)
+  - `SERVICE_COMPLETION_REGISTER.json` and `MAINTENANCE_ACCUMULATION_REGISTER.json` (maintenance requirements)
+  - `registers/BOUNDARY_REGISTER.json` and `registers/EXCLUSION_REGISTER.json` (reporting boundary, §5)
+  
+  Use pointers where those records already hold the relationship.
+- **Regional reconstruction.** `evidence/derived/steo_regional_series.json` already holds the 2026–2027 STEO regional series. The 2023 to 2025 stages need new sources (EIA international, UNIDO, Eurostat).
+- **Money.** Economic access conditions go in their own domain. They are not converted to energy (§8, BAEA-002 §11).
