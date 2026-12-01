@@ -1,0 +1,824 @@
+{
+ "executed_by": "Perplexity Computer (implementer; not independent)",
+ "baseline_commit": "482a87e4625a945370faa55aed3cace4749b0cc2",
+ "corrected_tree": "482a87e4625a945370faa55aed3cace4749b0cc2 + uncommitted changes",
+ "python": "3.14.8",
+ "fixtures": 45,
+ "mismatches": 0,
+ "rows": [
+  {
+   "id": "F15-01",
+   "requirement": "R15",
+   "description": "Identical boundary labels with no documented correspondence operation claim JOINTLY_COMPATIBLE",
+   "file": "SERVICE_COMPLETION_REGISTER.json",
+   "expect_baseline": "PASS",
+   "expect_corrected": "FAIL",
+   "observed_baseline": "PASS",
+   "baseline_output_tail": [
+    "0 problem(s); 49 sources, 60 unknowns, 6 transformations"
+   ],
+   "observed_corrected": "FAIL",
+   "corrected_output_tail": [
+    "FAIL SC-001: joint_compatibility JOINTLY_COMPATIBLE needs joint_functional_compatibility COMPATIBLE, found UNRESOLVED (R2 R15)",
+    "4 problem(s); 49 sources, 60 unknowns, 6 transformations"
+   ],
+   "expected_text": "needs boundary_correspondence ESTABLISHED",
+   "text_found": true,
+   "matches_expectation": true
+  },
+  {
+   "id": "F15-02",
+   "requirement": "R15",
+   "description": "Different boundary labels with a documented, independently verified correspondence operation",
+   "file": "SERVICE_COMPLETION_REGISTER.json",
+   "expect_baseline": "FAIL",
+   "expect_corrected": "PASS",
+   "observed_baseline": "FAIL",
+   "baseline_output_tail": [
+    "FAIL SC-001: JOINTLY_COMPATIBLE but geographic or functional boundaries differ (R1 R06)",
+    "1 problem(s); 49 sources, 60 unknowns, 6 transformations"
+   ],
+   "observed_corrected": "PASS",
+   "corrected_output_tail": [
+    "0 problem(s); 49 sources, 60 unknowns, 6 transformations"
+   ],
+   "expected_text": null,
+   "text_found": null,
+   "matches_expectation": true
+  },
+  {
+   "id": "F15-03",
+   "requirement": "R15",
+   "description": "Operating conditions present but incompatible; capability claimed ESTABLISHED",
+   "file": "SPATIOTEMPORAL_CAPABILITY_REGISTER.json",
+   "expect_baseline": "PASS",
+   "expect_corrected": "FAIL",
+   "observed_baseline": "PASS",
+   "baseline_output_tail": [
+    "0 problem(s); 49 sources, 60 unknowns, 6 transformations"
+   ],
+   "observed_corrected": "FAIL",
+   "corrected_output_tail": [
+    "FAIL ST-001: functional_availability ESTABLISHED needs operating_condition_compatibility COMPATIBLE, found INCOMPATIBLE (R2 R15)",
+    "2 problem(s); 49 sources, 60 unknowns, 6 transformations"
+   ],
+   "expected_text": "are negative",
+   "text_found": true,
+   "matches_expectation": true
+  },
+  {
+   "id": "F15-04",
+   "requirement": "R15",
+   "description": "Acceptance: all components established with operations and independently verified evidence",
+   "file": "SPATIOTEMPORAL_CAPABILITY_REGISTER.json",
+   "expect_baseline": null,
+   "expect_corrected": "PASS",
+   "observed_baseline": "NOT_RUN (no baseline-schema equivalent)",
+   "observed_corrected": "PASS",
+   "corrected_output_tail": [
+    "0 problem(s); 49 sources, 60 unknowns, 6 transformations"
+   ],
+   "expected_text": null,
+   "text_found": null,
+   "matches_expectation": true
+  },
+  {
+   "id": "F15-05",
+   "requirement": "R15",
+   "description": "Boundary correspondence ESTABLISHED with neither an operation nor evidence",
+   "file": "SPATIOTEMPORAL_CAPABILITY_REGISTER.json",
+   "expect_baseline": null,
+   "expect_corrected": "FAIL",
+   "observed_baseline": "NOT_RUN (no baseline-schema equivalent)",
+   "observed_corrected": "FAIL",
+   "corrected_output_tail": [
+    "FAIL ST-001: functional_availability ESTABLISHED needs independently verified evidence for boundary_correspondence (R2 R15, R16)",
+    "2 problem(s); 49 sources, 60 unknowns, 6 transformations"
+   ],
+   "expected_text": "without a documented operation or evidence",
+   "text_found": true,
+   "matches_expectation": true
+  },
+  {
+   "id": "F15-06",
+   "requirement": "R15",
+   "description": "temporal_overlap declared OVERLAPPING while component intervals are disjoint",
+   "file": "SPATIOTEMPORAL_CAPABILITY_REGISTER.json",
+   "expect_baseline": null,
+   "expect_corrected": "FAIL",
+   "observed_baseline": "NOT_RUN (no baseline-schema equivalent)",
+   "observed_corrected": "FAIL",
+   "corrected_output_tail": [
+    "FAIL ST-001: functional_availability ESTABLISHED but component intervals do not overlap (R1 R06, R2 R15)",
+    "2 problem(s); 49 sources, 60 unknowns, 6 transformations"
+   ],
+   "expected_text": "do not overlap",
+   "text_found": true,
+   "matches_expectation": true
+  },
+  {
+   "id": "F15-07",
+   "requirement": "R15",
+   "description": "Acceptance: different labels, nothing claimed, all components UNRESOLVED",
+   "file": "SERVICE_COMPLETION_REGISTER.json",
+   "expect_baseline": null,
+   "expect_corrected": "PASS",
+   "observed_baseline": "NOT_RUN (no baseline-schema equivalent)",
+   "observed_corrected": "PASS",
+   "corrected_output_tail": [
+    "0 problem(s); 49 sources, 60 unknowns, 6 transformations"
+   ],
+   "expected_text": null,
+   "text_found": null,
+   "matches_expectation": true
+  },
+  {
+   "id": "F16-01",
+   "requirement": "R16",
+   "description": "Conditions SATISFIED and outcome VERIFIED_WITHIN_SCOPE on bare resolvable identifiers",
+   "file": "SERVICE_COMPLETION_REGISTER.json",
+   "expect_baseline": "PASS",
+   "expect_corrected": "FAIL",
+   "observed_baseline": "PASS",
+   "baseline_output_tail": [
+    "0 problem(s); 49 sources, 60 unknowns, 6 transformations"
+   ],
+   "observed_corrected": "FAIL",
+   "corrected_output_tail": [
+    "FAIL SC-001: verification_outcome VERIFIED_WITHIN_SCOPE without verification evidence (independently verified and supporting) (R1 R05, R2 R16)",
+    "17 problem(s); 49 sources, 60 unknowns, 6 transformations"
+   ],
+   "expected_text": "a bare identifier is not an evidence record",
+   "text_found": true,
+   "matches_expectation": true
+  },
+  {
+   "id": "F16-02",
+   "requirement": "R16",
+   "description": "Evidence record resolves but DOES_NOT_SUPPORT the condition marked SATISFIED",
+   "file": "SERVICE_COMPLETION_REGISTER.json",
+   "expect_baseline": null,
+   "expect_corrected": "FAIL",
+   "observed_baseline": "NOT_RUN (no baseline-schema equivalent)",
+   "observed_corrected": "FAIL",
+   "corrected_output_tail": [
+    "FAIL SC-001: joint condition successful_verification SATISFIED without interval, boundaries and resolvable evidence (a supporting evidence record) (R1 R05, R06, R2 R16)",
+    "7 problem(s); 49 sources, 60 unknowns, 6 transformations"
+   ],
+   "expected_text": "without interval, boundaries and resolvable evidence",
+   "text_found": true,
+   "matches_expectation": true
+  },
+  {
+   "id": "F16-03",
+   "requirement": "R16",
+   "description": "SUPPORTS with locator NOT_RECORDED",
+   "file": "SERVICE_COMPLETION_REGISTER.json",
+   "expect_baseline": null,
+   "expect_corrected": "FAIL",
+   "observed_baseline": "NOT_RUN (no baseline-schema equivalent)",
+   "observed_corrected": "FAIL",
+   "corrected_output_tail": [
+    "FAIL SC-001: joint condition successful_verification SATISFIED without interval, boundaries and resolvable evidence (a supporting evidence record) (R1 R05, R06, R2 R16)",
+    "14 problem(s); 49 sources, 60 unknowns, 6 transformations"
+   ],
+   "expected_text": "SUPPORTS without locator",
+   "text_found": true,
+   "matches_expectation": true
+  },
+  {
+   "id": "F16-04",
+   "requirement": "R16",
+   "description": "ESTABLISHED on evidence checked only by the implementer",
+   "file": "SPATIOTEMPORAL_CAPABILITY_REGISTER.json",
+   "expect_baseline": null,
+   "expect_corrected": "FAIL",
+   "observed_baseline": "NOT_RUN (no baseline-schema equivalent)",
+   "observed_corrected": "FAIL",
+   "corrected_output_tail": [
+    "FAIL ST-001: functional availability ESTABLISHED without five SATISFIED correspondences carrying independently verified evidence, interval, boundary and operating conditions (BAEA-003-D \u00a77, R1 R05, R2 R16)",
+    "1 problem(s); 49 sources, 60 unknowns, 6 transformations"
+   ],
+   "expected_text": "independently verified",
+   "text_found": true,
+   "matches_expectation": true
+  },
+  {
+   "id": "F16-05",
+   "requirement": "R16",
+   "description": "OPERATIONAL capacity on a resolvable source identifier only",
+   "file": "INDUSTRIAL_INTERRUPTION_REGISTER.json",
+   "expect_baseline": "PASS",
+   "expect_corrected": "FAIL",
+   "observed_baseline": "PASS",
+   "baseline_output_tail": [
+    "0 problem(s); 49 sources, 60 unknowns, 6 transformations"
+   ],
+   "observed_corrected": "FAIL",
+   "corrected_output_tail": [
+    "FAIL II-001: capacity OPERATIONAL without capacity_status_evidence records; a resolvable identifier alone is not evidence (R1 R05, R2 R16)",
+    "1 problem(s); 49 sources, 60 unknowns, 6 transformations"
+   ],
+   "expected_text": "a resolvable identifier alone is not evidence",
+   "text_found": true,
+   "matches_expectation": true
+  },
+  {
+   "id": "F16-06",
+   "requirement": "R16",
+   "description": "capacity_status_verification INDEPENDENTLY_VERIFIED without an independently verified record",
+   "file": "INDUSTRIAL_INTERRUPTION_REGISTER.json",
+   "expect_baseline": null,
+   "expect_corrected": "FAIL",
+   "observed_baseline": "NOT_RUN (no baseline-schema equivalent)",
+   "observed_corrected": "FAIL",
+   "corrected_output_tail": [
+    "FAIL II-001: capacity_status_verification INDEPENDENTLY_VERIFIED without an independently verified SUPPORTS record (R2 R16)",
+    "1 problem(s); 49 sources, 60 unknowns, 6 transformations"
+   ],
+   "expected_text": "without an independently verified SUPPORTS record",
+   "text_found": true,
+   "matches_expectation": true
+  },
+  {
+   "id": "F16-07",
+   "requirement": "R16",
+   "description": "Acceptance: INDEPENDENTLY_VERIFIED capacity with a supporting, independently verified record",
+   "file": "INDUSTRIAL_INTERRUPTION_REGISTER.json",
+   "expect_baseline": null,
+   "expect_corrected": "PASS",
+   "observed_baseline": "NOT_RUN (no baseline-schema equivalent)",
+   "observed_corrected": "PASS",
+   "corrected_output_tail": [
+    "0 problem(s); 49 sources, 60 unknowns, 6 transformations"
+   ],
+   "expected_text": null,
+   "text_found": null,
+   "matches_expectation": true
+  },
+  {
+   "id": "F16-08",
+   "requirement": "R16",
+   "description": "SUPPORTS from a source recorded as INACCESSIBLE",
+   "file": "SERVICE_COMPLETION_REGISTER.json",
+   "expect_baseline": null,
+   "expect_corrected": "FAIL",
+   "observed_baseline": "NOT_RUN (no baseline-schema equivalent)",
+   "observed_corrected": "FAIL",
+   "corrected_output_tail": [
+    "FAIL SC-001: joint condition successful_verification SATISFIED without interval, boundaries and resolvable evidence (a supporting evidence record) (R1 R05, R06, R2 R16)",
+    "14 problem(s); 49 sources, 60 unknowns, 6 transformations"
+   ],
+   "expected_text": "SUPPORTS without locator",
+   "text_found": true,
+   "matches_expectation": true
+  },
+  {
+   "id": "F17-01",
+   "requirement": "R17",
+   "description": "Malformed identifier U-05 in a structured field",
+   "file": "SPATIOTEMPORAL_CAPABILITY_REGISTER.json",
+   "expect_baseline": "PASS",
+   "expect_corrected": "FAIL",
+   "observed_baseline": "PASS",
+   "baseline_output_tail": [
+    "0 problem(s); 49 sources, 60 unknowns, 6 transformations"
+   ],
+   "observed_corrected": "FAIL",
+   "corrected_output_tail": [
+    "FAIL ST-001: unknowns reference 'U-05' is malformed (expected ^([A-Z]{1,2})-\\d{3}$) (R2 R17)",
+    "1 problem(s); 49 sources, 60 unknowns, 6 transformations"
+   ],
+   "expected_text": "is malformed",
+   "text_found": true,
+   "matches_expectation": true
+  },
+  {
+   "id": "F17-02",
+   "requirement": "R17",
+   "description": "Lower-case identifier u-054",
+   "file": "SPATIOTEMPORAL_CAPABILITY_REGISTER.json",
+   "expect_baseline": "PASS",
+   "expect_corrected": "FAIL",
+   "observed_baseline": "PASS",
+   "baseline_output_tail": [
+    "0 problem(s); 49 sources, 60 unknowns, 6 transformations"
+   ],
+   "observed_corrected": "FAIL",
+   "corrected_output_tail": [
+    "FAIL ST-001: unknowns reference 'u-054' is malformed (expected ^([A-Z]{1,2})-\\d{3}$) (R2 R17)",
+    "1 problem(s); 49 sources, 60 unknowns, 6 transformations"
+   ],
+   "expected_text": "is malformed",
+   "text_found": true,
+   "matches_expectation": true
+  },
+  {
+   "id": "F17-03",
+   "requirement": "R17",
+   "description": "Object in place of a reference list",
+   "file": "SPATIOTEMPORAL_CAPABILITY_REGISTER.json",
+   "expect_baseline": "PASS",
+   "expect_corrected": "FAIL",
+   "observed_baseline": "PASS",
+   "baseline_output_tail": [
+    "0 problem(s); 49 sources, 60 unknowns, 6 transformations"
+   ],
+   "observed_corrected": "FAIL",
+   "corrected_output_tail": [
+    "FAIL ST-001: dependency_references has type dict; expected a string or list of strings (R2 R17)",
+    "1 problem(s); 49 sources, 60 unknowns, 6 transformations"
+   ],
+   "expected_text": "has type dict",
+   "text_found": true,
+   "matches_expectation": true
+  },
+  {
+   "id": "F17-04",
+   "requirement": "R17",
+   "description": "Number in place of a reference (baseline rejects it only through the unrelated R01 number check, not as a reference error)",
+   "file": "SPATIOTEMPORAL_CAPABILITY_REGISTER.json",
+   "expect_baseline": "FAIL",
+   "expect_corrected": "FAIL",
+   "observed_baseline": "FAIL",
+   "baseline_output_tail": [
+    "FAIL petroleum_forecast_2027/SPATIOTEMPORAL_CAPABILITY_REGISTER.json: /records[0]/dependency_references is a number without a quantity status (R1 R01)",
+    "1 problem(s); 49 sources, 60 unknowns, 6 transformations"
+   ],
+   "observed_corrected": "FAIL",
+   "corrected_output_tail": [
+    "FAIL ST-001: dependency_references has type int; expected a string or list of strings (R2 R17)",
+    "2 problem(s); 49 sources, 60 unknowns, 6 transformations"
+   ],
+   "expected_text": "has type int",
+   "text_found": true,
+   "matches_expectation": true
+  },
+  {
+   "id": "F17-04b",
+   "requirement": "R17",
+   "description": "Boolean in place of a reference",
+   "file": "SPATIOTEMPORAL_CAPABILITY_REGISTER.json",
+   "expect_baseline": "PASS",
+   "expect_corrected": "FAIL",
+   "observed_baseline": "PASS",
+   "baseline_output_tail": [
+    "0 problem(s); 49 sources, 60 unknowns, 6 transformations"
+   ],
+   "observed_corrected": "FAIL",
+   "corrected_output_tail": [
+    "FAIL ST-001: dependency_references has type bool; expected a string or list of strings (R2 R17)",
+    "1 problem(s); 49 sources, 60 unknowns, 6 transformations"
+   ],
+   "expected_text": "has type bool",
+   "text_found": true,
+   "matches_expectation": true
+  },
+  {
+   "id": "F17-05",
+   "requirement": "R17",
+   "description": "Comma-joined string with a wrong-class reference (CC in a field typed IS)",
+   "file": "RECOVERY_CONDITION_REGISTER.json",
+   "expect_baseline": "PASS",
+   "expect_corrected": "FAIL",
+   "observed_baseline": "PASS",
+   "baseline_output_tail": [
+    "0 problem(s); 49 sources, 60 unknowns, 6 transformations"
+   ],
+   "observed_corrected": "FAIL",
+   "corrected_output_tail": [
+    "FAIL RC-001: constraint_addressed reference CC-001 is dangling or of the wrong type (record class; allowed ['IS']) (R1 R04, R2 R17)",
+    "1 problem(s); 49 sources, 60 unknowns, 6 transformations"
+   ],
+   "expected_text": "CC-001 is dangling or of the wrong type",
+   "text_found": true,
+   "matches_expectation": true
+  },
+  {
+   "id": "F17-06",
+   "requirement": "R17",
+   "description": "Empty source_references on a record that reports sources",
+   "file": "SERVICE_COMPLETION_REGISTER.json",
+   "expect_baseline": "PASS",
+   "expect_corrected": "FAIL",
+   "observed_baseline": "PASS",
+   "baseline_output_tail": [
+    "0 problem(s); 49 sources, 60 unknowns, 6 transformations"
+   ],
+   "observed_corrected": "FAIL",
+   "corrected_output_tail": [
+    "FAIL SC-001: source_references is empty and the record does not declare that no evidence was acquired (R2 R17)",
+    "1 problem(s); 49 sources, 60 unknowns, 6 transformations"
+   ],
+   "expected_text": "does not declare that no evidence was acquired",
+   "text_found": true,
+   "matches_expectation": true
+  },
+  {
+   "id": "F17-07",
+   "requirement": "R17",
+   "description": "Record id given as a source where indirection is not permitted",
+   "file": "FORECAST_ASSUMPTION_REGISTER.json",
+   "expect_baseline": "PASS",
+   "expect_corrected": "FAIL",
+   "observed_baseline": "PASS",
+   "baseline_output_tail": [
+    "0 problem(s); 49 sources, 60 unknowns, 6 transformations"
+   ],
+   "observed_corrected": "FAIL",
+   "corrected_output_tail": [
+    "FAIL FA-001: source_reference entry starts with record id CC-001, not a source, and indirection is not permitted here (R2 R17)",
+    "1 problem(s); 49 sources, 60 unknowns, 6 transformations"
+   ],
+   "expected_text": "indirection is not permitted here",
+   "text_found": true,
+   "matches_expectation": true
+  },
+  {
+   "id": "F17-08",
+   "requirement": "R17",
+   "description": "Lower-case source id in source_references",
+   "file": "SERVICE_COMPLETION_REGISTER.json",
+   "expect_baseline": "PASS",
+   "expect_corrected": "FAIL",
+   "observed_baseline": "PASS",
+   "baseline_output_tail": [
+    "0 problem(s); 49 sources, 60 unknowns, 6 transformations"
+   ],
+   "observed_corrected": "FAIL",
+   "corrected_output_tail": [
+    "FAIL SC-001: source_references element 'argus-2026-11-16' is not a well-formed source id (R2 R17)",
+    "1 problem(s); 49 sources, 60 unknowns, 6 transformations"
+   ],
+   "expected_text": "not a well-formed source id",
+   "text_found": true,
+   "matches_expectation": true
+  },
+  {
+   "id": "F17-09",
+   "requirement": "R17",
+   "description": "Prose forecast_id that is neither an edition nor a declared label",
+   "file": "FORECAST_ASSUMPTION_REGISTER.json",
+   "expect_baseline": "PASS",
+   "expect_corrected": "FAIL",
+   "observed_baseline": "PASS",
+   "baseline_output_tail": [
+    "0 problem(s); 49 sources, 60 unknowns, 6 transformations"
+   ],
+   "observed_corrected": "FAIL",
+   "corrected_output_tail": [
+    "FAIL FA-001: forecast_id STEO November matches no manifest edition and is not a declared label (R2 \u00a74, R17)",
+    "1 problem(s); 49 sources, 60 unknowns, 6 transformations"
+   ],
+   "expected_text": "matches no manifest edition",
+   "text_found": true,
+   "matches_expectation": true
+  },
+  {
+   "id": "F17-10",
+   "requirement": "R17",
+   "description": "Empty element in a comma-joined structured string",
+   "file": "RECOVERY_CONDITION_REGISTER.json",
+   "expect_baseline": "PASS",
+   "expect_corrected": "FAIL",
+   "observed_baseline": "PASS",
+   "baseline_output_tail": [
+    "0 problem(s); 49 sources, 60 unknowns, 6 transformations"
+   ],
+   "observed_corrected": "FAIL",
+   "corrected_output_tail": [
+    "FAIL RC-001: constraint_addressed contains an empty reference in 'IS-001, ' (R2 R17)",
+    "1 problem(s); 49 sources, 60 unknowns, 6 transformations"
+   ],
+   "expected_text": "empty reference",
+   "text_found": true,
+   "matches_expectation": true
+  },
+  {
+   "id": "F17-11",
+   "requirement": "R17",
+   "description": "Bare string in place of an evidence list",
+   "file": "SPATIOTEMPORAL_CAPABILITY_REGISTER.json",
+   "expect_baseline": null,
+   "expect_corrected": "FAIL",
+   "observed_baseline": "NOT_RUN (no baseline-schema equivalent)",
+   "observed_corrected": "FAIL",
+   "corrected_output_tail": [
+    "FAIL ST-001/correspondence_evidence.resource_correspondence: evidence has type str; expected a list of evidence records (R2 R17)",
+    "1 problem(s); 49 sources, 60 unknowns, 6 transformations"
+   ],
+   "expected_text": "has type str",
+   "text_found": true,
+   "matches_expectation": true
+  },
+  {
+   "id": "F17-12",
+   "requirement": "R17",
+   "description": "Acceptance: valid comma-joined references, prose with valid ids, permitted FA indirection (current registers)",
+   "file": "SERVICE_COMPLETION_REGISTER.json",
+   "expect_baseline": "PASS",
+   "expect_corrected": "PASS",
+   "observed_baseline": "PASS",
+   "baseline_output_tail": [
+    "0 problem(s); 49 sources, 60 unknowns, 6 transformations"
+   ],
+   "observed_corrected": "PASS",
+   "corrected_output_tail": [
+    "0 problem(s); 49 sources, 60 unknowns, 6 transformations"
+   ],
+   "expected_text": null,
+   "text_found": null,
+   "matches_expectation": true
+  },
+  {
+   "id": "F19-01",
+   "requirement": "R19",
+   "description": "Legitimate zero bound with ESTABLISHED_ZERO_BOUND and a basis",
+   "file": "registers/UNKNOWN_REGISTER.json",
+   "expect_baseline": "FAIL",
+   "expect_corrected": "PASS",
+   "observed_baseline": "FAIL",
+   "baseline_output_tail": [
+    "FAIL U-001: known_lower_bound is 0; unknown must be null unless 0 is a measured bound",
+    "1 problem(s); 49 sources, 60 unknowns, 6 transformations"
+   ],
+   "observed_corrected": "PASS",
+   "corrected_output_tail": [
+    "0 problem(s); 49 sources, 60 unknowns, 6 transformations"
+   ],
+   "expected_text": null,
+   "text_found": null,
+   "matches_expectation": true
+  },
+  {
+   "id": "F19-02",
+   "requirement": "R19",
+   "description": "Unlabelled 0 bound",
+   "file": "registers/UNKNOWN_REGISTER.json",
+   "expect_baseline": "FAIL",
+   "expect_corrected": "FAIL",
+   "observed_baseline": "FAIL",
+   "baseline_output_tail": [
+    "FAIL U-001: known_lower_bound is 0; unknown must be null unless 0 is a measured bound",
+    "1 problem(s); 49 sources, 60 unknowns, 6 transformations"
+   ],
+   "observed_corrected": "FAIL",
+   "corrected_output_tail": [
+    "FAIL U-001: known_lower_bound is 0 without a zero status; unknown must be null unless 0 is a measured or established bound (R2 R19)",
+    "1 problem(s); 49 sources, 60 unknowns, 6 transformations"
+   ],
+   "expected_text": "without a zero status",
+   "text_found": true,
+   "matches_expectation": true
+  },
+  {
+   "id": "F19-03",
+   "requirement": "R19",
+   "description": "Zero status with a null value (legitimate zero converted to null)",
+   "file": "registers/UNKNOWN_REGISTER.json",
+   "expect_baseline": "PASS",
+   "expect_corrected": "FAIL",
+   "observed_baseline": "PASS",
+   "baseline_output_tail": [
+    "0 problem(s); 49 sources, 60 unknowns, 6 transformations"
+   ],
+   "observed_corrected": "FAIL",
+   "corrected_output_tail": [
+    "FAIL U-001: known_lower_bound_status MEASURED_ZERO but value is None; a legitimate zero must not become null or another number (R2 R19)",
+    "1 problem(s); 49 sources, 60 unknowns, 6 transformations"
+   ],
+   "expected_text": "must not become null",
+   "text_found": true,
+   "matches_expectation": true
+  },
+  {
+   "id": "F19-04",
+   "requirement": "R19",
+   "description": "Number with UNKNOWN_BOUND",
+   "file": "registers/UNKNOWN_REGISTER.json",
+   "expect_baseline": "PASS",
+   "expect_corrected": "FAIL",
+   "observed_baseline": "PASS",
+   "baseline_output_tail": [
+    "0 problem(s); 49 sources, 60 unknowns, 6 transformations"
+   ],
+   "observed_corrected": "FAIL",
+   "corrected_output_tail": [
+    "FAIL U-001: known_upper_bound is 5 with status UNKNOWN_BOUND; an unknown must not become a number (R2 R19)",
+    "1 problem(s); 49 sources, 60 unknowns, 6 transformations"
+   ],
+   "expected_text": "must not become a number",
+   "text_found": true,
+   "matches_expectation": true
+  },
+  {
+   "id": "F19-05",
+   "requirement": "R19",
+   "description": "Unlabelled nonzero bound",
+   "file": "registers/UNKNOWN_REGISTER.json",
+   "expect_baseline": "PASS",
+   "expect_corrected": "FAIL",
+   "observed_baseline": "PASS",
+   "baseline_output_tail": [
+    "0 problem(s); 49 sources, 60 unknowns, 6 transformations"
+   ],
+   "observed_corrected": "FAIL",
+   "corrected_output_tail": [
+    "FAIL U-001: known_upper_bound is 5 with status UNKNOWN_BOUND; an unknown must not become a number (R2 R19)",
+    "1 problem(s); 49 sources, 60 unknowns, 6 transformations"
+   ],
+   "expected_text": "must not become a number",
+   "text_found": true,
+   "matches_expectation": true
+  },
+  {
+   "id": "F19-06",
+   "requirement": "R19",
+   "description": "BELOW_DETECTION_FLOOR without a detection floor",
+   "file": "registers/UNKNOWN_REGISTER.json",
+   "expect_baseline": "PASS",
+   "expect_corrected": "FAIL",
+   "observed_baseline": "PASS",
+   "baseline_output_tail": [
+    "0 problem(s); 49 sources, 60 unknowns, 6 transformations"
+   ],
+   "observed_corrected": "FAIL",
+   "corrected_output_tail": [
+    "FAIL U-001: known_upper_bound BELOW_DETECTION_FLOOR needs a null value and a positive known_upper_bound_detection_floor (R2 R19)",
+    "1 problem(s); 49 sources, 60 unknowns, 6 transformations"
+   ],
+   "expected_text": "detection_floor",
+   "text_found": true,
+   "matches_expectation": true
+  },
+  {
+   "id": "F19-07",
+   "requirement": "R19",
+   "description": "Acceptance: BELOW_DETECTION_FLOOR with a positive floor",
+   "file": "registers/UNKNOWN_REGISTER.json",
+   "expect_baseline": null,
+   "expect_corrected": "PASS",
+   "observed_baseline": "NOT_RUN (no baseline-schema equivalent)",
+   "observed_corrected": "PASS",
+   "corrected_output_tail": [
+    "0 problem(s); 49 sources, 60 unknowns, 6 transformations"
+   ],
+   "expected_text": null,
+   "text_found": null,
+   "matches_expectation": true
+  },
+  {
+   "id": "F19-08",
+   "requirement": "R19",
+   "description": "Acceptance: measured nonzero bound with basis",
+   "file": "registers/UNKNOWN_REGISTER.json",
+   "expect_baseline": null,
+   "expect_corrected": "PASS",
+   "observed_baseline": "NOT_RUN (no baseline-schema equivalent)",
+   "observed_corrected": "PASS",
+   "corrected_output_tail": [
+    "0 problem(s); 49 sources, 60 unknowns, 6 transformations"
+   ],
+   "expected_text": null,
+   "text_found": null,
+   "matches_expectation": true
+  },
+  {
+   "id": "F19-09",
+   "requirement": "R19",
+   "description": "Dependency edge with a number and quantity_status NOT_MEASURED",
+   "file": "registers/ENERGY_DEPENDENCY_REGISTER.json",
+   "expect_baseline": "PASS",
+   "expect_corrected": "FAIL",
+   "observed_baseline": "PASS",
+   "baseline_output_tail": [
+    "0 problem(s); 49 sources, 60 unknowns, 6 transformations"
+   ],
+   "observed_corrected": "FAIL",
+   "corrected_output_tail": [
+    "FAIL G-001: quantity 5 with quantity_status NOT_MEASURED; an unknown must not become a number (BAEA-003-R2 R19)",
+    "1 problem(s); 49 sources, 60 unknowns, 6 transformations"
+   ],
+   "expected_text": "NOT_MEASURED",
+   "text_found": true,
+   "matches_expectation": true
+  },
+  {
+   "id": "F19-10",
+   "requirement": "R19",
+   "description": "Acceptance: baseline unknowns with null bounds and no status",
+   "file": "registers/UNKNOWN_REGISTER.json",
+   "expect_baseline": "PASS",
+   "expect_corrected": "PASS",
+   "observed_baseline": "PASS",
+   "baseline_output_tail": [
+    "0 problem(s); 49 sources, 60 unknowns, 6 transformations"
+   ],
+   "observed_corrected": "PASS",
+   "corrected_output_tail": [
+    "0 problem(s); 49 sources, 60 unknowns, 6 transformations"
+   ],
+   "expected_text": null,
+   "text_found": null,
+   "matches_expectation": true
+  },
+  {
+   "id": "F18-01",
+   "requirement": "R18",
+   "description": "Selected code repeated with identical values but a different description",
+   "expect_baseline": "ACCEPT",
+   "expect_corrected": "RAISE",
+   "file": "steo_common.select_rows (synthetic rows)",
+   "observed_baseline": "ACCEPT",
+   "baseline_output_tail": "{\"x_a\": null}",
+   "observed_corrected": "RAISE",
+   "corrected_output_tail": "synthetic.xlsx syn: series x_a appears in rows [2, 4] with identical values but unresolved metadata: values identical but ['description'] differ (R2 R18)",
+   "expected_classification": "NUMERICALLY_IDENTICAL_METADATA_UNRESOLVED",
+   "matches_expectation": true
+  },
+  {
+   "id": "F18-02",
+   "requirement": "R18",
+   "description": "Selected code repeated under a different section heading",
+   "expect_baseline": "ACCEPT",
+   "expect_corrected": "RAISE",
+   "file": "steo_common.select_rows (synthetic rows)",
+   "observed_baseline": "ACCEPT",
+   "baseline_output_tail": "{\"x_a\": null}",
+   "observed_corrected": "RAISE",
+   "corrected_output_tail": "synthetic.xlsx syn: series x_a appears in rows [2, 5] with identical values but unresolved metadata: values identical but ['section_heading', 'footnote_markers'] differ (R2 R18)",
+   "expected_classification": "NUMERICALLY_IDENTICAL_METADATA_UNRESOLVED",
+   "matches_expectation": true
+  },
+  {
+   "id": "F18-03",
+   "requirement": "R18",
+   "description": "Selected code repeated with a different footnote marker",
+   "expect_baseline": "ACCEPT",
+   "expect_corrected": "RAISE",
+   "file": "steo_common.select_rows (synthetic rows)",
+   "observed_baseline": "ACCEPT",
+   "baseline_output_tail": "{\"x_a\": null}",
+   "observed_corrected": "RAISE",
+   "corrected_output_tail": "synthetic.xlsx syn: series x_a appears in rows [2, 4] with identical values but unresolved metadata: values identical but ['description', 'footnote_markers'] differ (R2 R18)",
+   "expected_classification": "NUMERICALLY_IDENTICAL_METADATA_UNRESOLVED",
+   "matches_expectation": true
+  },
+  {
+   "id": "F18-04",
+   "requirement": "R18",
+   "description": "Selected code repeated with a missing description",
+   "expect_baseline": "ACCEPT",
+   "expect_corrected": "RAISE",
+   "file": "steo_common.select_rows (synthetic rows)",
+   "observed_baseline": "ACCEPT",
+   "baseline_output_tail": "{\"x_a\": null}",
+   "observed_corrected": "RAISE",
+   "corrected_output_tail": "synthetic.xlsx syn: series x_a appears in rows [2, 4] with identical values but unresolved metadata: description or section heading is missing for an occurrence (R2 R18)",
+   "expected_classification": "NUMERICALLY_IDENTICAL_METADATA_UNRESOLVED",
+   "matches_expectation": true
+  },
+  {
+   "id": "F18-05",
+   "requirement": "R18",
+   "description": "Acceptance: identical values and identical metadata",
+   "expect_baseline": "ACCEPT",
+   "expect_corrected": "ACCEPT",
+   "file": "steo_common.select_rows (synthetic rows)",
+   "observed_baseline": "ACCEPT",
+   "baseline_output_tail": "{\"x_a\": null}",
+   "observed_corrected": "ACCEPT",
+   "corrected_output_tail": "{\"x_a\": \"VERIFIED_DUPLICATE\"}",
+   "expected_classification": "VERIFIED_DUPLICATE",
+   "matches_expectation": true
+  },
+  {
+   "id": "F18-06",
+   "requirement": "R18",
+   "description": "Selected code repeated with different values",
+   "expect_baseline": "RAISE",
+   "expect_corrected": "RAISE",
+   "file": "steo_common.select_rows (synthetic rows)",
+   "observed_baseline": "RAISE",
+   "baseline_output_tail": "syn: series x_a appears in rows [2, 4] with different values",
+   "observed_corrected": "RAISE",
+   "corrected_output_tail": "synthetic.xlsx syn: series x_a appears in rows [2, 4] with different values (CONFLICTING)",
+   "expected_classification": "CONFLICTING",
+   "matches_expectation": true
+  },
+  {
+   "id": "F18-07",
+   "requirement": "R18",
+   "description": "Unselected code repeated with different values is recorded, not failed",
+   "expect_baseline": "ACCEPT_UNRECORDED",
+   "expect_corrected": "ACCEPT",
+   "file": "steo_common.select_rows (synthetic rows)",
+   "observed_baseline": "ACCEPT_UNRECORDED",
+   "baseline_output_tail": "",
+   "observed_corrected": "ACCEPT",
+   "corrected_output_tail": "{\"x_c\": \"CONFLICTING\"}",
+   "expected_classification": "CONFLICTING",
+   "matches_expectation": true
+  }
+ ]
+}

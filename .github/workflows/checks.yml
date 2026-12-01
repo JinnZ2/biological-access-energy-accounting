@@ -1,13 +1,51 @@
 name: checks
 on: [push, pull_request]
+# BAEA-003-R1 R09: two jobs.
+# validation: standard library only, no pip install and no network use by the code under test.
+# extraction: pinned openpyxl (requirements-extract.txt); regenerates derived files and fails on any difference.
+# BAEA-003-R2: contract v2 is checked against its derivation from frozen v1, the register migration is checked
+# as applied, and the R2 fixture matrix runs each fixture against the R1 baseline (482a87e) and the corrected code.
+# BAEA-003-R3: contract v3 is checked against its derivation from frozen v2 and the R3 migration is checked as
+# applied. The R3 fixture matrix (scripts/run_fixture_matrix_r3.py) replaces the R2 matrix step: it runs the R3
+# fixtures against the R2 commit (59238d5) and the corrected code, and re-runs the R2 fixtures on the current
+# tree as written and event-backed. The R2 runner is kept; on this tree its R1-baseline expectations for the
+# fixtures R3 supersedes no longer hold. The extraction job also runs the openpyxl workbook fixtures.
+# Passing either job is a software check. It does not establish forecast validity, recovery feasibility
+# or industrial availability, and it does not execute FSA11-FSA39 (BAEA-003-R1 §5).
 jobs:
-  registers:
+  validation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 0}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: python --version && python -m pip list
+      - run: python scripts/build_source_register.py && git diff --exit-code registers/SOURCE_REGISTER.json
+      - run: cd case_studies/petroleum_forecast_2027/evidence/original && sha256sum -c SHA256SUMS
+      - run: cd case_studies/petroleum_forecast_2027/evidence/derived && sha256sum -c SHA256SUMS
+      - run: python case_studies/petroleum_forecast_2027/scripts/record_build_environment.py --check
+      - run: for d in outside-input/*/; do if [ -f "$d/SHA256SUMS" ]; then (cd "$d" && sha256sum -c SHA256SUMS) || exit 1; fi; done
+      - run: python scripts/validate_registers.py
+      - run: python contracts/derivations/build_v2_from_v1.py --check
+      - run: python case_studies/petroleum_forecast_2027/scripts/migrations/BAEA-003-R2_migrate.py --check
+      - run: python contracts/derivations/build_v3_from_v2.py --check
+      - run: python case_studies/petroleum_forecast_2027/scripts/migrations/BAEA-003-R3_migrate.py --check
+      - run: python -m unittest discover -s tests -v
+      - run: python scripts/run_fixture_matrix_r3.py --out /tmp/fixture_matrix_r3
+      - run: python -m unittest experiments/known_answer_tests/test_llnl_2024_balance.py -v
+      - run: python -m unittest case_studies/petroleum_forecast_2027/experiments/known_answer_tests/test_steo_nov2026_derived_annuals.py -v
+      - run: python -m unittest case_studies/petroleum_forecast_2027/experiments/known_answer_tests/test_steo_regional_revisions.py -v
+  extraction:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - run: python scripts/build_source_register.py && git diff --exit-code registers/SOURCE_REGISTER.json
-      - run: python scripts/validate_registers.py
-      - run: python -m unittest discover -s tests -v
-      - run: python -m unittest experiments/known_answer_tests/test_llnl_2024_balance.py -v
+      - run: python -m pip install -r requirements-extract.txt
+      - run: python --version && python -m pip freeze
+      - run: python case_studies/petroleum_forecast_2027/scripts/reconstruct_steo_balance.py && git diff --exit-code case_studies/petroleum_forecast_2027/evidence/derived/
+      - run: python case_studies/petroleum_forecast_2027/scripts/extract_regional_series.py && git diff --exit-code case_studies/petroleum_forecast_2027/evidence/derived/
+      - run: python case_studies/petroleum_forecast_2027/scripts/record_build_environment.py --check
+      - run: python -m unittest case_studies/petroleum_forecast_2027/experiments/known_answer_tests/test_steo_nov2026_balance.py -v
+      - run: cd tests && python -m unittest test_r3_regressions.WorkbookFixtures -v

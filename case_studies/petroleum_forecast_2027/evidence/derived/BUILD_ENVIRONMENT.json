@@ -1,0 +1,24 @@
+{
+ "record": "BAEA-003-R1 R09 build environment for evidence/derived",
+ "python_version": "3.14.8",
+ "pinned_extraction_dependencies": {
+  "openpyxl": "3.1.5",
+  "et-xmlfile": "2.0.0"
+ },
+ "installed_extraction_dependencies": {
+  "openpyxl": "3.1.5",
+  "et-xmlfile": "2.0.0"
+ },
+ "source_checksums_file": "evidence/original/SHA256SUMS",
+ "source_checksums_sha256": "ffbbfb56d29445bd05d0561568b189edb3dc4bb9577ed3508dc3ef82a9dc1278",
+ "extraction_script_sha256": {
+  "scripts/steo_common.py": "f544de670f31cc322d4e1ab259e20ea44f5a83418707a0508a3ff1d8717cb56f",
+  "scripts/reconstruct_steo_balance.py": "3ed16dac2326e0f9c209c562003601f5c4aafb4004f881de7fbc93c9c7ea6ac0",
+  "scripts/extract_regional_series.py": "4871a2cf318fbe0de9a91c63acfd0201338cbc04d9374bb6094246910f360851"
+ },
+ "derived_output_sha256": {
+  "steo_regional_series.json": "61fefdb9bd2013122cb2c0dacd99bcab668c3fc88b50acaf2d31773bbc46f6ad",
+  "steo_table3a_reconstruction.json": "7244d92de0b40d9cdedd48d891900affde4e407b5ee6f3717c0260cd9f632318"
+ },
+ "note": "CI regenerates the derived files with Python 3.12 and the pinned dependencies and fails on any byte difference. python_version is the interpreter that wrote this record; it is not a claim that other versions differ."
+}

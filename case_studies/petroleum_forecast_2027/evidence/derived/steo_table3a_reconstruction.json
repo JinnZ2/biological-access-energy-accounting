@@ -1,0 +1,1511 @@
+{
+ "source_dir": "evidence/original/eia_steo",
+ "aggregation": "day-weighted mean of monthly values",
+ "annual_rule": "annual value only for a calendar year with exactly twelve distinct months, each with a finite value; otherwise null with a partial_periods entry (BAEA-003-R1 R07)",
+ "series": {
+  "papr_world": "World production, total liquids (million b/d)",
+  "copr_world": "World production, crude oil (million b/d)",
+  "world_nc": "World production, other liquids (million b/d)",
+  "patc_world": "World consumption (million b/d)",
+  "patc_oecd": "OECD consumption, product supplied (million b/d)",
+  "patc_non_oecd": "Non-OECD consumption, apparent consumption (million b/d)",
+  "t3_stchange_world": "World inventory net withdrawals (million b/d; negative = build)",
+  "t3_stchange_us": "U.S. inventory net withdrawals (million b/d)",
+  "t3_stchange_ooecd": "Other OECD inventory net withdrawals (million b/d)",
+  "t3_stchange_noecd": "Other inventory draws and balance (million b/d)"
+ },
+ "extraction": {
+  "declared_extraction_dependencies": [
+   "openpyxl==3.1.5",
+   "et-xmlfile==2.0.0"
+  ],
+  "build_environment": "evidence/derived/BUILD_ENVIRONMENT.json"
+ },
+ "vintages": {
+  "jan26": {
+   "file": "jan26_base.xlsx",
+   "source_sha256": "8844e274c26c6d3906bab78c027019e4c39a42322b7a9b911fbe4e19e133f99c",
+   "forecast_date_in_file": "Thursday, January 8, 2026",
+   "date_columns": "2022-01 to 2027-12 (72 months)",
+   "duplicate_series_rows": {
+    "papr_world": {
+     "sheet_rows_1_based": [
+      6,
+      10
+     ],
+     "values_identical": true,
+     "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+     "classification_reason": "values, metadata and declared marker (BOLD_ITALIC) identical",
+     "selected_for_extraction": true,
+     "selected_occurrence_row_1_based": 6,
+     "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (BOLD_ITALIC: bold, italic), which decides the classification, and the other formatting properties (fill, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+     "formatting_comparison": {
+      "declared_marker": "BOLD_ITALIC",
+      "formatting_compared": true,
+      "declared_marker_properties": [
+       "bold",
+       "italic"
+      ],
+      "declared_marker_differing_columns": [],
+      "undeclared_formatting_differences": {
+       "fill": 0,
+       "number_format": 0
+      }
+     },
+     "occurrences": [
+      {
+       "locator": {
+        "file": "evidence/original/eia_steo/jan26_base.xlsx",
+        "row_1_based": 6
+       },
+       "code": "papr_world",
+       "description": "World total",
+       "section_heading": "Production (million barrels per day) (a)",
+       "section_heading_row_1_based": 5,
+       "footnote_markers": [
+        "a"
+       ],
+       "values_sha256": "c63a6266a8cfaa48ee4119d44b27f0bb926484bcf56dce153bb24c2467c8d8ad",
+       "format_signature_sha256": "e32ffcfcef002b46d7b350b17be3a59837e280921b25c4ede23f67a24777dc3e"
+      },
+      {
+       "locator": {
+        "file": "evidence/original/eia_steo/jan26_base.xlsx",
+        "row_1_based": 10
+       },
+       "code": "papr_world",
+       "description": "World total",
+       "section_heading": "Production (million barrels per day) (a)",
+       "section_heading_row_1_based": 5,
+       "footnote_markers": [
+        "a"
+       ],
+       "values_sha256": "c63a6266a8cfaa48ee4119d44b27f0bb926484bcf56dce153bb24c2467c8d8ad",
+       "format_signature_sha256": "e32ffcfcef002b46d7b350b17be3a59837e280921b25c4ede23f67a24777dc3e"
+      }
+     ]
+    }
+   },
+   "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data printed in bold; estimates and forecasts in italics.",
+   "declared_break_marker": "BOLD_ITALIC",
+   "units_section_by_series": {
+    "papr_world": "Production (million barrels per day) (a)",
+    "copr_world": "Production (million barrels per day) (a)",
+    "world_nc": "Production (million barrels per day) (a)",
+    "patc_world": "Consumption (million barrels per day) (c)",
+    "patc_oecd": "Consumption (million barrels per day) (c)",
+    "patc_non_oecd": "Consumption (million barrels per day) (c)",
+    "t3_stchange_world": "Total crude oil and other liquids inventory net withdrawals (million barrels per day)",
+    "t3_stchange_us": "Total crude oil and other liquids inventory net withdrawals (million barrels per day)",
+    "t3_stchange_ooecd": "Total crude oil and other liquids inventory net withdrawals (million barrels per day)",
+    "t3_stchange_noecd": "Total crude oil and other liquids inventory net withdrawals (million barrels per day)"
+   },
+   "partial_periods": [],
+   "max_abs_identity_residual_consumption_minus_production_vs_net_withdrawals": 9.49999923172129e-09,
+   "max_abs_component_residual_world_vs_sum_of_regions": 1.0999989807913835e-10,
+   "annual": {
+    "papr_world": {
+     "2025": 106.2809,
+     "2026": 107.6545,
+     "2027": 108.1772
+    },
+    "copr_world": {
+     "2025": 78.8906,
+     "2026": 79.5904,
+     "2027": 79.7215
+    },
+    "world_nc": {
+     "2025": 27.3903,
+     "2026": 28.0641,
+     "2027": 28.4557
+    },
+    "patc_world": {
+     "2025": 103.6866,
+     "2026": 104.8243,
+     "2027": 106.0872
+    },
+    "patc_oecd": {
+     "2025": 45.8964,
+     "2026": 45.891,
+     "2027": 45.964
+    },
+    "patc_non_oecd": {
+     "2025": 57.7902,
+     "2026": 58.9333,
+     "2027": 60.1233
+    },
+    "t3_stchange_world": {
+     "2025": -2.5943,
+     "2026": -2.8302,
+     "2027": -2.09
+    },
+    "t3_stchange_us": {
+     "2025": -0.2152,
+     "2026": -0.1648,
+     "2027": -0.0318
+    },
+    "t3_stchange_ooecd": {
+     "2025": -0.354,
+     "2026": -0.4723,
+     "2027": -0.2817
+    },
+    "t3_stchange_noecd": {
+     "2025": -2.0251,
+     "2026": -2.193,
+     "2027": -1.7765
+    }
+   },
+   "derived_2027_share_of_world_build_in_other_inventory_draws_and_balance": 0.85
+  },
+  "feb26": {
+   "file": "feb26_base.xlsx",
+   "source_sha256": "6137d255d2d794a8862b96b5234a33f8a3e52d2633dff546c82e511fb85847d8",
+   "forecast_date_in_file": "Thursday, February 5, 2026",
+   "date_columns": "2022-01 to 2027-12 (72 months)",
+   "duplicate_series_rows": {
+    "papr_world": {
+     "sheet_rows_1_based": [
+      6,
+      10
+     ],
+     "values_identical": true,
+     "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+     "classification_reason": "values, metadata and declared marker (BOLD_ITALIC) identical",
+     "selected_for_extraction": true,
+     "selected_occurrence_row_1_based": 6,
+     "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (BOLD_ITALIC: bold, italic), which decides the classification, and the other formatting properties (fill, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+     "formatting_comparison": {
+      "declared_marker": "BOLD_ITALIC",
+      "formatting_compared": true,
+      "declared_marker_properties": [
+       "bold",
+       "italic"
+      ],
+      "declared_marker_differing_columns": [],
+      "undeclared_formatting_differences": {
+       "fill": 0,
+       "number_format": 0
+      }
+     },
+     "occurrences": [
+      {
+       "locator": {
+        "file": "evidence/original/eia_steo/feb26_base.xlsx",
+        "row_1_based": 6
+       },
+       "code": "papr_world",
+       "description": "World total",
+       "section_heading": "Production (million barrels per day) (a)",
+       "section_heading_row_1_based": 5,
+       "footnote_markers": [
+        "a"
+       ],
+       "values_sha256": "79e5a1a0549a58cdbd48116b5163b98bc81b565fd56e68eebfa801405c03b98e",
+       "format_signature_sha256": "82c02a5d7a038ecf22695d3f141ab23dbdb9cbfcff5d1ddab3452693e4ad661c"
+      },
+      {
+       "locator": {
+        "file": "evidence/original/eia_steo/feb26_base.xlsx",
+        "row_1_based": 10
+       },
+       "code": "papr_world",
+       "description": "World total",
+       "section_heading": "Production (million barrels per day) (a)",
+       "section_heading_row_1_based": 5,
+       "footnote_markers": [
+        "a"
+       ],
+       "values_sha256": "79e5a1a0549a58cdbd48116b5163b98bc81b565fd56e68eebfa801405c03b98e",
+       "format_signature_sha256": "82c02a5d7a038ecf22695d3f141ab23dbdb9cbfcff5d1ddab3452693e4ad661c"
+      }
+     ]
+    }
+   },
+   "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data printed in bold; estimates and forecasts in italics.",
+   "declared_break_marker": "BOLD_ITALIC",
+   "units_section_by_series": {
+    "papr_world": "Production (million barrels per day) (a)",
+    "copr_world": "Production (million barrels per day) (a)",
+    "world_nc": "Production (million barrels per day) (a)",
+    "patc_world": "Consumption (million barrels per day) (c)",
+    "patc_oecd": "Consumption (million barrels per day) (c)",
+    "patc_non_oecd": "Consumption (million barrels per day) (c)",
+    "t3_stchange_world": "Total crude oil and other liquids inventory net withdrawals (million barrels per day)",
+    "t3_stchange_us": "Total crude oil and other liquids inventory net withdrawals (million barrels per day)",
+    "t3_stchange_ooecd": "Total crude oil and other liquids inventory net withdrawals (million barrels per day)",
+    "t3_stchange_noecd": "Total crude oil and other liquids inventory net withdrawals (million barrels per day)"
+   },
+   "partial_periods": [],
+   "max_abs_identity_residual_consumption_minus_production_vs_net_withdrawals": 8.899999515143975e-08,
+   "max_abs_component_residual_world_vs_sum_of_regions": 1.000000304784976e-09,
+   "annual": {
+    "papr_world": {
+     "2025": 106.2912,
+     "2026": 107.8454,
+     "2027": 108.7532
+    },
+    "copr_world": {
+     "2025": 78.9405,
+     "2026": 79.9356,
+     "2027": 80.2797
+    },
+    "world_nc": {
+     "2025": 27.3508,
+     "2026": 27.9099,
+     "2027": 28.4736
+    },
+    "patc_world": {
+     "2025": 103.5938,
+     "2026": 104.7949,
+     "2027": 106.0732
+    },
+    "patc_oecd": {
+     "2025": 45.8019,
+     "2026": 45.8844,
+     "2027": 45.9435
+    },
+    "patc_non_oecd": {
+     "2025": 57.792,
+     "2026": 58.9105,
+     "2027": 60.1297
+    },
+    "t3_stchange_world": {
+     "2025": -2.6974,
+     "2026": -3.0506,
+     "2027": -2.68
+    },
+    "t3_stchange_us": {
+     "2025": -0.2303,
+     "2026": -0.1029,
+     "2027": -0.0527
+    },
+    "t3_stchange_ooecd": {
+     "2025": -0.2074,
+     "2026": -0.5574,
+     "2027": -0.4503
+    },
+    "t3_stchange_noecd": {
+     "2025": -2.2597,
+     "2026": -2.3902,
+     "2027": -2.177
+    }
+   },
+   "derived_2027_share_of_world_build_in_other_inventory_draws_and_balance": 0.8123
+  },
+  "mar26": {
+   "file": "mar26_base.xlsx",
+   "source_sha256": "0cd3cb78a681757e1ad954e20e061fd04e4e8d14099ab24d9554620c0204badf",
+   "forecast_date_in_file": "Monday, March 9, 2026",
+   "date_columns": "2022-01 to 2027-12 (72 months)",
+   "duplicate_series_rows": {
+    "papr_world": {
+     "sheet_rows_1_based": [
+      6,
+      10
+     ],
+     "values_identical": true,
+     "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+     "classification_reason": "values, metadata and declared marker (BOLD_ITALIC) identical",
+     "selected_for_extraction": true,
+     "selected_occurrence_row_1_based": 6,
+     "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (BOLD_ITALIC: bold, italic), which decides the classification, and the other formatting properties (fill, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+     "formatting_comparison": {
+      "declared_marker": "BOLD_ITALIC",
+      "formatting_compared": true,
+      "declared_marker_properties": [
+       "bold",
+       "italic"
+      ],
+      "declared_marker_differing_columns": [],
+      "undeclared_formatting_differences": {
+       "fill": 0,
+       "number_format": 0
+      }
+     },
+     "occurrences": [
+      {
+       "locator": {
+        "file": "evidence/original/eia_steo/mar26_base.xlsx",
+        "row_1_based": 6
+       },
+       "code": "papr_world",
+       "description": "World total",
+       "section_heading": "Production (million barrels per day) (a)",
+       "section_heading_row_1_based": 5,
+       "footnote_markers": [
+        "a"
+       ],
+       "values_sha256": "d01fda22d1cfd3e69b892ac7f880b923306cd2368be65627c10f316538d0db41",
+       "format_signature_sha256": "7a24eba0e002b2466646e833588055ac330072504ea581b3f8c0a3b220e95166"
+      },
+      {
+       "locator": {
+        "file": "evidence/original/eia_steo/mar26_base.xlsx",
+        "row_1_based": 10
+       },
+       "code": "papr_world",
+       "description": "World total",
+       "section_heading": "Production (million barrels per day) (a)",
+       "section_heading_row_1_based": 5,
+       "footnote_markers": [
+        "a"
+       ],
+       "values_sha256": "d01fda22d1cfd3e69b892ac7f880b923306cd2368be65627c10f316538d0db41",
+       "format_signature_sha256": "7a24eba0e002b2466646e833588055ac330072504ea581b3f8c0a3b220e95166"
+      }
+     ]
+    }
+   },
+   "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data printed in bold; estimates and forecasts in italics.",
+   "declared_break_marker": "BOLD_ITALIC",
+   "units_section_by_series": {
+    "papr_world": "Production (million barrels per day) (a)",
+    "copr_world": "Production (million barrels per day) (a)",
+    "world_nc": "Production (million barrels per day) (a)",
+    "patc_world": "Consumption (million barrels per day) (c)",
+    "patc_oecd": "Consumption (million barrels per day) (c)",
+    "patc_non_oecd": "Consumption (million barrels per day) (c)",
+    "t3_stchange_world": "Total crude oil and other liquids inventory net withdrawals (million barrels per day)",
+    "t3_stchange_us": "Total crude oil and other liquids inventory net withdrawals (million barrels per day)",
+    "t3_stchange_ooecd": "Total crude oil and other liquids inventory net withdrawals (million barrels per day)",
+    "t3_stchange_noecd": "Total crude oil and other liquids inventory net withdrawals (million barrels per day)"
+   },
+   "partial_periods": [],
+   "max_abs_identity_residual_consumption_minus_production_vs_net_withdrawals": 9.50000145216734e-09,
+   "max_abs_component_residual_world_vs_sum_of_regions": 8.199974033118451e-11,
+   "annual": {
+    "papr_world": {
+     "2025": 106.3055,
+     "2026": 107.038,
+     "2027": 109.607
+    },
+    "copr_world": {
+     "2025": 78.9403,
+     "2026": 78.9988,
+     "2027": 80.7889
+    },
+    "world_nc": {
+     "2025": 27.3652,
+     "2026": 28.0391,
+     "2027": 28.8181
+    },
+    "patc_world": {
+     "2025": 103.9415,
+     "2026": 105.1729,
+     "2027": 106.607
+    },
+    "patc_oecd": {
+     "2025": 45.8606,
+     "2026": 45.8719,
+     "2027": 46.0427
+    },
+    "patc_non_oecd": {
+     "2025": 58.0809,
+     "2026": 59.301,
+     "2027": 60.5643
+    },
+    "t3_stchange_world": {
+     "2025": -2.364,
+     "2026": -1.865,
+     "2027": -3.0
+    },
+    "t3_stchange_us": {
+     "2025": -0.1915,
+     "2026": -0.1227,
+     "2027": -0.0765
+    },
+    "t3_stchange_ooecd": {
+     "2025": -0.121,
+     "2026": -0.1932,
+     "2027": -0.5342
+    },
+    "t3_stchange_noecd": {
+     "2025": -2.0515,
+     "2026": -1.5491,
+     "2027": -2.3894
+    }
+   },
+   "derived_2027_share_of_world_build_in_other_inventory_draws_and_balance": 0.7965
+  },
+  "apr26": {
+   "file": "apr26_base.xlsx",
+   "source_sha256": "54bec64cfb767ecdfb490ab9e20986610dbaf865dc933baef6c4657ccc8d248f",
+   "forecast_date_in_file": "Monday, April 6, 2026",
+   "date_columns": "2022-01 to 2027-12 (72 months)",
+   "duplicate_series_rows": {
+    "papr_world": {
+     "sheet_rows_1_based": [
+      6,
+      10
+     ],
+     "values_identical": true,
+     "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+     "classification_reason": "values, metadata and declared marker (BOLD_ITALIC) identical",
+     "selected_for_extraction": true,
+     "selected_occurrence_row_1_based": 6,
+     "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (BOLD_ITALIC: bold, italic), which decides the classification, and the other formatting properties (fill, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+     "formatting_comparison": {
+      "declared_marker": "BOLD_ITALIC",
+      "formatting_compared": true,
+      "declared_marker_properties": [
+       "bold",
+       "italic"
+      ],
+      "declared_marker_differing_columns": [],
+      "undeclared_formatting_differences": {
+       "fill": 0,
+       "number_format": 0
+      }
+     },
+     "occurrences": [
+      {
+       "locator": {
+        "file": "evidence/original/eia_steo/apr26_base.xlsx",
+        "row_1_based": 6
+       },
+       "code": "papr_world",
+       "description": "World total",
+       "section_heading": "Production (million barrels per day) (a)",
+       "section_heading_row_1_based": 5,
+       "footnote_markers": [
+        "a"
+       ],
+       "values_sha256": "879923c43d4472958719d060c08ff2eef7e456f56177feb86b029f3410aaa77e",
+       "format_signature_sha256": "340d5e0c768df298e6419f7bf63f9eeaf39289bca004ae284ad5df3f5c97d399"
+      },
+      {
+       "locator": {
+        "file": "evidence/original/eia_steo/apr26_base.xlsx",
+        "row_1_based": 10
+       },
+       "code": "papr_world",
+       "description": "World total",
+       "section_heading": "Production (million barrels per day) (a)",
+       "section_heading_row_1_based": 5,
+       "footnote_markers": [
+        "a"
+       ],
+       "values_sha256": "879923c43d4472958719d060c08ff2eef7e456f56177feb86b029f3410aaa77e",
+       "format_signature_sha256": "340d5e0c768df298e6419f7bf63f9eeaf39289bca004ae284ad5df3f5c97d399"
+      }
+     ]
+    }
+   },
+   "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data printed in bold; estimates and forecasts in italics.",
+   "declared_break_marker": "BOLD_ITALIC",
+   "units_section_by_series": {
+    "papr_world": "Production (million barrels per day) (a)",
+    "copr_world": "Production (million barrels per day) (a)",
+    "world_nc": "Production (million barrels per day) (a)",
+    "patc_world": "Consumption (million barrels per day) (c)",
+    "patc_oecd": "Consumption (million barrels per day) (c)",
+    "patc_non_oecd": "Consumption (million barrels per day) (c)",
+    "t3_stchange_world": "Total crude oil and other liquids inventory net withdrawals (million barrels per day)",
+    "t3_stchange_us": "Total crude oil and other liquids inventory net withdrawals (million barrels per day)",
+    "t3_stchange_ooecd": "Total crude oil and other liquids inventory net withdrawals (million barrels per day)",
+    "t3_stchange_noecd": "Total crude oil and other liquids inventory net withdrawals (million barrels per day)"
+   },
+   "partial_periods": [],
+   "max_abs_identity_residual_consumption_minus_production_vs_net_withdrawals": 9.000000522618734e-09,
+   "max_abs_component_residual_world_vs_sum_of_regions": 7.999956253001983e-11,
+   "annual": {
+    "papr_world": {
+     "2025": 106.3006,
+     "2026": 104.2677,
+     "2027": 109.4656
+    },
+    "copr_world": {
+     "2025": 78.9336,
+     "2026": 77.0103,
+     "2027": 80.8216
+    },
+    "world_nc": {
+     "2025": 27.367,
+     "2026": 27.2574,
+     "2027": 28.644
+    },
+    "patc_world": {
+     "2025": 103.9666,
+     "2026": 104.5646,
+     "2027": 106.155
+    },
+    "patc_oecd": {
+     "2025": 45.8916,
+     "2026": 45.6092,
+     "2027": 45.8274
+    },
+    "patc_non_oecd": {
+     "2025": 58.075,
+     "2026": 58.9555,
+     "2027": 60.3276
+    },
+    "t3_stchange_world": {
+     "2025": -2.334,
+     "2026": 0.2969,
+     "2027": -3.3105
+    },
+    "t3_stchange_us": {
+     "2025": -0.1915,
+     "2026": 0.3785,
+     "2027": -0.4159
+    },
+    "t3_stchange_ooecd": {
+     "2025": -0.095,
+     "2026": 0.2997,
+     "2027": -0.523
+    },
+    "t3_stchange_noecd": {
+     "2025": -2.0475,
+     "2026": -0.3813,
+     "2027": -2.3716
+    }
+   },
+   "derived_2027_share_of_world_build_in_other_inventory_draws_and_balance": 0.7164
+  },
+  "may26": {
+   "file": "may26_base.xlsx",
+   "source_sha256": "713b1a01e46bc8d00c6795fd4d668c9635977631e4071e0819349a151dbd07e2",
+   "forecast_date_in_file": "Thursday, May 7, 2026",
+   "date_columns": "2022-01 to 2027-12 (72 months)",
+   "duplicate_series_rows": {
+    "papr_world": {
+     "sheet_rows_1_based": [
+      6,
+      10
+     ],
+     "values_identical": true,
+     "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+     "classification_reason": "values, metadata and declared marker (BOLD_ITALIC) identical",
+     "selected_for_extraction": true,
+     "selected_occurrence_row_1_based": 6,
+     "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (BOLD_ITALIC: bold, italic), which decides the classification, and the other formatting properties (fill, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+     "formatting_comparison": {
+      "declared_marker": "BOLD_ITALIC",
+      "formatting_compared": true,
+      "declared_marker_properties": [
+       "bold",
+       "italic"
+      ],
+      "declared_marker_differing_columns": [],
+      "undeclared_formatting_differences": {
+       "fill": 0,
+       "number_format": 0
+      }
+     },
+     "occurrences": [
+      {
+       "locator": {
+        "file": "evidence/original/eia_steo/may26_base.xlsx",
+        "row_1_based": 6
+       },
+       "code": "papr_world",
+       "description": "World total",
+       "section_heading": "Production (million barrels per day) (a)",
+       "section_heading_row_1_based": 5,
+       "footnote_markers": [
+        "a"
+       ],
+       "values_sha256": "a06b440080801a8e392158d9ea07ef164c31eb01c6dd9833c0754ed6ac1a58a5",
+       "format_signature_sha256": "b22774c306ae3ea33024e6a175ed89009c4fb71f980a56b58f82aa50ae3a0e2c"
+      },
+      {
+       "locator": {
+        "file": "evidence/original/eia_steo/may26_base.xlsx",
+        "row_1_based": 10
+       },
+       "code": "papr_world",
+       "description": "World total",
+       "section_heading": "Production (million barrels per day) (a)",
+       "section_heading_row_1_based": 5,
+       "footnote_markers": [
+        "a"
+       ],
+       "values_sha256": "a06b440080801a8e392158d9ea07ef164c31eb01c6dd9833c0754ed6ac1a58a5",
+       "format_signature_sha256": "b22774c306ae3ea33024e6a175ed89009c4fb71f980a56b58f82aa50ae3a0e2c"
+      }
+     ]
+    }
+   },
+   "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data printed in bold; estimates and forecasts in italics.",
+   "declared_break_marker": "BOLD_ITALIC",
+   "units_section_by_series": {
+    "papr_world": "Production (million barrels per day) (a)",
+    "copr_world": "Production (million barrels per day) (a)",
+    "world_nc": "Production (million barrels per day) (a)",
+    "patc_world": "Consumption (million barrels per day) (c)",
+    "patc_oecd": "Consumption (million barrels per day) (c)",
+    "patc_non_oecd": "Consumption (million barrels per day) (c)",
+    "t3_stchange_world": "Total crude oil and other liquids inventory net withdrawals (million barrels per day)",
+    "t3_stchange_us": "Total crude oil and other liquids inventory net withdrawals (million barrels per day)",
+    "t3_stchange_ooecd": "Total crude oil and other liquids inventory net withdrawals (million barrels per day)",
+    "t3_stchange_noecd": "Total crude oil and other liquids inventory net withdrawals (million barrels per day)"
+   },
+   "partial_periods": [],
+   "max_abs_identity_residual_consumption_minus_production_vs_net_withdrawals": 8.100007331535153e-09,
+   "max_abs_component_residual_world_vs_sum_of_regions": 8.799982964546871e-11,
+   "annual": {
+    "papr_world": {
+     "2025": 106.3509,
+     "2026": 101.5968,
+     "2027": 109.4979
+    },
+    "copr_world": {
+     "2025": 78.8858,
+     "2026": 74.9159,
+     "2027": 80.8169
+    },
+    "world_nc": {
+     "2025": 27.4651,
+     "2026": 26.6809,
+     "2027": 28.6811
+    },
+    "patc_world": {
+     "2025": 103.9718,
+     "2026": 104.1548,
+     "2027": 105.6416
+    },
+    "patc_oecd": {
+     "2025": 45.8989,
+     "2026": 45.6057,
+     "2027": 45.595
+    },
+    "patc_non_oecd": {
+     "2025": 58.0729,
+     "2026": 58.5491,
+     "2027": 60.0466
+    },
+    "t3_stchange_world": {
+     "2025": -2.3791,
+     "2026": 2.5579,
+     "2027": -3.8563
+    },
+    "t3_stchange_us": {
+     "2025": -0.1915,
+     "2026": 0.5032,
+     "2027": -0.3674
+    },
+    "t3_stchange_ooecd": {
+     "2025": -0.0603,
+     "2026": 1.0141,
+     "2027": -0.6949
+    },
+    "t3_stchange_noecd": {
+     "2025": -2.1273,
+     "2026": 1.0406,
+     "2027": -2.7941
+    }
+   },
+   "derived_2027_share_of_world_build_in_other_inventory_draws_and_balance": 0.7246
+  },
+  "jun26": {
+   "file": "jun26_base.xlsx",
+   "source_sha256": "ad3fc1618a0fa0b17e4b31d04bacf69c06677387b879f8e1858f1f895a9994c8",
+   "forecast_date_in_file": "Thursday, June 4, 2026",
+   "date_columns": "2022-01 to 2027-12 (72 months)",
+   "duplicate_series_rows": {
+    "papr_world": {
+     "sheet_rows_1_based": [
+      6,
+      10
+     ],
+     "values_identical": true,
+     "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+     "classification_reason": "values, metadata and declared marker (BOLD_ITALIC) identical",
+     "selected_for_extraction": true,
+     "selected_occurrence_row_1_based": 6,
+     "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (BOLD_ITALIC: bold, italic), which decides the classification, and the other formatting properties (fill, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+     "formatting_comparison": {
+      "declared_marker": "BOLD_ITALIC",
+      "formatting_compared": true,
+      "declared_marker_properties": [
+       "bold",
+       "italic"
+      ],
+      "declared_marker_differing_columns": [],
+      "undeclared_formatting_differences": {
+       "fill": 0,
+       "number_format": 0
+      }
+     },
+     "occurrences": [
+      {
+       "locator": {
+        "file": "evidence/original/eia_steo/jun26_base.xlsx",
+        "row_1_based": 6
+       },
+       "code": "papr_world",
+       "description": "World total",
+       "section_heading": "Production (million barrels per day) (a)",
+       "section_heading_row_1_based": 5,
+       "footnote_markers": [
+        "a"
+       ],
+       "values_sha256": "a0affde8e8b247ca75b172ec33a00b0d01e8d465199536d3a2735eab6a8c42c0",
+       "format_signature_sha256": "dec59f1eb60c4b0e6cf7e9e5f5346ec1f558865f1b7bba30300c7732a01e6d6e"
+      },
+      {
+       "locator": {
+        "file": "evidence/original/eia_steo/jun26_base.xlsx",
+        "row_1_based": 10
+       },
+       "code": "papr_world",
+       "description": "World total",
+       "section_heading": "Production (million barrels per day) (a)",
+       "section_heading_row_1_based": 5,
+       "footnote_markers": [
+        "a"
+       ],
+       "values_sha256": "a0affde8e8b247ca75b172ec33a00b0d01e8d465199536d3a2735eab6a8c42c0",
+       "format_signature_sha256": "dec59f1eb60c4b0e6cf7e9e5f5346ec1f558865f1b7bba30300c7732a01e6d6e"
+      }
+     ]
+    }
+   },
+   "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data printed in bold; estimates and forecasts in italics.",
+   "declared_break_marker": "BOLD_ITALIC",
+   "units_section_by_series": {
+    "papr_world": "Production (million barrels per day) (a)",
+    "copr_world": "Production (million barrels per day) (a)",
+    "world_nc": "Production (million barrels per day) (a)",
+    "patc_world": "Consumption (million barrels per day) (c)",
+    "patc_oecd": "Consumption (million barrels per day) (c)",
+    "patc_non_oecd": "Consumption (million barrels per day) (c)",
+    "t3_stchange_world": "Total crude oil and other liquids inventory net withdrawals (million barrels per day)",
+    "t3_stchange_us": "Total crude oil and other liquids inventory net withdrawals (million barrels per day)",
+    "t3_stchange_ooecd": "Total crude oil and other liquids inventory net withdrawals (million barrels per day)",
+    "t3_stchange_noecd": "Total crude oil and other liquids inventory net withdrawals (million barrels per day)"
+   },
+   "partial_periods": [],
+   "max_abs_identity_residual_consumption_minus_production_vs_net_withdrawals": 8.599998935210351e-09,
+   "max_abs_component_residual_world_vs_sum_of_regions": 1.000000082740371e-10,
+   "annual": {
+    "papr_world": {
+     "2025": 106.0717,
+     "2026": 98.9942,
+     "2027": 109.3171
+    },
+    "copr_world": {
+     "2025": 78.8867,
+     "2026": 73.1974,
+     "2027": 80.8746
+    },
+    "world_nc": {
+     "2025": 27.185,
+     "2026": 25.7969,
+     "2027": 28.4425
+    },
+    "patc_world": {
+     "2025": 103.9534,
+     "2026": 102.8586,
+     "2027": 105.3234
+    },
+    "patc_oecd": {
+     "2025": 45.8987,
+     "2026": 45.5181,
+     "2027": 45.57
+    },
+    "patc_non_oecd": {
+     "2025": 58.0547,
+     "2026": 57.3405,
+     "2027": 59.7533
+    },
+    "t3_stchange_world": {
+     "2025": -2.1183,
+     "2026": 3.8643,
+     "2027": -3.9937
+    },
+    "t3_stchange_us": {
+     "2025": -0.1915,
+     "2026": 0.5619,
+     "2027": -0.3812
+    },
+    "t3_stchange_ooecd": {
+     "2025": -0.0602,
+     "2026": 1.4224,
+     "2027": -0.7326
+    },
+    "t3_stchange_noecd": {
+     "2025": -1.8666,
+     "2026": 1.88,
+     "2027": -2.8799
+    }
+   },
+   "derived_2027_share_of_world_build_in_other_inventory_draws_and_balance": 0.7211
+  },
+  "jul26": {
+   "file": "jul26_base.xlsx",
+   "source_sha256": "67741610f3bb74e011a55a40d9cb571f5ea9108a96ef7d144e65519abd72f490",
+   "forecast_date_in_file": "Wednesday, July 1, 2026",
+   "date_columns": "2022-01 to 2027-12 (72 months)",
+   "duplicate_series_rows": {
+    "papr_world": {
+     "sheet_rows_1_based": [
+      6,
+      10
+     ],
+     "values_identical": true,
+     "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+     "classification_reason": "values, metadata and declared marker (BOLD_ITALIC) identical",
+     "selected_for_extraction": true,
+     "selected_occurrence_row_1_based": 6,
+     "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (BOLD_ITALIC: bold, italic), which decides the classification, and the other formatting properties (fill, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+     "formatting_comparison": {
+      "declared_marker": "BOLD_ITALIC",
+      "formatting_compared": true,
+      "declared_marker_properties": [
+       "bold",
+       "italic"
+      ],
+      "declared_marker_differing_columns": [],
+      "undeclared_formatting_differences": {
+       "fill": 0,
+       "number_format": 0
+      }
+     },
+     "occurrences": [
+      {
+       "locator": {
+        "file": "evidence/original/eia_steo/jul26_base.xlsx",
+        "row_1_based": 6
+       },
+       "code": "papr_world",
+       "description": "World total",
+       "section_heading": "Production (million barrels per day) (a)",
+       "section_heading_row_1_based": 5,
+       "footnote_markers": [
+        "a"
+       ],
+       "values_sha256": "44177aa9a3d00335035a94b68020f55df462b52e7b7545384efb42d42ab59d82",
+       "format_signature_sha256": "85ae2d9e60cb1002aaa23cbdd958788e0f77744cf0b78756dba559fa07a9881d"
+      },
+      {
+       "locator": {
+        "file": "evidence/original/eia_steo/jul26_base.xlsx",
+        "row_1_based": 10
+       },
+       "code": "papr_world",
+       "description": "World total",
+       "section_heading": "Production (million barrels per day) (a)",
+       "section_heading_row_1_based": 5,
+       "footnote_markers": [
+        "a"
+       ],
+       "values_sha256": "44177aa9a3d00335035a94b68020f55df462b52e7b7545384efb42d42ab59d82",
+       "format_signature_sha256": "85ae2d9e60cb1002aaa23cbdd958788e0f77744cf0b78756dba559fa07a9881d"
+      }
+     ]
+    }
+   },
+   "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data printed in bold; estimates and forecasts in italics.",
+   "declared_break_marker": "BOLD_ITALIC",
+   "units_section_by_series": {
+    "papr_world": "Production (million barrels per day) (a)",
+    "copr_world": "Production (million barrels per day) (a)",
+    "world_nc": "Production (million barrels per day) (a)",
+    "patc_world": "Consumption (million barrels per day) (c)",
+    "patc_oecd": "Consumption (million barrels per day) (c)",
+    "patc_non_oecd": "Consumption (million barrels per day) (c)",
+    "t3_stchange_world": "Total crude oil and other liquids inventory net withdrawals (million barrels per day)",
+    "t3_stchange_us": "Total crude oil and other liquids inventory net withdrawals (million barrels per day)",
+    "t3_stchange_ooecd": "Total crude oil and other liquids inventory net withdrawals (million barrels per day)",
+    "t3_stchange_noecd": "Total crude oil and other liquids inventory net withdrawals (million barrels per day)"
+   },
+   "partial_periods": [],
+   "max_abs_identity_residual_consumption_minus_production_vs_net_withdrawals": 9.599995465237043e-09,
+   "max_abs_component_residual_world_vs_sum_of_regions": 8.000000661922968e-11,
+   "annual": {
+    "papr_world": {
+     "2025": 106.1171,
+     "2026": 101.8928,
+     "2027": 109.839
+    },
+    "copr_world": {
+     "2025": 78.8883,
+     "2026": 75.7246,
+     "2027": 81.3652
+    },
+    "world_nc": {
+     "2025": 27.2289,
+     "2026": 26.1682,
+     "2027": 28.4738
+    },
+    "patc_world": {
+     "2025": 103.998,
+     "2026": 102.7787,
+     "2027": 104.8077
+    },
+    "patc_oecd": {
+     "2025": 45.9224,
+     "2026": 45.5414,
+     "2027": 45.6256
+    },
+    "patc_non_oecd": {
+     "2025": 58.0756,
+     "2026": 57.2373,
+     "2027": 59.1821
+    },
+    "t3_stchange_world": {
+     "2025": -2.1191,
+     "2026": 0.8859,
+     "2027": -5.0313
+    },
+    "t3_stchange_us": {
+     "2025": -0.1915,
+     "2026": 0.4381,
+     "2027": -0.3764
+    },
+    "t3_stchange_ooecd": {
+     "2025": -0.096,
+     "2026": 0.536,
+     "2027": -1.0481
+    },
+    "t3_stchange_noecd": {
+     "2025": -1.8317,
+     "2026": -0.0881,
+     "2027": -3.6069
+    }
+   },
+   "derived_2027_share_of_world_build_in_other_inventory_draws_and_balance": 0.7169
+  },
+  "aug26": {
+   "file": "aug26_base.xlsx",
+   "source_sha256": "2f58e3cee31c68b395bbc468673a887e5691b91bfad2c1676f2e58f5fe84b1d1",
+   "forecast_date_in_file": "Thursday, August 6, 2026",
+   "date_columns": "2022-01 to 2027-12 (72 months)",
+   "duplicate_series_rows": {
+    "papr_world": {
+     "sheet_rows_1_based": [
+      6,
+      10
+     ],
+     "values_identical": true,
+     "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+     "classification_reason": "values, metadata and declared marker (BOLD_ITALIC) identical",
+     "selected_for_extraction": true,
+     "selected_occurrence_row_1_based": 6,
+     "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (BOLD_ITALIC: bold, italic), which decides the classification, and the other formatting properties (fill, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+     "formatting_comparison": {
+      "declared_marker": "BOLD_ITALIC",
+      "formatting_compared": true,
+      "declared_marker_properties": [
+       "bold",
+       "italic"
+      ],
+      "declared_marker_differing_columns": [],
+      "undeclared_formatting_differences": {
+       "fill": 0,
+       "number_format": 0
+      }
+     },
+     "occurrences": [
+      {
+       "locator": {
+        "file": "evidence/original/eia_steo/aug26_base.xlsx",
+        "row_1_based": 6
+       },
+       "code": "papr_world",
+       "description": "World total",
+       "section_heading": "Production (million barrels per day) (a)",
+       "section_heading_row_1_based": 5,
+       "footnote_markers": [
+        "a"
+       ],
+       "values_sha256": "e02bb5ee150c58b51a6635799f32231b65c23a5f5993d51e3a97c49ceec8fefb",
+       "format_signature_sha256": "31be9b25b043d7fb334fb979fca88f7dfec8766a50fbe1915bd1f8fed96844ed"
+      },
+      {
+       "locator": {
+        "file": "evidence/original/eia_steo/aug26_base.xlsx",
+        "row_1_based": 10
+       },
+       "code": "papr_world",
+       "description": "World total",
+       "section_heading": "Production (million barrels per day) (a)",
+       "section_heading_row_1_based": 5,
+       "footnote_markers": [
+        "a"
+       ],
+       "values_sha256": "e02bb5ee150c58b51a6635799f32231b65c23a5f5993d51e3a97c49ceec8fefb",
+       "format_signature_sha256": "31be9b25b043d7fb334fb979fca88f7dfec8766a50fbe1915bd1f8fed96844ed"
+      }
+     ]
+    }
+   },
+   "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data printed in bold; estimates and forecasts in italics.",
+   "declared_break_marker": "BOLD_ITALIC",
+   "units_section_by_series": {
+    "papr_world": "Production (million barrels per day) (a)",
+    "copr_world": "Production (million barrels per day) (a)",
+    "world_nc": "Production (million barrels per day) (a)",
+    "patc_world": "Consumption (million barrels per day) (c)",
+    "patc_oecd": "Consumption (million barrels per day) (c)",
+    "patc_non_oecd": "Consumption (million barrels per day) (c)",
+    "t3_stchange_world": "Total crude oil and other liquids inventory net withdrawals (million barrels per day)",
+    "t3_stchange_us": "Total crude oil and other liquids inventory net withdrawals (million barrels per day)",
+    "t3_stchange_ooecd": "Total crude oil and other liquids inventory net withdrawals (million barrels per day)",
+    "t3_stchange_noecd": "Total crude oil and other liquids inventory net withdrawals (million barrels per day)"
+   },
+   "partial_periods": [],
+   "max_abs_identity_residual_consumption_minus_production_vs_net_withdrawals": 6.599998769729609e-09,
+   "max_abs_component_residual_world_vs_sum_of_regions": 8.000011764153214e-11,
+   "annual": {
+    "papr_world": {
+     "2025": 106.1171,
+     "2026": 100.8234,
+     "2027": 109.7382
+    },
+    "copr_world": {
+     "2025": 78.8883,
+     "2026": 74.8931,
+     "2027": 81.27
+    },
+    "world_nc": {
+     "2025": 27.2289,
+     "2026": 25.9303,
+     "2027": 28.4682
+    },
+    "patc_world": {
+     "2025": 103.9827,
+     "2026": 102.7346,
+     "2027": 104.9601
+    },
+    "patc_oecd": {
+     "2025": 45.905,
+     "2026": 45.4959,
+     "2027": 45.8143
+    },
+    "patc_non_oecd": {
+     "2025": 58.0776,
+     "2026": 57.2386,
+     "2027": 59.1458
+    },
+    "t3_stchange_world": {
+     "2025": -2.1344,
+     "2026": 1.9112,
+     "2027": -4.7781
+    },
+    "t3_stchange_us": {
+     "2025": -0.1915,
+     "2026": 0.5412,
+     "2027": -0.5194
+    },
+    "t3_stchange_ooecd": {
+     "2025": -0.0959,
+     "2026": 0.7762,
+     "2027": -0.9369
+    },
+    "t3_stchange_noecd": {
+     "2025": -1.847,
+     "2026": 0.5938,
+     "2027": -3.3218
+    }
+   },
+   "derived_2027_share_of_world_build_in_other_inventory_draws_and_balance": 0.6952
+  },
+  "sep26": {
+   "file": "sep26_base.xlsx",
+   "source_sha256": "c06a15243b0d972045ecc59cf9376885f68c7c306c581de5d01e6b8ac1a236c5",
+   "forecast_date_in_file": "Thursday, September 3, 2026",
+   "date_columns": "2022-01 to 2027-12 (72 months)",
+   "duplicate_series_rows": {
+    "papr_world": {
+     "sheet_rows_1_based": [
+      6,
+      10
+     ],
+     "values_identical": true,
+     "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+     "classification_reason": "values, metadata and declared marker (BOLD_ITALIC) identical",
+     "selected_for_extraction": true,
+     "selected_occurrence_row_1_based": 6,
+     "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (BOLD_ITALIC: bold, italic), which decides the classification, and the other formatting properties (fill, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+     "formatting_comparison": {
+      "declared_marker": "BOLD_ITALIC",
+      "formatting_compared": true,
+      "declared_marker_properties": [
+       "bold",
+       "italic"
+      ],
+      "declared_marker_differing_columns": [],
+      "undeclared_formatting_differences": {
+       "fill": 0,
+       "number_format": 0
+      }
+     },
+     "occurrences": [
+      {
+       "locator": {
+        "file": "evidence/original/eia_steo/sep26_base.xlsx",
+        "row_1_based": 6
+       },
+       "code": "papr_world",
+       "description": "World total",
+       "section_heading": "Production (million barrels per day) (a)",
+       "section_heading_row_1_based": 5,
+       "footnote_markers": [
+        "a"
+       ],
+       "values_sha256": "449e2fbe959a16fdf8251015a0ae8ef092b8fe7a903819d35bcaea94fa4781c5",
+       "format_signature_sha256": "4543d99980325bfbbe3342ab44866bc910ad2557736bd7ac1b2846aca232e69e"
+      },
+      {
+       "locator": {
+        "file": "evidence/original/eia_steo/sep26_base.xlsx",
+        "row_1_based": 10
+       },
+       "code": "papr_world",
+       "description": "World total",
+       "section_heading": "Production (million barrels per day) (a)",
+       "section_heading_row_1_based": 5,
+       "footnote_markers": [
+        "a"
+       ],
+       "values_sha256": "449e2fbe959a16fdf8251015a0ae8ef092b8fe7a903819d35bcaea94fa4781c5",
+       "format_signature_sha256": "4543d99980325bfbbe3342ab44866bc910ad2557736bd7ac1b2846aca232e69e"
+      }
+     ]
+    }
+   },
+   "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data printed in bold; estimates and forecasts in italics.",
+   "declared_break_marker": "BOLD_ITALIC",
+   "units_section_by_series": {
+    "papr_world": "Production (million barrels per day) (a)",
+    "copr_world": "Production (million barrels per day) (a)",
+    "world_nc": "Production (million barrels per day) (a)",
+    "patc_world": "Consumption (million barrels per day) (c)",
+    "patc_oecd": "Consumption (million barrels per day) (c)",
+    "patc_non_oecd": "Consumption (million barrels per day) (c)",
+    "t3_stchange_world": "Total crude oil and other liquids inventory net withdrawals (million barrels per day)",
+    "t3_stchange_us": "Total crude oil and other liquids inventory net withdrawals (million barrels per day)",
+    "t3_stchange_ooecd": "Total crude oil and other liquids inventory net withdrawals (million barrels per day)",
+    "t3_stchange_noecd": "Total crude oil and other liquids inventory net withdrawals (million barrels per day)"
+   },
+   "partial_periods": [],
+   "max_abs_identity_residual_consumption_minus_production_vs_net_withdrawals": 8.999996081726636e-09,
+   "max_abs_component_residual_world_vs_sum_of_regions": 9.000000744663339e-11,
+   "annual": {
+    "papr_world": {
+     "2025": 106.2388,
+     "2026": 100.6245,
+     "2027": 109.8775
+    },
+    "copr_world": {
+     "2025": 78.9913,
+     "2026": 74.7774,
+     "2027": 81.4706
+    },
+    "world_nc": {
+     "2025": 27.2475,
+     "2026": 25.8471,
+     "2027": 28.4068
+    },
+    "patc_world": {
+     "2025": 104.2799,
+     "2026": 102.5911,
+     "2027": 104.9817
+    },
+    "patc_oecd": {
+     "2025": 46.1962,
+     "2026": 45.689,
+     "2027": 46.1561
+    },
+    "patc_non_oecd": {
+     "2025": 58.0837,
+     "2026": 56.9021,
+     "2027": 58.8257
+    },
+    "t3_stchange_world": {
+     "2025": -1.9589,
+     "2026": 1.9667,
+     "2027": -4.8957
+    },
+    "t3_stchange_us": {
+     "2025": -0.1915,
+     "2026": 0.5045,
+     "2027": -0.5395
+    },
+    "t3_stchange_ooecd": {
+     "2025": -0.0958,
+     "2026": 0.5698,
+     "2027": -0.9819
+    },
+    "t3_stchange_noecd": {
+     "2025": -1.6717,
+     "2026": 0.8923,
+     "2027": -3.3743
+    }
+   },
+   "derived_2027_share_of_world_build_in_other_inventory_draws_and_balance": 0.6892
+  },
+  "oct26": {
+   "file": "oct26_base.xlsx",
+   "source_sha256": "54989362410da4aff5673580396380c3a8f4f111fa6d01c6d4fab05ef90efbf4",
+   "forecast_date_in_file": "Thursday, October 1, 2026",
+   "date_columns": "2022-01 to 2027-12 (72 months)",
+   "duplicate_series_rows": {
+    "papr_world": {
+     "sheet_rows_1_based": [
+      6,
+      10
+     ],
+     "values_identical": true,
+     "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+     "classification_reason": "values, metadata and declared marker (BOLD_ITALIC) identical",
+     "selected_for_extraction": true,
+     "selected_occurrence_row_1_based": 6,
+     "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (BOLD_ITALIC: bold, italic), which decides the classification, and the other formatting properties (fill, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+     "formatting_comparison": {
+      "declared_marker": "BOLD_ITALIC",
+      "formatting_compared": true,
+      "declared_marker_properties": [
+       "bold",
+       "italic"
+      ],
+      "declared_marker_differing_columns": [],
+      "undeclared_formatting_differences": {
+       "fill": 0,
+       "number_format": 0
+      }
+     },
+     "occurrences": [
+      {
+       "locator": {
+        "file": "evidence/original/eia_steo/oct26_base.xlsx",
+        "row_1_based": 6
+       },
+       "code": "papr_world",
+       "description": "World total",
+       "section_heading": "Production (million barrels per day) (a)",
+       "section_heading_row_1_based": 5,
+       "footnote_markers": [
+        "a"
+       ],
+       "values_sha256": "cf988d3212a59c4143d81455be77833ee0559cf0e0192d9eec01bafc47a8347b",
+       "format_signature_sha256": "f9c0fa086e60e61c919e7f72028be547beb7c35e576dc7bcee3c90649f211392"
+      },
+      {
+       "locator": {
+        "file": "evidence/original/eia_steo/oct26_base.xlsx",
+        "row_1_based": 10
+       },
+       "code": "papr_world",
+       "description": "World total",
+       "section_heading": "Production (million barrels per day) (a)",
+       "section_heading_row_1_based": 5,
+       "footnote_markers": [
+        "a"
+       ],
+       "values_sha256": "cf988d3212a59c4143d81455be77833ee0559cf0e0192d9eec01bafc47a8347b",
+       "format_signature_sha256": "f9c0fa086e60e61c919e7f72028be547beb7c35e576dc7bcee3c90649f211392"
+      }
+     ]
+    }
+   },
+   "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data printed in bold; estimates and forecasts in italics.",
+   "declared_break_marker": "BOLD_ITALIC",
+   "units_section_by_series": {
+    "papr_world": "Production (million barrels per day) (a)",
+    "copr_world": "Production (million barrels per day) (a)",
+    "world_nc": "Production (million barrels per day) (a)",
+    "patc_world": "Consumption (million barrels per day) (c)",
+    "patc_oecd": "Consumption (million barrels per day) (c)",
+    "patc_non_oecd": "Consumption (million barrels per day) (c)",
+    "t3_stchange_world": "Total crude oil and other liquids inventory net withdrawals (million barrels per day)",
+    "t3_stchange_us": "Total crude oil and other liquids inventory net withdrawals (million barrels per day)",
+    "t3_stchange_ooecd": "Total crude oil and other liquids inventory net withdrawals (million barrels per day)",
+    "t3_stchange_noecd": "Total crude oil and other liquids inventory net withdrawals (million barrels per day)"
+   },
+   "partial_periods": [],
+   "max_abs_identity_residual_consumption_minus_production_vs_net_withdrawals": 8.399986928253611e-09,
+   "max_abs_component_residual_world_vs_sum_of_regions": 7.200018359299065e-11,
+   "annual": {
+    "papr_world": {
+     "2025": 106.2905,
+     "2026": 101.09,
+     "2027": 109.5504
+    },
+    "copr_world": {
+     "2025": 79.0019,
+     "2026": 75.4015,
+     "2027": 81.499
+    },
+    "world_nc": {
+     "2025": 27.2886,
+     "2026": 25.6885,
+     "2027": 28.0515
+    },
+    "patc_world": {
+     "2025": 104.4045,
+     "2026": 102.427,
+     "2027": 104.6439
+    },
+    "patc_oecd": {
+     "2025": 46.3252,
+     "2026": 45.6808,
+     "2027": 46.1671
+    },
+    "patc_non_oecd": {
+     "2025": 58.0793,
+     "2026": 56.7462,
+     "2027": 58.4768
+    },
+    "t3_stchange_world": {
+     "2025": -1.8859,
+     "2026": 1.3371,
+     "2027": -4.9065
+    },
+    "t3_stchange_us": {
+     "2025": -0.1985,
+     "2026": 0.5829,
+     "2027": -0.5481
+    },
+    "t3_stchange_ooecd": {
+     "2025": -0.0958,
+     "2026": 0.398,
+     "2027": -0.988
+    },
+    "t3_stchange_noecd": {
+     "2025": -1.5916,
+     "2026": 0.3562,
+     "2027": -3.3704
+    }
+   },
+   "derived_2027_share_of_world_build_in_other_inventory_draws_and_balance": 0.6869
+  },
+  "nov26": {
+   "file": "nov26_base.xlsx",
+   "source_sha256": "7d28012ff726ebeafd584905d842ded42bb3c9922550cb26e005af9cd4e27fb5",
+   "forecast_date_in_file": "Thursday, November 5, 2026",
+   "date_columns": "2022-01 to 2027-12 (72 months)",
+   "duplicate_series_rows": {
+    "papr_world": {
+     "sheet_rows_1_based": [
+      6,
+      10
+     ],
+     "values_identical": true,
+     "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+     "classification_reason": "values, metadata and declared marker (BOLD_ITALIC) identical",
+     "selected_for_extraction": true,
+     "selected_occurrence_row_1_based": 6,
+     "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (BOLD_ITALIC: bold, italic), which decides the classification, and the other formatting properties (fill, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+     "formatting_comparison": {
+      "declared_marker": "BOLD_ITALIC",
+      "formatting_compared": true,
+      "declared_marker_properties": [
+       "bold",
+       "italic"
+      ],
+      "declared_marker_differing_columns": [],
+      "undeclared_formatting_differences": {
+       "fill": 0,
+       "number_format": 0
+      }
+     },
+     "occurrences": [
+      {
+       "locator": {
+        "file": "evidence/original/eia_steo/nov26_base.xlsx",
+        "row_1_based": 6
+       },
+       "code": "papr_world",
+       "description": "World total",
+       "section_heading": "Production (million barrels per day) (a)",
+       "section_heading_row_1_based": 5,
+       "footnote_markers": [
+        "a"
+       ],
+       "values_sha256": "a0429c1b5e74f04d8bd78c6a1e575d4df04f89dede63629d0b1da817d6c0563a",
+       "format_signature_sha256": "5a631e97b92a9ab9bd6cb1f36b823afcf4fcca596d74cbb6b0f651faddf3ee0e"
+      },
+      {
+       "locator": {
+        "file": "evidence/original/eia_steo/nov26_base.xlsx",
+        "row_1_based": 10
+       },
+       "code": "papr_world",
+       "description": "World total",
+       "section_heading": "Production (million barrels per day) (a)",
+       "section_heading_row_1_based": 5,
+       "footnote_markers": [
+        "a"
+       ],
+       "values_sha256": "a0429c1b5e74f04d8bd78c6a1e575d4df04f89dede63629d0b1da817d6c0563a",
+       "format_signature_sha256": "5a631e97b92a9ab9bd6cb1f36b823afcf4fcca596d74cbb6b0f651faddf3ee0e"
+      }
+     ]
+    }
+   },
+   "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data printed in bold; estimates and forecasts in italics.",
+   "declared_break_marker": "BOLD_ITALIC",
+   "units_section_by_series": {
+    "papr_world": "Production (million barrels per day) (a)",
+    "copr_world": "Production (million barrels per day) (a)",
+    "world_nc": "Production (million barrels per day) (a)",
+    "patc_world": "Consumption (million barrels per day) (c)",
+    "patc_oecd": "Consumption (million barrels per day) (c)",
+    "patc_non_oecd": "Consumption (million barrels per day) (c)",
+    "t3_stchange_world": "Total crude oil and other liquids inventory net withdrawals (million barrels per day)",
+    "t3_stchange_us": "Total crude oil and other liquids inventory net withdrawals (million barrels per day)",
+    "t3_stchange_ooecd": "Total crude oil and other liquids inventory net withdrawals (million barrels per day)",
+    "t3_stchange_noecd": "Total crude oil and other liquids inventory net withdrawals (million barrels per day)"
+   },
+   "partial_periods": [],
+   "max_abs_identity_residual_consumption_minus_production_vs_net_withdrawals": 9.699999914403179e-09,
+   "max_abs_component_residual_world_vs_sum_of_regions": 1.0999956501223096e-10,
+   "annual": {
+    "papr_world": {
+     "2025": 106.291,
+     "2026": 101.6885,
+     "2027": 108.4025
+    },
+    "copr_world": {
+     "2025": 79.0019,
+     "2026": 76.1001,
+     "2027": 80.8709
+    },
+    "world_nc": {
+     "2025": 27.2891,
+     "2026": 25.5884,
+     "2027": 27.5317
+    },
+    "patc_world": {
+     "2025": 104.412,
+     "2026": 102.3791,
+     "2027": 104.3525
+    },
+    "patc_oecd": {
+     "2025": 46.3252,
+     "2026": 45.6768,
+     "2027": 46.1666
+    },
+    "patc_non_oecd": {
+     "2025": 58.0868,
+     "2026": 56.7022,
+     "2027": 58.1859
+    },
+    "t3_stchange_world": {
+     "2025": -1.879,
+     "2026": 0.6906,
+     "2027": -4.05
+    },
+    "t3_stchange_us": {
+     "2025": -0.1985,
+     "2026": 0.6525,
+     "2027": -0.4919
+    },
+    "t3_stchange_ooecd": {
+     "2025": -0.0978,
+     "2026": 0.0561,
+     "2027": -0.7482
+    },
+    "t3_stchange_noecd": {
+     "2025": -1.5827,
+     "2026": -0.0181,
+     "2027": -2.8098
+    }
+   },
+   "derived_2027_share_of_world_build_in_other_inventory_draws_and_balance": 0.6938
+  }
+ }
+}

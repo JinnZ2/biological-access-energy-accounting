@@ -1,0 +1,223 @@
+{
+ "case_study": "petroleum_forecast_2027",
+ "register": "MAINTENANCE_ACCUMULATION_REGISTER",
+ "work_order": "BAEA-003-E §6",
+ "rules": [
+  "Obligations are physical (count, capacity), never money.",
+  "Accumulation needs both identified and completed obligations over the same interval; one side alone is not accumulation."
+ ],
+ "records": [
+  {
+   "record_id": "MA-001",
+   "industrial_category": "All industrial categories",
+   "functional_requirement": "Routine preventive maintenance",
+   "aggregate_geographic_boundary": "Global",
+   "operating_status": "UNKNOWN",
+   "measurement_interval": "UNKNOWN",
+   "historical_calibration_interval": "n.a.",
+   "last_verified_conditions": "none",
+   "physical_requirements": "UNKNOWN",
+   "functional_compatibility": "UNKNOWN",
+   "availability_status": "UNKNOWN",
+   "completion_status": "UNKNOWN",
+   "revalidation_conditions": "Physical obligation count or capacity-weighted measure, not budget",
+   "forecast_representation": "NOT_REPRESENTED",
+   "evidence_basis": "NONE_ACQUIRED",
+   "measurement_validity": "UNKNOWN",
+   "uncertainty": "UNKNOWN",
+   "unknowns": [
+    "U-048"
+   ],
+   "expiry_condition": "UNKNOWN",
+   "source_references": [],
+   "dependency_references": [],
+   "public_detail_level": "AGGREGATE",
+   "obligations_identified": "UNKNOWN",
+   "obligations_completed": "UNKNOWN",
+   "accumulation_direction": "UNKNOWN"
+  },
+  {
+   "record_id": "MA-002",
+   "industrial_category": "All industrial categories",
+   "functional_requirement": "Condition-based maintenance",
+   "aggregate_geographic_boundary": "Global",
+   "operating_status": "UNKNOWN",
+   "measurement_interval": "UNKNOWN",
+   "historical_calibration_interval": "n.a.",
+   "last_verified_conditions": "none",
+   "physical_requirements": "UNKNOWN",
+   "functional_compatibility": "UNKNOWN",
+   "availability_status": "UNKNOWN",
+   "completion_status": "UNKNOWN",
+   "revalidation_conditions": "Physical obligation count or capacity-weighted measure, not budget",
+   "forecast_representation": "NOT_REPRESENTED",
+   "evidence_basis": "NONE_ACQUIRED",
+   "measurement_validity": "UNKNOWN",
+   "uncertainty": "UNKNOWN",
+   "unknowns": [
+    "U-048"
+   ],
+   "expiry_condition": "UNKNOWN",
+   "source_references": [],
+   "dependency_references": [],
+   "public_detail_level": "AGGREGATE",
+   "obligations_identified": "UNKNOWN",
+   "obligations_completed": "UNKNOWN",
+   "accumulation_direction": "UNKNOWN"
+  },
+  {
+   "record_id": "MA-003",
+   "industrial_category": "All industrial categories",
+   "functional_requirement": "Corrective maintenance",
+   "aggregate_geographic_boundary": "Global",
+   "operating_status": "UNKNOWN",
+   "measurement_interval": "UNKNOWN",
+   "historical_calibration_interval": "n.a.",
+   "last_verified_conditions": "none",
+   "physical_requirements": "UNKNOWN",
+   "functional_compatibility": "UNKNOWN",
+   "availability_status": "UNKNOWN",
+   "completion_status": "UNKNOWN",
+   "revalidation_conditions": "Physical obligation count or capacity-weighted measure, not budget",
+   "forecast_representation": "NOT_REPRESENTED",
+   "evidence_basis": "NONE_ACQUIRED",
+   "measurement_validity": "UNKNOWN",
+   "uncertainty": "UNKNOWN",
+   "unknowns": [
+    "U-048"
+   ],
+   "expiry_condition": "UNKNOWN",
+   "source_references": [],
+   "dependency_references": [],
+   "public_detail_level": "AGGREGATE",
+   "obligations_identified": "UNKNOWN",
+   "obligations_completed": "UNKNOWN",
+   "accumulation_direction": "UNKNOWN"
+  },
+  {
+   "record_id": "MA-004",
+   "industrial_category": "All industrial categories",
+   "functional_requirement": "Major equipment overhaul",
+   "aggregate_geographic_boundary": "Global",
+   "operating_status": "UNKNOWN",
+   "measurement_interval": "UNKNOWN",
+   "historical_calibration_interval": "n.a.",
+   "last_verified_conditions": "none",
+   "physical_requirements": "UNKNOWN",
+   "functional_compatibility": "UNKNOWN",
+   "availability_status": "UNKNOWN",
+   "completion_status": "UNKNOWN",
+   "revalidation_conditions": "Physical obligation count or capacity-weighted measure, not budget",
+   "forecast_representation": "NOT_REPRESENTED",
+   "evidence_basis": "NONE_ACQUIRED",
+   "measurement_validity": "UNKNOWN",
+   "uncertainty": "UNKNOWN",
+   "unknowns": [
+    "U-048"
+   ],
+   "expiry_condition": "UNKNOWN",
+   "source_references": [],
+   "dependency_references": [],
+   "public_detail_level": "AGGREGATE",
+   "obligations_identified": "UNKNOWN",
+   "obligations_completed": "UNKNOWN",
+   "accumulation_direction": "UNKNOWN"
+  },
+  {
+   "record_id": "MA-005",
+   "industrial_category": "Petroleum refining",
+   "functional_requirement": "Scheduled industrial turnaround",
+   "aggregate_geographic_boundary": "Global",
+   "operating_status": "UNKNOWN",
+   "measurement_interval": "UNKNOWN",
+   "historical_calibration_interval": "n.a.",
+   "last_verified_conditions": "none",
+   "physical_requirements": "UNKNOWN",
+   "functional_compatibility": "UNKNOWN",
+   "availability_status": "UNKNOWN",
+   "completion_status": "UNKNOWN",
+   "revalidation_conditions": "Physical obligation count or capacity-weighted measure, not budget",
+   "forecast_representation": "EXPLICIT_QUALITATIVE (FA-005)",
+   "evidence_basis": "REPORTED_BY_INDUSTRY_SOURCES",
+   "measurement_validity": "Capacity-weighted deferral, physical basis; the completion side is not measured, so net accumulation is not established",
+   "uncertainty": "UNKNOWN",
+   "unknowns": [
+    "U-048"
+   ],
+   "expiry_condition": "UNKNOWN",
+   "source_references": [
+    "ARGUS-2026-11-16"
+   ],
+   "dependency_references": [
+    "SC-001",
+    "RC-004"
+   ],
+   "public_detail_level": "AGGREGATE",
+   "obligations_identified": "About 1.5 million b/d of refining capacity with delayed turnarounds (SC-001)",
+   "obligations_completed": "UNKNOWN",
+   "accumulation_direction": "DEFERRALS_REPORTED; completions not measured"
+  },
+  {
+   "record_id": "MA-006",
+   "industrial_category": "Shipping",
+   "functional_requirement": "Emergency repair",
+   "aggregate_geographic_boundary": "Global",
+   "operating_status": "UNKNOWN",
+   "measurement_interval": "UNKNOWN",
+   "historical_calibration_interval": "n.a.",
+   "last_verified_conditions": "none",
+   "physical_requirements": "UNKNOWN",
+   "functional_compatibility": "UNKNOWN",
+   "availability_status": "UNKNOWN",
+   "completion_status": "UNKNOWN",
+   "revalidation_conditions": "Physical obligation count or capacity-weighted measure, not budget",
+   "forecast_representation": "NOT_REPRESENTED",
+   "evidence_basis": "REPORTED_BY_INDUSTRY_SOURCES",
+   "measurement_validity": "UNKNOWN",
+   "uncertainty": "UNKNOWN",
+   "unknowns": [
+    "U-048"
+   ],
+   "expiry_condition": "UNKNOWN",
+   "source_references": [
+    "EAM-2026-11-25"
+   ],
+   "dependency_references": [
+    "II-014"
+   ],
+   "public_detail_level": "AGGREGATE",
+   "obligations_identified": "At least 47 VLCCs damaged since 2026-02-28 (E.A. Gibson via EnterpriseAM)",
+   "obligations_completed": "UNKNOWN",
+   "accumulation_direction": "UNKNOWN"
+  },
+  {
+   "record_id": "MA-007",
+   "industrial_category": "All industrial categories",
+   "functional_requirement": "Equipment replacement",
+   "aggregate_geographic_boundary": "Global",
+   "operating_status": "UNKNOWN",
+   "measurement_interval": "UNKNOWN",
+   "historical_calibration_interval": "n.a.",
+   "last_verified_conditions": "none",
+   "physical_requirements": "UNKNOWN",
+   "functional_compatibility": "UNKNOWN",
+   "availability_status": "UNKNOWN",
+   "completion_status": "UNKNOWN",
+   "revalidation_conditions": "Physical obligation count or capacity-weighted measure, not budget",
+   "forecast_representation": "NOT_REPRESENTED",
+   "evidence_basis": "NONE_ACQUIRED",
+   "measurement_validity": "UNKNOWN",
+   "uncertainty": "UNKNOWN",
+   "unknowns": [
+    "U-048"
+   ],
+   "expiry_condition": "UNKNOWN",
+   "source_references": [],
+   "dependency_references": [],
+   "public_detail_level": "AGGREGATE",
+   "obligations_identified": "UNKNOWN",
+   "obligations_completed": "UNKNOWN",
+   "accumulation_direction": "UNKNOWN"
+  }
+ ]
+}

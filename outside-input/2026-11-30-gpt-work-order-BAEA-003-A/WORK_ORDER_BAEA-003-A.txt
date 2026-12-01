@@ -1,0 +1,215 @@
+BAEA-003-A — Temporal Data Hygiene and Changed Operating Conditions
+
+Repository: JinnZ2/biological-access-energy-accounting
+Assigned research instrument: Perplexity
+Date: November 30, 2026
+Parent work order: BAEA-003 — Petroleum Forecast Assumption and Industrial Stability Audit
+
+1. Purpose
+
+Extend the petroleum forecast investigation to explicitly account for temporal incompatibility between reported measurements, historical model parameters and changing physical operating conditions.
+
+A measurement can be accurate when collected and subsequently become unsuitable for representing current operating conditions.
+
+Computational speed does not compensate for measurement latency or outdated assumptions.
+
+2. Mandatory temporal data hygiene rule
+
+Every consequential forecast quantity must have:
+
+* Physical measurement date or interval.
+* Original reporting date.
+* Publication date.
+* Model ingestion date, where available.
+* Historical calibration interval.
+* Forecast execution date.
+* Forecast applicability interval.
+* Last independently verified operating conditions.
+* Subsequent documented changes in operating conditions.
+* Revalidation status.
+
+Where these quantities cannot be established, register them as UNKNOWN.
+
+Do not substitute publication date for physical measurement date.
+
+Do not assume that recently published information contains recently measured information.
+
+3. Temporal compatibility
+
+Investigate whether the physical conditions represented by different model inputs actually coexist.
+
+A forecast assembled from individually accurate measurements may represent a combination of conditions that never existed simultaneously.
+
+For physically coupled processes, establish whether their measurement intervals remain compatible following changes in:
+
+* Production capacity.
+* Transportation availability.
+* Refining capacity.
+* Industrial manufacturing.
+* Maintenance requirements.
+* Material inventories.
+* Energy availability.
+* Geopolitical access conditions.
+
+Distinguish ordinary measurement latency from a documented change in the underlying operating regime.
+
+4. Condition-dependent data expiration
+
+Do not establish data validity exclusively through elapsed calendar time.
+
+A measurement may remain applicable for years under relatively unchanged conditions or require immediate revalidation following a consequential disturbance.
+
+For each consequential model input, establish:
+
+measurement_id
+measurement_interval
+calibration_interval
+last_verified_conditions
+applicability_conditions
+subsequent_condition_changes
+expiry_condition
+revalidation_required
+revalidation_evidence
+dependent_forecast_variables
+temporal_compatibility_status
+
+Suggested temporal compatibility states:
+
+* COMPATIBLE
+* CONDITIONALLY_COMPATIBLE
+* REVALIDATION_REQUIRED
+* INCOMPATIBLE
+* UNKNOWN
+
+These classifications describe applicability, not the original accuracy of the measurement.
+
+5. Additional regional investigation: Saudi Arabia
+
+Investigate whether publicly documented developments associated with Houthi activity and regional conflict have changed the aggregate physical operating conditions underlying Saudi Arabian petroleum forecasts.
+
+The project originator has identified potentially consequential developments that may not be represented in the November 2026 EIA forecast.
+
+This observation establishes an investigation requirement, not a verified finding of forecast omission.
+
+Establish independently:
+
+* Dates of relevant documented developments.
+* Dates of associated official reporting.
+* Aggregate changes in petroleum production and processing availability.
+* Aggregate changes in transportation and distribution availability.
+* Published recovery estimates and their uncertainty.
+* Whether those developments preceded or followed the forecast cutoff.
+* Whether subsequent forecast revisions incorporated the changed conditions.
+
+Keep the investigation at regional and aggregate industrial levels. Do not compile facility-specific vulnerabilities, exploitable infrastructure dependencies or targeting information.
+
+6. Parallel regional investigation: Russia
+
+Apply the same temporal revalidation methodology to Russian petroleum production, refining and transportation.
+
+Distinguish:
+
+* Changes in crude extraction.
+* Changes in refining throughput.
+* Changes in aggregate export availability.
+* Inventory changes.
+* Published recovery expectations.
+* Changes in historical production relationships.
+
+Do not assume that reduced refining capacity translates immediately or proportionally into reduced crude production.
+
+Investigate the observed relationships independently.
+
+7. Forecast assumption revalidation
+
+For each consequential assumption, determine:
+
+1. What physical conditions supported its original formulation?
+2. When were those conditions measured?
+3. What has subsequently changed?
+4. Has the relationship been independently revalidated?
+5. Does the forecast explicitly incorporate the changed conditions?
+6. What uncertainty remains?
+
+Where a consequential change has occurred, historical applicability must be investigated rather than presumed.
+
+Do not classify an assumption as invalid solely because it is old.
+
+Do not classify it as valid solely because it appears in a recently published forecast.
+
+8. Computational speed versus physical information latency
+
+Establish independent measurements for:
+
+* Physical observation latency.
+* Reporting latency.
+* Data ingestion latency.
+* Model recalibration latency.
+* Forecast execution time.
+* Physical system change intervals.
+
+Investigate the relationship between the rate at which physical conditions change and the rate at which those changes become represented in the forecasting system.
+
+A rapidly executed model can repeatedly reproduce outdated operating assumptions.
+
+Forecast execution frequency is not equivalent to physical information currency.
+
+9. Additional experimental sequence
+
+FSA11 — Temporal incompatibility test
+
+Construct synthetic datasets containing individually accurate measurements from incompatible operating intervals.
+
+Determine whether the forecasting architecture detects the incompatibility.
+
+FSA12 — Condition-triggered expiration test
+
+Introduce a synthetic change in physical operating conditions after measurement but before forecast execution.
+
+Determine whether affected assumptions require revalidation.
+
+FSA13 — Computational latency test
+
+Increase model execution frequency while holding physical information acquisition frequency constant.
+
+Determine whether additional computational activity improves correspondence with the changing physical system.
+
+FSA14 — Regional forecast revision test
+
+Compare successive published forecasts against independently documented aggregate changes in regional operating conditions.
+
+Distinguish measured changes, model adjustments and unresolved differences.
+
+10. Required deliverables
+
+Perplexity shall produce:
+
+* TEMPORAL_PROVENANCE_REGISTER.json
+* CONDITION_CHANGE_REGISTER.json
+* ASSUMPTION_REVALIDATION_REGISTER.json
+* REGIONAL_FORECAST_COMPARISON.md
+* TEMPORAL_COMPATIBILITY_AUDIT.md
+
+These proposed files must reference the existing BAEA-003 registers without duplicating or silently modifying existing records.
+
+Reconcile filenames and structures against actual repository contents before implementation.
+
+11. Research limitations and provenance
+
+The temporal data hygiene requirement and the Saudi Arabian investigation were introduced by the project originator.
+
+GPT-6.2 contributed the proposed register structures, compatibility classifications and experimental designs.
+
+The specific recent Saudi Arabian developments, their aggregate physical consequences and their treatment within EIA forecasting have not yet been independently verified.
+
+No finding of forecast omission, regional recovery feasibility or quantified instability has been established.
+
+All additional experiments remain proposed and unexecuted.
+
+12. Governing principle
+
+Data currency is a relationship between a measurement and the changing physical conditions it represents, not merely a property of its publication date.
+
+The purpose of this investigation is to identify where updated observations and revalidated assumptions could improve the correspondence between forecasting systems and physical operating conditions, thereby supporting functional stability.
+
+End of supplemental work order.

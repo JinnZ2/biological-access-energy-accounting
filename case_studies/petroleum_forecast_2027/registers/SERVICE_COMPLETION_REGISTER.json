@@ -1,0 +1,159 @@
+{
+ "case_study": "petroleum_forecast_2027",
+ "register": "SERVICE_COMPLETION_REGISTER",
+ "work_order": "BAEA-003-E §5",
+ "completion_stage_vocabulary": [
+  "MAINTENANCE_IDENTIFIED",
+  "MAINTENANCE_SCHEDULED",
+  "CONTRACTOR_AVAILABLE",
+  "CONTRACTOR_MOBILIZED",
+  "COMPONENTS_AVAILABLE",
+  "PRODUCTS_AVAILABLE",
+  "TOOLS_AVAILABLE",
+  "MAINTENANCE_PERFORMED",
+  "TESTING_COMPLETED",
+  "FUNCTIONAL_OPERATION_VERIFIED",
+  "DEFERRED",
+  "UNKNOWN"
+ ],
+ "joint_conditions_required": [
+  "qualified_personnel",
+  "compatible_replacement_components",
+  "required_maintenance_consumables",
+  "appropriate_tools_and_equipment",
+  "required_operating_access",
+  "sufficient_energy_and_time",
+  "successful_verification"
+ ],
+ "rules": [
+  "completion_status FUNCTIONAL_OPERATION_VERIFIED requires every joint condition to be SATISFIED within compatible intervals; the validator enforces this.",
+  "A contract, purchase order or expenditure is not a completion stage.",
+  "This is a logical representation, not a quantitative maintenance model.",
+  "BAEA-003-R1 R06: each joint condition carries status, interval {start, end}, geographic_boundary, functional_boundary and evidence. SATISFIED needs all four. joint_compatibility JOINTLY_COMPATIBLE needs all seven SATISFIED with overlapping intervals and boundaries equal to the record's aggregate_geographic_boundary and functional_requirement. FUNCTIONAL_OPERATION_VERIFIED needs JOINTLY_COMPATIBLE and verification_outcome VERIFIED_WITHIN_SCOPE. The seven required conditions come from contracts/BAEA-003_VALIDATION_CONTRACT_v1.json, not from this file."
+ ],
+ "records": [
+  {
+   "record_id": "SC-001",
+   "industrial_category": "Petroleum refining",
+   "functional_requirement": "Scheduled refinery turnarounds",
+   "aggregate_geographic_boundary": "Global",
+   "operating_status": "OPERATING (turnaround deferred)",
+   "measurement_interval": "2026 (deferrals announced through 2026-11-16)",
+   "historical_calibration_interval": "n.a.",
+   "last_verified_conditions": "Argus 2026-11-16",
+   "physical_requirements": "UNKNOWN",
+   "functional_compatibility": "UNKNOWN",
+   "availability_status": "n.a.",
+   "completion_status": "DEFERRED",
+   "revalidation_conditions": "Turnaround performed and verified in 2027",
+   "forecast_representation": "EXPLICIT_QUALITATIVE: EIA names deferred refinery maintenance as a product-market factor (FA-005, RC-004); no quantity",
+   "evidence_basis": "REPORTED_BY_INDUSTRY_SOURCES",
+   "measurement_validity": "About 1.5 million b/d of turnarounds delayed globally, per a refiner's COO citing unnamed consultants",
+   "uncertainty": "Basis of the 1.5 million b/d figure not published",
+   "unknowns": [
+    "U-048"
+   ],
+   "expiry_condition": "Turnaround season 2027",
+   "source_references": [
+    "ARGUS-2026-11-16"
+   ],
+   "dependency_references": [
+    "RC-004",
+    "FA-005",
+    "MA-005"
+   ],
+   "public_detail_level": "AGGREGATE",
+   "joint_conditions": {
+    "qualified_personnel": {
+     "status": "UNKNOWN",
+     "interval": null,
+     "geographic_boundary": null,
+     "functional_boundary": null,
+     "evidence": []
+    },
+    "compatible_replacement_components": {
+     "status": "UNKNOWN",
+     "interval": null,
+     "geographic_boundary": null,
+     "functional_boundary": null,
+     "evidence": []
+    },
+    "required_maintenance_consumables": {
+     "status": "UNKNOWN",
+     "interval": null,
+     "geographic_boundary": null,
+     "functional_boundary": null,
+     "evidence": []
+    },
+    "appropriate_tools_and_equipment": {
+     "status": "UNKNOWN",
+     "interval": null,
+     "geographic_boundary": null,
+     "functional_boundary": null,
+     "evidence": []
+    },
+    "required_operating_access": {
+     "status": "UNKNOWN",
+     "interval": null,
+     "geographic_boundary": null,
+     "functional_boundary": null,
+     "evidence": []
+    },
+    "sufficient_energy_and_time": {
+     "status": "UNKNOWN",
+     "interval": null,
+     "geographic_boundary": null,
+     "functional_boundary": null,
+     "evidence": []
+    },
+    "successful_verification": {
+     "status": "UNKNOWN",
+     "interval": null,
+     "geographic_boundary": null,
+     "functional_boundary": null,
+     "evidence": []
+    }
+   },
+   "note": "Two US refiners moved fourth-quarter 2026 turnarounds to 2027. High utilization (US peak 98% end-August) is continued production, not evidence of equipment integrity (BAEA-003-E §6)",
+   "joint_compatibility": "UNKNOWN",
+   "verification_outcome": "NOT_VERIFIED",
+   "joint_correspondence": {
+    "boundary_correspondence": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "operating_condition_compatibility": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "temporal_overlap": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "joint_functional_compatibility": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "note": "2026-11-30 (BAEA-003-R2 R15, Perplexity Computer): no correspondence operation or evidence is recorded. Boundary labels on this record are not read as establishing or refuting correspondence."
+   }
+  }
+ ],
+ "revision_notes": [
+  {
+   "date": "2026-11-30",
+   "work_order": "BAEA-003-R1",
+   "author": "Perplexity Computer",
+   "note": "joint_conditions changed from status strings to objects; every existing status was UNKNOWN and is kept as status UNKNOWN with null interval and boundaries. Added joint_compatibility UNKNOWN and verification_outcome NOT_VERIFIED. The first rule's phrase 'the validator enforces this' was true only for labels at 8dfed60; interval compatibility is enforced from R1 on."
+  },
+  {
+   "date": "2026-11-30",
+   "work_order": "BAEA-003-R2",
+   "author": "Perplexity Computer",
+   "note": "Added joint_correspondence to SC-001 (R15; all UNRESOLVED). Boundary labels are no longer compared to decide compatibility."
+  }
+ ]
+}

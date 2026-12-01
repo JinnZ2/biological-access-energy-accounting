@@ -26,6 +26,7 @@ These are blank by design. Filling them in is the originator's decision, not a d
 | O-6 | How E01–E08 (proposal) map onto Layers A–G (work order) | The two decompositions do not yet correspond | Undeclared |
 | O-7 | Whether and how S12 operational records will be supplied | U-007 | Undeclared |
 | O-8 | Acceptance criteria for a measurement to be graded VALID | §12 status fields | Undeclared |
+| O-10 | Where detailed dependency and vulnerability work is kept, given this repository is public (BAEA-003 §13 asks for it to be isolated) | Until decided, only aggregate public-source material is recorded anywhere in this repository | Undeclared |
 
 ## Fixed rules carried from the sources
 
@@ -48,3 +49,19 @@ A change to this file after acceptance needs a dated entry in `revisions/METHOD_
   - Money is evidence category B and is never a physical denominator.
 - 2026-11-30 (Perplexity Computer): Added O-9, how to classify a conversion that is numerically exact but is used as an accounting convention. Example: EIA counts wind, solar, hydro and geothermal electricity as primary energy at 3,412 Btu/kWh (T-006). ChatGPT's three types (exact, empirical, model-derived) do not separate the two layers. T-006 stays UNRESOLVED until the originator decides whether to add a convention type or handle it some other way.
 - 2026-11-30 (Perplexity Computer, recording the originator's Decision O-9, `decisions/O-9_2026-11-30.md`): O-9 is decided. There are four transformation classes, T01 exact, T02 empirical, T03 model-derived and T04 convention. The constant and its application are classified separately. Added fixed rule: exact arithmetic does not confer physical validity on an accounting convention.
+- 2026-11-30 (Perplexity Computer, from work order BAEA-003, `outside-input/2026-11-30-gpt-work-order-BAEA-003/`): Added the case study `case_studies/petroleum_forecast_2027/` with its own preregistration of FSA01–FSA10 (all NOT_EXECUTED). Added O-10. Added fixed rules:
+  - No probability without a documented statistical basis; the validator rejects probability fields in case-study registers.
+  - Case-study registers record aggregate conditions only.
+  - Freight rates and insurance costs are not physical transport measurements.
+- 2026-11-30 (Perplexity Computer, from work orders BAEA-003-A, -B, -C and -E, MC-006 and MC-007): Added fixed rules:
+  - A publication date is not a measurement interval (BAEA-003-A).
+  - Claimed events and confirmed events are recorded separately.
+  - Allocation of petroleum to uses lives in one register (`PETROLEUM_UTILIZATION_REGISTER.json`) for both BAEA-003-B and -C.
+  - A service is not FUNCTIONAL_OPERATION_VERIFIED unless every joint condition is SATISFIED; the validator enforces this (BAEA-003-E §5).
+  - Contracts, purchase orders and continued production are not evidence of completed maintenance.
+  BAEA-003-D has not been received and none of its requirements are applied.
+- 2026-11-30 (Perplexity Computer, work order BAEA-003-D, MC-008): Added fixed rules:
+  - Functional availability requires all five correspondences (resource, transformation, geographic, temporal, functional) to be SATISFIED; the validator enforces this.
+  - Order books and expenditure are not completed capacity.
+  - An announced closure does not establish DECOMMISSIONED or DISMANTLED, and no report of interruption does not establish OPERATIONAL.
+  The earlier note that BAEA-003-D was not received describes the state at that time.

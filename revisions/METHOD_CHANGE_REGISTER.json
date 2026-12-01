@@ -6,7 +6,7 @@
    "source": "outside-input/2026-11-30-gpt-clarification-BAEA-002/BAEA-002.txt",
    "accepted_by": "project originator (status line of BAEA-002, relayed in session)",
    "implemented_by": "Perplexity Computer",
-   "summary": "Measurement invariance as a denominator requirement; evidence categories A/B/C; many-to-many channel\u2013layer correspondence; measurement regime register; MI01\u2013MI13 preregistered.",
+   "summary": "Measurement invariance as a denominator requirement; evidence categories A/B/C; many-to-many channel–layer correspondence; measurement regime register; MI01–MI13 preregistered.",
    "files_added": [
     "registers/ENERGY_CHANNEL_LAYER_CORRESPONDENCE_REGISTER.json",
     "registers/MEASUREMENT_REGIME_REGISTER.json",
@@ -16,14 +16,14 @@
    "files_changed": [
     "registers/SOURCE_REGISTER.json (evidence_categories added; no source removed)",
     "registers/DENOMINATOR_REGISTER.json (acceptance section added; pairs unchanged)",
-    "registers/UNKNOWN_REGISTER.json (U-017\u2013U-020 added; U-001\u2013U-016 unchanged)",
+    "registers/UNKNOWN_REGISTER.json (U-017–U-020 added; U-001–U-016 unchanged)",
     "scripts/validate_registers.py",
     "PREREGISTRATION.md (dated note; earlier text unchanged)"
    ],
    "prior_structures_preserved": [
-    "EC-v1 (proposal \u00a75)",
+    "EC-v1 (proposal §5)",
     "L5-v1 (ChatGPT notes)",
-    "L7-v1 (BAEA-001 \u00a74)"
+    "L7-v1 (BAEA-001 §4)"
    ]
   },
   {
@@ -69,6 +69,144 @@
     "registers/UNKNOWN_REGISTER.json",
     "scripts/validate_registers.py",
     "tests/test_validator_catches_zero.py",
+    "READING_NOTES.md"
+   ]
+  },
+  {
+   "change_id": "MC-005",
+   "date": "2026-11-30",
+   "source": "outside-input/2026-11-30-gpt-work-order-BAEA-003/",
+   "accepted_by": "forwarded by the project originator without further text; implemented as work order BAEA-003 phase 1",
+   "implemented_by": "Perplexity Computer",
+   "summary": "Adds case_studies/petroleum_forecast_2027 (EIA STEO November 2026). Adds U-022 to U-031 and candidate edges G-014 to G-020 to the existing registers instead of new case-study copies. Validator now checks case-study registers: no probability fields, no numeric 0, AGGREGATE public detail, declared vocabularies, dangling G-/U-/case-study references. Adds open decision O-10.",
+   "files_changed": [
+    "case_studies/petroleum_forecast_2027/",
+    "registers/UNKNOWN_REGISTER.json",
+    "registers/ENERGY_DEPENDENCY_REGISTER.json",
+    "scripts/validate_registers.py",
+    "tests/test_case_study_validator.py",
+    ".github/workflows/checks.yml",
+    "PREREGISTRATION.md",
+    "READING_NOTES.md",
+    "reports/DISCOVERY_REPORT_BAEA-003_2026-11-30.md"
+   ]
+  },
+  {
+   "change_id": "MC-006",
+   "date": "2026-11-30",
+   "source": "outside-input/2026-11-30-gpt-work-order-BAEA-003-A/, -B/, -C/",
+   "accepted_by": "forwarded by the project originator as work orders BAEA-003-A, BAEA-003-B and BAEA-003-C",
+   "implemented_by": "Perplexity Computer",
+   "summary": "Adds temporal provenance, condition change, assumption revalidation, petroleum utilization (also serving as the proposed chemical allocation register), specialized polymer, rare earth transformation and chemical intermediate registers to case_studies/petroleum_forecast_2027. RECONSTRUCTION_ENERGY_REGISTER and CHEMICAL_ALLOCATION_REGISTER are not created as separate files; their content is held in PETROLEUM_UTILIZATION_REGISTER (see case-study README reconciliation). Adds U-032 to U-043 and candidate edges G-021 to G-025. Adds FSA11 to FSA25 as NOT_EXECUTED. Validator extended to the new ID prefixes and vocabularies.",
+   "files_changed": [
+    "case_studies/petroleum_forecast_2027/",
+    "registers/UNKNOWN_REGISTER.json",
+    "registers/ENERGY_DEPENDENCY_REGISTER.json",
+    "scripts/validate_registers.py",
+    "tests/test_case_study_validator.py",
+    ".github/workflows/checks.yml",
+    "PREREGISTRATION.md",
+    "READING_NOTES.md",
+    "reports/DISCOVERY_REPORT_BAEA-003-ABC_2026-11-30.md",
+    "outside-input/"
+   ]
+  },
+  {
+   "change_id": "MC-007",
+   "date": "2026-11-30",
+   "source": "outside-input/2026-11-30-gpt-work-order-BAEA-003-E/",
+   "accepted_by": "forwarded by the project originator as work order BAEA-003-E",
+   "implemented_by": "Perplexity Computer",
+   "summary": "Adds industrial interruption, specialty maintenance, replacement component, service completion and maintenance accumulation registers. Maintenance product categories already held in the polymer or chemical registers point to those records. Adds U-044 to U-051 and candidate edges G-026 to G-029. Adds FSA33 to FSA39 as NOT_EXECUTED. FSA26 to FSA32 and BAEA-003-D requirements are not applied because BAEA-003-D has not been received. Validator enforces the joint-condition rule for service completion and the interruption vocabularies.",
+   "files_changed": [
+    "case_studies/petroleum_forecast_2027/",
+    "registers/UNKNOWN_REGISTER.json",
+    "registers/ENERGY_DEPENDENCY_REGISTER.json",
+    "scripts/validate_registers.py",
+    "tests/test_case_study_validator.py",
+    "outside-input/2026-11-30-gpt-work-order-BAEA-003-E/"
+   ]
+  },
+  {
+   "change_id": "MC-008",
+   "date": "2026-11-30",
+   "source": "outside-input/2026-11-30-gpt-work-order-BAEA-003-D/",
+   "accepted_by": "forwarded by the project originator as work order BAEA-003-D",
+   "implemented_by": "Perplexity Computer",
+   "summary": "BAEA-003-D received after BAEA-003-E had been implemented. Adds SPATIOTEMPORAL_CAPABILITY_REGISTER (ST-001..016) with five separate correspondences and a rule that functional availability needs all five SATISFIED, and METALLURGICAL_TRANSFORMATION_REGISTER (MT-001..012). Adds capacity_status (D §5 vocabulary) to the BAEA-003-E interruption register with a dated revision note, plus II-017..II-019, instead of a separate INDUSTRIAL_CAPACITY_STATUS_REGISTER. Adds U-052..U-060, G-030..G-034 and FSA26..FSA32 as NOT_EXECUTED.",
+   "files_changed": [
+    "case_studies/petroleum_forecast_2027/",
+    "registers/UNKNOWN_REGISTER.json",
+    "registers/ENERGY_DEPENDENCY_REGISTER.json",
+    "scripts/validate_registers.py",
+    "tests/test_case_study_validator.py",
+    "outside-input/2026-11-30-gpt-work-order-BAEA-003-D/"
+   ]
+  },
+  {
+   "change_id": "MC-009",
+   "date": "2026-11-30",
+   "source": "outside-input/2026-11-30-gpt-corrective-work-order-BAEA-003-R1/",
+   "accepted_by": "forwarded by the project originator as corrective work order BAEA-003-R1",
+   "implemented_by": "Perplexity Computer",
+   "summary": "Corrective pass on PR #3 (reviewed head 8dfed60). Validation requirements move out of the registers into an independently versioned contract, contracts/BAEA-003_VALIDATION_CONTRACT_v1.json (1.0.0). Validator: zero semantics via quantity_status instead of rejecting every 0; duplicate and conflicting declarations; namespaces; typed and source reference resolution, including case-study ids cited from top-level registers; required registers, fields and vocabularies; TP semantic checks replace the date-equality rule; SC-001 joint compatibility (intervals overlap, boundaries match, evidence) and verification_outcome; ST ESTABLISHED needs evidence, intervals and operating conditions; web-source provenance fields; manifest checksums; R13 boundary fields on U-022 to U-060. Extraction: shared stdlib checks (12 distinct months, partial periods kept apart, duplicate rows recorded or rejected, units, non-finite values); openpyxl pinned; CI split into stdlib validation and pinned extraction jobs; derived checksums and build environment recorded. Registers: seven duplicate web-source declarations removed in favour of pointers; web sources classified; ST historical_capacity_basis added. Annual values unchanged. Experiments FSA11 to FSA39 remain NOT_EXECUTED; BAEA-003-F remains PENDING.",
+   "files_changed": [
+    "contracts/",
+    "scripts/validate_registers.py",
+    "tests/",
+    "requirements-extract.txt",
+    ".github/workflows/checks.yml",
+    "registers/UNKNOWN_REGISTER.json",
+    "revisions/METHOD_CHANGE_REGISTER.json",
+    "case_studies/petroleum_forecast_2027/",
+    "outside-input/2026-11-30-gpt-corrective-work-order-BAEA-003-R1/",
+    "outside-input/2026-11-30-gpt-work-order-BAEA-003-F/PROVENANCE.md",
+    "reports/CORRECTIVE_REVIEW_BAEA-003-R1_2026-11-30.md",
+    "README.md",
+    "READING_NOTES.md"
+   ]
+  },
+  {
+   "change_id": "MC-010",
+   "date": "2026-11-30",
+   "source": "outside-input/2026-11-30-gpt-corrective-work-order-BAEA-003-R2/",
+   "accepted_by": "forwarded by the project originator as corrective work order BAEA-003-R2",
+   "implemented_by": "Perplexity Computer",
+   "summary": "Second corrective pass on PR #3 (reviewed commit 482a87e). R15: joint correspondence (presence, boundary correspondence, operating-condition compatibility, temporal overlap, joint functional compatibility) replaces label equality; ESTABLISHED and JOINTLY_COMPATIBLE need operations or independently verified evidence. R16: evidence records (source_ref, accessibility, locator, supported_claim, applicable_boundary, correspondence, verification) replace bare ids; capacity status carries its own evidence and verification state; CHECKED_BY_IMPLEMENTER is not independent. R17: structured vs mixed-prose reference fields; malformed, wrongly typed, empty, dangling and wrong-class references fail; comma-joined strings are resolved; three type-contract mismatches found in real data are submitted for review. R18: every repeated series code is recorded with locators and metadata and classified VERIFIED_DUPLICATE, NUMERICALLY_IDENTICAL_METADATA_UNRESOLVED or CONFLICTING; a selected code must be VERIFIED_DUPLICATE. R19: contracts/UNKNOWN_BOUND_SEMANTICS_v1.json distinguishes zero, nonzero and null bound statuses; existing records unchanged. Contract v2 derived from frozen v1; register migration additions only; OPEC appendix preserved; EnterpriseAM pair linked, not merged; R12 framing corrected. 45 fixtures run against baseline and corrected code. FSA11 to FSA39 remain NOT_EXECUTED; BAEA-003-F remains PENDING. Status HOLD MERGE — submitted for independent review.",
+   "files_changed": [
+    "contracts/",
+    "scripts/validate_registers.py",
+    "scripts/run_fixture_matrix.py",
+    "tests/",
+    ".github/workflows/checks.yml",
+    "revisions/METHOD_CHANGE_REGISTER.json",
+    "case_studies/petroleum_forecast_2027/",
+    "outside-input/2026-11-30-gpt-corrective-work-order-BAEA-003-R2/",
+    "reports/REVIEW_PACKAGE_BAEA-003-R2/",
+    "README.md",
+    "READING_NOTES.md"
+   ]
+  },
+  {
+   "change_id": "MC-011",
+   "date": "2026-11-30",
+   "source": "outside-input/2026-11-30-gpt-corrective-work-order-BAEA-003-R3/",
+   "accepted_by": "forwarded by the project originator as corrective work order BAEA-003-R3; the corrective pass was authorized by the originator in the Perplexity conversation on 2026-11-30",
+   "implemented_by": "Perplexity Computer",
+   "summary": "Third corrective pass on PR #3 (reviewed commit 59238d5). R20, verified before implementation: VERIFIED_DUPLICATE claimed more than was compared. Repeated series are now compared on the formatting property each sheet's own note names as the historical/forecast marker, and labelled IDENTICAL_WITHIN_COMPARISON_SCOPE, NUMERICALLY_IDENTICAL_FORMATTING_NOT_COMPARED or NUMERICALLY_IDENTICAL_DECLARED_MARKER_CONFLICT; other formatting differences are recorded and decide nothing. The R1 docstring claim that shading covers none of 2027 is corrected by dated notes. R21: INDEPENDENTLY_VERIFIED needs a verification event whose declared relationship dimensions meet the independence rule; names are never read; declarations are not audited; the event register is empty because no independent verification has been recorded. R22: the 16 checklist items keep their original status text and gain status events, an effective status, components and outstanding requirements; OPEC is PARTIALLY_ACQUIRED, and the Handbook, Regression equations, IEA and Historical revisions items were also found inconsistent and restructured. Contract v3 derived from frozen v2. 90 fixtures (R3 against 59238d5; R2 re-run as written and event-backed), 0 mismatches. FSA11 to FSA39 remain NOT_EXECUTED; BAEA-003-F remains PENDING. Status HOLD MERGE — corrective pass submitted; independent review incomplete.",
+   "files_changed": [
+    "contracts/",
+    "scripts/validate_registers.py",
+    "scripts/run_fixture_matrix_r3.py",
+    "tests/",
+    ".github/workflows/checks.yml",
+    "registers/VERIFICATION_EVENT_REGISTER.json",
+    "revisions/METHOD_CHANGE_REGISTER.json",
+    "case_studies/petroleum_forecast_2027/",
+    "outside-input/2026-11-30-gpt-corrective-work-order-BAEA-003-R3/",
+    "reports/REVIEW_PACKAGE_BAEA-003-R3/",
+    "reports/REVIEW_PACKAGE_BAEA-003-R2/README.md",
+    "README.md",
     "READING_NOTES.md"
    ]
   }

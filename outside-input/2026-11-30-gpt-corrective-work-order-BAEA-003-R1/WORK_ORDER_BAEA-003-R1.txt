@@ -1,0 +1,299 @@
+Corrective Work Order — BAEA-003-R1
+
+Repository: JinnZ2/biological-access-energy-accounting
+Pull request: #3
+Reviewed head: 8dfed608856bdd31336bc789357a9e0863c920f6
+Scope: BAEA-003 through BAEA-003-E
+Disposition: HOLD MERGE — corrective review required
+BAEA-003-F: PENDING
+
+1. Objective
+
+Correct implementation defects, reconcile existing registers, strengthen measurement integrity and establish a reviewable baseline before merging PR #3.
+
+This work order does not authorize implementation of F, execution of preregistered experiments, or automatic merging.
+
+Preserve all original work orders, evidence, provenance and historical records.
+
+2. Confirmed implementation defects
+
+R01 — Numeric zero and unknown conflation
+
+The validator currently rejects every numeric zero in case-study registers.
+
+Correct this behavior.
+
+Distinguish:
+
+* Measured zero.
+* Derived zero.
+* Estimated zero.
+* Unknown.
+* Unmeasured.
+* Not applicable.
+* Below detection floor.
+
+A legitimate zero must remain representable. An unknown must never be silently converted into zero.
+
+R02 — Self-defining correspondence requirements
+
+The validator obtains mandatory correspondence requirements from the register being validated.
+
+Establish an independently versioned validation contract requiring all five BAEA-003-D correspondences:
+
+* Resource.
+* Transformation.
+* Geographic.
+* Temporal.
+* Functional.
+
+Removing or modifying the register’s requirement list must not weaken validation.
+
+Apply the same principle to mandatory service-completion conditions and controlled vocabularies.
+
+R03 — Temporal provenance
+
+The validator currently rejects physical measurement intervals that equal publication dates.
+
+This is not a valid general test of provenance.
+
+Measurement and publication dates can legitimately coincide. Their meanings and evidentiary origins must remain independently established.
+
+Replace date-equality rejection with provenance and semantic validation.
+
+Preserve physical measurement interval, publication date, calibration interval, last verified conditions and expiry conditions separately.
+
+R04 — Identifier integrity
+
+The validator collects identifiers into sets without explicitly detecting duplicate declarations.
+
+Implement:
+
+* Duplicate declaration detection.
+* Identifier namespace validation.
+* Typed cross-reference resolution.
+* Missing required identifier detection.
+* Conflicting record detection.
+
+Distinguish repeated references from repeated declarations.
+
+Audit all namespaces introduced by A through E, including ST and SC.
+
+R05 — Evidence versus structural validity
+
+A structurally valid record is not necessarily a physically verified record.
+
+Maintain independent states for:
+
+* Schema validity.
+* Evidence basis.
+* Measurement validity.
+* Functional correspondence.
+* Verification outcome.
+
+A SATISFIED label must not independently establish physical availability.
+
+Require traceable supporting evidence and applicable operating conditions before accepting an established physical capability.
+
+R06 — Joint temporal compatibility
+
+The service-completion register specifies seven mandatory conditions that must be satisfied within compatible intervals.
+
+The validator currently checks status labels without establishing interval compatibility.
+
+Correct this discrepancy.
+
+Simultaneously satisfied conditions must have compatible temporal, geographic and functional boundaries.
+
+Where compatibility cannot be established, retain UNKNOWN or an appropriately scoped conditional state.
+
+Do not treat individually available resources as jointly available without supporting evidence.
+
+R07 — Annual aggregation completeness
+
+Both annual extraction implementations lack explicit validation that all twelve distinct calendar months are present.
+
+Before producing an annual value, verify:
+
+* Exactly twelve distinct months.
+* Correct calendar year.
+* No duplicated months.
+* No missing months.
+* Valid numeric inputs.
+* Correct day weighting, including leap years.
+
+Incomplete annual coverage must not be represented as a complete annual average.
+
+Preserve partial-period observations separately.
+
+R08 — Extraction integrity
+
+Audit both STEO extraction scripts for:
+
+* Missing expected series.
+* Duplicate series identifiers.
+* Unexpected worksheet structure.
+* Nonfinite numeric values.
+* Incorrect units.
+* Missing or duplicated dates.
+* Silent selection of the first duplicate row.
+* Historical versus estimated versus forecast values.
+
+Do not infer a physical measurement date from the latest published value.
+
+Retain source vintage and revision history.
+
+R09 — Reproducibility
+
+The CI workflow installs openpyxl without a pinned version.
+
+Declare and pin extraction dependencies. Separate optional source-extraction tooling from the standard-library-only validation and experimental runtime.
+
+Record Python version, dependency versions, source checksums and derived-output checksums.
+
+No runtime network dependency is permitted for validation or experimental execution.
+
+3. Additional reconciliation audit
+
+The following are review obligations, not assertions that every listed defect is present.
+
+R10 — Required structure
+
+Verify that missing registers, empty mandatory record collections, missing vocabulary definitions and missing required fields cannot silently pass validation for an implemented work order.
+
+Preserve compatibility with earlier baselines where case-study registers were not required.
+
+R11 — Evidence provenance
+
+Audit all source references against the source manifest and relevant registers.
+
+Distinguish:
+
+* Preserved original evidence.
+* Independently reproducible extraction.
+* Published estimates.
+* Secondary reporting.
+* Unpreserved web sources.
+* Unverified claims.
+
+Do not treat retrieval dates as physical observation dates.
+
+Record unresolved source conflicts without averaging incompatible measurements.
+
+R12 — Register correspondence
+
+Reconcile A through E without duplicating physical measurements or collapsing distinct relationships.
+
+Preserve distinctions between:
+
+* Interruption events and physical capacity states.
+* Historical and currently verified capacity.
+* Construction commitments and operational capability.
+* Monetary production values and physical manufacturing capability.
+* Material availability and transformation compatibility.
+* Contractor availability and verified service completion.
+* Production continuity and maintenance integrity.
+* Demand suppression and physical recovery.
+
+R13 — Unknown preservation
+
+Review every unknown introduced through A–E.
+
+Each unknown should identify its missing observation, applicable boundary and revalidation conditions where established.
+
+Absence of published evidence is not evidence of physical absence.
+
+Do not fabricate measurements to complete registers.
+
+R14 — Provenance attribution
+
+Retain the original GPT-generated work orders verbatim.
+
+Distinguish user-originated observations, GPT formulations, Perplexity implementation decisions and independently sourced evidence.
+
+D §13 and F §19 attribution remains subject to confirmation by the original contributor.
+
+Do not silently resolve attribution uncertainty.
+
+4. Required regression tests
+
+Add isolated synthetic known-answer and negative tests covering:
+
+* Valid measured zero.
+* Invalid unknown-to-zero conversion.
+* Duplicate identifier declarations.
+* Missing mandatory registers.
+* Missing mandatory fields.
+* Removal of a required correspondence.
+* Removal of a required service condition.
+* Legitimately coincident measurement and publication dates.
+* Unsupported verification status.
+* Incompatible service-condition intervals.
+* Incomplete calendar years.
+* Duplicate calendar months.
+* Leap-year aggregation.
+* Missing expected source series.
+* Duplicate source-series identifiers.
+* Nonfinite numeric values.
+* Dangling or incorrectly typed references.
+
+Test both acceptance and rejection behavior.
+
+Tests must not require real-world facility-level dependency information.
+
+5. Experimental isolation
+
+Maintain FSA11–FSA39 as NOT_EXECUTED.
+
+Software validation, known-answer tests, experimental execution and physical verification are separate activities.
+
+Passing CI does not establish forecast validity, recovery feasibility or industrial availability.
+
+Public outputs remain aggregate. Detailed experimental fixtures remain synthetic and isolated.
+
+6. Preserve F boundary
+
+BAEA-003-F remains PENDING until the corrected A–E baseline is independently reviewed and merged.
+
+Preserve the existing F reconciliation notes, including namespace collisions, overlapping registers and historical data requirements.
+
+Do not introduce the separate fallback, reconstructive capability or regenerative mentorship research project into this PR.
+
+7. Required completion report
+
+Return:
+
+1. Corrective commit SHA.
+2. File-by-file change manifest.
+3. R01–R14 disposition table.
+4. Confirmed defects corrected.
+5. Additional defects discovered.
+6. Unresolved measurement and provenance gaps.
+7. Regression test results.
+8. CI results.
+9. Confirmation of original evidence preservation.
+10. Confirmation that F remains pending and experiments remain unexecuted.
+
+For every obligation, report CORRECTED, VERIFIED, PARTIAL, UNRESOLVED or NOT_APPLICABLE with supporting evidence.
+
+8. Merge acceptance boundary
+
+Do not merge automatically.
+
+Submit the corrected commit for independent review.
+
+Merge readiness requires verified correction of implementation defects, preservation of original evidence, successful regression testing, reconciliation of mandatory registers and explicit documentation of unresolved measurement gaps.
+
+Unknown physical quantities do not independently prevent a methodological baseline from being merged, provided they remain correctly represented and are not converted into unsupported conclusions.
+
+9. Review provenance and limitations
+
+This work order derives from GPT-6.2 inspection of PR #3 metadata, validator changes, extraction scripts, selected registers and test implementations.
+
+The reviewer has not independently executed the test suite, inspected every changed file or verified every external source.
+
+R01–R09 address identified implementation defects or reproducibility concerns. R10–R14 extend the reconciliation audit and must not be represented as confirmed defects without inspection.
+
+No repository changes or merge authorization have been issued.
+
+End of corrective work order.

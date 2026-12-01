@@ -1,0 +1,241 @@
+BAEA-003-B — Specialized Materials, Petroleum Utilization and Industrial Recovery Accounting
+
+Repository: JinnZ2/biological-access-energy-accounting
+Assigned research instrument: Perplexity
+Date: November 30, 2026
+Parent work orders: BAEA-003 and BAEA-003-A
+Status: Supplemental research directive
+
+1. Research objective
+
+Investigate whether projected petroleum production and consumption recovery is physically consistent with the availability of specialized industrial materials, manufacturing capacity and the energy required to restore and maintain industrial operations.
+
+Three additional measurement obligations are established:
+
+1. Specialized plastics and polymer manufacturing.
+2. Separated and refined rare-earth materials and associated component manufacturing.
+3. Petroleum utilization accounting, distinguishing ordinary consumption from industrial maintenance, reconstruction and inventory replenishment.
+
+Do not assume that increased availability of primary resources establishes increased availability of finished industrial materials.
+
+2. Petroleum utilization accounting
+
+Determine where the EIA, IEA and OPEC project additional petroleum consumption to occur during 2027.
+
+Extract independently:
+
+* Geographic distribution.
+* Industrial sector distribution.
+* Petroleum product distribution.
+* Feedstock consumption.
+* Transportation fuel consumption.
+* Electricity generation.
+* Agricultural consumption.
+* Industrial process energy.
+* Maintenance and repair.
+* Infrastructure reconstruction.
+* Commercial inventory replenishment.
+* Strategic reserve replenishment.
+
+Distinguish consumption from inventory accumulation.
+
+Investigate the previously identified IEA projection that approximately 80% of its anticipated demand recovery originates from petrochemical feedstocks.
+
+Independently verify this figure, its denominator, applicable interval and underlying assumptions.
+
+Do not transfer the IEA’s consumption distribution into EIA or OPEC forecasts without establishing correspondence.
+
+3. Specialized plastics and polymers
+
+Investigate aggregate production capacity, material availability and manufacturing continuity for:
+
+* Engineering thermoplastics.
+* Fluoropolymers.
+* High-temperature polymers.
+* Industrial elastomers.
+* Chemical-resistant polymers.
+* Electrical insulation materials.
+* Industrial seal materials.
+* Composite materials.
+* Specialty coatings.
+* High-performance adhesives.
+
+Distinguish primary petrochemical feedstocks from intermediate chemicals, finished polymers and qualified industrial components.
+
+For each material category, investigate:
+
+* Feedstock requirements.
+* Chemical precursor availability.
+* Manufacturing energy requirements.
+* Water requirements.
+* Catalyst requirements.
+* Operational manufacturing capacity.
+* Inventory conditions.
+* Manufacturing and delivery intervals.
+* Material substitution constraints.
+* Qualification and certification requirements.
+* Documented changes in operating conditions.
+
+Do not assume that increased ethane, LPG or naphtha availability establishes increased specialized polymer production.
+
+4. Rare-earth processing and associated materials
+
+Distinguish the following physical transformation stages:
+
+* Mineral extraction.
+* Concentration.
+* Chemical processing.
+* Element separation.
+* Oxide production.
+* Metal refining.
+* Alloy production.
+* Functional material manufacturing.
+* Finished component manufacturing.
+
+Investigate energy, chemical, water, transportation and manufacturing requirements at each stage.
+
+Preserve distinctions between individual rare-earth elements and other critical materials. Do not classify all specialty metals or electronic materials as rare earths.
+
+Investigate aggregate material availability for industrial electronics, instrumentation, motors, electrical systems and control equipment.
+
+Determine whether projected industrial recovery incorporates the availability of qualified finished components rather than merely extracted mineral quantities.
+
+5. Recursive energy and material accounting
+
+Investigate the reciprocal physical dependencies between petroleum production and specialized industrial manufacturing.
+
+Petroleum operations contribute energy and feedstocks to manufacturing processes.
+
+Manufacturing processes contribute materials and equipment to petroleum operations.
+
+Neither relationship independently establishes that both processes can recover concurrently.
+
+For each investigated relationship, record:
+
+* Physical input requirements.
+* Physical output quantities.
+* Transformation losses.
+* Energy consumption.
+* Material inventories.
+* Manufacturing intervals.
+* Transportation intervals.
+* Substitution conditions.
+* Measurement uncertainty.
+
+Link these records to the existing Energy Dependency and Boundary Register.
+
+Apply E01–E08 energy channel correspondences where supported, preserving multiple functional relationships without double counting physical energy quantities.
+
+6. Recovery demand separation
+
+Investigate whether petroleum consumption forecasts explicitly distinguish:
+
+* Continuing ordinary consumption.
+* Deferred maintenance.
+* Replacement of degraded equipment.
+* Replacement of damaged equipment.
+* Restoration of manufacturing capacity.
+* Restoration of transportation capacity.
+* Replenishment of depleted material inventories.
+* Reconstruction-related industrial activity.
+
+Where these categories overlap, establish accounting boundaries and allocation rules.
+
+Do not assume reconstruction demand is absent simply because it is not independently identified in published forecast tables.
+
+Register its treatment as UNKNOWN until independently established.
+
+7. Suppressed demand versus physical requirements
+
+Investigate whether reductions in petroleum consumption originate from:
+
+* Improved physical efficiency.
+* Reduced functional requirements.
+* Material substitution.
+* Industrial contraction.
+* Manufacturing interruptions.
+* Transportation constraints.
+* Reduced economic access.
+* Deferred maintenance or replacement.
+
+These mechanisms may produce similar aggregate consumption measurements while representing substantially different physical operating conditions.
+
+A projected market surplus does not independently establish that physical requirements are being met.
+
+8. Temporal data hygiene
+
+Apply all requirements established in BAEA-003-A.
+
+Every consequential measurement must declare its measurement interval, calibration interval, last verified operating conditions and condition-dependent revalidation requirements.
+
+Investigate whether historical relationships between petroleum availability and industrial production remain applicable following documented changes in manufacturing, transportation and geopolitical conditions.
+
+Do not substitute recent publication dates for recent physical observations.
+
+9. Supplemental experimental sequence
+
+FSA15 — Feedstock-to-component correspondence
+
+Use synthetic known-answer conditions to distinguish increased primary feedstock availability from increased finished component availability.
+
+FSA16 — Mineral-to-functional-material correspondence
+
+Hold mineral extraction constant while varying separation, refining and manufacturing capacity.
+
+Determine whether the accounting method preserves the resulting differences in functional material availability.
+
+FSA17 — Reconstruction demand separation
+
+Construct synthetic conditions with identical aggregate petroleum consumption but different allocations between ordinary operations and industrial recovery.
+
+Determine whether the accounting method distinguishes their physical consequences.
+
+FSA18 — Concurrent material recovery
+
+Investigate synthetic industrial recovery processes that require overlapping energy, chemical and material resources.
+
+Measure whether independently achievable recovery schedules remain jointly achievable.
+
+FSA19 — Suppressed consumption test
+
+Reduce economically expressed consumption while holding physical requirements constant.
+
+Determine whether the accounting method distinguishes reduced consumption from satisfied physical requirements.
+
+All experiments remain proposed and unexecuted.
+
+10. Required deliverables
+
+Proposed supplemental records:
+
+* SPECIALIZED_POLYMER_REGISTER.json
+* RARE_EARTH_TRANSFORMATION_REGISTER.json
+* PETROLEUM_UTILIZATION_REGISTER.json
+* RECONSTRUCTION_ENERGY_REGISTER.json
+* MATERIAL_RECOVERY_CORRESPONDENCE.md
+
+Reconcile these proposed structures against existing repository records before implementation.
+
+Preserve original evidence, independent measurement boundaries and unresolved differences.
+
+Keep detailed infrastructure dependency investigations isolated. Public-facing outputs should emphasize aggregate industrial continuity, measurement methodology and stability-supporting conditions.
+
+11. Provenance and limitations
+
+The project originator identified specialized plastics, polymers, refined rare-earth materials and petroleum utilization as additional investigation requirements.
+
+GPT-6.2 contributed the proposed measurement categories, transformation boundaries, experimental designs and register structures.
+
+The actual current manufacturing capacities, inventories, energy requirements and their treatment within the petroleum forecasting models have not yet been independently established.
+
+No finding of forecast omission or physical recovery infeasibility has been established.
+
+12. Governing research principle
+
+Availability at one stage of a physical transformation does not establish availability at subsequent stages.
+
+The investigation must preserve the energy, materials, time and operating conditions required to complete each transformation.
+
+Its purpose is to identify measurable conditions that contribute to industrial continuity and recovery, without imposing a predetermined conclusion concerning the projected 2027 petroleum surplus.
+
+End of supplemental work order.

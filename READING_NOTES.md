@@ -81,3 +81,68 @@ Recorded by Perplexity Computer. ChatGPT's statements are checked in that folder
 - V-003 previously named only the PDF. It now requires a PDF-versus-HTML comparison and lists three possible outcomes, none assumed.
 - ChatGPT says U01/U02 were its proposed identifiers. The O-9 text does not say who proposed them; this is recorded as ChatGPT's claim only.
 - ChatGPT states it reviewed screenshots only and did not verify the three underlying sources. Its agreement is not verification of V-001 to V-003.
+
+## 2026-11-30 — Work order BAEA-003, petroleum forecast audit (`outside-input/2026-11-30-gpt-work-order-BAEA-003/`)
+
+Recorded by Perplexity Computer.
+- The Table 3a world balance closes exactly, so the projected 2027 surplus is defined by the identity, not measured. 69% of it is in "Other inventory draws and balance", which has no published definition (U-024).
+- Annual values are day-weighted. A reconstruction using simple means would disagree with the table in the second decimal; this would look like a data error when it is an aggregation choice.
+- The November report publishes forecast shut-ins (Table 1) while its p.20 note and the 2023 supply documentation say EIA does not forecast disruptions. Whether these are different categories is U-022, not a finding of inconsistency.
+- The 2020 price documentation says no reliable measure of global inventories is available. The 2027 build is mostly outside the measured inventory rows.
+- Not found in retrieved documents: calibration windows, coefficients, add-factor values. Recorded as NOT_FOUND, not as absent.
+
+## 2026-11-30: BAEA-003-A, -B, -C, -E pass (Perplexity Computer)
+
+- Monthly country values can be revised by more than the month-to-month change they report (Saudi September crude, 8.1 to 8.5).
+- Most industrial interruptions found are suspensions. A stop is not a loss of capability; one zinc site stopped and restarted within 2024.
+- Evidence on maintenance products exists only upstream, at the base oil. Nothing meeting the evidentiary standard was found on finished products by grade or on component lead times. Vendor lead-time posts were found and not used.
+- Emergency provisional licensing changes how lubricant equivalence is certified. That is not evidence that substitutes are equivalent.
+- The work order chain skips from C to E; D was not received.
+
+## 2026-11-30: BAEA-003-D pass (Perplexity Computer)
+
+- Shipbuilding: the available numbers are orders (commitments) and delivered-tonnage shares. Repair capacity has no quantitative estimate even in UNCTAD.
+- Two VLCC order datasets disagree by 53 vessels for 2026. Recorded, not averaged.
+- Machine-tool production is published as money in different currencies and country sets. It says nothing directly about machine capability.
+- SEMI equipment billings are by region of purchase. Producing-region shares for equipment and components were not found.
+- Aluminium restarts are the clearest evidence for D §5. They are happening, but slowly and on named conditions (power contracts, carbon-cost compensation).
+
+## 2026-11-30: corrective work order BAEA-003-R1 (Perplexity Computer)
+
+- R01 to R09 were checked against 8dfed60 before any change (`outside-input/2026-11-30-gpt-corrective-work-order-BAEA-003-R1/REVIEW.md`). All nine held. R05 and R06 described gaps that had not yet let anything false through: no record claimed ESTABLISHED or verified completion.
+- The duplicate-identifier finding was real: seven web sources were declared two or three times.
+- Duplicate rows in the STEO workbooks are real too (four series). They carry identical values, so first-row selection had given the right numbers.
+- The regional extraction docstring was wrong about how the workbooks mark the history/forecast break. Corrected by a dated note in the docstring.
+- The F provenance had checked GPT's claims about the originator against the short version, which is also ChatGPT text. That does not confirm anything the originator said. Dated note added.
+
+## 2026-11-30: corrective work order BAEA-003-R2 (Perplexity Computer)
+
+- R15 to R19 were checked against 482a87e before any change (`outside-input/2026-11-30-gpt-corrective-work-order-BAEA-003-R2/REVIEW.md`). All five held.
+- One partial counterexample: at baseline, an integer in a reference field was rejected, but only by the unrelated numeric-zero check.
+- The R17 check found something in real data that the work order had not named. Comma-joined reference strings had never been resolved at all. Resolving them showed three places where the type contract did not match what the records say. Each is submitted for review and not silently fixed.
+- My own R1 report misread II-007 and II-018 as possibly overlapping plants. They are ammonia and aluminium. The dated correction is in `REGISTER_CORRESPONDENCE_AUDIT.md`.
+- The OPEC primary appendix confirms the secondary figures already recorded (105.72 and 108.28 mb/d). The PDF itself stayed inaccessible (HTTP 403).
+- Exact arithmetic and passing fixtures establish software behaviour only (O-9). They do not establish physical validity.
+
+## 2026-11-30: GPT review of BAEA-003-R2 (Perplexity Computer)
+
+- Preserved as received in `outside-input/2026-11-30-gpt-review-BAEA-003-R2/`. Most of R20 is missing from the paste, so it cannot be checked yet.
+- R21 holds. The validator takes `verification.status: INDEPENDENTLY_VERIFIED` at face value. A synthetic record verified by "Perplexity Computer" passed. Recording a verification is not evidence that it happened.
+- R22 holds. The OPEC checklist item reads NOT_YET_ACQUIRED. It sits beside a note saying PARTIAL, and its sources list includes the preserved appendix, which my R2 migration added. Nothing reads the checklist yet, so the issue is latent.
+- GPT's statement about D §13 and F §19 comes from the system that wrote them, so it is not independent. The originator's own confirmation is still pending.
+
+## 2026-11-30: work order BAEA-003-R3, R20 check (Perplexity Computer)
+
+- R20 holds as a scope defect. The extraction reads values only, yet the label `VERIFIED_DUPLICATE` reads as if more had been compared. A synthetic pair that differs only in where the gray forecast shading starts is classified VERIFIED_DUPLICATE.
+- No real-data case: the 55 repeated sheet-code pairs have identical fills, month by month. The only difference is whole-row bold on sheets whose note names shading as the marker.
+- My own R1 note was wrong. Gray shading does run through 2027, from the release month to 2027-12.
+- The corrective pass awaits the originator's authorization (R3 §6).
+
+## 2026-11-30: corrective pass BAEA-003-R3 (Perplexity Computer)
+
+- Building the checklist validator caught my own first design: it treated a reclassification as a conflict, because it carries the same timestamp as the original. A reclassification corrects a reading; it is not a second state at the same moment. The rule now says so and requires a basis.
+- Inspecting all 16 checklist items, not only OPEC, found five more where status text, sources list and manifest disagree. The worst was the Handbook: "ACQUIRED" covered 6 of the 38 documents its own preserved index links.
+- My read-only R20 check misfiled 3etab under the bold/italic note; it declares shading. Corrected beside the check, not in it.
+- Requiring verification events broke four R2 must-accept fixtures, which is intended. It also risked hiding whether R2 must-reject fixtures still failed for their own reasons. Re-running all of them with event-backed evidence showed no R21 failures, so they still do.
+- On 3atab the declared marker (bold/italics) never varies, so a duplicate comparison on it cannot detect a break there. The label says what was compared; whether that is adequate is submitted for review (V-8).
+- An event named "Perplexity Computer" with independent declarations passes. Names are not read, and declarations are not audited. That is the limit of the check, and it is stated as such.

@@ -1,0 +1,6939 @@
+{
+ "source_dir": "evidence/original/eia_steo",
+ "aggregation": "day-weighted mean of monthly values",
+ "note": "A null annual value means at least one month in that year is blank or '-' in the workbook (EIA does not publish that series for that year).",
+ "annual_rule": "annual value only for a calendar year with exactly twelve distinct months, each with a finite value; otherwise null and the months present are listed under partial_periods (BAEA-003-R1 R07)",
+ "historical_forecast_break": "Stated in each sheet's note (recorded per vintage below) but not carried by the cell formatting of the preserved files; not extracted and not inferred (BAEA-003-R1 R08).",
+ "historical_forecast_break_correction_2026-11-30_BAEA-003-R3": "The sentence above is kept as written in R1. It is wrong for shading: the gray fill runs from the release month to 2027-12 in every vintage, and on 3ctab, 3dtab and 3etab the notes name shading as the marker, so the formatting carries the approximate break there (evidence/derived/inspections/r20_duplicate_row_formatting.json). The break is still not extracted as a date. Repeated series are now compared on the declared marker (R3 R20).",
+ "extraction_by_vintage": {
+  "jan26": {
+   "source_sha256": "8844e274c26c6d3906bab78c027019e4c39a42322b7a9b911fbe4e19e133f99c",
+   "sheets": {
+    "3ctab": {
+     "title": "Table 3c.  World Petroleum and Other Liquid Fuels Production (million barrels per day)",
+     "duplicate_series_rows": {
+      "papr_opecplus": {
+       "sheet_rows_1_based": [
+        7,
+        25
+       ],
+       "values_identical": true,
+       "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+       "classification_reason": "values, metadata and declared marker (SHADING) identical",
+       "selected_for_extraction": false,
+       "selected_occurrence_row_1_based": null,
+       "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (SHADING: fill), which decides the classification, and the other formatting properties (bold, italic, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+       "formatting_comparison": {
+        "declared_marker": "SHADING",
+        "formatting_compared": true,
+        "declared_marker_properties": [
+         "fill"
+        ],
+        "declared_marker_differing_columns": [],
+        "undeclared_formatting_differences": {
+         "bold": 72,
+         "italic": 0,
+         "number_format": 0
+        }
+       },
+       "occurrences": [
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/jan26_base.xlsx",
+          "row_1_based": 7
+         },
+         "code": "papr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Petroleum and other liquid fuels production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "91990e57cdb57f2a8e1971adcf4c3ca61b5b0dc0300fc1e4c47fa7857622123f",
+         "format_signature_sha256": "d446f476ba6f4e3c142ab5a70ef7e304416801a9569ec048dcc3e00c70f7fad3"
+        },
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/jan26_base.xlsx",
+          "row_1_based": 25
+         },
+         "code": "papr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Petroleum and other liquid fuels production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "91990e57cdb57f2a8e1971adcf4c3ca61b5b0dc0300fc1e4c47fa7857622123f",
+         "format_signature_sha256": "e32ffcfcef002b46d7b350b17be3a59837e280921b25c4ede23f67a24777dc3e"
+        }
+       ]
+      }
+     },
+     "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
+     "declared_break_marker": "SHADING",
+     "date_columns": "2022-01 to 2027-12"
+    },
+    "3dtab": {
+     "title": "Table 3d.  World Crude Oil Production (million barrels per day)",
+     "duplicate_series_rows": {
+      "copr_opecplus": {
+       "sheet_rows_1_based": [
+        7,
+        25
+       ],
+       "values_identical": true,
+       "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+       "classification_reason": "values, metadata and declared marker (SHADING) identical",
+       "selected_for_extraction": false,
+       "selected_occurrence_row_1_based": null,
+       "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (SHADING: fill), which decides the classification, and the other formatting properties (bold, italic, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+       "formatting_comparison": {
+        "declared_marker": "SHADING",
+        "formatting_compared": true,
+        "declared_marker_properties": [
+         "fill"
+        ],
+        "declared_marker_differing_columns": [],
+        "undeclared_formatting_differences": {
+         "bold": 72,
+         "italic": 0,
+         "number_format": 0
+        }
+       },
+       "occurrences": [
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/jan26_base.xlsx",
+          "row_1_based": 7
+         },
+         "code": "copr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Crude oil production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "f01cfd805d49e3ae16146378f5911c229485882dfe9e1a4b5fbcdcf8ceb6e0fe",
+         "format_signature_sha256": "d446f476ba6f4e3c142ab5a70ef7e304416801a9569ec048dcc3e00c70f7fad3"
+        },
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/jan26_base.xlsx",
+          "row_1_based": 25
+         },
+         "code": "copr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Crude oil production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "f01cfd805d49e3ae16146378f5911c229485882dfe9e1a4b5fbcdcf8ceb6e0fe",
+         "format_signature_sha256": "e32ffcfcef002b46d7b350b17be3a59837e280921b25c4ede23f67a24777dc3e"
+        }
+       ]
+      }
+     },
+     "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
+     "declared_break_marker": "SHADING",
+     "date_columns": "2022-01 to 2027-12"
+    },
+    "3etab": {
+     "title": "Table 3e.  World Petroleum and Other Liquid Fuels Consumption (million barrels per day)",
+     "duplicate_series_rows": {
+      "patc_world": {
+       "sheet_rows_1_based": [
+        6,
+        10
+       ],
+       "values_identical": true,
+       "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+       "classification_reason": "values, metadata and declared marker (SHADING) identical",
+       "selected_for_extraction": true,
+       "selected_occurrence_row_1_based": 6,
+       "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (SHADING: fill), which decides the classification, and the other formatting properties (bold, italic, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+       "formatting_comparison": {
+        "declared_marker": "SHADING",
+        "formatting_compared": true,
+        "declared_marker_properties": [
+         "fill"
+        ],
+        "declared_marker_differing_columns": [],
+        "undeclared_formatting_differences": {
+         "bold": 0,
+         "italic": 0,
+         "number_format": 0
+        }
+       },
+       "occurrences": [
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/jan26_base.xlsx",
+          "row_1_based": 6
+         },
+         "code": "patc_world",
+         "description": "World total",
+         "section_heading": "Petroleum and other liquid fuels consumption (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a"
+         ],
+         "values_sha256": "20a79c37d4eaf2a92b225b33a1ea854873b1927d96b9e910b979a029da2f62ad",
+         "format_signature_sha256": "e32ffcfcef002b46d7b350b17be3a59837e280921b25c4ede23f67a24777dc3e"
+        },
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/jan26_base.xlsx",
+          "row_1_based": 10
+         },
+         "code": "patc_world",
+         "description": "World total",
+         "section_heading": "Petroleum and other liquid fuels consumption (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a"
+         ],
+         "values_sha256": "20a79c37d4eaf2a92b225b33a1ea854873b1927d96b9e910b979a029da2f62ad",
+         "format_signature_sha256": "e32ffcfcef002b46d7b350b17be3a59837e280921b25c4ede23f67a24777dc3e"
+        }
+       ]
+      }
+     },
+     "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
+     "declared_break_marker": "SHADING",
+     "date_columns": "2022-01 to 2027-12"
+    }
+   }
+  },
+  "feb26": {
+   "source_sha256": "6137d255d2d794a8862b96b5234a33f8a3e52d2633dff546c82e511fb85847d8",
+   "sheets": {
+    "3ctab": {
+     "title": "Table 3c.  World Petroleum and Other Liquid Fuels Production (million barrels per day)",
+     "duplicate_series_rows": {
+      "papr_opecplus": {
+       "sheet_rows_1_based": [
+        7,
+        25
+       ],
+       "values_identical": true,
+       "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+       "classification_reason": "values, metadata and declared marker (SHADING) identical",
+       "selected_for_extraction": false,
+       "selected_occurrence_row_1_based": null,
+       "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (SHADING: fill), which decides the classification, and the other formatting properties (bold, italic, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+       "formatting_comparison": {
+        "declared_marker": "SHADING",
+        "formatting_compared": true,
+        "declared_marker_properties": [
+         "fill"
+        ],
+        "declared_marker_differing_columns": [],
+        "undeclared_formatting_differences": {
+         "bold": 72,
+         "italic": 0,
+         "number_format": 0
+        }
+       },
+       "occurrences": [
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/feb26_base.xlsx",
+          "row_1_based": 7
+         },
+         "code": "papr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Petroleum and other liquid fuels production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "579e035b6a4001df58190e983e8996f1a6a31a07365eb20fd06fc577944fdd3c",
+         "format_signature_sha256": "82c1b852f8b0022af854e4db6c9a5a8088061426613986fc1a105cc6b5cff1d7"
+        },
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/feb26_base.xlsx",
+          "row_1_based": 25
+         },
+         "code": "papr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Petroleum and other liquid fuels production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "579e035b6a4001df58190e983e8996f1a6a31a07365eb20fd06fc577944fdd3c",
+         "format_signature_sha256": "82c02a5d7a038ecf22695d3f141ab23dbdb9cbfcff5d1ddab3452693e4ad661c"
+        }
+       ]
+      }
+     },
+     "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
+     "declared_break_marker": "SHADING",
+     "date_columns": "2022-01 to 2027-12"
+    },
+    "3dtab": {
+     "title": "Table 3d.  World Crude Oil Production (million barrels per day)",
+     "duplicate_series_rows": {
+      "copr_opecplus": {
+       "sheet_rows_1_based": [
+        7,
+        25
+       ],
+       "values_identical": true,
+       "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+       "classification_reason": "values, metadata and declared marker (SHADING) identical",
+       "selected_for_extraction": false,
+       "selected_occurrence_row_1_based": null,
+       "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (SHADING: fill), which decides the classification, and the other formatting properties (bold, italic, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+       "formatting_comparison": {
+        "declared_marker": "SHADING",
+        "formatting_compared": true,
+        "declared_marker_properties": [
+         "fill"
+        ],
+        "declared_marker_differing_columns": [],
+        "undeclared_formatting_differences": {
+         "bold": 72,
+         "italic": 0,
+         "number_format": 0
+        }
+       },
+       "occurrences": [
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/feb26_base.xlsx",
+          "row_1_based": 7
+         },
+         "code": "copr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Crude oil production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "2f9685e397d9abe1699342e257fec5abc7e9e4ca80d1720b8ecc2910e6ad47d4",
+         "format_signature_sha256": "82c1b852f8b0022af854e4db6c9a5a8088061426613986fc1a105cc6b5cff1d7"
+        },
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/feb26_base.xlsx",
+          "row_1_based": 25
+         },
+         "code": "copr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Crude oil production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "2f9685e397d9abe1699342e257fec5abc7e9e4ca80d1720b8ecc2910e6ad47d4",
+         "format_signature_sha256": "82c02a5d7a038ecf22695d3f141ab23dbdb9cbfcff5d1ddab3452693e4ad661c"
+        }
+       ]
+      }
+     },
+     "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
+     "declared_break_marker": "SHADING",
+     "date_columns": "2022-01 to 2027-12"
+    },
+    "3etab": {
+     "title": "Table 3e.  World Petroleum and Other Liquid Fuels Consumption (million barrels per day)",
+     "duplicate_series_rows": {
+      "patc_world": {
+       "sheet_rows_1_based": [
+        6,
+        10
+       ],
+       "values_identical": true,
+       "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+       "classification_reason": "values, metadata and declared marker (SHADING) identical",
+       "selected_for_extraction": true,
+       "selected_occurrence_row_1_based": 6,
+       "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (SHADING: fill), which decides the classification, and the other formatting properties (bold, italic, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+       "formatting_comparison": {
+        "declared_marker": "SHADING",
+        "formatting_compared": true,
+        "declared_marker_properties": [
+         "fill"
+        ],
+        "declared_marker_differing_columns": [],
+        "undeclared_formatting_differences": {
+         "bold": 0,
+         "italic": 0,
+         "number_format": 0
+        }
+       },
+       "occurrences": [
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/feb26_base.xlsx",
+          "row_1_based": 6
+         },
+         "code": "patc_world",
+         "description": "World total",
+         "section_heading": "Petroleum and other liquid fuels consumption (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a"
+         ],
+         "values_sha256": "dc97ef11139227a27a0184a87cc7a60a236ed435af06c44f9b95cee15f731ed5",
+         "format_signature_sha256": "82c02a5d7a038ecf22695d3f141ab23dbdb9cbfcff5d1ddab3452693e4ad661c"
+        },
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/feb26_base.xlsx",
+          "row_1_based": 10
+         },
+         "code": "patc_world",
+         "description": "World total",
+         "section_heading": "Petroleum and other liquid fuels consumption (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a"
+         ],
+         "values_sha256": "dc97ef11139227a27a0184a87cc7a60a236ed435af06c44f9b95cee15f731ed5",
+         "format_signature_sha256": "82c02a5d7a038ecf22695d3f141ab23dbdb9cbfcff5d1ddab3452693e4ad661c"
+        }
+       ]
+      }
+     },
+     "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
+     "declared_break_marker": "SHADING",
+     "date_columns": "2022-01 to 2027-12"
+    }
+   }
+  },
+  "mar26": {
+   "source_sha256": "0cd3cb78a681757e1ad954e20e061fd04e4e8d14099ab24d9554620c0204badf",
+   "sheets": {
+    "3ctab": {
+     "title": "Table 3c.  World Petroleum and Other Liquid Fuels Production (million barrels per day)",
+     "duplicate_series_rows": {
+      "papr_opecplus": {
+       "sheet_rows_1_based": [
+        7,
+        25
+       ],
+       "values_identical": true,
+       "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+       "classification_reason": "values, metadata and declared marker (SHADING) identical",
+       "selected_for_extraction": false,
+       "selected_occurrence_row_1_based": null,
+       "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (SHADING: fill), which decides the classification, and the other formatting properties (bold, italic, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+       "formatting_comparison": {
+        "declared_marker": "SHADING",
+        "formatting_compared": true,
+        "declared_marker_properties": [
+         "fill"
+        ],
+        "declared_marker_differing_columns": [],
+        "undeclared_formatting_differences": {
+         "bold": 72,
+         "italic": 0,
+         "number_format": 0
+        }
+       },
+       "occurrences": [
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/mar26_base.xlsx",
+          "row_1_based": 7
+         },
+         "code": "papr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Petroleum and other liquid fuels production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "21ca3cb3380cdbb6088cfd85c9325832d16d60b69cd87ead13d9297f283a8eae",
+         "format_signature_sha256": "f689f62a618864ba9ef4addc99f4003632a5d2e306d57f22ecef7e3f3293960c"
+        },
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/mar26_base.xlsx",
+          "row_1_based": 25
+         },
+         "code": "papr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Petroleum and other liquid fuels production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "21ca3cb3380cdbb6088cfd85c9325832d16d60b69cd87ead13d9297f283a8eae",
+         "format_signature_sha256": "7a24eba0e002b2466646e833588055ac330072504ea581b3f8c0a3b220e95166"
+        }
+       ]
+      }
+     },
+     "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
+     "declared_break_marker": "SHADING",
+     "date_columns": "2022-01 to 2027-12"
+    },
+    "3dtab": {
+     "title": "Table 3d.  World Crude Oil Production (million barrels per day)",
+     "duplicate_series_rows": {
+      "copr_opecplus": {
+       "sheet_rows_1_based": [
+        7,
+        25
+       ],
+       "values_identical": true,
+       "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+       "classification_reason": "values, metadata and declared marker (SHADING) identical",
+       "selected_for_extraction": false,
+       "selected_occurrence_row_1_based": null,
+       "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (SHADING: fill), which decides the classification, and the other formatting properties (bold, italic, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+       "formatting_comparison": {
+        "declared_marker": "SHADING",
+        "formatting_compared": true,
+        "declared_marker_properties": [
+         "fill"
+        ],
+        "declared_marker_differing_columns": [],
+        "undeclared_formatting_differences": {
+         "bold": 72,
+         "italic": 0,
+         "number_format": 0
+        }
+       },
+       "occurrences": [
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/mar26_base.xlsx",
+          "row_1_based": 7
+         },
+         "code": "copr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Crude oil production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "de37c39be2c41eefee7c2ea420ad67ff4f45481bc828f76692a47ad7776eff05",
+         "format_signature_sha256": "f689f62a618864ba9ef4addc99f4003632a5d2e306d57f22ecef7e3f3293960c"
+        },
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/mar26_base.xlsx",
+          "row_1_based": 25
+         },
+         "code": "copr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Crude oil production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "de37c39be2c41eefee7c2ea420ad67ff4f45481bc828f76692a47ad7776eff05",
+         "format_signature_sha256": "7a24eba0e002b2466646e833588055ac330072504ea581b3f8c0a3b220e95166"
+        }
+       ]
+      }
+     },
+     "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
+     "declared_break_marker": "SHADING",
+     "date_columns": "2022-01 to 2027-12"
+    },
+    "3etab": {
+     "title": "Table 3e.  World Petroleum and Other Liquid Fuels Consumption (million barrels per day)",
+     "duplicate_series_rows": {
+      "patc_world": {
+       "sheet_rows_1_based": [
+        6,
+        10
+       ],
+       "values_identical": true,
+       "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+       "classification_reason": "values, metadata and declared marker (SHADING) identical",
+       "selected_for_extraction": true,
+       "selected_occurrence_row_1_based": 6,
+       "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (SHADING: fill), which decides the classification, and the other formatting properties (bold, italic, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+       "formatting_comparison": {
+        "declared_marker": "SHADING",
+        "formatting_compared": true,
+        "declared_marker_properties": [
+         "fill"
+        ],
+        "declared_marker_differing_columns": [],
+        "undeclared_formatting_differences": {
+         "bold": 0,
+         "italic": 0,
+         "number_format": 0
+        }
+       },
+       "occurrences": [
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/mar26_base.xlsx",
+          "row_1_based": 6
+         },
+         "code": "patc_world",
+         "description": "World total",
+         "section_heading": "Petroleum and other liquid fuels consumption (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a"
+         ],
+         "values_sha256": "db3793467b57792110650bce76cea3a0c31e4b4d79a95d26b1795f771e8c74d3",
+         "format_signature_sha256": "7a24eba0e002b2466646e833588055ac330072504ea581b3f8c0a3b220e95166"
+        },
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/mar26_base.xlsx",
+          "row_1_based": 10
+         },
+         "code": "patc_world",
+         "description": "World total",
+         "section_heading": "Petroleum and other liquid fuels consumption (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a"
+         ],
+         "values_sha256": "db3793467b57792110650bce76cea3a0c31e4b4d79a95d26b1795f771e8c74d3",
+         "format_signature_sha256": "7a24eba0e002b2466646e833588055ac330072504ea581b3f8c0a3b220e95166"
+        }
+       ]
+      }
+     },
+     "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
+     "declared_break_marker": "SHADING",
+     "date_columns": "2022-01 to 2027-12"
+    }
+   }
+  },
+  "apr26": {
+   "source_sha256": "54bec64cfb767ecdfb490ab9e20986610dbaf865dc933baef6c4657ccc8d248f",
+   "sheets": {
+    "3ctab": {
+     "title": "Table 3c.  World Petroleum and Other Liquid Fuels Production (million barrels per day)",
+     "duplicate_series_rows": {
+      "papr_opecplus": {
+       "sheet_rows_1_based": [
+        7,
+        25
+       ],
+       "values_identical": true,
+       "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+       "classification_reason": "values, metadata and declared marker (SHADING) identical",
+       "selected_for_extraction": false,
+       "selected_occurrence_row_1_based": null,
+       "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (SHADING: fill), which decides the classification, and the other formatting properties (bold, italic, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+       "formatting_comparison": {
+        "declared_marker": "SHADING",
+        "formatting_compared": true,
+        "declared_marker_properties": [
+         "fill"
+        ],
+        "declared_marker_differing_columns": [],
+        "undeclared_formatting_differences": {
+         "bold": 72,
+         "italic": 0,
+         "number_format": 0
+        }
+       },
+       "occurrences": [
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/apr26_base.xlsx",
+          "row_1_based": 7
+         },
+         "code": "papr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Petroleum and other liquid fuels production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "9f2f4dccee5c48685071a278139455f467e888d621f3bcde40ee6378a594bb4c",
+         "format_signature_sha256": "139cfd91a9239313abe56c885be2a2ff42c43db4b972ff793e81bd2b986e4591"
+        },
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/apr26_base.xlsx",
+          "row_1_based": 25
+         },
+         "code": "papr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Petroleum and other liquid fuels production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "9f2f4dccee5c48685071a278139455f467e888d621f3bcde40ee6378a594bb4c",
+         "format_signature_sha256": "fed90b60819033a5a8c185102d14183a0f461469f26e826889b429284a0d3d5a"
+        }
+       ]
+      }
+     },
+     "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
+     "declared_break_marker": "SHADING",
+     "date_columns": "2022-01 to 2027-12"
+    },
+    "3dtab": {
+     "title": "Table 3d.  World Crude Oil Production (million barrels per day)",
+     "duplicate_series_rows": {
+      "copr_opecplus": {
+       "sheet_rows_1_based": [
+        7,
+        25
+       ],
+       "values_identical": true,
+       "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+       "classification_reason": "values, metadata and declared marker (SHADING) identical",
+       "selected_for_extraction": false,
+       "selected_occurrence_row_1_based": null,
+       "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (SHADING: fill), which decides the classification, and the other formatting properties (bold, italic, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+       "formatting_comparison": {
+        "declared_marker": "SHADING",
+        "formatting_compared": true,
+        "declared_marker_properties": [
+         "fill"
+        ],
+        "declared_marker_differing_columns": [],
+        "undeclared_formatting_differences": {
+         "bold": 72,
+         "italic": 0,
+         "number_format": 0
+        }
+       },
+       "occurrences": [
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/apr26_base.xlsx",
+          "row_1_based": 7
+         },
+         "code": "copr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Crude oil production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "2dba4c21d7ec2ac6780a3912ebe8dcd16ff8804a8d62bee8acc441bd0d87a4fd",
+         "format_signature_sha256": "139cfd91a9239313abe56c885be2a2ff42c43db4b972ff793e81bd2b986e4591"
+        },
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/apr26_base.xlsx",
+          "row_1_based": 25
+         },
+         "code": "copr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Crude oil production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "2dba4c21d7ec2ac6780a3912ebe8dcd16ff8804a8d62bee8acc441bd0d87a4fd",
+         "format_signature_sha256": "fed90b60819033a5a8c185102d14183a0f461469f26e826889b429284a0d3d5a"
+        }
+       ]
+      }
+     },
+     "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
+     "declared_break_marker": "SHADING",
+     "date_columns": "2022-01 to 2027-12"
+    },
+    "3etab": {
+     "title": "Table 3e.  World Petroleum and Other Liquid Fuels Consumption (million barrels per day)",
+     "duplicate_series_rows": {
+      "patc_world": {
+       "sheet_rows_1_based": [
+        6,
+        10
+       ],
+       "values_identical": true,
+       "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+       "classification_reason": "values, metadata and declared marker (SHADING) identical",
+       "selected_for_extraction": true,
+       "selected_occurrence_row_1_based": 6,
+       "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (SHADING: fill), which decides the classification, and the other formatting properties (bold, italic, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+       "formatting_comparison": {
+        "declared_marker": "SHADING",
+        "formatting_compared": true,
+        "declared_marker_properties": [
+         "fill"
+        ],
+        "declared_marker_differing_columns": [],
+        "undeclared_formatting_differences": {
+         "bold": 0,
+         "italic": 0,
+         "number_format": 0
+        }
+       },
+       "occurrences": [
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/apr26_base.xlsx",
+          "row_1_based": 6
+         },
+         "code": "patc_world",
+         "description": "World total",
+         "section_heading": "Petroleum and other liquid fuels consumption (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a"
+         ],
+         "values_sha256": "f3edff4c3c48a90991a285a17a0da969fcf5ab7dc53b108f03561bf92805d928",
+         "format_signature_sha256": "fed90b60819033a5a8c185102d14183a0f461469f26e826889b429284a0d3d5a"
+        },
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/apr26_base.xlsx",
+          "row_1_based": 10
+         },
+         "code": "patc_world",
+         "description": "World total",
+         "section_heading": "Petroleum and other liquid fuels consumption (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a"
+         ],
+         "values_sha256": "f3edff4c3c48a90991a285a17a0da969fcf5ab7dc53b108f03561bf92805d928",
+         "format_signature_sha256": "fed90b60819033a5a8c185102d14183a0f461469f26e826889b429284a0d3d5a"
+        }
+       ]
+      }
+     },
+     "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
+     "declared_break_marker": "SHADING",
+     "date_columns": "2022-01 to 2027-12"
+    }
+   }
+  },
+  "may26": {
+   "source_sha256": "713b1a01e46bc8d00c6795fd4d668c9635977631e4071e0819349a151dbd07e2",
+   "sheets": {
+    "3ctab": {
+     "title": "Table 3c.  World Petroleum and Other Liquid Fuels Production (million barrels per day)",
+     "duplicate_series_rows": {
+      "papr_opecplus": {
+       "sheet_rows_1_based": [
+        7,
+        24
+       ],
+       "values_identical": true,
+       "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+       "classification_reason": "values, metadata and declared marker (SHADING) identical",
+       "selected_for_extraction": false,
+       "selected_occurrence_row_1_based": null,
+       "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (SHADING: fill), which decides the classification, and the other formatting properties (bold, italic, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+       "formatting_comparison": {
+        "declared_marker": "SHADING",
+        "formatting_compared": true,
+        "declared_marker_properties": [
+         "fill"
+        ],
+        "declared_marker_differing_columns": [],
+        "undeclared_formatting_differences": {
+         "bold": 72,
+         "italic": 0,
+         "number_format": 0
+        }
+       },
+       "occurrences": [
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/may26_base.xlsx",
+          "row_1_based": 7
+         },
+         "code": "papr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Petroleum and other liquid fuels production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "b43f36c41c82214f0687830a6139457f7bca563b7c10cf097c180da7e9039456",
+         "format_signature_sha256": "9c9ad6b19f455a85b9e0de5aeebcee0bfc71ce2923f535cb9c606e49456e44d1"
+        },
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/may26_base.xlsx",
+          "row_1_based": 24
+         },
+         "code": "papr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Petroleum and other liquid fuels production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "b43f36c41c82214f0687830a6139457f7bca563b7c10cf097c180da7e9039456",
+         "format_signature_sha256": "e8829711c1b63b89befa649791119c04a69558acc88c5e2c94e8fe9816a841db"
+        }
+       ]
+      }
+     },
+     "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
+     "declared_break_marker": "SHADING",
+     "date_columns": "2022-01 to 2027-12"
+    },
+    "3dtab": {
+     "title": "Table 3d.  World Crude Oil Production (million barrels per day)",
+     "duplicate_series_rows": {
+      "copr_opecplus": {
+       "sheet_rows_1_based": [
+        7,
+        24
+       ],
+       "values_identical": true,
+       "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+       "classification_reason": "values, metadata and declared marker (SHADING) identical",
+       "selected_for_extraction": false,
+       "selected_occurrence_row_1_based": null,
+       "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (SHADING: fill), which decides the classification, and the other formatting properties (bold, italic, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+       "formatting_comparison": {
+        "declared_marker": "SHADING",
+        "formatting_compared": true,
+        "declared_marker_properties": [
+         "fill"
+        ],
+        "declared_marker_differing_columns": [],
+        "undeclared_formatting_differences": {
+         "bold": 72,
+         "italic": 0,
+         "number_format": 0
+        }
+       },
+       "occurrences": [
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/may26_base.xlsx",
+          "row_1_based": 7
+         },
+         "code": "copr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Crude oil production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "4d9e3bf76f7f411e34af39c99d443a8a28713fa0cc238646e74efcdff935c584",
+         "format_signature_sha256": "9c9ad6b19f455a85b9e0de5aeebcee0bfc71ce2923f535cb9c606e49456e44d1"
+        },
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/may26_base.xlsx",
+          "row_1_based": 24
+         },
+         "code": "copr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Crude oil production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "4d9e3bf76f7f411e34af39c99d443a8a28713fa0cc238646e74efcdff935c584",
+         "format_signature_sha256": "e8829711c1b63b89befa649791119c04a69558acc88c5e2c94e8fe9816a841db"
+        }
+       ]
+      }
+     },
+     "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
+     "declared_break_marker": "SHADING",
+     "date_columns": "2022-01 to 2027-12"
+    },
+    "3etab": {
+     "title": "Table 3e.  World Petroleum and Other Liquid Fuels Consumption (million barrels per day)",
+     "duplicate_series_rows": {
+      "patc_world": {
+       "sheet_rows_1_based": [
+        6,
+        10
+       ],
+       "values_identical": true,
+       "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+       "classification_reason": "values, metadata and declared marker (SHADING) identical",
+       "selected_for_extraction": true,
+       "selected_occurrence_row_1_based": 6,
+       "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (SHADING: fill), which decides the classification, and the other formatting properties (bold, italic, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+       "formatting_comparison": {
+        "declared_marker": "SHADING",
+        "formatting_compared": true,
+        "declared_marker_properties": [
+         "fill"
+        ],
+        "declared_marker_differing_columns": [],
+        "undeclared_formatting_differences": {
+         "bold": 0,
+         "italic": 0,
+         "number_format": 0
+        }
+       },
+       "occurrences": [
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/may26_base.xlsx",
+          "row_1_based": 6
+         },
+         "code": "patc_world",
+         "description": "World total",
+         "section_heading": "Petroleum and other liquid fuels consumption (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a"
+         ],
+         "values_sha256": "d7f02294cab9224259993e8bc97c0a374d29e39cb9c465e238183ff4e832cdbf",
+         "format_signature_sha256": "e8829711c1b63b89befa649791119c04a69558acc88c5e2c94e8fe9816a841db"
+        },
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/may26_base.xlsx",
+          "row_1_based": 10
+         },
+         "code": "patc_world",
+         "description": "World total",
+         "section_heading": "Petroleum and other liquid fuels consumption (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a"
+         ],
+         "values_sha256": "d7f02294cab9224259993e8bc97c0a374d29e39cb9c465e238183ff4e832cdbf",
+         "format_signature_sha256": "e8829711c1b63b89befa649791119c04a69558acc88c5e2c94e8fe9816a841db"
+        }
+       ]
+      }
+     },
+     "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
+     "declared_break_marker": "SHADING",
+     "date_columns": "2022-01 to 2027-12"
+    }
+   }
+  },
+  "jun26": {
+   "source_sha256": "ad3fc1618a0fa0b17e4b31d04bacf69c06677387b879f8e1858f1f895a9994c8",
+   "sheets": {
+    "3ctab": {
+     "title": "Table 3c.  World Petroleum and Other Liquid Fuels Production (million barrels per day)",
+     "duplicate_series_rows": {
+      "papr_opecplus": {
+       "sheet_rows_1_based": [
+        7,
+        24
+       ],
+       "values_identical": true,
+       "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+       "classification_reason": "values, metadata and declared marker (SHADING) identical",
+       "selected_for_extraction": false,
+       "selected_occurrence_row_1_based": null,
+       "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (SHADING: fill), which decides the classification, and the other formatting properties (bold, italic, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+       "formatting_comparison": {
+        "declared_marker": "SHADING",
+        "formatting_compared": true,
+        "declared_marker_properties": [
+         "fill"
+        ],
+        "declared_marker_differing_columns": [],
+        "undeclared_formatting_differences": {
+         "bold": 72,
+         "italic": 0,
+         "number_format": 0
+        }
+       },
+       "occurrences": [
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/jun26_base.xlsx",
+          "row_1_based": 7
+         },
+         "code": "papr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Petroleum and other liquid fuels production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "568c5088c7e8cc6b1858e7edcdf103b2ed30cfcf2519551e15b4847de4b7ec09",
+         "format_signature_sha256": "5823d61057ad22a92aec1c7d2ed1c78f75128c282baed14b2f15ee09dda32dec"
+        },
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/jun26_base.xlsx",
+          "row_1_based": 24
+         },
+         "code": "papr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Petroleum and other liquid fuels production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "568c5088c7e8cc6b1858e7edcdf103b2ed30cfcf2519551e15b4847de4b7ec09",
+         "format_signature_sha256": "42ea9e1f6eb125454f14e5bdc635ef84ed8244c369e099230631fa1b089f10d6"
+        }
+       ]
+      }
+     },
+     "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
+     "declared_break_marker": "SHADING",
+     "date_columns": "2022-01 to 2027-12"
+    },
+    "3dtab": {
+     "title": "Table 3d.  World Crude Oil Production (million barrels per day)",
+     "duplicate_series_rows": {
+      "copr_opecplus": {
+       "sheet_rows_1_based": [
+        7,
+        24
+       ],
+       "values_identical": true,
+       "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+       "classification_reason": "values, metadata and declared marker (SHADING) identical",
+       "selected_for_extraction": false,
+       "selected_occurrence_row_1_based": null,
+       "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (SHADING: fill), which decides the classification, and the other formatting properties (bold, italic, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+       "formatting_comparison": {
+        "declared_marker": "SHADING",
+        "formatting_compared": true,
+        "declared_marker_properties": [
+         "fill"
+        ],
+        "declared_marker_differing_columns": [],
+        "undeclared_formatting_differences": {
+         "bold": 72,
+         "italic": 0,
+         "number_format": 0
+        }
+       },
+       "occurrences": [
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/jun26_base.xlsx",
+          "row_1_based": 7
+         },
+         "code": "copr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Crude oil production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "312fa201dbd1a93e4dba099961171f7946a48b3affc9cb11fd905716451caa21",
+         "format_signature_sha256": "5823d61057ad22a92aec1c7d2ed1c78f75128c282baed14b2f15ee09dda32dec"
+        },
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/jun26_base.xlsx",
+          "row_1_based": 24
+         },
+         "code": "copr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Crude oil production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "312fa201dbd1a93e4dba099961171f7946a48b3affc9cb11fd905716451caa21",
+         "format_signature_sha256": "42ea9e1f6eb125454f14e5bdc635ef84ed8244c369e099230631fa1b089f10d6"
+        }
+       ]
+      }
+     },
+     "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
+     "declared_break_marker": "SHADING",
+     "date_columns": "2022-01 to 2027-12"
+    },
+    "3etab": {
+     "title": "Table 3e.  World Petroleum and Other Liquid Fuels Consumption (million barrels per day)",
+     "duplicate_series_rows": {
+      "patc_world": {
+       "sheet_rows_1_based": [
+        6,
+        10
+       ],
+       "values_identical": true,
+       "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+       "classification_reason": "values, metadata and declared marker (SHADING) identical",
+       "selected_for_extraction": true,
+       "selected_occurrence_row_1_based": 6,
+       "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (SHADING: fill), which decides the classification, and the other formatting properties (bold, italic, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+       "formatting_comparison": {
+        "declared_marker": "SHADING",
+        "formatting_compared": true,
+        "declared_marker_properties": [
+         "fill"
+        ],
+        "declared_marker_differing_columns": [],
+        "undeclared_formatting_differences": {
+         "bold": 0,
+         "italic": 0,
+         "number_format": 0
+        }
+       },
+       "occurrences": [
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/jun26_base.xlsx",
+          "row_1_based": 6
+         },
+         "code": "patc_world",
+         "description": "World total",
+         "section_heading": "Petroleum and other liquid fuels consumption (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a"
+         ],
+         "values_sha256": "035f537566287a5da101c6948e7bc91e0861810c416c67906e5e60e51eb611db",
+         "format_signature_sha256": "42ea9e1f6eb125454f14e5bdc635ef84ed8244c369e099230631fa1b089f10d6"
+        },
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/jun26_base.xlsx",
+          "row_1_based": 10
+         },
+         "code": "patc_world",
+         "description": "World total",
+         "section_heading": "Petroleum and other liquid fuels consumption (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a"
+         ],
+         "values_sha256": "035f537566287a5da101c6948e7bc91e0861810c416c67906e5e60e51eb611db",
+         "format_signature_sha256": "42ea9e1f6eb125454f14e5bdc635ef84ed8244c369e099230631fa1b089f10d6"
+        }
+       ]
+      }
+     },
+     "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
+     "declared_break_marker": "SHADING",
+     "date_columns": "2022-01 to 2027-12"
+    }
+   }
+  },
+  "jul26": {
+   "source_sha256": "67741610f3bb74e011a55a40d9cb571f5ea9108a96ef7d144e65519abd72f490",
+   "sheets": {
+    "3ctab": {
+     "title": "Table 3c.  World Petroleum and Other Liquid Fuels Production (million barrels per day)",
+     "duplicate_series_rows": {
+      "papr_opecplus": {
+       "sheet_rows_1_based": [
+        7,
+        24
+       ],
+       "values_identical": true,
+       "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+       "classification_reason": "values, metadata and declared marker (SHADING) identical",
+       "selected_for_extraction": false,
+       "selected_occurrence_row_1_based": null,
+       "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (SHADING: fill), which decides the classification, and the other formatting properties (bold, italic, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+       "formatting_comparison": {
+        "declared_marker": "SHADING",
+        "formatting_compared": true,
+        "declared_marker_properties": [
+         "fill"
+        ],
+        "declared_marker_differing_columns": [],
+        "undeclared_formatting_differences": {
+         "bold": 72,
+         "italic": 0,
+         "number_format": 0
+        }
+       },
+       "occurrences": [
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/jul26_base.xlsx",
+          "row_1_based": 7
+         },
+         "code": "papr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Petroleum and other liquid fuels production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "70fdea1630f86f29eff4a27b5343c74fd4048befc1524a7fca09d242e5dec3f6",
+         "format_signature_sha256": "c9f5a8c074e9397d09308902e6f0c5d7afaf196e6bb70da5d1085d93640efe2b"
+        },
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/jul26_base.xlsx",
+          "row_1_based": 24
+         },
+         "code": "papr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Petroleum and other liquid fuels production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "70fdea1630f86f29eff4a27b5343c74fd4048befc1524a7fca09d242e5dec3f6",
+         "format_signature_sha256": "27e3cafc863413b6e57ab6c2d86a057be7a5a5e1a48f44da9c3ed92513adba98"
+        }
+       ]
+      }
+     },
+     "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
+     "declared_break_marker": "SHADING",
+     "date_columns": "2022-01 to 2027-12"
+    },
+    "3dtab": {
+     "title": "Table 3d.  World Crude Oil Production (million barrels per day)",
+     "duplicate_series_rows": {
+      "copr_opecplus": {
+       "sheet_rows_1_based": [
+        7,
+        24
+       ],
+       "values_identical": true,
+       "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+       "classification_reason": "values, metadata and declared marker (SHADING) identical",
+       "selected_for_extraction": false,
+       "selected_occurrence_row_1_based": null,
+       "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (SHADING: fill), which decides the classification, and the other formatting properties (bold, italic, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+       "formatting_comparison": {
+        "declared_marker": "SHADING",
+        "formatting_compared": true,
+        "declared_marker_properties": [
+         "fill"
+        ],
+        "declared_marker_differing_columns": [],
+        "undeclared_formatting_differences": {
+         "bold": 72,
+         "italic": 0,
+         "number_format": 0
+        }
+       },
+       "occurrences": [
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/jul26_base.xlsx",
+          "row_1_based": 7
+         },
+         "code": "copr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Crude oil production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "0cd6676edc5b6dee6d4d9562c4c11a15c87599dacf85a6dfdbb8de41eeca4ba1",
+         "format_signature_sha256": "c9f5a8c074e9397d09308902e6f0c5d7afaf196e6bb70da5d1085d93640efe2b"
+        },
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/jul26_base.xlsx",
+          "row_1_based": 24
+         },
+         "code": "copr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Crude oil production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "0cd6676edc5b6dee6d4d9562c4c11a15c87599dacf85a6dfdbb8de41eeca4ba1",
+         "format_signature_sha256": "27e3cafc863413b6e57ab6c2d86a057be7a5a5e1a48f44da9c3ed92513adba98"
+        }
+       ]
+      }
+     },
+     "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
+     "declared_break_marker": "SHADING",
+     "date_columns": "2022-01 to 2027-12"
+    },
+    "3etab": {
+     "title": "Table 3e.  World Petroleum and Other Liquid Fuels Consumption (million barrels per day)",
+     "duplicate_series_rows": {
+      "patc_world": {
+       "sheet_rows_1_based": [
+        6,
+        10
+       ],
+       "values_identical": true,
+       "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+       "classification_reason": "values, metadata and declared marker (SHADING) identical",
+       "selected_for_extraction": true,
+       "selected_occurrence_row_1_based": 6,
+       "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (SHADING: fill), which decides the classification, and the other formatting properties (bold, italic, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+       "formatting_comparison": {
+        "declared_marker": "SHADING",
+        "formatting_compared": true,
+        "declared_marker_properties": [
+         "fill"
+        ],
+        "declared_marker_differing_columns": [],
+        "undeclared_formatting_differences": {
+         "bold": 0,
+         "italic": 0,
+         "number_format": 0
+        }
+       },
+       "occurrences": [
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/jul26_base.xlsx",
+          "row_1_based": 6
+         },
+         "code": "patc_world",
+         "description": "World total",
+         "section_heading": "Petroleum and other liquid fuels consumption (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a"
+         ],
+         "values_sha256": "6439e987971bc0ac658da0c1c66864e24a4859f8e33f497ce28f73f9ab6f177e",
+         "format_signature_sha256": "27e3cafc863413b6e57ab6c2d86a057be7a5a5e1a48f44da9c3ed92513adba98"
+        },
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/jul26_base.xlsx",
+          "row_1_based": 10
+         },
+         "code": "patc_world",
+         "description": "World total",
+         "section_heading": "Petroleum and other liquid fuels consumption (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a"
+         ],
+         "values_sha256": "6439e987971bc0ac658da0c1c66864e24a4859f8e33f497ce28f73f9ab6f177e",
+         "format_signature_sha256": "27e3cafc863413b6e57ab6c2d86a057be7a5a5e1a48f44da9c3ed92513adba98"
+        }
+       ]
+      }
+     },
+     "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
+     "declared_break_marker": "SHADING",
+     "date_columns": "2022-01 to 2027-12"
+    }
+   }
+  },
+  "aug26": {
+   "source_sha256": "2f58e3cee31c68b395bbc468673a887e5691b91bfad2c1676f2e58f5fe84b1d1",
+   "sheets": {
+    "3ctab": {
+     "title": "Table 3c.  World Petroleum and Other Liquid Fuels Production (million barrels per day)",
+     "duplicate_series_rows": {
+      "papr_opecplus": {
+       "sheet_rows_1_based": [
+        7,
+        24
+       ],
+       "values_identical": true,
+       "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+       "classification_reason": "values, metadata and declared marker (SHADING) identical",
+       "selected_for_extraction": false,
+       "selected_occurrence_row_1_based": null,
+       "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (SHADING: fill), which decides the classification, and the other formatting properties (bold, italic, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+       "formatting_comparison": {
+        "declared_marker": "SHADING",
+        "formatting_compared": true,
+        "declared_marker_properties": [
+         "fill"
+        ],
+        "declared_marker_differing_columns": [],
+        "undeclared_formatting_differences": {
+         "bold": 72,
+         "italic": 0,
+         "number_format": 0
+        }
+       },
+       "occurrences": [
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/aug26_base.xlsx",
+          "row_1_based": 7
+         },
+         "code": "papr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Petroleum and other liquid fuels production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "b72c47c6c06ab6adb5854e33febe4305b29c3795503bedacda19dd9c5ee557b9",
+         "format_signature_sha256": "3882440515dcfc34f139f0708d1a5263d861e7a50dffceaa40f128c63714b490"
+        },
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/aug26_base.xlsx",
+          "row_1_based": 24
+         },
+         "code": "papr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Petroleum and other liquid fuels production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "b72c47c6c06ab6adb5854e33febe4305b29c3795503bedacda19dd9c5ee557b9",
+         "format_signature_sha256": "2bedcea195b37767d70d32ef24c07c444a0995e7876e33295c9705d9984a5bdf"
+        }
+       ]
+      }
+     },
+     "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
+     "declared_break_marker": "SHADING",
+     "date_columns": "2022-01 to 2027-12"
+    },
+    "3dtab": {
+     "title": "Table 3d.  World Crude Oil Production (million barrels per day)",
+     "duplicate_series_rows": {
+      "copr_opecplus": {
+       "sheet_rows_1_based": [
+        7,
+        24
+       ],
+       "values_identical": true,
+       "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+       "classification_reason": "values, metadata and declared marker (SHADING) identical",
+       "selected_for_extraction": false,
+       "selected_occurrence_row_1_based": null,
+       "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (SHADING: fill), which decides the classification, and the other formatting properties (bold, italic, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+       "formatting_comparison": {
+        "declared_marker": "SHADING",
+        "formatting_compared": true,
+        "declared_marker_properties": [
+         "fill"
+        ],
+        "declared_marker_differing_columns": [],
+        "undeclared_formatting_differences": {
+         "bold": 72,
+         "italic": 0,
+         "number_format": 0
+        }
+       },
+       "occurrences": [
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/aug26_base.xlsx",
+          "row_1_based": 7
+         },
+         "code": "copr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Crude oil production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "f8f8f7e91262aafbc5feb53ebfe4e9f4e1dcdead749441e8a198cfb5d061816d",
+         "format_signature_sha256": "3882440515dcfc34f139f0708d1a5263d861e7a50dffceaa40f128c63714b490"
+        },
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/aug26_base.xlsx",
+          "row_1_based": 24
+         },
+         "code": "copr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Crude oil production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "f8f8f7e91262aafbc5feb53ebfe4e9f4e1dcdead749441e8a198cfb5d061816d",
+         "format_signature_sha256": "2bedcea195b37767d70d32ef24c07c444a0995e7876e33295c9705d9984a5bdf"
+        }
+       ]
+      }
+     },
+     "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
+     "declared_break_marker": "SHADING",
+     "date_columns": "2022-01 to 2027-12"
+    },
+    "3etab": {
+     "title": "Table 3e.  World Petroleum and Other Liquid Fuels Consumption (million barrels per day)",
+     "duplicate_series_rows": {
+      "patc_world": {
+       "sheet_rows_1_based": [
+        6,
+        10
+       ],
+       "values_identical": true,
+       "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+       "classification_reason": "values, metadata and declared marker (SHADING) identical",
+       "selected_for_extraction": true,
+       "selected_occurrence_row_1_based": 6,
+       "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (SHADING: fill), which decides the classification, and the other formatting properties (bold, italic, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+       "formatting_comparison": {
+        "declared_marker": "SHADING",
+        "formatting_compared": true,
+        "declared_marker_properties": [
+         "fill"
+        ],
+        "declared_marker_differing_columns": [],
+        "undeclared_formatting_differences": {
+         "bold": 0,
+         "italic": 0,
+         "number_format": 0
+        }
+       },
+       "occurrences": [
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/aug26_base.xlsx",
+          "row_1_based": 6
+         },
+         "code": "patc_world",
+         "description": "World total",
+         "section_heading": "Petroleum and other liquid fuels consumption (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a"
+         ],
+         "values_sha256": "012a3a1c20481680ff243c9e11651512b1fe87e3d87a33726b24c197af334dae",
+         "format_signature_sha256": "2bedcea195b37767d70d32ef24c07c444a0995e7876e33295c9705d9984a5bdf"
+        },
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/aug26_base.xlsx",
+          "row_1_based": 10
+         },
+         "code": "patc_world",
+         "description": "World total",
+         "section_heading": "Petroleum and other liquid fuels consumption (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a"
+         ],
+         "values_sha256": "012a3a1c20481680ff243c9e11651512b1fe87e3d87a33726b24c197af334dae",
+         "format_signature_sha256": "2bedcea195b37767d70d32ef24c07c444a0995e7876e33295c9705d9984a5bdf"
+        }
+       ]
+      }
+     },
+     "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
+     "declared_break_marker": "SHADING",
+     "date_columns": "2022-01 to 2027-12"
+    }
+   }
+  },
+  "sep26": {
+   "source_sha256": "c06a15243b0d972045ecc59cf9376885f68c7c306c581de5d01e6b8ac1a236c5",
+   "sheets": {
+    "3ctab": {
+     "title": "Table 3c.  World Petroleum and Other Liquid Fuels Production (million barrels per day)",
+     "duplicate_series_rows": {
+      "papr_opecplus": {
+       "sheet_rows_1_based": [
+        7,
+        24
+       ],
+       "values_identical": true,
+       "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+       "classification_reason": "values, metadata and declared marker (SHADING) identical",
+       "selected_for_extraction": false,
+       "selected_occurrence_row_1_based": null,
+       "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (SHADING: fill), which decides the classification, and the other formatting properties (bold, italic, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+       "formatting_comparison": {
+        "declared_marker": "SHADING",
+        "formatting_compared": true,
+        "declared_marker_properties": [
+         "fill"
+        ],
+        "declared_marker_differing_columns": [],
+        "undeclared_formatting_differences": {
+         "bold": 72,
+         "italic": 0,
+         "number_format": 0
+        }
+       },
+       "occurrences": [
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/sep26_base.xlsx",
+          "row_1_based": 7
+         },
+         "code": "papr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Petroleum and other liquid fuels production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "ff24cafbb84a8e6933816d57288a7d9ee2a79543087f5f28d7eb5584cf4b985a",
+         "format_signature_sha256": "061f6efafeff46da5915f43bfa052806dbdf655900bc25d32c71488ccd906097"
+        },
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/sep26_base.xlsx",
+          "row_1_based": 24
+         },
+         "code": "papr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Petroleum and other liquid fuels production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "ff24cafbb84a8e6933816d57288a7d9ee2a79543087f5f28d7eb5584cf4b985a",
+         "format_signature_sha256": "a769348da464f00cbdbdb5a9c5bbbfbca2159cbad7a5193a21ec188ff4e193f6"
+        }
+       ]
+      }
+     },
+     "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
+     "declared_break_marker": "SHADING",
+     "date_columns": "2022-01 to 2027-12"
+    },
+    "3dtab": {
+     "title": "Table 3d.  World Crude Oil Production (million barrels per day)",
+     "duplicate_series_rows": {
+      "copr_opecplus": {
+       "sheet_rows_1_based": [
+        7,
+        24
+       ],
+       "values_identical": true,
+       "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+       "classification_reason": "values, metadata and declared marker (SHADING) identical",
+       "selected_for_extraction": false,
+       "selected_occurrence_row_1_based": null,
+       "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (SHADING: fill), which decides the classification, and the other formatting properties (bold, italic, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+       "formatting_comparison": {
+        "declared_marker": "SHADING",
+        "formatting_compared": true,
+        "declared_marker_properties": [
+         "fill"
+        ],
+        "declared_marker_differing_columns": [],
+        "undeclared_formatting_differences": {
+         "bold": 72,
+         "italic": 0,
+         "number_format": 0
+        }
+       },
+       "occurrences": [
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/sep26_base.xlsx",
+          "row_1_based": 7
+         },
+         "code": "copr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Crude oil production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "9cbd10ec3bd1d6d36e65fde1a5e7c50edfb9be6b109d59a24d355f3dc6f82657",
+         "format_signature_sha256": "061f6efafeff46da5915f43bfa052806dbdf655900bc25d32c71488ccd906097"
+        },
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/sep26_base.xlsx",
+          "row_1_based": 24
+         },
+         "code": "copr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Crude oil production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "9cbd10ec3bd1d6d36e65fde1a5e7c50edfb9be6b109d59a24d355f3dc6f82657",
+         "format_signature_sha256": "a769348da464f00cbdbdb5a9c5bbbfbca2159cbad7a5193a21ec188ff4e193f6"
+        }
+       ]
+      }
+     },
+     "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
+     "declared_break_marker": "SHADING",
+     "date_columns": "2022-01 to 2027-12"
+    },
+    "3etab": {
+     "title": "Table 3e.  World Petroleum and Other Liquid Fuels Consumption (million barrels per day)",
+     "duplicate_series_rows": {
+      "patc_world": {
+       "sheet_rows_1_based": [
+        6,
+        10
+       ],
+       "values_identical": true,
+       "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+       "classification_reason": "values, metadata and declared marker (SHADING) identical",
+       "selected_for_extraction": true,
+       "selected_occurrence_row_1_based": 6,
+       "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (SHADING: fill), which decides the classification, and the other formatting properties (bold, italic, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+       "formatting_comparison": {
+        "declared_marker": "SHADING",
+        "formatting_compared": true,
+        "declared_marker_properties": [
+         "fill"
+        ],
+        "declared_marker_differing_columns": [],
+        "undeclared_formatting_differences": {
+         "bold": 0,
+         "italic": 0,
+         "number_format": 0
+        }
+       },
+       "occurrences": [
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/sep26_base.xlsx",
+          "row_1_based": 6
+         },
+         "code": "patc_world",
+         "description": "World total",
+         "section_heading": "Petroleum and other liquid fuels consumption (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a"
+         ],
+         "values_sha256": "5e882770148e318df1225ebbc753e4ee1da11015e5134912df5bd28222a6343f",
+         "format_signature_sha256": "a769348da464f00cbdbdb5a9c5bbbfbca2159cbad7a5193a21ec188ff4e193f6"
+        },
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/sep26_base.xlsx",
+          "row_1_based": 10
+         },
+         "code": "patc_world",
+         "description": "World total",
+         "section_heading": "Petroleum and other liquid fuels consumption (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a"
+         ],
+         "values_sha256": "5e882770148e318df1225ebbc753e4ee1da11015e5134912df5bd28222a6343f",
+         "format_signature_sha256": "a769348da464f00cbdbdb5a9c5bbbfbca2159cbad7a5193a21ec188ff4e193f6"
+        }
+       ]
+      }
+     },
+     "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
+     "declared_break_marker": "SHADING",
+     "date_columns": "2022-01 to 2027-12"
+    }
+   }
+  },
+  "oct26": {
+   "source_sha256": "54989362410da4aff5673580396380c3a8f4f111fa6d01c6d4fab05ef90efbf4",
+   "sheets": {
+    "3ctab": {
+     "title": "Table 3c.  World Petroleum and Other Liquid Fuels Production (million barrels per day)",
+     "duplicate_series_rows": {
+      "papr_opecplus": {
+       "sheet_rows_1_based": [
+        7,
+        24
+       ],
+       "values_identical": true,
+       "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+       "classification_reason": "values, metadata and declared marker (SHADING) identical",
+       "selected_for_extraction": false,
+       "selected_occurrence_row_1_based": null,
+       "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (SHADING: fill), which decides the classification, and the other formatting properties (bold, italic, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+       "formatting_comparison": {
+        "declared_marker": "SHADING",
+        "formatting_compared": true,
+        "declared_marker_properties": [
+         "fill"
+        ],
+        "declared_marker_differing_columns": [],
+        "undeclared_formatting_differences": {
+         "bold": 72,
+         "italic": 0,
+         "number_format": 0
+        }
+       },
+       "occurrences": [
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/oct26_base.xlsx",
+          "row_1_based": 7
+         },
+         "code": "papr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Petroleum and other liquid fuels production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "2784f35e31f419e6d367e830809a3e6071a5cf44044dee366873c83459186c6d",
+         "format_signature_sha256": "b641984c26d000a1f254a3d4942608592142bb01561ef85b3918e8264a90a988"
+        },
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/oct26_base.xlsx",
+          "row_1_based": 24
+         },
+         "code": "papr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Petroleum and other liquid fuels production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "2784f35e31f419e6d367e830809a3e6071a5cf44044dee366873c83459186c6d",
+         "format_signature_sha256": "561da72278573efe1bcd061c53bd91c36c3e8395ce0d67fe2de6637157970caf"
+        }
+       ]
+      }
+     },
+     "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
+     "declared_break_marker": "SHADING",
+     "date_columns": "2022-01 to 2027-12"
+    },
+    "3dtab": {
+     "title": "Table 3d.  World Crude Oil Production (million barrels per day)",
+     "duplicate_series_rows": {
+      "copr_opecplus": {
+       "sheet_rows_1_based": [
+        7,
+        24
+       ],
+       "values_identical": true,
+       "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+       "classification_reason": "values, metadata and declared marker (SHADING) identical",
+       "selected_for_extraction": false,
+       "selected_occurrence_row_1_based": null,
+       "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (SHADING: fill), which decides the classification, and the other formatting properties (bold, italic, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+       "formatting_comparison": {
+        "declared_marker": "SHADING",
+        "formatting_compared": true,
+        "declared_marker_properties": [
+         "fill"
+        ],
+        "declared_marker_differing_columns": [],
+        "undeclared_formatting_differences": {
+         "bold": 72,
+         "italic": 0,
+         "number_format": 0
+        }
+       },
+       "occurrences": [
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/oct26_base.xlsx",
+          "row_1_based": 7
+         },
+         "code": "copr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Crude oil production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "d52a7a8416351aff3c0cb0f5d4f3844f145bd930f8d0b69f623b86103ae5e8b7",
+         "format_signature_sha256": "b641984c26d000a1f254a3d4942608592142bb01561ef85b3918e8264a90a988"
+        },
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/oct26_base.xlsx",
+          "row_1_based": 24
+         },
+         "code": "copr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Crude oil production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "d52a7a8416351aff3c0cb0f5d4f3844f145bd930f8d0b69f623b86103ae5e8b7",
+         "format_signature_sha256": "561da72278573efe1bcd061c53bd91c36c3e8395ce0d67fe2de6637157970caf"
+        }
+       ]
+      }
+     },
+     "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
+     "declared_break_marker": "SHADING",
+     "date_columns": "2022-01 to 2027-12"
+    },
+    "3etab": {
+     "title": "Table 3e.  World Petroleum and Other Liquid Fuels Consumption (million barrels per day)",
+     "duplicate_series_rows": {
+      "patc_world": {
+       "sheet_rows_1_based": [
+        6,
+        10
+       ],
+       "values_identical": true,
+       "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+       "classification_reason": "values, metadata and declared marker (SHADING) identical",
+       "selected_for_extraction": true,
+       "selected_occurrence_row_1_based": 6,
+       "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (SHADING: fill), which decides the classification, and the other formatting properties (bold, italic, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+       "formatting_comparison": {
+        "declared_marker": "SHADING",
+        "formatting_compared": true,
+        "declared_marker_properties": [
+         "fill"
+        ],
+        "declared_marker_differing_columns": [],
+        "undeclared_formatting_differences": {
+         "bold": 0,
+         "italic": 0,
+         "number_format": 0
+        }
+       },
+       "occurrences": [
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/oct26_base.xlsx",
+          "row_1_based": 6
+         },
+         "code": "patc_world",
+         "description": "World total",
+         "section_heading": "Petroleum and other liquid fuels consumption (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a"
+         ],
+         "values_sha256": "8ed4c50b54f7a8955841312b9ce362c4365386a02006d0743d04aa581f699c16",
+         "format_signature_sha256": "561da72278573efe1bcd061c53bd91c36c3e8395ce0d67fe2de6637157970caf"
+        },
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/oct26_base.xlsx",
+          "row_1_based": 10
+         },
+         "code": "patc_world",
+         "description": "World total",
+         "section_heading": "Petroleum and other liquid fuels consumption (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a"
+         ],
+         "values_sha256": "8ed4c50b54f7a8955841312b9ce362c4365386a02006d0743d04aa581f699c16",
+         "format_signature_sha256": "561da72278573efe1bcd061c53bd91c36c3e8395ce0d67fe2de6637157970caf"
+        }
+       ]
+      }
+     },
+     "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
+     "declared_break_marker": "SHADING",
+     "date_columns": "2022-01 to 2027-12"
+    }
+   }
+  },
+  "nov26": {
+   "source_sha256": "7d28012ff726ebeafd584905d842ded42bb3c9922550cb26e005af9cd4e27fb5",
+   "sheets": {
+    "3ctab": {
+     "title": "Table 3c.  World Petroleum and Other Liquid Fuels Production (million barrels per day)",
+     "duplicate_series_rows": {
+      "papr_opecplus": {
+       "sheet_rows_1_based": [
+        7,
+        24
+       ],
+       "values_identical": true,
+       "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+       "classification_reason": "values, metadata and declared marker (SHADING) identical",
+       "selected_for_extraction": false,
+       "selected_occurrence_row_1_based": null,
+       "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (SHADING: fill), which decides the classification, and the other formatting properties (bold, italic, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+       "formatting_comparison": {
+        "declared_marker": "SHADING",
+        "formatting_compared": true,
+        "declared_marker_properties": [
+         "fill"
+        ],
+        "declared_marker_differing_columns": [],
+        "undeclared_formatting_differences": {
+         "bold": 72,
+         "italic": 0,
+         "number_format": 0
+        }
+       },
+       "occurrences": [
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/nov26_base.xlsx",
+          "row_1_based": 7
+         },
+         "code": "papr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Petroleum and other liquid fuels production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "d44787c07bd2970d67f8d2f01f53368cc13d8266899dcb02299b2aab4af994ca",
+         "format_signature_sha256": "22e78bafb7fbcbe985dbc0f63b46dfb6d50b0d544f514503a5625c21543a4205"
+        },
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/nov26_base.xlsx",
+          "row_1_based": 24
+         },
+         "code": "papr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Petroleum and other liquid fuels production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "d44787c07bd2970d67f8d2f01f53368cc13d8266899dcb02299b2aab4af994ca",
+         "format_signature_sha256": "146f8ed999af1375573caec25717b58ee0a9e86ffc4f5b26bd7994855b18eab4"
+        }
+       ]
+      }
+     },
+     "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
+     "declared_break_marker": "SHADING",
+     "date_columns": "2022-01 to 2027-12"
+    },
+    "3dtab": {
+     "title": "Table 3d.  World Crude Oil Production (million barrels per day)",
+     "duplicate_series_rows": {
+      "copr_opecplus": {
+       "sheet_rows_1_based": [
+        7,
+        24
+       ],
+       "values_identical": true,
+       "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+       "classification_reason": "values, metadata and declared marker (SHADING) identical",
+       "selected_for_extraction": false,
+       "selected_occurrence_row_1_based": null,
+       "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (SHADING: fill), which decides the classification, and the other formatting properties (bold, italic, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+       "formatting_comparison": {
+        "declared_marker": "SHADING",
+        "formatting_compared": true,
+        "declared_marker_properties": [
+         "fill"
+        ],
+        "declared_marker_differing_columns": [],
+        "undeclared_formatting_differences": {
+         "bold": 72,
+         "italic": 0,
+         "number_format": 0
+        }
+       },
+       "occurrences": [
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/nov26_base.xlsx",
+          "row_1_based": 7
+         },
+         "code": "copr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Crude oil production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "91de81ee326b49cbf003d46e44308121faafb6938afa2d00946162244ab5f100",
+         "format_signature_sha256": "22e78bafb7fbcbe985dbc0f63b46dfb6d50b0d544f514503a5625c21543a4205"
+        },
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/nov26_base.xlsx",
+          "row_1_based": 24
+         },
+         "code": "copr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Crude oil production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "91de81ee326b49cbf003d46e44308121faafb6938afa2d00946162244ab5f100",
+         "format_signature_sha256": "146f8ed999af1375573caec25717b58ee0a9e86ffc4f5b26bd7994855b18eab4"
+        }
+       ]
+      }
+     },
+     "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
+     "declared_break_marker": "SHADING",
+     "date_columns": "2022-01 to 2027-12"
+    },
+    "3etab": {
+     "title": "Table 3e.  World Petroleum and Other Liquid Fuels Consumption (million barrels per day)",
+     "duplicate_series_rows": {
+      "patc_world": {
+       "sheet_rows_1_based": [
+        6,
+        10
+       ],
+       "values_identical": true,
+       "classification": "IDENTICAL_WITHIN_COMPARISON_SCOPE",
+       "classification_reason": "values, metadata and declared marker (SHADING) identical",
+       "selected_for_extraction": true,
+       "selected_occurrence_row_1_based": 6,
+       "comparison_scope": "Compared for every occurrence: series code, description, nearest preceding section heading, footnote markers and every value over the date columns. Also compared, column by column: the formatting property the sheet note names as the historical/forecast marker (SHADING: fill), which decides the classification, and the other formatting properties (bold, italic, number_format), which are recorded but do not decide it because the note gives them no meaning. Not compared: comments, hidden rows (not available in read-only mode; see the R3 inspection), and why EIA repeats the row.",
+       "formatting_comparison": {
+        "declared_marker": "SHADING",
+        "formatting_compared": true,
+        "declared_marker_properties": [
+         "fill"
+        ],
+        "declared_marker_differing_columns": [],
+        "undeclared_formatting_differences": {
+         "bold": 0,
+         "italic": 0,
+         "number_format": 0
+        }
+       },
+       "occurrences": [
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/nov26_base.xlsx",
+          "row_1_based": 6
+         },
+         "code": "patc_world",
+         "description": "World total",
+         "section_heading": "Petroleum and other liquid fuels consumption (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a"
+         ],
+         "values_sha256": "9e5c14961fcd3fb4dd6c8a3033c58fa29c8c39d70c1bc0340e931dc95716e11d",
+         "format_signature_sha256": "146f8ed999af1375573caec25717b58ee0a9e86ffc4f5b26bd7994855b18eab4"
+        },
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/nov26_base.xlsx",
+          "row_1_based": 10
+         },
+         "code": "patc_world",
+         "description": "World total",
+         "section_heading": "Petroleum and other liquid fuels consumption (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a"
+         ],
+         "values_sha256": "9e5c14961fcd3fb4dd6c8a3033c58fa29c8c39d70c1bc0340e931dc95716e11d",
+         "format_signature_sha256": "146f8ed999af1375573caec25717b58ee0a9e86ffc4f5b26bd7994855b18eab4"
+        }
+       ]
+      }
+     },
+     "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
+     "declared_break_marker": "SHADING",
+     "date_columns": "2022-01 to 2027-12"
+    }
+   }
+  }
+ },
+ "vintages": {
+  "jan26": {
+   "papr_sa": {
+    "sheet": "3ctab",
+    "label": "Saudi Arabia total liquids production",
+    "annual": {
+     "2025": 11.1983,
+     "2026": null,
+     "2027": null
+    },
+    "partial_periods": [
+     {
+      "year": 2026,
+      "status": "PARTIAL_PERIOD_NOT_ANNUAL",
+      "months_with_values": [],
+      "months_missing": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "day_weighted_mean_of_months_with_values": null
+     },
+     {
+      "year": 2027,
+      "status": "PARTIAL_PERIOD_NOT_ANNUAL",
+      "months_with_values": [],
+      "months_missing": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "day_weighted_mean_of_months_with_values": null
+     }
+    ],
+    "last_month_with_value": "2025-12",
+    "monthly_2026": {
+     "2026-01": null,
+     "2026-02": null,
+     "2026-03": null,
+     "2026-04": null,
+     "2026-05": null,
+     "2026-06": null,
+     "2026-07": null,
+     "2026-08": null,
+     "2026-09": null,
+     "2026-10": null,
+     "2026-11": null,
+     "2026-12": null
+    }
+   },
+   "papr_rs": {
+    "sheet": "3ctab",
+    "label": "Russia total liquids production",
+    "annual": {
+     "2025": 10.5261,
+     "2026": 10.6381,
+     "2027": 10.6469
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12",
+    "monthly_2026": {
+     "2026-01": 10.5865,
+     "2026-02": 10.6901,
+     "2026-03": 10.6928,
+     "2026-04": 10.6712,
+     "2026-05": 10.6394,
+     "2026-06": 10.6079,
+     "2026-07": 10.541,
+     "2026-08": 10.5376,
+     "2026-09": 10.5883,
+     "2026-10": 10.6741,
+     "2026-11": 10.7067,
+     "2026-12": 10.7272
+    }
+   },
+   "copr_sa": {
+    "sheet": "3dtab",
+    "label": "Saudi Arabia crude oil production",
+    "annual": {
+     "2025": 9.3474,
+     "2026": null,
+     "2027": null
+    },
+    "partial_periods": [
+     {
+      "year": 2026,
+      "status": "PARTIAL_PERIOD_NOT_ANNUAL",
+      "months_with_values": [],
+      "months_missing": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "day_weighted_mean_of_months_with_values": null
+     },
+     {
+      "year": 2027,
+      "status": "PARTIAL_PERIOD_NOT_ANNUAL",
+      "months_with_values": [],
+      "months_missing": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "day_weighted_mean_of_months_with_values": null
+     }
+    ],
+    "last_month_with_value": "2025-12",
+    "monthly_2026": {
+     "2026-01": null,
+     "2026-02": null,
+     "2026-03": null,
+     "2026-04": null,
+     "2026-05": null,
+     "2026-06": null,
+     "2026-07": null,
+     "2026-08": null,
+     "2026-09": null,
+     "2026-10": null,
+     "2026-11": null,
+     "2026-12": null
+    }
+   },
+   "copr_rs": {
+    "sheet": "3dtab",
+    "label": "Russia crude oil production",
+    "annual": {
+     "2025": 9.108,
+     "2026": null,
+     "2027": null
+    },
+    "partial_periods": [
+     {
+      "year": 2026,
+      "status": "PARTIAL_PERIOD_NOT_ANNUAL",
+      "months_with_values": [],
+      "months_missing": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "day_weighted_mean_of_months_with_values": null
+     },
+     {
+      "year": 2027,
+      "status": "PARTIAL_PERIOD_NOT_ANNUAL",
+      "months_with_values": [],
+      "months_missing": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "day_weighted_mean_of_months_with_values": null
+     }
+    ],
+    "last_month_with_value": "2025-12",
+    "monthly_2026": {
+     "2026-01": null,
+     "2026-02": null,
+     "2026-03": null,
+     "2026-04": null,
+     "2026-05": null,
+     "2026-06": null,
+     "2026-07": null,
+     "2026-08": null,
+     "2026-09": null,
+     "2026-10": null,
+     "2026-11": null,
+     "2026-12": null
+    }
+   },
+   "patc_world": {
+    "sheet": "3etab",
+    "label": "World total",
+    "annual": {
+     "2025": 103.6866,
+     "2026": 104.8243,
+     "2027": 106.0872
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_oecd": {
+    "sheet": "3etab",
+    "label": "OECD total (b)",
+    "annual": {
+     "2025": 45.8964,
+     "2026": 45.891,
+     "2027": 45.964
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_non_oecd": {
+    "sheet": "3etab",
+    "label": "Non-OECD total",
+    "annual": {
+     "2025": 57.7902,
+     "2026": 58.9333,
+     "2027": 60.1233
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r01": {
+    "sheet": "3etab",
+    "label": "North America total",
+    "annual": {
+     "2025": 24.8421,
+     "2026": 24.8671,
+     "2027": 24.9102
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_ca": {
+    "sheet": "3etab",
+    "label": "Canada",
+    "annual": {
+     "2025": 2.4235,
+     "2026": 2.4164,
+     "2027": 2.4197
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_mx": {
+    "sheet": "3etab",
+    "label": "Mexico",
+    "annual": {
+     "2025": 1.7972,
+     "2026": 1.8329,
+     "2027": 1.7907
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_us": {
+    "sheet": "3etab",
+    "label": "United States",
+    "annual": {
+     "2025": 20.6137,
+     "2026": 20.6102,
+     "2027": 20.6921
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r02": {
+    "sheet": "3etab",
+    "label": "Central and South America total",
+    "annual": {
+     "2025": 6.967,
+     "2026": 7.1149,
+     "2027": 7.239
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_br": {
+    "sheet": "3etab",
+    "label": "Brazil",
+    "annual": {
+     "2025": 3.3593,
+     "2026": 3.4224,
+     "2027": 3.4926
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r03": {
+    "sheet": "3etab",
+    "label": "Europe total",
+    "annual": {
+     "2025": 14.2645,
+     "2026": 14.2627,
+     "2027": 14.2701
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r04": {
+    "sheet": "3etab",
+    "label": "Eurasia total",
+    "annual": {
+     "2025": 5.0897,
+     "2026": 5.0795,
+     "2027": 5.092
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_rs": {
+    "sheet": "3etab",
+    "label": "Russia",
+    "annual": {
+     "2025": 3.8032,
+     "2026": 3.7784,
+     "2027": 3.7781
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r05": {
+    "sheet": "3etab",
+    "label": "Middle East total",
+    "annual": {
+     "2025": 9.3904,
+     "2026": 9.4508,
+     "2027": 9.6112
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r06": {
+    "sheet": "3etab",
+    "label": "Africa total",
+    "annual": {
+     "2025": 4.7925,
+     "2026": 4.9926,
+     "2027": 5.1585
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r07": {
+    "sheet": "3etab",
+    "label": "Asia and Oceania total",
+    "annual": {
+     "2025": 38.3404,
+     "2026": 39.0567,
+     "2027": 39.8064
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_ch": {
+    "sheet": "3etab",
+    "label": "China",
+    "annual": {
+     "2025": 16.598,
+     "2026": 16.8078,
+     "2027": 17.0051
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_in": {
+    "sheet": "3etab",
+    "label": "India",
+    "annual": {
+     "2025": 5.6638,
+     "2026": 5.9549,
+     "2027": 6.2588
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_ja": {
+    "sheet": "3etab",
+    "label": "Japan",
+    "annual": {
+     "2025": 3.0722,
+     "2026": 3.0301,
+     "2027": 2.9816
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   }
+  },
+  "feb26": {
+   "papr_sa": {
+    "sheet": "3ctab",
+    "label": "Saudi Arabia total liquids production",
+    "annual": {
+     "2025": 11.1982,
+     "2026": null,
+     "2027": null
+    },
+    "partial_periods": [
+     {
+      "year": 2026,
+      "status": "PARTIAL_PERIOD_NOT_ANNUAL",
+      "months_with_values": [
+       1
+      ],
+      "months_missing": [
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "day_weighted_mean_of_months_with_values": 11.8108
+     },
+     {
+      "year": 2027,
+      "status": "PARTIAL_PERIOD_NOT_ANNUAL",
+      "months_with_values": [],
+      "months_missing": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "day_weighted_mean_of_months_with_values": null
+     }
+    ],
+    "last_month_with_value": "2026-01",
+    "monthly_2026": {
+     "2026-01": 11.8108,
+     "2026-02": null,
+     "2026-03": null,
+     "2026-04": null,
+     "2026-05": null,
+     "2026-06": null,
+     "2026-07": null,
+     "2026-08": null,
+     "2026-09": null,
+     "2026-10": null,
+     "2026-11": null,
+     "2026-12": null
+    }
+   },
+   "papr_rs": {
+    "sheet": "3ctab",
+    "label": "Russia total liquids production",
+    "annual": {
+     "2025": 10.526,
+     "2026": 10.6302,
+     "2027": 10.6469
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12",
+    "monthly_2026": {
+     "2026-01": 10.5866,
+     "2026-02": 10.5871,
+     "2026-03": 10.6928,
+     "2026-04": 10.6712,
+     "2026-05": 10.6393,
+     "2026-06": 10.6079,
+     "2026-07": 10.541,
+     "2026-08": 10.5376,
+     "2026-09": 10.5883,
+     "2026-10": 10.6741,
+     "2026-11": 10.7067,
+     "2026-12": 10.7272
+    }
+   },
+   "copr_sa": {
+    "sheet": "3dtab",
+    "label": "Saudi Arabia crude oil production",
+    "annual": {
+     "2025": 9.3474,
+     "2026": null,
+     "2027": null
+    },
+    "partial_periods": [
+     {
+      "year": 2026,
+      "status": "PARTIAL_PERIOD_NOT_ANNUAL",
+      "months_with_values": [
+       1
+      ],
+      "months_missing": [
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "day_weighted_mean_of_months_with_values": 9.85
+     },
+     {
+      "year": 2027,
+      "status": "PARTIAL_PERIOD_NOT_ANNUAL",
+      "months_with_values": [],
+      "months_missing": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "day_weighted_mean_of_months_with_values": null
+     }
+    ],
+    "last_month_with_value": "2026-01",
+    "monthly_2026": {
+     "2026-01": 9.85,
+     "2026-02": null,
+     "2026-03": null,
+     "2026-04": null,
+     "2026-05": null,
+     "2026-06": null,
+     "2026-07": null,
+     "2026-08": null,
+     "2026-09": null,
+     "2026-10": null,
+     "2026-11": null,
+     "2026-12": null
+    }
+   },
+   "copr_rs": {
+    "sheet": "3dtab",
+    "label": "Russia crude oil production",
+    "annual": {
+     "2025": 9.108,
+     "2026": null,
+     "2027": null
+    },
+    "partial_periods": [
+     {
+      "year": 2026,
+      "status": "PARTIAL_PERIOD_NOT_ANNUAL",
+      "months_with_values": [
+       1
+      ],
+      "months_missing": [
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "day_weighted_mean_of_months_with_values": 9.106
+     },
+     {
+      "year": 2027,
+      "status": "PARTIAL_PERIOD_NOT_ANNUAL",
+      "months_with_values": [],
+      "months_missing": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "day_weighted_mean_of_months_with_values": null
+     }
+    ],
+    "last_month_with_value": "2026-01",
+    "monthly_2026": {
+     "2026-01": 9.106,
+     "2026-02": null,
+     "2026-03": null,
+     "2026-04": null,
+     "2026-05": null,
+     "2026-06": null,
+     "2026-07": null,
+     "2026-08": null,
+     "2026-09": null,
+     "2026-10": null,
+     "2026-11": null,
+     "2026-12": null
+    }
+   },
+   "patc_world": {
+    "sheet": "3etab",
+    "label": "World total",
+    "annual": {
+     "2025": 103.5938,
+     "2026": 104.7949,
+     "2027": 106.0732
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_oecd": {
+    "sheet": "3etab",
+    "label": "OECD total (b)",
+    "annual": {
+     "2025": 45.8019,
+     "2026": 45.8844,
+     "2027": 45.9435
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_non_oecd": {
+    "sheet": "3etab",
+    "label": "Non-OECD total",
+    "annual": {
+     "2025": 57.792,
+     "2026": 58.9105,
+     "2027": 60.1297
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r01": {
+    "sheet": "3etab",
+    "label": "North America total",
+    "annual": {
+     "2025": 24.7579,
+     "2026": 24.8494,
+     "2027": 24.8774
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_ca": {
+    "sheet": "3etab",
+    "label": "Canada",
+    "annual": {
+     "2025": 2.3885,
+     "2026": 2.4204,
+     "2027": 2.422
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_mx": {
+    "sheet": "3etab",
+    "label": "Mexico",
+    "annual": {
+     "2025": 1.7904,
+     "2026": 1.8329,
+     "2027": 1.7907
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_us": {
+    "sheet": "3etab",
+    "label": "United States",
+    "annual": {
+     "2025": 20.5713,
+     "2026": 20.5884,
+     "2027": 20.657
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r02": {
+    "sheet": "3etab",
+    "label": "Central and South America total",
+    "annual": {
+     "2025": 6.9666,
+     "2026": 7.1148,
+     "2027": 7.2426
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_br": {
+    "sheet": "3etab",
+    "label": "Brazil",
+    "annual": {
+     "2025": 3.3585,
+     "2026": 3.4176,
+     "2027": 3.4926
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r03": {
+    "sheet": "3etab",
+    "label": "Europe total",
+    "annual": {
+     "2025": 14.253,
+     "2026": 14.2716,
+     "2027": 14.2856
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r04": {
+    "sheet": "3etab",
+    "label": "Eurasia total",
+    "annual": {
+     "2025": 5.0915,
+     "2026": 5.0808,
+     "2027": 5.0925
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_rs": {
+    "sheet": "3etab",
+    "label": "Russia",
+    "annual": {
+     "2025": 3.8046,
+     "2026": 3.7792,
+     "2027": 3.7786
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r05": {
+    "sheet": "3etab",
+    "label": "Middle East total",
+    "annual": {
+     "2025": 9.3914,
+     "2026": 9.4544,
+     "2027": 9.6117
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r06": {
+    "sheet": "3etab",
+    "label": "Africa total",
+    "annual": {
+     "2025": 4.7924,
+     "2026": 4.9922,
+     "2027": 5.157
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r07": {
+    "sheet": "3etab",
+    "label": "Asia and Oceania total",
+    "annual": {
+     "2025": 38.341,
+     "2026": 39.0316,
+     "2027": 39.8065
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_ch": {
+    "sheet": "3etab",
+    "label": "China",
+    "annual": {
+     "2025": 16.598,
+     "2026": 16.8078,
+     "2027": 17.0052
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_in": {
+    "sheet": "3etab",
+    "label": "India",
+    "annual": {
+     "2025": 5.6623,
+     "2026": 5.9229,
+     "2027": 6.2592
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_ja": {
+    "sheet": "3etab",
+    "label": "Japan",
+    "annual": {
+     "2025": 3.0765,
+     "2026": 3.0287,
+     "2027": 2.9798
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   }
+  },
+  "mar26": {
+   "papr_sa": {
+    "sheet": "3ctab",
+    "label": "Saudi Arabia total liquids production",
+    "annual": {
+     "2025": 11.1854,
+     "2026": null,
+     "2027": null
+    },
+    "partial_periods": [
+     {
+      "year": 2026,
+      "status": "PARTIAL_PERIOD_NOT_ANNUAL",
+      "months_with_values": [
+       1,
+       2
+      ],
+      "months_missing": [
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "day_weighted_mean_of_months_with_values": 11.9771
+     },
+     {
+      "year": 2027,
+      "status": "PARTIAL_PERIOD_NOT_ANNUAL",
+      "months_with_values": [],
+      "months_missing": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "day_weighted_mean_of_months_with_values": null
+     }
+    ],
+    "last_month_with_value": "2026-02",
+    "monthly_2026": {
+     "2026-01": 11.8109,
+     "2026-02": 12.1613,
+     "2026-03": null,
+     "2026-04": null,
+     "2026-05": null,
+     "2026-06": null,
+     "2026-07": null,
+     "2026-08": null,
+     "2026-09": null,
+     "2026-10": null,
+     "2026-11": null,
+     "2026-12": null
+    }
+   },
+   "papr_rs": {
+    "sheet": "3ctab",
+    "label": "Russia total liquids production",
+    "annual": {
+     "2025": 10.526,
+     "2026": 10.6468,
+     "2027": 10.647
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12",
+    "monthly_2026": {
+     "2026-01": 10.5866,
+     "2026-02": 10.4872,
+     "2026-03": 10.7368,
+     "2026-04": 10.7622,
+     "2026-05": 10.7274,
+     "2026-06": 10.6679,
+     "2026-07": 10.548,
+     "2026-08": 10.5377,
+     "2026-09": 10.5883,
+     "2026-10": 10.6742,
+     "2026-11": 10.7066,
+     "2026-12": 10.7272
+    }
+   },
+   "copr_sa": {
+    "sheet": "3dtab",
+    "label": "Saudi Arabia crude oil production",
+    "annual": {
+     "2025": 9.3347,
+     "2026": null,
+     "2027": null
+    },
+    "partial_periods": [
+     {
+      "year": 2026,
+      "status": "PARTIAL_PERIOD_NOT_ANNUAL",
+      "months_with_values": [
+       1,
+       2
+      ],
+      "months_missing": [
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "day_weighted_mean_of_months_with_values": 10.0161
+     },
+     {
+      "year": 2027,
+      "status": "PARTIAL_PERIOD_NOT_ANNUAL",
+      "months_with_values": [],
+      "months_missing": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "day_weighted_mean_of_months_with_values": null
+     }
+    ],
+    "last_month_with_value": "2026-02",
+    "monthly_2026": {
+     "2026-01": 9.85,
+     "2026-02": 10.2,
+     "2026-03": null,
+     "2026-04": null,
+     "2026-05": null,
+     "2026-06": null,
+     "2026-07": null,
+     "2026-08": null,
+     "2026-09": null,
+     "2026-10": null,
+     "2026-11": null,
+     "2026-12": null
+    }
+   },
+   "copr_rs": {
+    "sheet": "3dtab",
+    "label": "Russia crude oil production",
+    "annual": {
+     "2025": 9.108,
+     "2026": null,
+     "2027": null
+    },
+    "partial_periods": [
+     {
+      "year": 2026,
+      "status": "PARTIAL_PERIOD_NOT_ANNUAL",
+      "months_with_values": [
+       1,
+       2
+      ],
+      "months_missing": [
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "day_weighted_mean_of_months_with_values": 9.0585
+     },
+     {
+      "year": 2027,
+      "status": "PARTIAL_PERIOD_NOT_ANNUAL",
+      "months_with_values": [],
+      "months_missing": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "day_weighted_mean_of_months_with_values": null
+     }
+    ],
+    "last_month_with_value": "2026-02",
+    "monthly_2026": {
+     "2026-01": 9.106,
+     "2026-02": 9.006,
+     "2026-03": null,
+     "2026-04": null,
+     "2026-05": null,
+     "2026-06": null,
+     "2026-07": null,
+     "2026-08": null,
+     "2026-09": null,
+     "2026-10": null,
+     "2026-11": null,
+     "2026-12": null
+    }
+   },
+   "patc_world": {
+    "sheet": "3etab",
+    "label": "World total",
+    "annual": {
+     "2025": 103.9415,
+     "2026": 105.1729,
+     "2027": 106.607
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_oecd": {
+    "sheet": "3etab",
+    "label": "OECD total (b)",
+    "annual": {
+     "2025": 45.8606,
+     "2026": 45.8719,
+     "2027": 46.0427
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_non_oecd": {
+    "sheet": "3etab",
+    "label": "Non-OECD total",
+    "annual": {
+     "2025": 58.0809,
+     "2026": 59.301,
+     "2027": 60.5643
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r01": {
+    "sheet": "3etab",
+    "label": "North America total",
+    "annual": {
+     "2025": 24.881,
+     "2026": 24.9257,
+     "2027": 25.0099
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_ca": {
+    "sheet": "3etab",
+    "label": "Canada",
+    "annual": {
+     "2025": 2.4744,
+     "2026": 2.4819,
+     "2027": 2.4824
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_mx": {
+    "sheet": "3etab",
+    "label": "Mexico",
+    "annual": {
+     "2025": 1.7886,
+     "2026": 1.8345,
+     "2027": 1.7912
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_us": {
+    "sheet": "3etab",
+    "label": "United States",
+    "annual": {
+     "2025": 20.6103,
+     "2026": 20.6016,
+     "2027": 20.7287
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r02": {
+    "sheet": "3etab",
+    "label": "Central and South America total",
+    "annual": {
+     "2025": 6.9837,
+     "2026": 7.1483,
+     "2027": 7.297
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_br": {
+    "sheet": "3etab",
+    "label": "Brazil",
+    "annual": {
+     "2025": 3.3638,
+     "2026": 3.427,
+     "2027": 3.4937
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r03": {
+    "sheet": "3etab",
+    "label": "Europe total",
+    "annual": {
+     "2025": 14.2103,
+     "2026": 14.2366,
+     "2027": 14.2727
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r04": {
+    "sheet": "3etab",
+    "label": "Eurasia total",
+    "annual": {
+     "2025": 5.1105,
+     "2026": 5.1117,
+     "2027": 5.1214
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_rs": {
+    "sheet": "3etab",
+    "label": "Russia",
+    "annual": {
+     "2025": 3.8235,
+     "2026": 3.8107,
+     "2027": 3.8085
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r05": {
+    "sheet": "3etab",
+    "label": "Middle East total",
+    "annual": {
+     "2025": 9.5224,
+     "2026": 9.5828,
+     "2027": 9.7638
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r06": {
+    "sheet": "3etab",
+    "label": "Africa total",
+    "annual": {
+     "2025": 4.8124,
+     "2026": 5.0008,
+     "2027": 5.1769
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r07": {
+    "sheet": "3etab",
+    "label": "Asia and Oceania total",
+    "annual": {
+     "2025": 38.4212,
+     "2026": 39.1672,
+     "2027": 39.9653
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_ch": {
+    "sheet": "3etab",
+    "label": "China",
+    "annual": {
+     "2025": 16.5997,
+     "2026": 16.8243,
+     "2027": 17.0358
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_in": {
+    "sheet": "3etab",
+    "label": "India",
+    "annual": {
+     "2025": 5.6748,
+     "2026": 5.9551,
+     "2027": 6.2708
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_ja": {
+    "sheet": "3etab",
+    "label": "Japan",
+    "annual": {
+     "2025": 3.073,
+     "2026": 3.0297,
+     "2027": 2.9787
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   }
+  },
+  "apr26": {
+   "papr_sa": {
+    "sheet": "3ctab",
+    "label": "Saudi Arabia total liquids production",
+    "annual": {
+     "2025": 11.1854,
+     "2026": null,
+     "2027": null
+    },
+    "partial_periods": [
+     {
+      "year": 2026,
+      "status": "PARTIAL_PERIOD_NOT_ANNUAL",
+      "months_with_values": [
+       1,
+       2,
+       3
+      ],
+      "months_missing": [
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "day_weighted_mean_of_months_with_values": 11.2036
+     },
+     {
+      "year": 2027,
+      "status": "PARTIAL_PERIOD_NOT_ANNUAL",
+      "months_with_values": [],
+      "months_missing": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "day_weighted_mean_of_months_with_values": null
+     }
+    ],
+    "last_month_with_value": "2026-03",
+    "monthly_2026": {
+     "2026-01": 11.8108,
+     "2026-02": 12.3612,
+     "2026-03": 9.5508,
+     "2026-04": null,
+     "2026-05": null,
+     "2026-06": null,
+     "2026-07": null,
+     "2026-08": null,
+     "2026-09": null,
+     "2026-10": null,
+     "2026-11": null,
+     "2026-12": null
+    }
+   },
+   "papr_rs": {
+    "sheet": "3ctab",
+    "label": "Russia total liquids production",
+    "annual": {
+     "2025": 10.526,
+     "2026": 10.6131,
+     "2027": 10.6469
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12",
+    "monthly_2026": {
+     "2026-01": 10.5866,
+     "2026-02": 10.4871,
+     "2026-03": 10.5866,
+     "2026-04": 10.6369,
+     "2026-05": 10.6522,
+     "2026-06": 10.6177,
+     "2026-07": 10.5478,
+     "2026-08": 10.5375,
+     "2026-09": 10.5881,
+     "2026-10": 10.674,
+     "2026-11": 10.7065,
+     "2026-12": 10.7271
+    }
+   },
+   "copr_sa": {
+    "sheet": "3dtab",
+    "label": "Saudi Arabia crude oil production",
+    "annual": {
+     "2025": 9.3347,
+     "2026": null,
+     "2027": null
+    },
+    "partial_periods": [
+     {
+      "year": 2026,
+      "status": "PARTIAL_PERIOD_NOT_ANNUAL",
+      "months_with_values": [
+       1,
+       2,
+       3
+      ],
+      "months_missing": [
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "day_weighted_mean_of_months_with_values": 9.315
+     },
+     {
+      "year": 2027,
+      "status": "PARTIAL_PERIOD_NOT_ANNUAL",
+      "months_with_values": [],
+      "months_missing": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "day_weighted_mean_of_months_with_values": null
+     }
+    ],
+    "last_month_with_value": "2026-03",
+    "monthly_2026": {
+     "2026-01": 9.85,
+     "2026-02": 10.4,
+     "2026-03": 7.8,
+     "2026-04": null,
+     "2026-05": null,
+     "2026-06": null,
+     "2026-07": null,
+     "2026-08": null,
+     "2026-09": null,
+     "2026-10": null,
+     "2026-11": null,
+     "2026-12": null
+    }
+   },
+   "copr_rs": {
+    "sheet": "3dtab",
+    "label": "Russia crude oil production",
+    "annual": {
+     "2025": 9.108,
+     "2026": null,
+     "2027": null
+    },
+    "partial_periods": [
+     {
+      "year": 2026,
+      "status": "PARTIAL_PERIOD_NOT_ANNUAL",
+      "months_with_values": [
+       1,
+       2,
+       3
+      ],
+      "months_missing": [
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "day_weighted_mean_of_months_with_values": 9.0749
+     },
+     {
+      "year": 2027,
+      "status": "PARTIAL_PERIOD_NOT_ANNUAL",
+      "months_with_values": [],
+      "months_missing": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "day_weighted_mean_of_months_with_values": null
+     }
+    ],
+    "last_month_with_value": "2026-03",
+    "monthly_2026": {
+     "2026-01": 9.106,
+     "2026-02": 9.006,
+     "2026-03": 9.106,
+     "2026-04": null,
+     "2026-05": null,
+     "2026-06": null,
+     "2026-07": null,
+     "2026-08": null,
+     "2026-09": null,
+     "2026-10": null,
+     "2026-11": null,
+     "2026-12": null
+    }
+   },
+   "patc_world": {
+    "sheet": "3etab",
+    "label": "World total",
+    "annual": {
+     "2025": 103.9666,
+     "2026": 104.5646,
+     "2027": 106.155
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_oecd": {
+    "sheet": "3etab",
+    "label": "OECD total (b)",
+    "annual": {
+     "2025": 45.8916,
+     "2026": 45.6092,
+     "2027": 45.8274
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_non_oecd": {
+    "sheet": "3etab",
+    "label": "Non-OECD total",
+    "annual": {
+     "2025": 58.075,
+     "2026": 58.9555,
+     "2027": 60.3276
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r01": {
+    "sheet": "3etab",
+    "label": "North America total",
+    "annual": {
+     "2025": 24.919,
+     "2026": 24.8854,
+     "2027": 24.986
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_ca": {
+    "sheet": "3etab",
+    "label": "Canada",
+    "annual": {
+     "2025": 2.4701,
+     "2026": 2.4834,
+     "2027": 2.4787
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_mx": {
+    "sheet": "3etab",
+    "label": "Mexico",
+    "annual": {
+     "2025": 1.8309,
+     "2026": 1.8284,
+     "2027": 1.7818
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_us": {
+    "sheet": "3etab",
+    "label": "United States",
+    "annual": {
+     "2025": 20.6103,
+     "2026": 20.5659,
+     "2027": 20.7178
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r02": {
+    "sheet": "3etab",
+    "label": "Central and South America total",
+    "annual": {
+     "2025": 6.9779,
+     "2026": 7.1236,
+     "2027": 7.2847
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_br": {
+    "sheet": "3etab",
+    "label": "Brazil",
+    "annual": {
+     "2025": 3.359,
+     "2026": 3.404,
+     "2027": 3.4805
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r03": {
+    "sheet": "3etab",
+    "label": "Europe total",
+    "annual": {
+     "2025": 14.2178,
+     "2026": 14.1524,
+     "2027": 14.1806
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r04": {
+    "sheet": "3etab",
+    "label": "Eurasia total",
+    "annual": {
+     "2025": 5.1105,
+     "2026": 5.1148,
+     "2027": 5.1228
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_rs": {
+    "sheet": "3etab",
+    "label": "Russia",
+    "annual": {
+     "2025": 3.8234,
+     "2026": 3.8118,
+     "2027": 3.8104
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r05": {
+    "sheet": "3etab",
+    "label": "Middle East total",
+    "annual": {
+     "2025": 9.5259,
+     "2026": 9.336,
+     "2027": 9.6857
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r06": {
+    "sheet": "3etab",
+    "label": "Africa total",
+    "annual": {
+     "2025": 4.8125,
+     "2026": 4.9611,
+     "2027": 5.1401
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r07": {
+    "sheet": "3etab",
+    "label": "Asia and Oceania total",
+    "annual": {
+     "2025": 38.4031,
+     "2026": 38.9913,
+     "2027": 39.7552
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_ch": {
+    "sheet": "3etab",
+    "label": "China",
+    "annual": {
+     "2025": 16.5997,
+     "2026": 16.8209,
+     "2027": 17.0309
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_in": {
+    "sheet": "3etab",
+    "label": "India",
+    "annual": {
+     "2025": 5.6709,
+     "2026": 5.9345,
+     "2027": 6.2449
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_ja": {
+    "sheet": "3etab",
+    "label": "Japan",
+    "annual": {
+     "2025": 3.0718,
+     "2026": 3.0033,
+     "2027": 2.938
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   }
+  },
+  "may26": {
+   "papr_sa": {
+    "sheet": "3ctab",
+    "label": "Saudi Arabia total liquids production",
+    "annual": {
+     "2025": 11.2138,
+     "2026": null,
+     "2027": null
+    },
+    "partial_periods": [
+     {
+      "year": 2026,
+      "status": "PARTIAL_PERIOD_NOT_ANNUAL",
+      "months_with_values": [
+       1,
+       2,
+       3,
+       4
+      ],
+      "months_missing": [
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "day_weighted_mean_of_months_with_values": 10.43
+     },
+     {
+      "year": 2027,
+      "status": "PARTIAL_PERIOD_NOT_ANNUAL",
+      "months_with_values": [],
+      "months_missing": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "day_weighted_mean_of_months_with_values": null
+     }
+    ],
+    "last_month_with_value": "2026-04",
+    "monthly_2026": {
+     "2026-01": 11.9297,
+     "2026-02": 12.6011,
+     "2026-03": 9.0007,
+     "2026-04": 8.3308,
+     "2026-05": null,
+     "2026-06": null,
+     "2026-07": null,
+     "2026-08": null,
+     "2026-09": null,
+     "2026-10": null,
+     "2026-11": null,
+     "2026-12": null
+    }
+   },
+   "papr_rs": {
+    "sheet": "3ctab",
+    "label": "Russia total liquids production",
+    "annual": {
+     "2025": 10.5344,
+     "2026": 10.4646,
+     "2027": 10.6467
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12",
+    "monthly_2026": {
+     "2026-01": 10.6785,
+     "2026-02": 10.6292,
+     "2026-03": 10.6286,
+     "2026-04": 10.254,
+     "2026-05": 10.2692,
+     "2026-06": 10.2847,
+     "2026-07": 10.2648,
+     "2026-08": 10.3095,
+     "2026-09": 10.4071,
+     "2026-10": 10.54,
+     "2026-11": 10.6225,
+     "2026-12": 10.6931
+    }
+   },
+   "copr_sa": {
+    "sheet": "3dtab",
+    "label": "Saudi Arabia crude oil production",
+    "annual": {
+     "2025": 9.3347,
+     "2026": null,
+     "2027": null
+    },
+    "partial_periods": [
+     {
+      "year": 2026,
+      "status": "PARTIAL_PERIOD_NOT_ANNUAL",
+      "months_with_values": [
+       1,
+       2,
+       3,
+       4
+      ],
+      "months_missing": [
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "day_weighted_mean_of_months_with_values": 8.5804
+     },
+     {
+      "year": 2027,
+      "status": "PARTIAL_PERIOD_NOT_ANNUAL",
+      "months_with_values": [],
+      "months_missing": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "day_weighted_mean_of_months_with_values": null
+     }
+    ],
+    "last_month_with_value": "2026-04",
+    "monthly_2026": {
+     "2026-01": 9.85,
+     "2026-02": 10.5,
+     "2026-03": 7.3,
+     "2026-04": 6.8,
+     "2026-05": null,
+     "2026-06": null,
+     "2026-07": null,
+     "2026-08": null,
+     "2026-09": null,
+     "2026-10": null,
+     "2026-11": null,
+     "2026-12": null
+    }
+   },
+   "copr_rs": {
+    "sheet": "3dtab",
+    "label": "Russia crude oil production",
+    "annual": {
+     "2025": 9.1164,
+     "2026": null,
+     "2027": null
+    },
+    "partial_periods": [
+     {
+      "year": 2026,
+      "status": "PARTIAL_PERIOD_NOT_ANNUAL",
+      "months_with_values": [
+       1,
+       2,
+       3,
+       4
+      ],
+      "months_missing": [
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "day_weighted_mean_of_months_with_values": 9.0736
+     },
+     {
+      "year": 2027,
+      "status": "PARTIAL_PERIOD_NOT_ANNUAL",
+      "months_with_values": [],
+      "months_missing": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "day_weighted_mean_of_months_with_values": null
+     }
+    ],
+    "last_month_with_value": "2026-04",
+    "monthly_2026": {
+     "2026-01": 9.1981,
+     "2026-02": 9.1482,
+     "2026-03": 9.1482,
+     "2026-04": 8.7982,
+     "2026-05": null,
+     "2026-06": null,
+     "2026-07": null,
+     "2026-08": null,
+     "2026-09": null,
+     "2026-10": null,
+     "2026-11": null,
+     "2026-12": null
+    }
+   },
+   "patc_world": {
+    "sheet": "3etab",
+    "label": "World total",
+    "annual": {
+     "2025": 103.9718,
+     "2026": 104.1548,
+     "2027": 105.6416
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_oecd": {
+    "sheet": "3etab",
+    "label": "OECD total (b)",
+    "annual": {
+     "2025": 45.8989,
+     "2026": 45.6057,
+     "2027": 45.595
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_non_oecd": {
+    "sheet": "3etab",
+    "label": "Non-OECD total",
+    "annual": {
+     "2025": 58.0729,
+     "2026": 58.5491,
+     "2027": 60.0466
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r01": {
+    "sheet": "3etab",
+    "label": "North America total",
+    "annual": {
+     "2025": 24.9254,
+     "2026": 25.0289,
+     "2027": 24.9496
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_ca": {
+    "sheet": "3etab",
+    "label": "Canada",
+    "annual": {
+     "2025": 2.4765,
+     "2026": 2.488,
+     "2027": 2.4715
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_mx": {
+    "sheet": "3etab",
+    "label": "Mexico",
+    "annual": {
+     "2025": 1.8309,
+     "2026": 1.8276,
+     "2027": 1.7794
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_us": {
+    "sheet": "3etab",
+    "label": "United States",
+    "annual": {
+     "2025": 20.6103,
+     "2026": 20.7056,
+     "2027": 20.6909
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r02": {
+    "sheet": "3etab",
+    "label": "Central and South America total",
+    "annual": {
+     "2025": 6.9778,
+     "2026": 7.1004,
+     "2027": 7.271
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_br": {
+    "sheet": "3etab",
+    "label": "Brazil",
+    "annual": {
+     "2025": 3.359,
+     "2026": 3.3853,
+     "2027": 3.4681
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r03": {
+    "sheet": "3etab",
+    "label": "Europe total",
+    "annual": {
+     "2025": 14.2193,
+     "2026": 14.0888,
+     "2027": 14.0871
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r04": {
+    "sheet": "3etab",
+    "label": "Eurasia total",
+    "annual": {
+     "2025": 5.1087,
+     "2026": 5.1163,
+     "2027": 5.1234
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_rs": {
+    "sheet": "3etab",
+    "label": "Russia",
+    "annual": {
+     "2025": 3.8213,
+     "2026": 3.8136,
+     "2027": 3.8137
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r05": {
+    "sheet": "3etab",
+    "label": "Middle East total",
+    "annual": {
+     "2025": 9.525,
+     "2026": 9.0316,
+     "2027": 9.5608
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r06": {
+    "sheet": "3etab",
+    "label": "Africa total",
+    "annual": {
+     "2025": 4.8128,
+     "2026": 4.9606,
+     "2027": 5.1403
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r07": {
+    "sheet": "3etab",
+    "label": "Asia and Oceania total",
+    "annual": {
+     "2025": 38.4028,
+     "2026": 38.8282,
+     "2027": 39.5093
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_ch": {
+    "sheet": "3etab",
+    "label": "China",
+    "annual": {
+     "2025": 16.5997,
+     "2026": 16.8185,
+     "2027": 16.9968
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_in": {
+    "sheet": "3etab",
+    "label": "India",
+    "annual": {
+     "2025": 5.67,
+     "2026": 5.9008,
+     "2027": 6.1864
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_ja": {
+    "sheet": "3etab",
+    "label": "Japan",
+    "annual": {
+     "2025": 3.0715,
+     "2026": 2.999,
+     "2027": 2.922
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   }
+  },
+  "jun26": {
+   "papr_sa": {
+    "sheet": "3ctab",
+    "label": "Saudi Arabia total liquids production",
+    "annual": {
+     "2025": 11.2138,
+     "2026": null,
+     "2027": null
+    },
+    "partial_periods": [
+     {
+      "year": 2026,
+      "status": "PARTIAL_PERIOD_NOT_ANNUAL",
+      "months_with_values": [
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "months_missing": [
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "day_weighted_mean_of_months_with_values": 9.8139
+     },
+     {
+      "year": 2027,
+      "status": "PARTIAL_PERIOD_NOT_ANNUAL",
+      "months_with_values": [],
+      "months_missing": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "day_weighted_mean_of_months_with_values": null
+     }
+    ],
+    "last_month_with_value": "2026-05",
+    "monthly_2026": {
+     "2026-01": 11.9297,
+     "2026-02": 12.58,
+     "2026-03": 8.9196,
+     "2026-04": 7.9692,
+     "2026-05": 7.8792,
+     "2026-06": null,
+     "2026-07": null,
+     "2026-08": null,
+     "2026-09": null,
+     "2026-10": null,
+     "2026-11": null,
+     "2026-12": null
+    }
+   },
+   "papr_rs": {
+    "sheet": "3ctab",
+    "label": "Russia total liquids production",
+    "annual": {
+     "2025": 10.5344,
+     "2026": 10.458,
+     "2027": 10.6466
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12",
+    "monthly_2026": {
+     "2026-01": 10.6785,
+     "2026-02": 10.6011,
+     "2026-03": 10.6285,
+     "2026-04": 10.2531,
+     "2026-05": 10.2682,
+     "2026-06": 10.2338,
+     "2026-07": 10.264,
+     "2026-08": 10.3094,
+     "2026-09": 10.4071,
+     "2026-10": 10.54,
+     "2026-11": 10.6225,
+     "2026-12": 10.6931
+    }
+   },
+   "copr_sa": {
+    "sheet": "3dtab",
+    "label": "Saudi Arabia crude oil production",
+    "annual": {
+     "2025": 9.3347,
+     "2026": null,
+     "2027": null
+    },
+    "partial_periods": [
+     {
+      "year": 2026,
+      "status": "PARTIAL_PERIOD_NOT_ANNUAL",
+      "months_with_values": [
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "months_missing": [
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "day_weighted_mean_of_months_with_values": 8.1156
+     },
+     {
+      "year": 2027,
+      "status": "PARTIAL_PERIOD_NOT_ANNUAL",
+      "months_with_values": [],
+      "months_missing": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "day_weighted_mean_of_months_with_values": null
+     }
+    ],
+    "last_month_with_value": "2026-05",
+    "monthly_2026": {
+     "2026-01": 9.85,
+     "2026-02": 10.5,
+     "2026-03": 7.3,
+     "2026-04": 6.6,
+     "2026-05": 6.51,
+     "2026-06": null,
+     "2026-07": null,
+     "2026-08": null,
+     "2026-09": null,
+     "2026-10": null,
+     "2026-11": null,
+     "2026-12": null
+    }
+   },
+   "copr_rs": {
+    "sheet": "3dtab",
+    "label": "Russia crude oil production",
+    "annual": {
+     "2025": 9.1164,
+     "2026": null,
+     "2027": null
+    },
+    "partial_periods": [
+     {
+      "year": 2026,
+      "status": "PARTIAL_PERIOD_NOT_ANNUAL",
+      "months_with_values": [
+       1,
+       2,
+       3,
+       4,
+       5
+      ],
+      "months_missing": [
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "day_weighted_mean_of_months_with_values": 9.0273
+     },
+     {
+      "year": 2027,
+      "status": "PARTIAL_PERIOD_NOT_ANNUAL",
+      "months_with_values": [],
+      "months_missing": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "day_weighted_mean_of_months_with_values": null
+     }
+    ],
+    "last_month_with_value": "2026-05",
+    "monthly_2026": {
+     "2026-01": 9.1981,
+     "2026-02": 9.1481,
+     "2026-03": 9.1482,
+     "2026-04": 8.7982,
+     "2026-05": 8.8482,
+     "2026-06": null,
+     "2026-07": null,
+     "2026-08": null,
+     "2026-09": null,
+     "2026-10": null,
+     "2026-11": null,
+     "2026-12": null
+    }
+   },
+   "patc_world": {
+    "sheet": "3etab",
+    "label": "World total",
+    "annual": {
+     "2025": 103.9534,
+     "2026": 102.8586,
+     "2027": 105.3234
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_oecd": {
+    "sheet": "3etab",
+    "label": "OECD total (b)",
+    "annual": {
+     "2025": 45.8987,
+     "2026": 45.5181,
+     "2027": 45.57
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_non_oecd": {
+    "sheet": "3etab",
+    "label": "Non-OECD total",
+    "annual": {
+     "2025": 58.0547,
+     "2026": 57.3405,
+     "2027": 59.7533
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r01": {
+    "sheet": "3etab",
+    "label": "North America total",
+    "annual": {
+     "2025": 24.9254,
+     "2026": 25.0071,
+     "2027": 24.997
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_ca": {
+    "sheet": "3etab",
+    "label": "Canada",
+    "annual": {
+     "2025": 2.4765,
+     "2026": 2.491,
+     "2027": 2.4763
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_mx": {
+    "sheet": "3etab",
+    "label": "Mexico",
+    "annual": {
+     "2025": 1.8309,
+     "2026": 1.8277,
+     "2027": 1.7794
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_us": {
+    "sheet": "3etab",
+    "label": "United States",
+    "annual": {
+     "2025": 20.6103,
+     "2026": 20.6807,
+     "2027": 20.7335
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r02": {
+    "sheet": "3etab",
+    "label": "Central and South America total",
+    "annual": {
+     "2025": 6.9756,
+     "2026": 7.0914,
+     "2027": 7.2474
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_br": {
+    "sheet": "3etab",
+    "label": "Brazil",
+    "annual": {
+     "2025": 3.359,
+     "2026": 3.3864,
+     "2027": 3.4497
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r03": {
+    "sheet": "3etab",
+    "label": "Europe total",
+    "annual": {
+     "2025": 14.2195,
+     "2026": 14.0818,
+     "2027": 14.0582
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r04": {
+    "sheet": "3etab",
+    "label": "Eurasia total",
+    "annual": {
+     "2025": 5.1147,
+     "2026": 5.0746,
+     "2027": 5.1306
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_rs": {
+    "sheet": "3etab",
+    "label": "Russia",
+    "annual": {
+     "2025": 3.8269,
+     "2026": 3.7748,
+     "2027": 3.8223
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r05": {
+    "sheet": "3etab",
+    "label": "Middle East total",
+    "annual": {
+     "2025": 9.5246,
+     "2026": 8.7622,
+     "2027": 9.5037
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r06": {
+    "sheet": "3etab",
+    "label": "Africa total",
+    "annual": {
+     "2025": 4.8131,
+     "2026": 4.8779,
+     "2027": 5.1387
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r07": {
+    "sheet": "3etab",
+    "label": "Asia and Oceania total",
+    "annual": {
+     "2025": 38.3806,
+     "2026": 37.9636,
+     "2027": 39.2477
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_ch": {
+    "sheet": "3etab",
+    "label": "China",
+    "annual": {
+     "2025": 16.5797,
+     "2026": 16.4311,
+     "2027": 16.9178
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_in": {
+    "sheet": "3etab",
+    "label": "India",
+    "annual": {
+     "2025": 5.67,
+     "2026": 5.7601,
+     "2027": 6.0865
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_ja": {
+    "sheet": "3etab",
+    "label": "Japan",
+    "annual": {
+     "2025": 3.0715,
+     "2026": 2.9576,
+     "2027": 2.9226
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   }
+  },
+  "jul26": {
+   "papr_sa": {
+    "sheet": "3ctab",
+    "label": "Saudi Arabia total liquids production",
+    "annual": {
+     "2025": 11.2139,
+     "2026": null,
+     "2027": null
+    },
+    "partial_periods": [
+     {
+      "year": 2026,
+      "status": "PARTIAL_PERIOD_NOT_ANNUAL",
+      "months_with_values": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "months_missing": [
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "day_weighted_mean_of_months_with_values": 9.4112
+     },
+     {
+      "year": 2027,
+      "status": "PARTIAL_PERIOD_NOT_ANNUAL",
+      "months_with_values": [],
+      "months_missing": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "day_weighted_mean_of_months_with_values": null
+     }
+    ],
+    "last_month_with_value": "2026-06",
+    "monthly_2026": {
+     "2026-01": 11.9297,
+     "2026-02": 12.6001,
+     "2026-03": 8.9195,
+     "2026-04": 7.4292,
+     "2026-05": 7.4692,
+     "2026-06": 8.3295,
+     "2026-07": null,
+     "2026-08": null,
+     "2026-09": null,
+     "2026-10": null,
+     "2026-11": null,
+     "2026-12": null
+    }
+   },
+   "papr_rs": {
+    "sheet": "3ctab",
+    "label": "Russia total liquids production",
+    "annual": {
+     "2025": 10.5344,
+     "2026": 10.4492,
+     "2027": 10.5965
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12",
+    "monthly_2026": {
+     "2026-01": 10.6785,
+     "2026-02": 10.6289,
+     "2026-03": 10.6283,
+     "2026-04": 10.4781,
+     "2026-05": 10.3682,
+     "2026-06": 10.2337,
+     "2026-07": 10.1639,
+     "2026-08": 10.1594,
+     "2026-09": 10.307,
+     "2026-10": 10.5399,
+     "2026-11": 10.5724,
+     "2026-12": 10.643
+    }
+   },
+   "copr_sa": {
+    "sheet": "3dtab",
+    "label": "Saudi Arabia crude oil production",
+    "annual": {
+     "2025": 9.3347,
+     "2026": null,
+     "2027": null
+    },
+    "partial_periods": [
+     {
+      "year": 2026,
+      "status": "PARTIAL_PERIOD_NOT_ANNUAL",
+      "months_with_values": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "months_missing": [
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "day_weighted_mean_of_months_with_values": 7.929
+     },
+     {
+      "year": 2027,
+      "status": "PARTIAL_PERIOD_NOT_ANNUAL",
+      "months_with_values": [],
+      "months_missing": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "day_weighted_mean_of_months_with_values": null
+     }
+    ],
+    "last_month_with_value": "2026-06",
+    "monthly_2026": {
+     "2026-01": 9.85,
+     "2026-02": 10.5,
+     "2026-03": 7.3,
+     "2026-04": 6.46,
+     "2026-05": 6.5,
+     "2026-06": 7.14,
+     "2026-07": null,
+     "2026-08": null,
+     "2026-09": null,
+     "2026-10": null,
+     "2026-11": null,
+     "2026-12": null
+    }
+   },
+   "copr_rs": {
+    "sheet": "3dtab",
+    "label": "Russia crude oil production",
+    "annual": {
+     "2025": 9.1164,
+     "2026": null,
+     "2027": null
+    },
+    "partial_periods": [
+     {
+      "year": 2026,
+      "status": "PARTIAL_PERIOD_NOT_ANNUAL",
+      "months_with_values": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "months_missing": [
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "day_weighted_mean_of_months_with_values": 9.052
+     },
+     {
+      "year": 2027,
+      "status": "PARTIAL_PERIOD_NOT_ANNUAL",
+      "months_with_values": [],
+      "months_missing": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "day_weighted_mean_of_months_with_values": null
+     }
+    ],
+    "last_month_with_value": "2026-06",
+    "monthly_2026": {
+     "2026-01": 9.1981,
+     "2026-02": 9.148,
+     "2026-03": 9.1481,
+     "2026-04": 9.0232,
+     "2026-05": 8.9482,
+     "2026-06": 8.8482,
+     "2026-07": null,
+     "2026-08": null,
+     "2026-09": null,
+     "2026-10": null,
+     "2026-11": null,
+     "2026-12": null
+    }
+   },
+   "patc_world": {
+    "sheet": "3etab",
+    "label": "World total",
+    "annual": {
+     "2025": 103.998,
+     "2026": 102.7787,
+     "2027": 104.8077
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_oecd": {
+    "sheet": "3etab",
+    "label": "OECD total (b)",
+    "annual": {
+     "2025": 45.9224,
+     "2026": 45.5414,
+     "2027": 45.6256
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_non_oecd": {
+    "sheet": "3etab",
+    "label": "Non-OECD total",
+    "annual": {
+     "2025": 58.0756,
+     "2026": 57.2373,
+     "2027": 59.1821
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r01": {
+    "sheet": "3etab",
+    "label": "North America total",
+    "annual": {
+     "2025": 24.9254,
+     "2026": 25.0268,
+     "2027": 25.0429
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_ca": {
+    "sheet": "3etab",
+    "label": "Canada",
+    "annual": {
+     "2025": 2.4765,
+     "2026": 2.4867,
+     "2027": 2.4704
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_mx": {
+    "sheet": "3etab",
+    "label": "Mexico",
+    "annual": {
+     "2025": 1.8309,
+     "2026": 1.8327,
+     "2027": 1.7763
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_us": {
+    "sheet": "3etab",
+    "label": "United States",
+    "annual": {
+     "2025": 20.6103,
+     "2026": 20.6997,
+     "2027": 20.7884
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r02": {
+    "sheet": "3etab",
+    "label": "Central and South America total",
+    "annual": {
+     "2025": 6.9755,
+     "2026": 7.0695,
+     "2027": 7.2047
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_br": {
+    "sheet": "3etab",
+    "label": "Brazil",
+    "annual": {
+     "2025": 3.3589,
+     "2026": 3.3655,
+     "2027": 3.4095
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r03": {
+    "sheet": "3etab",
+    "label": "Europe total",
+    "annual": {
+     "2025": 14.2433,
+     "2026": 14.0787,
+     "2027": 14.0668
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r04": {
+    "sheet": "3etab",
+    "label": "Eurasia total",
+    "annual": {
+     "2025": 5.1122,
+     "2026": 5.0723,
+     "2027": 5.0361
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_rs": {
+    "sheet": "3etab",
+    "label": "Russia",
+    "annual": {
+     "2025": 3.8244,
+     "2026": 3.7732,
+     "2027": 3.7717
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r05": {
+    "sheet": "3etab",
+    "label": "Middle East total",
+    "annual": {
+     "2025": 9.5435,
+     "2026": 8.6581,
+     "2027": 9.3676
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r06": {
+    "sheet": "3etab",
+    "label": "Africa total",
+    "annual": {
+     "2025": 4.8124,
+     "2026": 4.8776,
+     "2027": 5.0883
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r07": {
+    "sheet": "3etab",
+    "label": "Asia and Oceania total",
+    "annual": {
+     "2025": 38.3858,
+     "2026": 37.9957,
+     "2027": 39.0012
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_ch": {
+    "sheet": "3etab",
+    "label": "China",
+    "annual": {
+     "2025": 16.5797,
+     "2026": 16.4386,
+     "2027": 16.751
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_in": {
+    "sheet": "3etab",
+    "label": "India",
+    "annual": {
+     "2025": 5.6712,
+     "2026": 5.7717,
+     "2027": 6.0447
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_ja": {
+    "sheet": "3etab",
+    "label": "Japan",
+    "annual": {
+     "2025": 3.0715,
+     "2026": 2.9492,
+     "2027": 2.9231
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   }
+  },
+  "aug26": {
+   "papr_sa": {
+    "sheet": "3ctab",
+    "label": "Saudi Arabia total liquids production",
+    "annual": {
+     "2025": 11.2139,
+     "2026": null,
+     "2027": null
+    },
+    "partial_periods": [
+     {
+      "year": 2026,
+      "status": "PARTIAL_PERIOD_NOT_ANNUAL",
+      "months_with_values": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7
+      ],
+      "months_missing": [
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "day_weighted_mean_of_months_with_values": 9.491
+     },
+     {
+      "year": 2027,
+      "status": "PARTIAL_PERIOD_NOT_ANNUAL",
+      "months_with_values": [],
+      "months_missing": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "day_weighted_mean_of_months_with_values": null
+     }
+    ],
+    "last_month_with_value": "2026-07",
+    "monthly_2026": {
+     "2026-01": 11.9297,
+     "2026-02": 12.6001,
+     "2026-03": 8.9195,
+     "2026-04": 7.4291,
+     "2026-05": 7.6592,
+     "2026-06": 8.7295,
+     "2026-07": 9.3795,
+     "2026-08": null,
+     "2026-09": null,
+     "2026-10": null,
+     "2026-11": null,
+     "2026-12": null
+    }
+   },
+   "papr_rs": {
+    "sheet": "3ctab",
+    "label": "Russia total liquids production",
+    "annual": {
+     "2025": 10.5344,
+     "2026": 10.4409,
+     "2027": 10.5715
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12",
+    "monthly_2026": {
+     "2026-01": 10.6785,
+     "2026-02": 10.6289,
+     "2026-03": 10.6283,
+     "2026-04": 10.4779,
+     "2026-05": 10.3682,
+     "2026-06": 10.2338,
+     "2026-07": 10.1639,
+     "2026-08": 10.1594,
+     "2026-09": 10.282,
+     "2026-10": 10.5149,
+     "2026-11": 10.5474,
+     "2026-12": 10.618
+    }
+   },
+   "copr_sa": {
+    "sheet": "3dtab",
+    "label": "Saudi Arabia crude oil production",
+    "annual": {
+     "2025": 9.3347,
+     "2026": null,
+     "2027": null
+    },
+    "partial_periods": [
+     {
+      "year": 2026,
+      "status": "PARTIAL_PERIOD_NOT_ANNUAL",
+      "months_with_values": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7
+      ],
+      "months_missing": [
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "day_weighted_mean_of_months_with_values": 7.9155
+     },
+     {
+      "year": 2027,
+      "status": "PARTIAL_PERIOD_NOT_ANNUAL",
+      "months_with_values": [],
+      "months_missing": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "day_weighted_mean_of_months_with_values": null
+     }
+    ],
+    "last_month_with_value": "2026-07",
+    "monthly_2026": {
+     "2026-01": 9.85,
+     "2026-02": 10.5,
+     "2026-03": 7.3,
+     "2026-04": 6.46,
+     "2026-05": 6.5,
+     "2026-06": 7.25,
+     "2026-07": 7.73,
+     "2026-08": null,
+     "2026-09": null,
+     "2026-10": null,
+     "2026-11": null,
+     "2026-12": null
+    }
+   },
+   "copr_rs": {
+    "sheet": "3dtab",
+    "label": "Russia crude oil production",
+    "annual": {
+     "2025": 9.1164,
+     "2026": null,
+     "2027": null
+    },
+    "partial_periods": [
+     {
+      "year": 2026,
+      "status": "PARTIAL_PERIOD_NOT_ANNUAL",
+      "months_with_values": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7
+      ],
+      "months_missing": [
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "day_weighted_mean_of_months_with_values": 9.0222
+     },
+     {
+      "year": 2027,
+      "status": "PARTIAL_PERIOD_NOT_ANNUAL",
+      "months_with_values": [],
+      "months_missing": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "day_weighted_mean_of_months_with_values": null
+     }
+    ],
+    "last_month_with_value": "2026-07",
+    "monthly_2026": {
+     "2026-01": 9.1981,
+     "2026-02": 9.148,
+     "2026-03": 9.1481,
+     "2026-04": 9.0231,
+     "2026-05": 8.9482,
+     "2026-06": 8.8482,
+     "2026-07": 8.8482,
+     "2026-08": null,
+     "2026-09": null,
+     "2026-10": null,
+     "2026-11": null,
+     "2026-12": null
+    }
+   },
+   "patc_world": {
+    "sheet": "3etab",
+    "label": "World total",
+    "annual": {
+     "2025": 103.9827,
+     "2026": 102.7346,
+     "2027": 104.9601
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_oecd": {
+    "sheet": "3etab",
+    "label": "OECD total (b)",
+    "annual": {
+     "2025": 45.905,
+     "2026": 45.4959,
+     "2027": 45.8143
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_non_oecd": {
+    "sheet": "3etab",
+    "label": "Non-OECD total",
+    "annual": {
+     "2025": 58.0776,
+     "2026": 57.2386,
+     "2027": 59.1458
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r01": {
+    "sheet": "3etab",
+    "label": "North America total",
+    "annual": {
+     "2025": 24.9254,
+     "2026": 24.9538,
+     "2027": 25.0321
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_ca": {
+    "sheet": "3etab",
+    "label": "Canada",
+    "annual": {
+     "2025": 2.4765,
+     "2026": 2.4745,
+     "2027": 2.457
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_mx": {
+    "sheet": "3etab",
+    "label": "Mexico",
+    "annual": {
+     "2025": 1.8309,
+     "2026": 1.8409,
+     "2027": 1.7717
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_us": {
+    "sheet": "3etab",
+    "label": "United States",
+    "annual": {
+     "2025": 20.6103,
+     "2026": 20.6307,
+     "2027": 20.7956
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r02": {
+    "sheet": "3etab",
+    "label": "Central and South America total",
+    "annual": {
+     "2025": 6.976,
+     "2026": 7.1653,
+     "2027": 7.2501
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_br": {
+    "sheet": "3etab",
+    "label": "Brazil",
+    "annual": {
+     "2025": 3.3589,
+     "2026": 3.3949,
+     "2027": 3.4487
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r03": {
+    "sheet": "3etab",
+    "label": "Europe total",
+    "annual": {
+     "2025": 14.2263,
+     "2026": 14.0933,
+     "2027": 14.1758
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r04": {
+    "sheet": "3etab",
+    "label": "Eurasia total",
+    "annual": {
+     "2025": 5.1122,
+     "2026": 5.0742,
+     "2027": 5.0369
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_rs": {
+    "sheet": "3etab",
+    "label": "Russia",
+    "annual": {
+     "2025": 3.8244,
+     "2026": 3.7744,
+     "2027": 3.7717
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r05": {
+    "sheet": "3etab",
+    "label": "Middle East total",
+    "annual": {
+     "2025": 9.5453,
+     "2026": 8.733,
+     "2027": 9.3557
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r06": {
+    "sheet": "3etab",
+    "label": "Africa total",
+    "annual": {
+     "2025": 4.8122,
+     "2026": 4.8778,
+     "2027": 5.0873
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r07": {
+    "sheet": "3etab",
+    "label": "Asia and Oceania total",
+    "annual": {
+     "2025": 38.3853,
+     "2026": 37.8372,
+     "2027": 39.0222
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_ch": {
+    "sheet": "3etab",
+    "label": "China",
+    "annual": {
+     "2025": 16.5797,
+     "2026": 16.3311,
+     "2027": 16.7021
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_in": {
+    "sheet": "3etab",
+    "label": "India",
+    "annual": {
+     "2025": 5.6712,
+     "2026": 5.6164,
+     "2027": 5.9645
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_ja": {
+    "sheet": "3etab",
+    "label": "Japan",
+    "annual": {
+     "2025": 3.0715,
+     "2026": 2.9446,
+     "2027": 2.929
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   }
+  },
+  "sep26": {
+   "papr_sa": {
+    "sheet": "3ctab",
+    "label": "Saudi Arabia total liquids production",
+    "annual": {
+     "2025": 11.2139,
+     "2026": null,
+     "2027": null
+    },
+    "partial_periods": [
+     {
+      "year": 2026,
+      "status": "PARTIAL_PERIOD_NOT_ANNUAL",
+      "months_with_values": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8
+      ],
+      "months_missing": [
+       9,
+       10,
+       11,
+       12
+      ],
+      "day_weighted_mean_of_months_with_values": 9.1762
+     },
+     {
+      "year": 2027,
+      "status": "PARTIAL_PERIOD_NOT_ANNUAL",
+      "months_with_values": [],
+      "months_missing": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "day_weighted_mean_of_months_with_values": null
+     }
+    ],
+    "last_month_with_value": "2026-08",
+    "monthly_2026": {
+     "2026-01": 11.9297,
+     "2026-02": 12.6001,
+     "2026-03": 8.5195,
+     "2026-04": 7.5191,
+     "2026-05": 7.609,
+     "2026-06": 8.5296,
+     "2026-07": 9.3995,
+     "2026-08": 7.5599,
+     "2026-09": null,
+     "2026-10": null,
+     "2026-11": null,
+     "2026-12": null
+    }
+   },
+   "papr_rs": {
+    "sheet": "3ctab",
+    "label": "Russia total liquids production",
+    "annual": {
+     "2025": 10.5344,
+     "2026": 10.4366,
+     "2027": 10.5714
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12",
+    "monthly_2026": {
+     "2026-01": 10.6785,
+     "2026-02": 10.6289,
+     "2026-03": 10.6282,
+     "2026-04": 10.4779,
+     "2026-05": 10.3678,
+     "2026-06": 10.2338,
+     "2026-07": 10.1639,
+     "2026-08": 10.1591,
+     "2026-09": 10.2318,
+     "2026-10": 10.5147,
+     "2026-11": 10.5472,
+     "2026-12": 10.6178
+    }
+   },
+   "copr_sa": {
+    "sheet": "3dtab",
+    "label": "Saudi Arabia crude oil production",
+    "annual": {
+     "2025": 9.3347,
+     "2026": null,
+     "2027": null
+    },
+    "partial_periods": [
+     {
+      "year": 2026,
+      "status": "PARTIAL_PERIOD_NOT_ANNUAL",
+      "months_with_values": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8
+      ],
+      "months_missing": [
+       9,
+       10,
+       11,
+       12
+      ],
+      "day_weighted_mean_of_months_with_values": 7.7183
+     },
+     {
+      "year": 2027,
+      "status": "PARTIAL_PERIOD_NOT_ANNUAL",
+      "months_with_values": [],
+      "months_missing": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "day_weighted_mean_of_months_with_values": null
+     }
+    ],
+    "last_month_with_value": "2026-08",
+    "monthly_2026": {
+     "2026-01": 9.85,
+     "2026-02": 10.5,
+     "2026-03": 7.3,
+     "2026-04": 6.46,
+     "2026-05": 6.5,
+     "2026-06": 7.25,
+     "2026-07": 7.85,
+     "2026-08": 6.25,
+     "2026-09": null,
+     "2026-10": null,
+     "2026-11": null,
+     "2026-12": null
+    }
+   },
+   "copr_rs": {
+    "sheet": "3dtab",
+    "label": "Russia crude oil production",
+    "annual": {
+     "2025": 9.1164,
+     "2026": null,
+     "2027": null
+    },
+    "partial_periods": [
+     {
+      "year": 2026,
+      "status": "PARTIAL_PERIOD_NOT_ANNUAL",
+      "months_with_values": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8
+      ],
+      "months_missing": [
+       9,
+       10,
+       11,
+       12
+      ],
+      "day_weighted_mean_of_months_with_values": 9.0
+     },
+     {
+      "year": 2027,
+      "status": "PARTIAL_PERIOD_NOT_ANNUAL",
+      "months_with_values": [],
+      "months_missing": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "day_weighted_mean_of_months_with_values": null
+     }
+    ],
+    "last_month_with_value": "2026-08",
+    "monthly_2026": {
+     "2026-01": 9.1981,
+     "2026-02": 9.148,
+     "2026-03": 9.148,
+     "2026-04": 9.0231,
+     "2026-05": 8.9481,
+     "2026-06": 8.8482,
+     "2026-07": 8.8482,
+     "2026-08": 8.8482,
+     "2026-09": null,
+     "2026-10": null,
+     "2026-11": null,
+     "2026-12": null
+    }
+   },
+   "patc_world": {
+    "sheet": "3etab",
+    "label": "World total",
+    "annual": {
+     "2025": 104.2799,
+     "2026": 102.5911,
+     "2027": 104.9817
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_oecd": {
+    "sheet": "3etab",
+    "label": "OECD total (b)",
+    "annual": {
+     "2025": 46.1962,
+     "2026": 45.689,
+     "2027": 46.1561
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_non_oecd": {
+    "sheet": "3etab",
+    "label": "Non-OECD total",
+    "annual": {
+     "2025": 58.0837,
+     "2026": 56.9021,
+     "2027": 58.8257
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r01": {
+    "sheet": "3etab",
+    "label": "North America total",
+    "annual": {
+     "2025": 25.0781,
+     "2026": 25.0592,
+     "2027": 25.1812
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_ca": {
+    "sheet": "3etab",
+    "label": "Canada",
+    "annual": {
+     "2025": 2.5544,
+     "2026": 2.5584,
+     "2027": 2.5254
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_mx": {
+    "sheet": "3etab",
+    "label": "Mexico",
+    "annual": {
+     "2025": 1.9057,
+     "2026": 1.9143,
+     "2027": 1.8484
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_us": {
+    "sheet": "3etab",
+    "label": "United States",
+    "annual": {
+     "2025": 20.6103,
+     "2026": 20.5787,
+     "2027": 20.7996
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r02": {
+    "sheet": "3etab",
+    "label": "Central and South America total",
+    "annual": {
+     "2025": 6.9793,
+     "2026": 7.1718,
+     "2027": 7.2446
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_br": {
+    "sheet": "3etab",
+    "label": "Brazil",
+    "annual": {
+     "2025": 3.3589,
+     "2026": 3.4056,
+     "2027": 3.4445
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r03": {
+    "sheet": "3etab",
+    "label": "Europe total",
+    "annual": {
+     "2025": 14.3128,
+     "2026": 14.1603,
+     "2027": 14.2966
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r04": {
+    "sheet": "3etab",
+    "label": "Eurasia total",
+    "annual": {
+     "2025": 5.1122,
+     "2026": 5.0681,
+     "2027": 5.0297
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_rs": {
+    "sheet": "3etab",
+    "label": "Russia",
+    "annual": {
+     "2025": 3.8244,
+     "2026": 3.7682,
+     "2027": 3.7645
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r05": {
+    "sheet": "3etab",
+    "label": "Middle East total",
+    "annual": {
+     "2025": 9.5457,
+     "2026": 8.6884,
+     "2027": 9.3038
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r06": {
+    "sheet": "3etab",
+    "label": "Africa total",
+    "annual": {
+     "2025": 4.82,
+     "2026": 4.8901,
+     "2027": 5.104
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r07": {
+    "sheet": "3etab",
+    "label": "Asia and Oceania total",
+    "annual": {
+     "2025": 38.4318,
+     "2026": 37.5534,
+     "2027": 38.8219
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_ch": {
+    "sheet": "3etab",
+    "label": "China",
+    "annual": {
+     "2025": 16.5786,
+     "2026": 16.077,
+     "2027": 16.4494
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_in": {
+    "sheet": "3etab",
+    "label": "India",
+    "annual": {
+     "2025": 5.6712,
+     "2026": 5.6164,
+     "2027": 5.9647
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_ja": {
+    "sheet": "3etab",
+    "label": "Japan",
+    "annual": {
+     "2025": 3.0941,
+     "2026": 2.9556,
+     "2027": 2.9488
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   }
+  },
+  "oct26": {
+   "papr_sa": {
+    "sheet": "3ctab",
+    "label": "Saudi Arabia total liquids production",
+    "annual": {
+     "2025": 11.2139,
+     "2026": null,
+     "2027": null
+    },
+    "partial_periods": [
+     {
+      "year": 2026,
+      "status": "PARTIAL_PERIOD_NOT_ANNUAL",
+      "months_with_values": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9
+      ],
+      "months_missing": [
+       10,
+       11,
+       12
+      ],
+      "day_weighted_mean_of_months_with_values": 9.1857
+     },
+     {
+      "year": 2027,
+      "status": "PARTIAL_PERIOD_NOT_ANNUAL",
+      "months_with_values": [],
+      "months_missing": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "day_weighted_mean_of_months_with_values": null
+     }
+    ],
+    "last_month_with_value": "2026-09",
+    "monthly_2026": {
+     "2026-01": 11.9297,
+     "2026-02": 12.6001,
+     "2026-03": 8.5195,
+     "2026-04": 7.5191,
+     "2026-05": 7.599,
+     "2026-06": 8.4095,
+     "2026-07": 9.3495,
+     "2026-08": 7.7098,
+     "2026-09": 9.29,
+     "2026-10": null,
+     "2026-11": null,
+     "2026-12": null
+    }
+   },
+   "papr_rs": {
+    "sheet": "3ctab",
+    "label": "Russia total liquids production",
+    "annual": {
+     "2025": 10.5344,
+     "2026": 10.3945,
+     "2027": 10.5213
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12",
+    "monthly_2026": {
+     "2026-01": 10.6785,
+     "2026-02": 10.6289,
+     "2026-03": 10.6282,
+     "2026-04": 10.4779,
+     "2026-05": 10.3678,
+     "2026-06": 10.2337,
+     "2026-07": 10.1639,
+     "2026-08": 10.034,
+     "2026-09": 10.1318,
+     "2026-10": 10.3396,
+     "2026-11": 10.4971,
+     "2026-12": 10.5677
+    }
+   },
+   "copr_sa": {
+    "sheet": "3dtab",
+    "label": "Saudi Arabia crude oil production",
+    "annual": {
+     "2025": 9.3347,
+     "2026": null,
+     "2027": null
+    },
+    "partial_periods": [
+     {
+      "year": 2026,
+      "status": "PARTIAL_PERIOD_NOT_ANNUAL",
+      "months_with_values": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9
+      ],
+      "months_missing": [
+       10,
+       11,
+       12
+      ],
+      "day_weighted_mean_of_months_with_values": 7.7799
+     },
+     {
+      "year": 2027,
+      "status": "PARTIAL_PERIOD_NOT_ANNUAL",
+      "months_with_values": [],
+      "months_missing": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "day_weighted_mean_of_months_with_values": null
+     }
+    ],
+    "last_month_with_value": "2026-09",
+    "monthly_2026": {
+     "2026-01": 9.85,
+     "2026-02": 10.5,
+     "2026-03": 7.3,
+     "2026-04": 6.46,
+     "2026-05": 6.5,
+     "2026-06": 7.16,
+     "2026-07": 7.83,
+     "2026-08": 6.53,
+     "2026-09": 8.1,
+     "2026-10": null,
+     "2026-11": null,
+     "2026-12": null
+    }
+   },
+   "copr_rs": {
+    "sheet": "3dtab",
+    "label": "Russia crude oil production",
+    "annual": {
+     "2025": 9.1164,
+     "2026": null,
+     "2027": null
+    },
+    "partial_periods": [
+     {
+      "year": 2026,
+      "status": "PARTIAL_PERIOD_NOT_ANNUAL",
+      "months_with_values": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9
+      ],
+      "months_missing": [
+       10,
+       11,
+       12
+      ],
+      "day_weighted_mean_of_months_with_values": 8.9608
+     },
+     {
+      "year": 2027,
+      "status": "PARTIAL_PERIOD_NOT_ANNUAL",
+      "months_with_values": [],
+      "months_missing": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "day_weighted_mean_of_months_with_values": null
+     }
+    ],
+    "last_month_with_value": "2026-09",
+    "monthly_2026": {
+     "2026-01": 9.1981,
+     "2026-02": 9.148,
+     "2026-03": 9.148,
+     "2026-04": 9.0231,
+     "2026-05": 8.9481,
+     "2026-06": 8.8481,
+     "2026-07": 8.8482,
+     "2026-08": 8.7232,
+     "2026-09": 8.7732,
+     "2026-10": null,
+     "2026-11": null,
+     "2026-12": null
+    }
+   },
+   "patc_world": {
+    "sheet": "3etab",
+    "label": "World total",
+    "annual": {
+     "2025": 104.4045,
+     "2026": 102.427,
+     "2027": 104.6439
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_oecd": {
+    "sheet": "3etab",
+    "label": "OECD total (b)",
+    "annual": {
+     "2025": 46.3252,
+     "2026": 45.6808,
+     "2027": 46.1671
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_non_oecd": {
+    "sheet": "3etab",
+    "label": "Non-OECD total",
+    "annual": {
+     "2025": 58.0793,
+     "2026": 56.7462,
+     "2027": 58.4768
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r01": {
+    "sheet": "3etab",
+    "label": "North America total",
+    "annual": {
+     "2025": 25.2039,
+     "2026": 25.0586,
+     "2027": 25.1953
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_ca": {
+    "sheet": "3etab",
+    "label": "Canada",
+    "annual": {
+     "2025": 2.5544,
+     "2026": 2.5465,
+     "2027": 2.5243
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_mx": {
+    "sheet": "3etab",
+    "label": "Mexico",
+    "annual": {
+     "2025": 1.9057,
+     "2026": 1.9075,
+     "2027": 1.8497
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_us": {
+    "sheet": "3etab",
+    "label": "United States",
+    "annual": {
+     "2025": 20.7361,
+     "2026": 20.597,
+     "2027": 20.8137
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r02": {
+    "sheet": "3etab",
+    "label": "Central and South America total",
+    "annual": {
+     "2025": 6.9793,
+     "2026": 7.157,
+     "2027": 7.228
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_br": {
+    "sheet": "3etab",
+    "label": "Brazil",
+    "annual": {
+     "2025": 3.3589,
+     "2026": 3.3959,
+     "2027": 3.4308
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r03": {
+    "sheet": "3etab",
+    "label": "Europe total",
+    "annual": {
+     "2025": 14.3128,
+     "2026": 14.1637,
+     "2027": 14.2806
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r04": {
+    "sheet": "3etab",
+    "label": "Eurasia total",
+    "annual": {
+     "2025": 5.1123,
+     "2026": 5.076,
+     "2027": 5.0322
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_rs": {
+    "sheet": "3etab",
+    "label": "Russia",
+    "annual": {
+     "2025": 3.8244,
+     "2026": 3.777,
+     "2027": 3.7698
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r05": {
+    "sheet": "3etab",
+    "label": "Middle East total",
+    "annual": {
+     "2025": 9.5487,
+     "2026": 8.6299,
+     "2027": 9.1165
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r06": {
+    "sheet": "3etab",
+    "label": "Africa total",
+    "annual": {
+     "2025": 4.8208,
+     "2026": 4.8933,
+     "2027": 5.1059
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r07": {
+    "sheet": "3etab",
+    "label": "Asia and Oceania total",
+    "annual": {
+     "2025": 38.4268,
+     "2026": 37.4484,
+     "2027": 38.6854
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_ch": {
+    "sheet": "3etab",
+    "label": "China",
+    "annual": {
+     "2025": 16.5786,
+     "2026": 16.0223,
+     "2027": 16.2932
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_in": {
+    "sheet": "3etab",
+    "label": "India",
+    "annual": {
+     "2025": 5.6655,
+     "2026": 5.6359,
+     "2027": 5.98
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_ja": {
+    "sheet": "3etab",
+    "label": "Japan",
+    "annual": {
+     "2025": 3.0941,
+     "2026": 2.9529,
+     "2027": 2.9486
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   }
+  },
+  "nov26": {
+   "papr_sa": {
+    "sheet": "3ctab",
+    "label": "Saudi Arabia total liquids production",
+    "annual": {
+     "2025": 11.2142,
+     "2026": null,
+     "2027": null
+    },
+    "partial_periods": [
+     {
+      "year": 2026,
+      "status": "PARTIAL_PERIOD_NOT_ANNUAL",
+      "months_with_values": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      "months_missing": [
+       11,
+       12
+      ],
+      "day_weighted_mean_of_months_with_values": 9.2389
+     },
+     {
+      "year": 2027,
+      "status": "PARTIAL_PERIOD_NOT_ANNUAL",
+      "months_with_values": [],
+      "months_missing": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "day_weighted_mean_of_months_with_values": null
+     }
+    ],
+    "last_month_with_value": "2026-10",
+    "monthly_2026": {
+     "2026-01": 11.9297,
+     "2026-02": 12.6001,
+     "2026-03": 8.3695,
+     "2026-04": 7.4191,
+     "2026-05": 7.439,
+     "2026-06": 8.2095,
+     "2026-07": 8.9995,
+     "2026-08": 7.4498,
+     "2026-09": 9.6499,
+     "2026-10": 10.5697,
+     "2026-11": null,
+     "2026-12": null
+    }
+   },
+   "papr_rs": {
+    "sheet": "3ctab",
+    "label": "Russia total liquids production",
+    "annual": {
+     "2025": 10.5344,
+     "2026": 10.3418,
+     "2027": 10.2731
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12",
+    "monthly_2026": {
+     "2026-01": 10.6785,
+     "2026-02": 10.6289,
+     "2026-03": 10.6282,
+     "2026-04": 10.4778,
+     "2026-05": 10.3678,
+     "2026-06": 10.2337,
+     "2026-07": 10.1637,
+     "2026-08": 10.034,
+     "2026-09": 10.1318,
+     "2026-10": 10.2225,
+     "2026-11": 10.2629,
+     "2026-12": 10.2914
+    }
+   },
+   "copr_sa": {
+    "sheet": "3dtab",
+    "label": "Saudi Arabia crude oil production",
+    "annual": {
+     "2025": 9.3347,
+     "2026": null,
+     "2027": null
+    },
+    "partial_periods": [
+     {
+      "year": 2026,
+      "status": "PARTIAL_PERIOD_NOT_ANNUAL",
+      "months_with_values": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      "months_missing": [
+       11,
+       12
+      ],
+      "day_weighted_mean_of_months_with_values": 7.956
+     },
+     {
+      "year": 2027,
+      "status": "PARTIAL_PERIOD_NOT_ANNUAL",
+      "months_with_values": [],
+      "months_missing": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "day_weighted_mean_of_months_with_values": null
+     }
+    ],
+    "last_month_with_value": "2026-10",
+    "monthly_2026": {
+     "2026-01": 9.85,
+     "2026-02": 10.5,
+     "2026-03": 7.3,
+     "2026-04": 6.46,
+     "2026-05": 6.5,
+     "2026-06": 7.16,
+     "2026-07": 7.83,
+     "2026-08": 6.35,
+     "2026-09": 8.5,
+     "2026-10": 9.3,
+     "2026-11": null,
+     "2026-12": null
+    }
+   },
+   "copr_rs": {
+    "sheet": "3dtab",
+    "label": "Russia crude oil production",
+    "annual": {
+     "2025": 9.1164,
+     "2026": null,
+     "2027": null
+    },
+    "partial_periods": [
+     {
+      "year": 2026,
+      "status": "PARTIAL_PERIOD_NOT_ANNUAL",
+      "months_with_values": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      "months_missing": [
+       11,
+       12
+      ],
+      "day_weighted_mean_of_months_with_values": 8.9425
+     },
+     {
+      "year": 2027,
+      "status": "PARTIAL_PERIOD_NOT_ANNUAL",
+      "months_with_values": [],
+      "months_missing": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10,
+       11,
+       12
+      ],
+      "day_weighted_mean_of_months_with_values": null
+     }
+    ],
+    "last_month_with_value": "2026-10",
+    "monthly_2026": {
+     "2026-01": 9.1981,
+     "2026-02": 9.148,
+     "2026-03": 9.148,
+     "2026-04": 9.023,
+     "2026-05": 8.9481,
+     "2026-06": 8.8481,
+     "2026-07": 8.8481,
+     "2026-08": 8.7232,
+     "2026-09": 8.7732,
+     "2026-10": 8.781,
+     "2026-11": null,
+     "2026-12": null
+    }
+   },
+   "patc_world": {
+    "sheet": "3etab",
+    "label": "World total",
+    "annual": {
+     "2025": 104.412,
+     "2026": 102.3791,
+     "2027": 104.3525
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_oecd": {
+    "sheet": "3etab",
+    "label": "OECD total (b)",
+    "annual": {
+     "2025": 46.3252,
+     "2026": 45.6768,
+     "2027": 46.1666
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_non_oecd": {
+    "sheet": "3etab",
+    "label": "Non-OECD total",
+    "annual": {
+     "2025": 58.0868,
+     "2026": 56.7022,
+     "2027": 58.1859
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r01": {
+    "sheet": "3etab",
+    "label": "North America total",
+    "annual": {
+     "2025": 25.2039,
+     "2026": 25.076,
+     "2027": 25.273
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_ca": {
+    "sheet": "3etab",
+    "label": "Canada",
+    "annual": {
+     "2025": 2.5544,
+     "2026": 2.5534,
+     "2027": 2.5203
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_mx": {
+    "sheet": "3etab",
+    "label": "Mexico",
+    "annual": {
+     "2025": 1.9057,
+     "2026": 1.9115,
+     "2027": 1.8526
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_us": {
+    "sheet": "3etab",
+    "label": "United States",
+    "annual": {
+     "2025": 20.7361,
+     "2026": 20.6034,
+     "2027": 20.8923
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r02": {
+    "sheet": "3etab",
+    "label": "Central and South America total",
+    "annual": {
+     "2025": 6.9801,
+     "2026": 7.1379,
+     "2027": 7.2108
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_br": {
+    "sheet": "3etab",
+    "label": "Brazil",
+    "annual": {
+     "2025": 3.3589,
+     "2026": 3.3875,
+     "2027": 3.4192
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r03": {
+    "sheet": "3etab",
+    "label": "Europe total",
+    "annual": {
+     "2025": 14.3129,
+     "2026": 14.1429,
+     "2027": 14.2302
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r04": {
+    "sheet": "3etab",
+    "label": "Eurasia total",
+    "annual": {
+     "2025": 5.1123,
+     "2026": 5.0755,
+     "2027": 5.0315
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_rs": {
+    "sheet": "3etab",
+    "label": "Russia",
+    "annual": {
+     "2025": 3.8244,
+     "2026": 3.7764,
+     "2027": 3.7691
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r05": {
+    "sheet": "3etab",
+    "label": "Middle East total",
+    "annual": {
+     "2025": 9.5486,
+     "2026": 8.6027,
+     "2027": 8.9953
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r06": {
+    "sheet": "3etab",
+    "label": "Africa total",
+    "annual": {
+     "2025": 4.8254,
+     "2026": 4.9009,
+     "2027": 5.1157
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_r07": {
+    "sheet": "3etab",
+    "label": "Asia and Oceania total",
+    "annual": {
+     "2025": 38.4288,
+     "2026": 37.4431,
+     "2027": 38.496
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_ch": {
+    "sheet": "3etab",
+    "label": "China",
+    "annual": {
+     "2025": 16.5801,
+     "2026": 16.0154,
+     "2027": 16.2886
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_in": {
+    "sheet": "3etab",
+    "label": "India",
+    "annual": {
+     "2025": 5.6655,
+     "2026": 5.6342,
+     "2027": 5.8514
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   },
+   "patc_ja": {
+    "sheet": "3etab",
+    "label": "Japan",
+    "annual": {
+     "2025": 3.0941,
+     "2026": 2.9566,
+     "2027": 2.9422
+    },
+    "partial_periods": [],
+    "last_month_with_value": "2027-12"
+   }
+  }
+ }
+}

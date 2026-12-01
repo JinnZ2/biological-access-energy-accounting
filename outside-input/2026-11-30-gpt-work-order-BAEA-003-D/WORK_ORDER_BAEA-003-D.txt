@@ -1,0 +1,305 @@
+BAEA-003-D — Geographic Industrial Correspondence and Manufacturing Capacity Recovery
+
+Repository: JinnZ2/biological-access-energy-accounting
+Assigned research instrument: Perplexity
+Date: November 30, 2026
+Integration: BAEA-003 through BAEA-003-C
+Status: Supplemental research directive
+
+1. Research objective
+
+Investigate whether geographically distributed industrial capabilities can collectively support the projected 2027 petroleum and industrial recovery.
+
+Extend the existing investigation to include:
+
+* Specialized regional manufacturing.
+* Semiconductor and sensor production.
+* Shipbuilding and ship repair.
+* Metallurgical processing and smelting.
+* Manufacturing equipment production.
+* Repurposed industrial facilities.
+* Idled, mothballed and permanently closed facilities.
+* Physical transportation and distribution capacity.
+
+Distinguish the existence of historical manufacturing capacity from its current functional availability.
+
+2. Geographic manufacturing correspondence
+
+Investigate the complementary industrial capabilities distributed across regions, including Japan, Germany, the Netherlands, Singapore, China, Taiwan, South Korea and the United States.
+
+Initial manufacturing categories include:
+
+* Precision industrial components.
+* Specialized sensors.
+* Semiconductor manufacturing equipment.
+* Semiconductor fabrication.
+* Industrial electronics.
+* Chemical processing equipment.
+* Specialized polymers.
+* Metallurgical equipment.
+* Industrial machinery.
+
+These regional and industrial categories are investigation starting points, not verified production-share assignments.
+
+Establish independently measured production shares, functional specifications and geographic distribution.
+
+Do not treat components within a broad manufacturing category as interchangeable.
+
+3. Shipbuilding and maritime recovery
+
+Investigate aggregate manufacturing and repair capacity for:
+
+* Crude oil tankers.
+* Refined-product tankers.
+* Chemical tankers.
+* Container ships.
+* Bulk material carriers.
+* Specialized industrial transport vessels.
+
+Distinguish:
+
+* Existing fleet capacity.
+* Operational fleet capacity.
+* Repair capacity.
+* Replacement construction capacity.
+* Existing construction commitments.
+* Manufacturing lead times.
+* Commissioning intervals.
+* Changes in shipyard specialization.
+
+Investigate the physical requirements of shipbuilding, including steel, specialty alloys, propulsion systems, electrical equipment, polymers, coatings, industrial electronics, energy and skilled labor.
+
+Financial expenditure and shipbuilding order books must not be substituted for completed, operational transportation capacity.
+
+4. Metallurgical and smelting capacity
+
+Investigate aggregate industrial capacity for:
+
+* Primary metal production.
+* Secondary metal recovery.
+* Steelmaking.
+* Specialty steel production.
+* Aluminum smelting.
+* Copper refining.
+* Specialty alloy manufacturing.
+* Rare-earth separation and refining.
+* Industrial casting and forging.
+* Heat treatment.
+* Precision machining.
+
+Distinguish installed capacity, operational capacity, actual production and output meeting required industrial specifications.
+
+Investigate electricity, thermal energy, chemical inputs, mineral feedstocks, water, refractory materials and equipment requirements.
+
+The availability of raw metal does not establish the availability of a qualified industrial alloy or finished component.
+
+5. Repurposed and closed manufacturing facilities
+
+Historical capacity records must be revalidated against current facility status.
+
+Establish the following proposed classifications:
+
+* OPERATIONAL
+* PARTIALLY_OPERATIONAL
+* TEMPORARILY_IDLED
+* MOTHBALLED
+* REPURPOSED
+* DECOMMISSIONED
+* DISMANTLED
+* UNDER_CONSTRUCTION
+* UNDER_RESTORATION
+* UNKNOWN
+
+Distinguish facilities that retain recoverable manufacturing capability from those whose equipment, personnel or production architecture have been removed or reassigned.
+
+Investigate whether historical manufacturing capacity remains physically recoverable.
+
+Do not assume that an increase in demand, investment or available energy can immediately restore a discontinued manufacturing process.
+
+6. Manufacturing the manufacturing capacity
+
+Establish an independent accounting boundary for the production of industrial equipment required to restore industrial production itself.
+
+Include aggregate requirements for:
+
+* Machine tools.
+* Industrial furnaces.
+* Smelting equipment.
+* Chemical processing equipment.
+* Industrial electrical systems.
+* Precision manufacturing equipment.
+* Shipbuilding equipment.
+* Testing and certification equipment.
+
+Distinguish production of finished industrial goods from production of the equipment that enables those goods to be manufactured.
+
+Investigate recursive energy and material requirements without double counting.
+
+7. Five independent correspondence requirements
+
+For every consequential industrial transformation, establish:
+
+Resource correspondence: Are the required physical materials available?
+
+Transformation correspondence: Does the required manufacturing capability exist and remain operational?
+
+Geographic correspondence: Can resources and manufacturing capabilities be physically connected?
+
+Temporal correspondence: Are those resources and capabilities available within compatible operating intervals?
+
+Functional correspondence: Do the resulting materials and components satisfy the required technical specifications?
+
+Satisfaction of one correspondence does not establish satisfaction of the others.
+
+8. Capacity restoration versus replacement
+
+Investigate the distinction between:
+
+* Resuming existing production.
+* Repairing existing equipment.
+* Recommissioning an idled facility.
+* Reversing a manufacturing conversion.
+* Replacing discontinued equipment.
+* Constructing new manufacturing capacity.
+* Reestablishing technical workforce capability.
+
+Each represents a different physical transformation with different energy, material and time requirements.
+
+Do not aggregate these processes into a single recovery coefficient without documenting the transformation and its assumptions.
+
+9. Forecast representation
+
+Determine whether the EIA, IEA and OPEC forecasts explicitly incorporate changes in:
+
+* Geographic manufacturing distribution.
+* Specialized manufacturing availability.
+* Shipbuilding and repair capacity.
+* Metallurgical production capacity.
+* Industrial facility closures.
+* Manufacturing conversions.
+* Replacement equipment availability.
+* Industrial reconstruction energy requirements.
+
+Identify the historical calibration periods underlying any represented relationships.
+
+Where model treatment cannot be established, record UNKNOWN.
+
+Do not infer omission solely from the absence of publicly disclosed documentation.
+
+10. Supplemental register
+
+Establish:
+
+SPATIOTEMPORAL_CAPABILITY_REGISTER.json
+
+Proposed fields:
+
+capability_id
+industrial_category
+aggregate_geographic_boundary
+functional_specification
+historical_capacity
+current_verified_capacity
+operating_status
+measurement_interval
+calibration_interval
+last_verified_conditions
+energy_requirements
+material_requirements
+transformation_requirements
+transportation_requirements
+restoration_requirements
+replacement_requirements
+geographic_correspondence
+temporal_correspondence
+functional_correspondence
+forecast_representation
+evidence_basis
+measurement_validity
+uncertainty
+expiry_condition
+unknowns
+source_references
+
+Reference existing energy and industrial dependency registers through persistent identifiers.
+
+Preserve aggregate geographic boundaries. Detailed infrastructure dependency experiments must remain isolated and use synthetic fixtures.
+
+11. Supplemental experimental sequence
+
+FSA26 — Geographic aggregation test
+
+Hold global resource quantities constant while varying their synthetic geographic distribution.
+
+Determine whether aggregate accounting preserves differences in functional availability.
+
+FSA27 — Manufacturing specialization test
+
+Hold aggregate manufacturing capacity constant while varying functional manufacturing specifications.
+
+Determine whether the model distinguishes nominal capacity from compatible capacity.
+
+FSA28 — Historical capacity persistence test
+
+Introduce synthetic facility closures, repurposing and equipment removal.
+
+Determine whether historical capacity assumptions remain applicable.
+
+FSA29 — Transportation replacement test
+
+Use synthetic conditions to distinguish transportation demand, operational fleet capacity, repair capacity and replacement construction.
+
+FSA30 — Recursive manufacturing recovery test
+
+Investigate synthetic manufacturing systems that require specialized equipment produced by other recovering manufacturing systems.
+
+FSA31 — Concurrent industrial restoration test
+
+Investigate whether independently achievable synthetic recovery schedules remain jointly achievable under shared energy, material and manufacturing constraints.
+
+FSA32 — Functional substitution test
+
+Hold aggregate material availability constant while varying the compatibility of materials with their intended industrial applications.
+
+All experiments remain proposed and unexecuted.
+
+12. Required deliverables
+
+Proposed supplemental records:
+
+* SPATIOTEMPORAL_CAPABILITY_REGISTER.json
+* INDUSTRIAL_CAPACITY_STATUS_REGISTER.json
+* MARITIME_CAPACITY_CORRESPONDENCE.md
+* METALLURGICAL_TRANSFORMATION_REGISTER.json
+* MANUFACTURING_RESTORATION_ACCOUNTING.md
+* HISTORICAL_CAPACITY_REVALIDATION.md
+
+Reconcile proposed filenames and structures against existing repository contents.
+
+Do not silently modify existing registers.
+
+Public-facing outputs should emphasize aggregate industrial resilience, measurement methodology and stability-supporting conditions.
+
+13. Provenance and limitations
+
+The project originator identified geographically distributed manufacturing specialization, shipbuilding, smelting, metal manufacturing, industrial repurposing and facility closures as additional investigation requirements.
+
+GPT-6.2 contributed the proposed correspondence classifications, operating-status taxonomy, register structures and synthetic experimental designs.
+
+Current manufacturing capacity, shipping losses, facility closures, repurposing and restoration intervals have not yet been independently quantified.
+
+No specific regional production share or current recovery constraint is established by this work order.
+
+No repository modifications have been performed by GPT-6.2.
+
+14. Governing research principle
+
+Historical industrial capacity is not a conserved physical quantity.
+
+Manufacturing capability can degrade, relocate, become repurposed or cease to exist.
+
+Restoring energy availability does not independently restore the specialized manufacturing architecture required to transform that energy into functional industrial capacity.
+
+The investigation must establish the physical conditions under which geographically distributed capabilities can contribute to concurrent industrial continuity and recovery.
+
+End of supplemental work order.
