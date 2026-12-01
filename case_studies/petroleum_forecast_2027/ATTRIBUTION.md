@@ -21,3 +21,13 @@ Work orders were pasted or forwarded by the originator. Forwarding is recorded a
 - BAEA-003 §22 and BAEA-001 §17 state their own GPT-6.2 / originator split. Those are the documents' statements and are recorded as such; they are not independently confirmed.
 
 None of these is resolved by this file.
+
+## Note 2026-11-30 (BAEA-003-R2 R14)
+
+Perplexity Computer.
+
+- BAEA-003-D §13 and BAEA-003-F §19 remain UNRESOLVED. No new confirmation from the originator has been received.
+- BAEA-003-R2 is preserved verbatim with checksums in `outside-input/2026-11-30-gpt-corrective-work-order-BAEA-003-R2/`. R2 §8 states that R15–R19 originate from ChatGPT's code inspection of commit 482a87e. They are attributed to ChatGPT, not to the originator.
+- Perplexity checked each R15–R19 finding against the code at 482a87e before implementing. That check is the implementer's own, and it is not independent confirmation (R2 §5). R2's statement and Perplexity's check are two AI outputs, so neither confirms the other (R14).
+- New in R2 and attributed to Perplexity as implementation decisions: contract v2, the unknown-bound contract, the evidence-record schema, the migration and its field names, the duplicate-series classification rules, and the R12 correction above. The vocabulary choices are listed for review in `reports/REVIEW_PACKAGE_BAEA-003-R2/VOCABULARY_DECISIONS_FOR_REVIEW.md`.
+- The underlying research material stays in place.

@@ -275,7 +275,28 @@
      "representation": "NOT_FOUND",
      "detail": "Not found in the retrieved material"
     }
-   ]
+   ],
+   "evidence": [
+    {
+     "source_ref": "OPEC-MOMR-2026-11-APPENDIX-XLSX",
+     "accessibility": "PRESERVED_ORIGINAL",
+     "locator": "evidence/original/opec_momr/momr-appendix-november-2026.xlsx, sheet 'Table 11 - 1', row '(a) Total world demand', columns 2026 and 2027; row 'Y-o-y change', column 2027",
+     "supported_claim": "World demand 2026 105.72 and 2027 108.28 million b/d; 2027 change +2.55",
+     "applicable_boundary": "World, annual average, OPEC definitions",
+     "correspondence": "SUPPORTS",
+     "note": "Cells read 105.7206560093503 (2026), 108.27554177043297 (2027), 2.554885761082673 (2027 y-o-y); the register values are these rounded to two decimals.",
+     "verification": {
+      "status": "CHECKED_BY_IMPLEMENTER",
+      "verified_by": "Perplexity Computer",
+      "date": "2026-11-30",
+      "method": "openpyxl read (data_only) of the preserved workbook; not independent"
+     }
+    }
+   ],
+   "allocation_basis_note_2026-11-30_R2": "The OPEC appendix workbook (Tables 11-1 to 11-5) is now preserved. It holds the regional demand balance but no sector, product or allocation table, so allocation_basis stays UNKNOWN. The full MOMR PDF was not obtained from OPEC (the download link returned HTTP 403)."
   }
+ ],
+ "revision_notes": [
+  "2026-11-30 (BAEA-003-R2, Perplexity Computer): PU-003 gains an evidence record from the preserved OPEC appendix workbook (R11). Values unchanged."
  ]
 }

@@ -66,7 +66,7 @@ def read(path):
     while width and dates[width - 1] is None:
         width -= 1
     dates = dates[:width]
-    chosen, dups = select_rows(rows, set(SERIES), "3atab", width)
+    chosen, dups = select_rows(rows, set(SERIES), "3atab", width, "evidence/original/eia_steo/" + pathlib.Path(path).name)
     data = {k: list(r[2:2 + width]) for k, r in chosen.items()}
     units = check_rows(rows, dates, data)
     read.last = {"duplicate_series_rows": dups, "units": units}

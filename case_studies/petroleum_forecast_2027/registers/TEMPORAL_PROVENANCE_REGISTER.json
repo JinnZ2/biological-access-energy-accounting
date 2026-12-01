@@ -266,7 +266,24 @@
    "temporal_compatibility_status": "UNKNOWN",
    "status_basis": "Report not acquired from OPEC directly",
    "measurement_interval_basis_class": "NOT_APPLICABLE",
-   "measurement_interval_basis": "Forecast value; no physical measurement interval"
+   "measurement_interval_basis": "Forecast value; no physical measurement interval",
+   "evidence": [
+    {
+     "source_ref": "OPEC-MOMR-2026-11-APPENDIX-XLSX",
+     "accessibility": "PRESERVED_ORIGINAL",
+     "locator": "evidence/original/opec_momr/momr-appendix-november-2026.xlsx, sheet 'Table 11 - 1', row '(a) Total world demand', columns 2026 and 2027; row 'Y-o-y change', column 2027",
+     "supported_claim": "World 2027 demand 108.28 million b/d, +2.55",
+     "applicable_boundary": "World, annual average, OPEC definitions",
+     "correspondence": "SUPPORTS",
+     "note": "Cells read 105.7206560093503 (2026), 108.27554177043297 (2027), 2.554885761082673 (2027 y-o-y); the register values are these rounded to two decimals.",
+     "verification": {
+      "status": "CHECKED_BY_IMPLEMENTER",
+      "verified_by": "Perplexity Computer",
+      "date": "2026-11-30",
+      "method": "openpyxl read (data_only) of the preserved workbook; not independent"
+     }
+    }
+   ]
   },
   {
    "measurement_id": "TP-010",
@@ -310,6 +327,12 @@
    "work_order": "BAEA-003-R1",
    "author": "Perplexity Computer",
    "note": "Rule 1's clause 'the validator rejects identical values' described the 8dfed60 validator and is superseded by R1 R03. Added measurement_interval_basis_class and measurement_interval_basis to all ten measurements. No interval, date or status value was changed."
+  },
+  {
+   "date": "2026-11-30",
+   "work_order": "BAEA-003-R2",
+   "author": "Perplexity Computer",
+   "note": "TP-009 gains an evidence record from the preserved OPEC appendix workbook (R11). source_reference is unchanged."
   }
  ]
 }

@@ -65,6 +65,15 @@ Forecast examined: EIA Short-Term Energy Outlook (STEO), November 2026 vintage, 
 - `evidence/derived/SHA256SUMS` and `BUILD_ENVIRONMENT.json` record derived-file checksums and the build environment.
 - 2026-11-30 note: the reproduce block below said `pip install openpyxl` without a version. It now uses the pinned `requirements-extract.txt`. Validation and the non-workbook tests need only the standard library.
 
+## Corrective pass BAEA-003-R2 (2026-11-30)
+
+- The validator now reads `contracts/BAEA-003_VALIDATION_CONTRACT_v2.json`, which is derived from frozen v1 by `contracts/derivations/build_v2_from_v1.py`. Changes are listed in `contracts/CHANGELOG.md`.
+- Register changes are made by `scripts/migrations/BAEA-003-R2_migrate.py` and are additions only: joint correspondence, evidence records, capacity verification and dated notes. Run `--check` to confirm the migration is applied.
+- OPEC's November 2026 appendix workbook is preserved in `evidence/original/opec_momr/`.
+- `duplicate_series_rows` in the derived files now records every repeated code with locators and metadata. Annual values are unchanged.
+- Dated R2 notes have been added to `SOURCE_PROVENANCE_AUDIT.md`, `REGISTER_CORRESPONDENCE_AUDIT.md` (including a correction of the II-007 / II-018 framing) and `ATTRIBUTION.md`.
+- Review package: `reports/REVIEW_PACKAGE_BAEA-003-R2/`. Status: HOLD MERGE — submitted for independent review.
+
 ## How to reproduce
 
 ```

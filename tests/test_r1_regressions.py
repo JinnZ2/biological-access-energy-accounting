@@ -1,5 +1,8 @@
 """BAEA-003-R1 §4 regression tests: acceptance and rejection on synthetic mutations.
 
+Note 2026-11-30 (BAEA-003-R2): eight tests below are skipped as SUPERSEDED, each with the reason and its
+replacement. Their code is kept unchanged as the record of the R1 expectation.
+
 Every mutation is applied to a temporary copy. The values used (dates, source ids, boundaries) are
 synthetic test inputs; none is a facility-level dependency or a claim about real capacity.
 """
@@ -112,6 +115,7 @@ class RequiredStructure(unittest.TestCase):  # R10, R02
     def test_missing_case_study_fails(self):
         bad(self, run(tree=lambda d: shutil.rmtree(d / "case_studies")), "directory missing but required")
 
+    @unittest.skip("SUPERSEDED 2026-11-30 by BAEA-003-R2 contract v2: edits the v1 file, which is now frozen. Restated as test_r2_regressions.ContractVersioning.test_earlier_baseline_without_case_study_passes")
     def test_earlier_baseline_without_case_study_passes(self):
         # A baseline where the contract does not require the case study and the directory is absent
         def t(d):
@@ -121,6 +125,7 @@ class RequiredStructure(unittest.TestCase):  # R10, R02
             p.write_text(json.dumps(c))
         ok(self, run(tree=t))
 
+    @unittest.skip("SUPERSEDED 2026-11-30 by BAEA-003-R2 contract v2: deletes the v1 file, which the validator no longer reads. Restated as test_r2_regressions.ContractVersioning.test_missing_v2_contract_fails")
     def test_missing_contract_fails(self):
         bad(self, run(tree=lambda d: (d / "contracts/BAEA-003_VALIDATION_CONTRACT_v1.json").unlink()), "validation contract")
 
@@ -200,6 +205,7 @@ def full_conditions(o, intervals=None, geo=None, func=None):
 
 
 class ServiceCompletion(unittest.TestCase):  # R05, R06
+    @unittest.skip("SUPERSEDED 2026-11-30 by BAEA-003-R2 R15, R16: accepted bare identifiers and label equality as evidence of compatibility (fixtures F15-01, F16-01). Restated as test_r2_regressions.R1Replacements.test_sc_compatible_intervals_pass")
     def test_compatible_intervals_pass(self):
         def m(o):
             x = full_conditions(o); x.update(joint_compatibility="JOINTLY_COMPATIBLE", completion_status="FUNCTIONAL_OPERATION_VERIFIED", verification_outcome="VERIFIED_WITHIN_SCOPE")
@@ -211,12 +217,14 @@ class ServiceCompletion(unittest.TestCase):  # R05, R06
             x.update(joint_compatibility="JOINTLY_COMPATIBLE")
         bad(self, run("SERVICE_COMPLETION_REGISTER.json", m), "intervals do not overlap")
 
+    @unittest.skip("SUPERSEDED 2026-11-30 by BAEA-003-R2 R16: bare identifiers are no longer evidence records. Restated as test_r2_regressions.R1Replacements.test_sc_individually_satisfied_but_unknown_jointly_passes")
     def test_individually_satisfied_but_unknown_jointly_passes(self):
         # Disjoint intervals are allowed if the record does not claim joint compatibility
         def m(o):
             full_conditions(o, intervals={"qualified_personnel": {"start": "2027-06-01", "end": "2027-06-30"}})
         ok(self, run("SERVICE_COMPLETION_REGISTER.json", m))
 
+    @unittest.skip("SUPERSEDED 2026-11-30 by BAEA-003-R2 R15: different boundary labels no longer fail automatically (fixture F15-02)")
     def test_mismatched_geographic_boundary_fails(self):
         def m(o):
             x = full_conditions(o, geo={"required_operating_access": "Synthetic region B"}); x.update(joint_compatibility="JOINTLY_COMPATIBLE")
@@ -248,6 +256,7 @@ def full_correspondences(o, ivs=None):
 
 
 class SpatiotemporalCapability(unittest.TestCase):  # R05
+    @unittest.skip("SUPERSEDED 2026-11-30 by BAEA-003-R2 R16: accepted bare identifiers as evidence (fixture F16-01). Restated as test_r2_regressions.R1Replacements.test_st_established_with_evidence_passes")
     def test_established_with_evidence_passes(self):
         ok(self, run("SPATIOTEMPORAL_CAPABILITY_REGISTER.json", full_correspondences))
 
@@ -271,6 +280,7 @@ class SpatiotemporalCapability(unittest.TestCase):  # R05
             full_correspondences(o)["evidence_basis"] = "NOT_ACQUIRED"
         bad(self, run("SPATIOTEMPORAL_CAPABILITY_REGISTER.json", m), "NOT_ACQUIRED")
 
+    @unittest.skip("SUPERSEDED 2026-11-30 by BAEA-003-R2 R16: capacity now rests on capacity_status_evidence records, not source_references (fixture F16-05). Restated as test_r2_regressions.R1Replacements.test_operational_capacity_without_source_fails")
     def test_operational_capacity_without_source_fails(self):
         def m(o):
             x = o["records"][0]; x["capacity_status"] = "OPERATIONAL"; x["source_references"] = []
@@ -337,6 +347,7 @@ class SourceSeries(unittest.TestCase):  # R08 (synthetic worksheet rows)
         with self.assertRaises(sc.ExtractionError):
             sc.select_rows(self.rows, {"x_a", "x_c"}, "syn", 2)
 
+    @unittest.skip("SUPERSEDED 2026-11-30 by BAEA-003-R2 R18: its fixture repeats x_a with descriptions 'A' and 'A again'; identical values with differing metadata now fail (fixture F18-01). Restated as test_r2_regressions.R1Replacements.test_identical_values_same_metadata_recorded")
     def test_identical_duplicate_recorded(self):
         chosen, dups = sc.select_rows(self.rows, {"x_a", "x_b"}, "syn", 2)
         self.assertEqual(dups["x_a"]["sheet_rows_1_based"], [1, 3])

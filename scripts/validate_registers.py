@@ -27,6 +27,42 @@ for s in src:
     if miss:
         errors.append(f"{s.get('source_id')}: missing {miss}")
 
+# Top-level zero and unknown semantics (BAEA-003-R2 R19), from an independently versioned contract
+BOUND_CONTRACT_PATH = R.parent / "contracts" / "UNKNOWN_BOUND_SEMANTICS_v1.json"
+try:
+    BC = json.loads(BOUND_CONTRACT_PATH.read_text())
+except Exception as e:  # noqa: BLE001
+    errors.append(f"bound contract {BOUND_CONTRACT_PATH.name}: {e}")
+    BC = {}
+BZERO, BNONZERO, BNULL = set(BC.get("zero_statuses", [])), set(BC.get("nonzero_statuses", [])), set(BC.get("null_statuses", []))
+
+def _num(v):
+    return isinstance(v, (int, float)) and not isinstance(v, bool)
+
+def check_bounds(u):
+    uid = u.get("unknown_id")
+    for b in ("known_lower_bound", "known_upper_bound"):
+        v, st = u.get(b), u.get(f"{b}_status", BC.get("default_when_status_absent", "UNKNOWN_BOUND"))
+        basis = str(u.get(f"{b}_basis") or "").strip()
+        if st not in BZERO | BNONZERO | BNULL:
+            errors.append(f"{uid}: {b}_status {st} not in bound contract (R2 R19)"); continue
+        if v is not None and not (_num(v) and math.isfinite(v)):
+            errors.append(f"{uid}: {b} is not a finite number or null (R2 R19)"); continue
+        if v == 0 and st not in BZERO:
+            errors.append(f"{uid}: {b} is 0 without a zero status; unknown must be null unless 0 is a measured or established bound (R2 R19)")
+        elif st in BZERO and v != 0:
+            errors.append(f"{uid}: {b}_status {st} but value is {v}; a legitimate zero must not become null or another number (R2 R19)")
+        elif st in BZERO and not basis:
+            errors.append(f"{uid}: {b}_status {st} without {b}_basis (R2 R19)")
+        elif st in ("UNKNOWN_BOUND", "NOT_MEASURED") and v is not None:
+            errors.append(f"{uid}: {b} is {v} with status {st}; an unknown must not become a number (R2 R19)")
+        elif st == "BELOW_DETECTION_FLOOR":
+            fl = u.get(f"{b}_detection_floor")
+            if v is not None or not (_num(fl) and math.isfinite(fl) and fl > 0):
+                errors.append(f"{uid}: {b} BELOW_DETECTION_FLOOR needs a null value and a positive {b}_detection_floor (R2 R19)")
+        elif st in BNONZERO and (v is None or v == 0 or not basis):
+            errors.append(f"{uid}: {b}_status {st} needs a nonzero value and {b}_basis (R2 R19)")
+
 unk = load("UNKNOWN_REGISTER.json") or {}
 vocab = set(unk.get("status_vocabulary", []))
 uids = set()
@@ -38,14 +74,15 @@ for u in unk.get("unknowns", []):
         for k in ("variable", "required_evidence", "applicable_boundary", "revalidation_condition"):
             if not str(u.get(k, "")).strip():
                 errors.append(f"{u['unknown_id']}: {k} missing (BAEA-003-R1 R13)")
-    for b in ("known_lower_bound", "known_upper_bound"):
-        if u[b] == 0:
-            errors.append(f"{u['unknown_id']}: {b} is 0; unknown must be null unless 0 is a measured bound")
+    check_bounds(u)
 
 dep = load("ENERGY_DEPENDENCY_REGISTER.json") or {}
 for e in dep.get("edges", []):
-    if e["quantity"] == 0 and e["quantity_status"] != "OBSERVED":
+    q, qs = e.get("quantity"), e.get("quantity_status")
+    if q == 0 and qs != "OBSERVED" and qs not in BZERO:
         errors.append(f"{e['edge_id']}: unmeasured quantity stored as 0")
+    if q is not None and qs == "NOT_MEASURED":
+        errors.append(f"{e['edge_id']}: quantity {q} with quantity_status NOT_MEASURED; an unknown must not become a number (BAEA-003-R2 R19)")
 
 den = load("DENOMINATOR_REGISTER.json") or {}
 classes = set(den.get("classes", {}))
@@ -129,7 +166,7 @@ for v in reg.get("verification_obligations", []):
 # independently versioned contract, never from the register being validated (R1 R02, R10).
 import datetime
 CS = R.parent / "case_studies"
-CONTRACT_PATH = R.parent / "contracts" / "BAEA-003_VALIDATION_CONTRACT_v1.json"
+CONTRACT_PATH = R.parent / "contracts" / "BAEA-003_VALIDATION_CONTRACT_v2.json"
 gids = {e["edge_id"] for e in dep.get("edges", [])}
 cs_text = ""
 ID_RE = re.compile(r"^([A-Z]{1,2})-\d{3}$")
@@ -302,6 +339,14 @@ for cs_name, spec in contract.get("case_studies", {}).items():
         for p in d.get("web_source_pointers", []):
             if web_declared.get(p.get("source_ref"), (None,))[0] != p.get("declared_in"):
                 errors.append(f"{fname}: web_source_pointer {p.get('source_ref')} not declared in {p.get('declared_in')}")
+    for sid, (fname_, w) in web_declared.items():
+        ct = w.get("corresponds_to")
+        if ct is None:
+            continue
+        if not isinstance(ct, dict) or web_declared.get(ct.get("source_ref"), (None,))[0] != ct.get("declared_in") or not str(ct.get("evidence") or "").strip():
+            errors.append(f"{fname_}: web source {sid} corresponds_to must name a declared web source, where it is declared, and the evidence (R2 R11, R17)")
+        elif (web_declared[ct["source_ref"]][1].get("corresponds_to") or {}).get("source_ref") != sid:
+            errors.append(f"{fname_}: web source {sid} corresponds_to {ct['source_ref']}, which does not point back (R2 R11)")
     all_src = src_ids | set(manifest) | set(web_declared)
     cs_ids = set(declared)
     prefixes = {rs["id_prefix"] for rs in spec.get("registers", {}).values()}
@@ -318,19 +363,202 @@ for cs_name, spec in contract.get("case_studies", {}).items():
         ok_prefix = p in allowed or ("CS" in allowed and p in prefixes)
         return ok_prefix and ref in by_prefix.get(p, set())
 
-    def check_sources(where, v, loose=True):
-        for part in as_list(v):
-            for chunk in re.split(r"[;,]", part):
-                tok = chunk.strip().split(" ")[0].strip("()")
-                if not tok or tok == "UNKNOWN" or not SRC_TOKEN.match(tok):
-                    continue
-                if tok in all_src or tok in cs_ids:
-                    continue
-                errors.append(f"{where}: source reference {tok} does not resolve to a manifest, register or web source (R1 R04, R11)")
+    EV = contract.get("evidence_record_schema", {})
+    EV_KEYS, EV_VKEYS = EV.get("required_keys", []), EV.get("verification_required_keys", [])
+    ACC_OK = {"PRESERVED_ORIGINAL", "ACCESSIBLE_AT_RETRIEVAL"}
 
-    def evidence_ok(ev):
-        refs = as_list(ev)
-        return bool(refs) and all(r in all_src for r in refs)
+    def ref_class_ok(ref, allowed):
+        """True/False for a well-formed id; None if not an id (R17)."""
+        m = ID_RE.fullmatch(ref)
+        if not m:
+            return None
+        p = m.group(1)
+        if p == "U":
+            return "U" in allowed and ref in uids
+        if p == "G":
+            return "G" in allowed and ref in gids
+        ok_prefix = p in allowed or ("CS" in allowed and p in prefixes)
+        return ok_prefix and ref in by_prefix.get(p, set())
+
+    def check_reference_field(where, fld, v, rule):
+        """Structured references fail explicitly on wrong types, malformed ids and wrong classes (R2 R17)."""
+        allowed, kind = rule.get("allowed", []), rule.get("kind")
+        if v is None:
+            return
+        if isinstance(v, str):
+            items = [v]
+        elif isinstance(v, list):
+            items = v
+        else:
+            errors.append(f"{where}: {fld} has type {type(v).__name__}; expected a string or list of strings (R2 R17)"); return
+        for it in items:
+            if not isinstance(it, str):
+                errors.append(f"{where}: {fld} element {it!r} has type {type(it).__name__}; expected a string (R2 R17)"); continue
+            if kind == "STRUCTURED":
+                toks = [t.strip() for t in re.split(r"[;,]", it)]
+                if any(not t for t in toks):
+                    errors.append(f"{where}: {fld} contains an empty reference in {it!r} (R2 R17)")
+                toks = [t for t in toks if t]
+            else:
+                toks = re.findall(r"\b[A-Za-z]{1,3}-\d{1,4}\b", it)
+            for t in toks:
+                r = ref_class_ok(t, allowed)
+                if r is None:
+                    errors.append(f"{where}: {fld} reference {t!r} is malformed (expected {ID_RE.pattern}) (R2 R17)")
+                elif r is False:
+                    errors.append(f"{where}: {fld} reference {t} is dangling or of the wrong type (record class; allowed {allowed}) (R1 R04, R2 R17)")
+
+    def resolves_source(tok):
+        return tok in all_src
+
+    def check_sources(where, fld, v, x, fname):
+        """Source references: explicit typing, exact ids, no record ids, empties per policy (R2 R17)."""
+        rule = spec.get("source_reference_fields", {}).get(fld, {})
+        pol = spec.get("empty_source_reference_policy", {})
+        empty_ok = x.get("evidence_basis") in pol.get("permitted_empty_when_evidence_basis", []) or fname in pol.get("registers_with_undeclared_empty_sources", {})
+        kind = rule.get("kind")
+        if kind == "SOURCE_ID_LIST":
+            if not isinstance(v, list):
+                errors.append(f"{where}: {fld} has type {type(v).__name__}; expected a list of source ids (R2 R17)"); return
+            if not v and not empty_ok:
+                errors.append(f"{where}: {fld} is empty and the record does not declare that no evidence was acquired (R2 R17)")
+            for it in v:
+                if not isinstance(it, str):
+                    errors.append(f"{where}: {fld} element {it!r} has type {type(it).__name__} (R2 R17)")
+                elif not SRC_TOKEN.fullmatch(it):
+                    errors.append(f"{where}: {fld} element {it!r} is not a well-formed source id (R2 R17)")
+                elif it in cs_ids and it not in all_src:
+                    errors.append(f"{where}: {fld} element {it} is a record id, not a source (R2 R17)")
+                elif not resolves_source(it):
+                    errors.append(f"{where}: source reference {it} does not resolve to a manifest, register or web source (R1 R04, R11)")
+        elif kind == "LOCATED_SOURCE_STRING":
+            if not isinstance(v, str):
+                errors.append(f"{where}: {fld} has type {type(v).__name__}; expected a string (R2 R17)"); return
+            if not v.strip():
+                if not empty_ok:
+                    errors.append(f"{where}: {fld} is empty and the record does not declare that no evidence was acquired (R2 R17)")
+                return
+            for entry in v.split(";"):
+                tok = entry.strip().split(" ")[0].strip("(),")
+                if not tok:
+                    errors.append(f"{where}: {fld} has an empty entry in {v!r} (R2 R17)")
+                elif not SRC_TOKEN.fullmatch(tok):
+                    errors.append(f"{where}: {fld} entry {entry.strip()!r} does not start with a source id (R2 R17)")
+                elif tok in cs_ids and tok not in all_src:
+                    ind = spec.get("record_indirection_permitted", {}).get(fname, {}).get(fld, [])
+                    m_ = ID_RE.fullmatch(tok)
+                    if not (m_ and m_.group(1) in ind):
+                        errors.append(f"{where}: {fld} entry starts with record id {tok}, not a source, and indirection is not permitted here (R2 R17)")
+                    else:
+                        tgt = declared[tok][1]
+                        if not any(resolves_source(str(e).strip().split(" ")[0].strip("(),")) for e in str(tgt.get("source_reference", "")).split(";")) and not any(resolves_source(e) for e in tgt.get("source_references", []) if isinstance(e, str)):
+                            errors.append(f"{where}: {fld} indirection to {tok}, which has no resolvable source (R2 R17)")
+                elif not resolves_source(tok):
+                    errors.append(f"{where}: source reference {tok} does not resolve to a manifest, register or web source (R1 R04, R11)")
+        else:
+            errors.append(f"{where}: {fld} has no source reference kind in the contract (R2 R17)")
+
+    def evidence_records(where, ev):
+        """Validate an evidence list; return the well-formed records (R2 R16, R17)."""
+        if ev is None:
+            return []
+        if not isinstance(ev, list):
+            errors.append(f"{where}: evidence has type {type(ev).__name__}; expected a list of evidence records (R2 R17)"); return []
+        out = []
+        for i, r in enumerate(ev):
+            if not isinstance(r, dict):
+                errors.append(f"{where}: evidence[{i}] is {type(r).__name__} {r!r}; a bare identifier is not an evidence record (R2 R16, R17)"); continue
+            miss = [k for k in EV_KEYS if k not in r]
+            if miss:
+                errors.append(f"{where}: evidence[{i}] missing {miss} (R2 R16)"); continue
+            sr = r.get("source_ref")
+            if not isinstance(sr, str) or not resolves_source(sr):
+                errors.append(f"{where}: evidence[{i}] source_ref {sr!r} does not resolve (R2 R16, R17)"); continue
+            for k, vk in (("accessibility", "evidence_accessibility_vocabulary"), ("correspondence", "evidence_correspondence_vocabulary")):
+                if r.get(k) not in CV.get(vk, []):
+                    errors.append(f"{where}: evidence[{i}] {k} {r.get(k)} not in contract {vk} (R2 R16)")
+            ver = r.get("verification")
+            if not isinstance(ver, dict) or [k for k in EV_VKEYS if k not in ver]:
+                errors.append(f"{where}: evidence[{i}] verification must be an object with {EV_VKEYS} (R2 R16)"); continue
+            if ver.get("status") not in CV.get("evidence_verification_vocabulary", []):
+                errors.append(f"{where}: evidence[{i}] verification status {ver.get('status')} not in vocabulary (R2 R16)")
+            if r.get("correspondence") == "SUPPORTS" and not supports(r):
+                errors.append(f"{where}: evidence[{i}] SUPPORTS without locator, supported_claim, applicable_boundary and an accessible source (R2 R16)")
+            out.append(r)
+        return out
+
+    def supports(r):
+        def filled(k):
+            return isinstance(r.get(k), str) and r[k].strip() and r[k].strip() != "NOT_RECORDED"
+        return (r.get("correspondence") == "SUPPORTS" and filled("locator") and filled("supported_claim")
+                and filled("applicable_boundary") and r.get("accessibility") in ACC_OK)
+
+    def independently_verified(r):
+        v = r.get("verification") or {}
+        return supports(r) and v.get("status") == "INDEPENDENTLY_VERIFIED" and all(str(v.get(k) or "").strip() for k in ("verified_by", "date", "method"))
+
+    def has_support(recs):
+        return any(supports(r) for r in recs)
+
+    def has_verified_support(recs):
+        return any(independently_verified(r) for r in recs)
+
+    def check_joint(xid, x, comps, target_field, target_ok):
+        """Joint boundary, operating-condition, temporal and functional correspondence (R2 R15).
+        comps: list of (name, interval-or-None, boundary-info-present)."""
+        sch = contract.get("joint_correspondence_schema", {})
+        jc = x.get("joint_correspondence")
+        if not isinstance(jc, dict):
+            errors.append(f"{xid}: joint_correspondence missing or not an object (R2 R15)"); return False
+        good = True
+        statuses = {}
+        for comp, vk in sch.get("components", {}).items():
+            c = jc.get(comp)
+            if not isinstance(c, dict):
+                errors.append(f"{xid}: joint_correspondence.{comp} missing (R2 R15)"); good = False; continue
+            st = c.get("status"); statuses[comp] = st
+            if st not in CV.get(vk, []):
+                errors.append(f"{xid}: joint_correspondence.{comp} status {st} not in {vk} (R2 R15)"); good = False
+            recs = evidence_records(f"{xid}/joint_correspondence.{comp}", c.get("evidence", []))
+            op = c.get("operation")
+            if op is not None and not isinstance(op, str):
+                errors.append(f"{xid}: joint_correspondence.{comp}.operation must be text or null (R2 R15)")
+            documented = (isinstance(op, str) and op.strip()) or recs
+            if st not in (None, "UNRESOLVED") and not documented:
+                errors.append(f"{xid}: joint_correspondence.{comp} {st} without a documented operation or evidence; boundary labels alone decide nothing (R2 R15)")
+                good = False
+            if st in ("ESTABLISHED", "COMPATIBLE") and not all(pres for _, _, pres in comps):
+                errors.append(f"{xid}: joint_correspondence.{comp} {st} while boundary information is absent from a component (R2 R15)")
+                good = False
+            c["_recs"] = recs
+        ivs = [iv for _, iv, _ in comps]
+        to = statuses.get("temporal_overlap")
+        if ivs and all(ivs):
+            computed = "OVERLAPPING" if max(i[0] for i in ivs) <= min(i[1] for i in ivs) else "NON_OVERLAPPING"
+            if to not in ("UNRESOLVED", None) and to != computed:
+                errors.append(f"{xid}: temporal_overlap {to} but component intervals are {computed} (R2 R15)"); good = False
+            if computed == "NON_OVERLAPPING" and x.get(target_field) in target_ok:
+                errors.append(f"{xid}: {target_field} {x.get(target_field)} but component intervals do not overlap (R1 R06, R2 R15)")
+        elif to not in ("UNRESOLVED", None):
+            errors.append(f"{xid}: temporal_overlap {to} while a component interval is missing; must be UNRESOLVED (R2 R15)"); good = False
+        neg = [k for k, v in statuses.items() if v in ("INCOMPATIBLE", "NON_OVERLAPPING", "NOT_ESTABLISHED")]
+        tgt = x.get(target_field)
+        if tgt in target_ok:
+            want = {"boundary_correspondence": "ESTABLISHED", "operating_condition_compatibility": "COMPATIBLE",
+                    "temporal_overlap": "OVERLAPPING", "joint_functional_compatibility": "COMPATIBLE"}
+            if neg:
+                errors.append(f"{xid}: {target_field} {tgt} while {neg} are negative (R2 R15)")
+            if tgt in ("ESTABLISHED", "JOINTLY_COMPATIBLE"):
+                for k, w in want.items():
+                    c = jc.get(k) if isinstance(jc.get(k), dict) else {}
+                    if statuses.get(k) != w:
+                        errors.append(f"{xid}: {target_field} {tgt} needs {k} {w}, found {statuses.get(k)} (R2 R15)")
+                    elif k != "temporal_overlap" and not has_verified_support(c.get("_recs", [])):
+                        errors.append(f"{xid}: {target_field} {tgt} needs independently verified evidence for {k} (R2 R15, R16)")
+        for c in jc.values():
+            if isinstance(c, dict):
+                c.pop("_recs", None)
+        return good
 
     typed = spec.get("typed_reference_fields", {})
     for fname, d in regs.items():
@@ -362,23 +590,35 @@ for cs_name, spec in contract.get("case_studies", {}).items():
             xid = x.get(rs["id_key"])
             if "public_detail_level" in x and x["public_detail_level"] != "AGGREGATE":
                 errors.append(f"{xid}: public_detail_level must be AGGREGATE (BAEA-003 §13, BAEA-003-A §5)")
-            for fld, allowed in typed.items():
-                for ref in as_list(x.get(fld)):
-                    r = resolves(ref, allowed)
-                    if r is False:
-                        errors.append(f"{xid}: {fld} reference {ref} is dangling or of the wrong type (allowed {allowed}) (R1 R04)")
-            for fld in spec.get("source_reference_fields", []):
+            for fld, rule in spec.get("reference_fields", {}).items():
                 if fld in x:
-                    check_sources(xid, x[fld])
-            if "forecast_id" in x and SRC_TOKEN.match(str(x["forecast_id"])) and not any(m.startswith(x["forecast_id"] + "-") for m in manifest):
-                errors.append(f"{xid}: forecast_id {x['forecast_id']} matches no manifest edition")
-            # Established physical capability needs evidence and operating conditions (R05)
+                    check_reference_field(xid, fld, x[fld], rule)
+            for fld in spec.get("source_reference_fields", {}):
+                if fld in x:
+                    check_sources(xid, fld, x[fld], x, fname)
+            for fld, rule in spec.get("edition_reference_fields", {}).items():
+                if fld in x:
+                    fv = x[fld]
+                    if not isinstance(fv, str) or not fv.strip():
+                        errors.append(f"{xid}: {fld} must be a non-empty string (R2 R17)")
+                    elif fv not in rule.get("declared_non_manifest_labels", []) and not any(m.startswith(fv + "-") for m in manifest):
+                        errors.append(f"{xid}: {fld} {fv} matches no manifest edition and is not a declared label (R2 §4, R17)")
+            # Reported capacity status: evidence records, not identifier resolution, carry the claim (R1 R05, R2 R16)
+            csr = spec.get("capacity_status_rules", {})
             cap = x.get("capacity_status") if "capacity_status" in x else (x.get("operating_status") if fname == "SPATIOTEMPORAL_CAPABILITY_REGISTER.json" else None)
-            if cap in ("OPERATIONAL", "PARTIALLY_OPERATIONAL"):
-                if not [s_ for s_ in as_list(x.get("source_references")) if s_ in all_src]:
-                    errors.append(f"{xid}: capacity {cap} without a resolvable source (R1 R05)")
+            cv_ = x.get(csr.get("verification_field", "capacity_status_verification"))
+            if csr.get("verification_field") in x and cv_ not in CV.get(csr.get("verification_vocabulary", ""), []):
+                errors.append(f"{xid}: capacity_status_verification {cv_} not in contract vocabulary (R2 R16)")
+            if cap in csr.get("claim_statuses", ["OPERATIONAL", "PARTIALLY_OPERATIONAL"]):
+                recs = evidence_records(f"{xid}/capacity_status_evidence", x.get(csr.get("evidence_field", "capacity_status_evidence")))
+                if not recs:
+                    errors.append(f"{xid}: capacity {cap} without capacity_status_evidence records; a resolvable identifier alone is not evidence (R1 R05, R2 R16)")
                 if str(x.get("last_verified_conditions", "UNKNOWN")).startswith("UNKNOWN"):
                     errors.append(f"{xid}: capacity {cap} without last_verified_conditions (R1 R05)")
+                if cv_ == "INDEPENDENTLY_VERIFIED" and not has_verified_support(recs):
+                    errors.append(f"{xid}: capacity_status_verification INDEPENDENTLY_VERIFIED without an independently verified SUPPORTS record (R2 R16)")
+            if "evidence" in x:
+                evidence_records(f"{xid}/evidence", x["evidence"])
         if fname == "INDUSTRIAL_INTERRUPTION_REGISTER.json" and isinstance(d.get("summary"), dict):
             sm, n = d["summary"], len(coll)
             nid = sum(x.get("operating_status") == "NO_INTERRUPTION_DOCUMENTED" for x in coll)
@@ -401,70 +641,75 @@ for cs_name, spec in contract.get("case_studies", {}).items():
                 if start and pubs and (pmi.strip() == pub.strip() or (re.fullmatch(r"\d{4}-\d{2}-\d{2}", pmi.strip() or "x") and start in pubs)):
                     if bc not in ("SOURCE_STATED_PRIMARY", "SOURCE_STATED_SECONDARY"):
                         errors.append(f"{xid}: measurement date equals publication date without a source-stated basis (R1 R03)")
-        # Service completion (R05, R06)
+        # Service completion (R05, R06; corrected under R2 R15, R16)
         if fname == "SERVICE_COMPLETION_REGISTER.json":
             req = spec["required_joint_conditions"]["items"]
             jv = CV.get("joint_condition_status_vocabulary", [])
             for x in coll:
                 xid, jc = x.get("record_id"), x.get("joint_conditions", {})
-                ivs, ok_all = [], True
+                comps, ok_all, verified_all = [], True, True
                 for k in req:
                     c = jc.get(k)
                     if not isinstance(c, dict):
                         errors.append(f"{xid}: joint condition {k} missing (R1 R02, R06)"); ok_all = False; continue
                     if c.get("status") not in jv:
                         errors.append(f"{xid}: joint condition {k} status {c.get('status')} not in vocabulary")
+                    recs = evidence_records(f"{xid}/joint_conditions.{k}", c.get("evidence"))
+                    iv = interval(c.get("interval"))
+                    present = bool(c.get("geographic_boundary")) and bool(c.get("functional_boundary"))
+                    comps.append((k, iv, present))
                     if c.get("status") == "SATISFIED":
-                        iv = interval(c.get("interval"))
-                        if not iv or not c.get("geographic_boundary") or not c.get("functional_boundary") or not evidence_ok(c.get("evidence")):
-                            errors.append(f"{xid}: joint condition {k} SATISFIED without interval, boundaries and resolvable evidence (R1 R05, R06)")
+                        if not iv or not present or not has_support(recs):
+                            errors.append(f"{xid}: joint condition {k} SATISFIED without interval, boundaries and resolvable evidence (a supporting evidence record) (R1 R05, R06, R2 R16)")
                             ok_all = False
-                        else:
-                            ivs.append((k, iv, c["geographic_boundary"], c["functional_boundary"]))
+                        if not has_verified_support(recs):
+                            verified_all = False
                     else:
                         ok_all = False
                 extra = set(jc) - set(req)
                 if extra:
                     errors.append(f"{xid}: joint conditions {sorted(extra)} not in contract")
+                check_joint(xid, x, comps, "joint_compatibility", ("JOINTLY_COMPATIBLE",))
                 if x.get("joint_compatibility") == "JOINTLY_COMPATIBLE":
                     if not ok_all:
                         errors.append(f"{xid}: JOINTLY_COMPATIBLE while a joint condition is not SATISFIED with evidence (R1 R06)")
-                    elif max(i[1][0] for i in ivs) > min(i[1][1] for i in ivs):
-                        errors.append(f"{xid}: JOINTLY_COMPATIBLE but joint-condition intervals do not overlap (R1 R06)")
-                    elif any(g != x.get("aggregate_geographic_boundary") for _, _, g, _ in ivs) or any(fb != x.get("functional_requirement") for _, _, _, fb in ivs):
-                        errors.append(f"{xid}: JOINTLY_COMPATIBLE but geographic or functional boundaries differ (R1 R06)")
+                    elif not verified_all:
+                        errors.append(f"{xid}: JOINTLY_COMPATIBLE while a joint condition lacks independently verified evidence (R2 R16)")
                 if x.get("completion_status") == "FUNCTIONAL_OPERATION_VERIFIED":
                     if x.get("joint_compatibility") != "JOINTLY_COMPATIBLE":
                         errors.append(f"{xid}: completion verified without JOINTLY_COMPATIBLE joint conditions (BAEA-003-E §5, R1 R06)")
                     if x.get("verification_outcome") != "VERIFIED_WITHIN_SCOPE":
                         errors.append(f"{xid}: completion verified without verification_outcome VERIFIED_WITHIN_SCOPE (R1 R05)")
-                if x.get("verification_outcome") == "VERIFIED_WITHIN_SCOPE" and not evidence_ok((jc.get("successful_verification") or {}).get("evidence")):
-                    errors.append(f"{xid}: verification_outcome VERIFIED_WITHIN_SCOPE without verification evidence (R1 R05)")
-        # Spatiotemporal capability (R02, R05)
+                if x.get("verification_outcome") == "VERIFIED_WITHIN_SCOPE":
+                    sv = (jc.get("successful_verification") or {})
+                    if not has_verified_support(evidence_records(f"{xid}/successful_verification", sv.get("evidence")) if isinstance(sv, dict) else []):
+                        errors.append(f"{xid}: verification_outcome VERIFIED_WITHIN_SCOPE without verification evidence (independently verified and supporting) (R1 R05, R2 R16)")
+        # Spatiotemporal capability (R02, R05; corrected under R2 R15, R16)
         if fname == "SPATIOTEMPORAL_CAPABILITY_REGISTER.json":
             req = spec["required_correspondences"]["items"]
             for x in coll:
                 xid, ce = x.get("capability_id"), x.get("correspondence_evidence", {})
-                ivs, full = [], True
+                comps, full = [], True
                 for k in req:
                     lab, e = x.get(k), ce.get(k)
                     if lab is None:
                         errors.append(f"{xid}: required correspondence {k} missing (R1 R02)"); full = False; continue
+                    e = e if isinstance(e, dict) else {}
+                    recs = evidence_records(f"{xid}/correspondence_evidence.{k}", e.get("evidence"))
+                    iv = interval(e.get("interval"))
+                    present = bool(e.get("geographic_boundary")) and bool(e.get("operating_conditions"))
+                    comps.append((k, iv, present))
                     if lab in ("SATISFIED", "PARTIALLY_SATISFIED"):
-                        if not isinstance(e, dict) or not evidence_ok(e.get("evidence")) or not interval(e.get("interval")):
-                            errors.append(f"{xid}: {k} {lab} without resolvable evidence and interval (R1 R05)")
+                        if not iv or not has_support(recs):
+                            errors.append(f"{xid}: {k} {lab} without resolvable evidence: no supporting evidence record and interval (R1 R05, R2 R16)")
                             full = False; continue
-                    if lab != "SATISFIED":
-                        full = False; continue
-                    if not e.get("operating_conditions") or not e.get("geographic_boundary"):
+                    if lab != "SATISFIED" or not present or not has_verified_support(recs):
                         full = False
-                    ivs.append(interval(e.get("interval")))
                 fa = x.get("functional_availability")
+                check_joint(xid, x, comps, "functional_availability", ("ESTABLISHED", "CONDITIONALLY_ESTABLISHED"))
                 if fa == "ESTABLISHED":
                     if not full:
-                        errors.append(f"{xid}: functional availability ESTABLISHED without five SATISFIED correspondences carrying evidence, interval, boundary and operating conditions (BAEA-003-D §7, R1 R05)")
-                    elif max(i[0] for i in ivs) > min(i[1] for i in ivs):
-                        errors.append(f"{xid}: ESTABLISHED but correspondence intervals do not overlap (R1 R06)")
+                        errors.append(f"{xid}: functional availability ESTABLISHED without five SATISFIED correspondences carrying independently verified evidence, interval, boundary and operating conditions (BAEA-003-D §7, R1 R05, R2 R16)")
                     if str(x.get("evidence_basis", "")).startswith("NOT_ACQUIRED"):
                         errors.append(f"{xid}: ESTABLISHED with evidence_basis NOT_ACQUIRED (R1 R05)")
                     if x.get("verification_outcome") != "VERIFIED_WITHIN_SCOPE":

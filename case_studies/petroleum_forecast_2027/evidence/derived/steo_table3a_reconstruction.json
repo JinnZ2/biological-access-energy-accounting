@@ -33,7 +33,42 @@
       6,
       10
      ],
-     "values_identical": true
+     "values_identical": true,
+     "classification": "VERIFIED_DUPLICATE",
+     "classification_reason": "values and all compared metadata identical",
+     "selected_for_extraction": true,
+     "selected_occurrence_row_1_based": 6,
+     "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+     "occurrences": [
+      {
+       "locator": {
+        "file": "evidence/original/eia_steo/jan26_base.xlsx",
+        "row_1_based": 6
+       },
+       "code": "papr_world",
+       "description": "World total",
+       "section_heading": "Production (million barrels per day) (a)",
+       "section_heading_row_1_based": 5,
+       "footnote_markers": [
+        "a"
+       ],
+       "values_sha256": "c63a6266a8cfaa48ee4119d44b27f0bb926484bcf56dce153bb24c2467c8d8ad"
+      },
+      {
+       "locator": {
+        "file": "evidence/original/eia_steo/jan26_base.xlsx",
+        "row_1_based": 10
+       },
+       "code": "papr_world",
+       "description": "World total",
+       "section_heading": "Production (million barrels per day) (a)",
+       "section_heading_row_1_based": 5,
+       "footnote_markers": [
+        "a"
+       ],
+       "values_sha256": "c63a6266a8cfaa48ee4119d44b27f0bb926484bcf56dce153bb24c2467c8d8ad"
+      }
+     ]
     }
    },
    "units_section_by_series": {
@@ -116,7 +151,42 @@
       6,
       10
      ],
-     "values_identical": true
+     "values_identical": true,
+     "classification": "VERIFIED_DUPLICATE",
+     "classification_reason": "values and all compared metadata identical",
+     "selected_for_extraction": true,
+     "selected_occurrence_row_1_based": 6,
+     "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+     "occurrences": [
+      {
+       "locator": {
+        "file": "evidence/original/eia_steo/feb26_base.xlsx",
+        "row_1_based": 6
+       },
+       "code": "papr_world",
+       "description": "World total",
+       "section_heading": "Production (million barrels per day) (a)",
+       "section_heading_row_1_based": 5,
+       "footnote_markers": [
+        "a"
+       ],
+       "values_sha256": "79e5a1a0549a58cdbd48116b5163b98bc81b565fd56e68eebfa801405c03b98e"
+      },
+      {
+       "locator": {
+        "file": "evidence/original/eia_steo/feb26_base.xlsx",
+        "row_1_based": 10
+       },
+       "code": "papr_world",
+       "description": "World total",
+       "section_heading": "Production (million barrels per day) (a)",
+       "section_heading_row_1_based": 5,
+       "footnote_markers": [
+        "a"
+       ],
+       "values_sha256": "79e5a1a0549a58cdbd48116b5163b98bc81b565fd56e68eebfa801405c03b98e"
+      }
+     ]
     }
    },
    "units_section_by_series": {
@@ -199,7 +269,42 @@
       6,
       10
      ],
-     "values_identical": true
+     "values_identical": true,
+     "classification": "VERIFIED_DUPLICATE",
+     "classification_reason": "values and all compared metadata identical",
+     "selected_for_extraction": true,
+     "selected_occurrence_row_1_based": 6,
+     "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+     "occurrences": [
+      {
+       "locator": {
+        "file": "evidence/original/eia_steo/mar26_base.xlsx",
+        "row_1_based": 6
+       },
+       "code": "papr_world",
+       "description": "World total",
+       "section_heading": "Production (million barrels per day) (a)",
+       "section_heading_row_1_based": 5,
+       "footnote_markers": [
+        "a"
+       ],
+       "values_sha256": "d01fda22d1cfd3e69b892ac7f880b923306cd2368be65627c10f316538d0db41"
+      },
+      {
+       "locator": {
+        "file": "evidence/original/eia_steo/mar26_base.xlsx",
+        "row_1_based": 10
+       },
+       "code": "papr_world",
+       "description": "World total",
+       "section_heading": "Production (million barrels per day) (a)",
+       "section_heading_row_1_based": 5,
+       "footnote_markers": [
+        "a"
+       ],
+       "values_sha256": "d01fda22d1cfd3e69b892ac7f880b923306cd2368be65627c10f316538d0db41"
+      }
+     ]
     }
    },
    "units_section_by_series": {
@@ -282,7 +387,42 @@
       6,
       10
      ],
-     "values_identical": true
+     "values_identical": true,
+     "classification": "VERIFIED_DUPLICATE",
+     "classification_reason": "values and all compared metadata identical",
+     "selected_for_extraction": true,
+     "selected_occurrence_row_1_based": 6,
+     "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+     "occurrences": [
+      {
+       "locator": {
+        "file": "evidence/original/eia_steo/apr26_base.xlsx",
+        "row_1_based": 6
+       },
+       "code": "papr_world",
+       "description": "World total",
+       "section_heading": "Production (million barrels per day) (a)",
+       "section_heading_row_1_based": 5,
+       "footnote_markers": [
+        "a"
+       ],
+       "values_sha256": "879923c43d4472958719d060c08ff2eef7e456f56177feb86b029f3410aaa77e"
+      },
+      {
+       "locator": {
+        "file": "evidence/original/eia_steo/apr26_base.xlsx",
+        "row_1_based": 10
+       },
+       "code": "papr_world",
+       "description": "World total",
+       "section_heading": "Production (million barrels per day) (a)",
+       "section_heading_row_1_based": 5,
+       "footnote_markers": [
+        "a"
+       ],
+       "values_sha256": "879923c43d4472958719d060c08ff2eef7e456f56177feb86b029f3410aaa77e"
+      }
+     ]
     }
    },
    "units_section_by_series": {
@@ -365,7 +505,42 @@
       6,
       10
      ],
-     "values_identical": true
+     "values_identical": true,
+     "classification": "VERIFIED_DUPLICATE",
+     "classification_reason": "values and all compared metadata identical",
+     "selected_for_extraction": true,
+     "selected_occurrence_row_1_based": 6,
+     "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+     "occurrences": [
+      {
+       "locator": {
+        "file": "evidence/original/eia_steo/may26_base.xlsx",
+        "row_1_based": 6
+       },
+       "code": "papr_world",
+       "description": "World total",
+       "section_heading": "Production (million barrels per day) (a)",
+       "section_heading_row_1_based": 5,
+       "footnote_markers": [
+        "a"
+       ],
+       "values_sha256": "a06b440080801a8e392158d9ea07ef164c31eb01c6dd9833c0754ed6ac1a58a5"
+      },
+      {
+       "locator": {
+        "file": "evidence/original/eia_steo/may26_base.xlsx",
+        "row_1_based": 10
+       },
+       "code": "papr_world",
+       "description": "World total",
+       "section_heading": "Production (million barrels per day) (a)",
+       "section_heading_row_1_based": 5,
+       "footnote_markers": [
+        "a"
+       ],
+       "values_sha256": "a06b440080801a8e392158d9ea07ef164c31eb01c6dd9833c0754ed6ac1a58a5"
+      }
+     ]
     }
    },
    "units_section_by_series": {
@@ -448,7 +623,42 @@
       6,
       10
      ],
-     "values_identical": true
+     "values_identical": true,
+     "classification": "VERIFIED_DUPLICATE",
+     "classification_reason": "values and all compared metadata identical",
+     "selected_for_extraction": true,
+     "selected_occurrence_row_1_based": 6,
+     "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+     "occurrences": [
+      {
+       "locator": {
+        "file": "evidence/original/eia_steo/jun26_base.xlsx",
+        "row_1_based": 6
+       },
+       "code": "papr_world",
+       "description": "World total",
+       "section_heading": "Production (million barrels per day) (a)",
+       "section_heading_row_1_based": 5,
+       "footnote_markers": [
+        "a"
+       ],
+       "values_sha256": "a0affde8e8b247ca75b172ec33a00b0d01e8d465199536d3a2735eab6a8c42c0"
+      },
+      {
+       "locator": {
+        "file": "evidence/original/eia_steo/jun26_base.xlsx",
+        "row_1_based": 10
+       },
+       "code": "papr_world",
+       "description": "World total",
+       "section_heading": "Production (million barrels per day) (a)",
+       "section_heading_row_1_based": 5,
+       "footnote_markers": [
+        "a"
+       ],
+       "values_sha256": "a0affde8e8b247ca75b172ec33a00b0d01e8d465199536d3a2735eab6a8c42c0"
+      }
+     ]
     }
    },
    "units_section_by_series": {
@@ -531,7 +741,42 @@
       6,
       10
      ],
-     "values_identical": true
+     "values_identical": true,
+     "classification": "VERIFIED_DUPLICATE",
+     "classification_reason": "values and all compared metadata identical",
+     "selected_for_extraction": true,
+     "selected_occurrence_row_1_based": 6,
+     "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+     "occurrences": [
+      {
+       "locator": {
+        "file": "evidence/original/eia_steo/jul26_base.xlsx",
+        "row_1_based": 6
+       },
+       "code": "papr_world",
+       "description": "World total",
+       "section_heading": "Production (million barrels per day) (a)",
+       "section_heading_row_1_based": 5,
+       "footnote_markers": [
+        "a"
+       ],
+       "values_sha256": "44177aa9a3d00335035a94b68020f55df462b52e7b7545384efb42d42ab59d82"
+      },
+      {
+       "locator": {
+        "file": "evidence/original/eia_steo/jul26_base.xlsx",
+        "row_1_based": 10
+       },
+       "code": "papr_world",
+       "description": "World total",
+       "section_heading": "Production (million barrels per day) (a)",
+       "section_heading_row_1_based": 5,
+       "footnote_markers": [
+        "a"
+       ],
+       "values_sha256": "44177aa9a3d00335035a94b68020f55df462b52e7b7545384efb42d42ab59d82"
+      }
+     ]
     }
    },
    "units_section_by_series": {
@@ -614,7 +859,42 @@
       6,
       10
      ],
-     "values_identical": true
+     "values_identical": true,
+     "classification": "VERIFIED_DUPLICATE",
+     "classification_reason": "values and all compared metadata identical",
+     "selected_for_extraction": true,
+     "selected_occurrence_row_1_based": 6,
+     "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+     "occurrences": [
+      {
+       "locator": {
+        "file": "evidence/original/eia_steo/aug26_base.xlsx",
+        "row_1_based": 6
+       },
+       "code": "papr_world",
+       "description": "World total",
+       "section_heading": "Production (million barrels per day) (a)",
+       "section_heading_row_1_based": 5,
+       "footnote_markers": [
+        "a"
+       ],
+       "values_sha256": "e02bb5ee150c58b51a6635799f32231b65c23a5f5993d51e3a97c49ceec8fefb"
+      },
+      {
+       "locator": {
+        "file": "evidence/original/eia_steo/aug26_base.xlsx",
+        "row_1_based": 10
+       },
+       "code": "papr_world",
+       "description": "World total",
+       "section_heading": "Production (million barrels per day) (a)",
+       "section_heading_row_1_based": 5,
+       "footnote_markers": [
+        "a"
+       ],
+       "values_sha256": "e02bb5ee150c58b51a6635799f32231b65c23a5f5993d51e3a97c49ceec8fefb"
+      }
+     ]
     }
    },
    "units_section_by_series": {
@@ -697,7 +977,42 @@
       6,
       10
      ],
-     "values_identical": true
+     "values_identical": true,
+     "classification": "VERIFIED_DUPLICATE",
+     "classification_reason": "values and all compared metadata identical",
+     "selected_for_extraction": true,
+     "selected_occurrence_row_1_based": 6,
+     "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+     "occurrences": [
+      {
+       "locator": {
+        "file": "evidence/original/eia_steo/sep26_base.xlsx",
+        "row_1_based": 6
+       },
+       "code": "papr_world",
+       "description": "World total",
+       "section_heading": "Production (million barrels per day) (a)",
+       "section_heading_row_1_based": 5,
+       "footnote_markers": [
+        "a"
+       ],
+       "values_sha256": "449e2fbe959a16fdf8251015a0ae8ef092b8fe7a903819d35bcaea94fa4781c5"
+      },
+      {
+       "locator": {
+        "file": "evidence/original/eia_steo/sep26_base.xlsx",
+        "row_1_based": 10
+       },
+       "code": "papr_world",
+       "description": "World total",
+       "section_heading": "Production (million barrels per day) (a)",
+       "section_heading_row_1_based": 5,
+       "footnote_markers": [
+        "a"
+       ],
+       "values_sha256": "449e2fbe959a16fdf8251015a0ae8ef092b8fe7a903819d35bcaea94fa4781c5"
+      }
+     ]
     }
    },
    "units_section_by_series": {
@@ -780,7 +1095,42 @@
       6,
       10
      ],
-     "values_identical": true
+     "values_identical": true,
+     "classification": "VERIFIED_DUPLICATE",
+     "classification_reason": "values and all compared metadata identical",
+     "selected_for_extraction": true,
+     "selected_occurrence_row_1_based": 6,
+     "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+     "occurrences": [
+      {
+       "locator": {
+        "file": "evidence/original/eia_steo/oct26_base.xlsx",
+        "row_1_based": 6
+       },
+       "code": "papr_world",
+       "description": "World total",
+       "section_heading": "Production (million barrels per day) (a)",
+       "section_heading_row_1_based": 5,
+       "footnote_markers": [
+        "a"
+       ],
+       "values_sha256": "cf988d3212a59c4143d81455be77833ee0559cf0e0192d9eec01bafc47a8347b"
+      },
+      {
+       "locator": {
+        "file": "evidence/original/eia_steo/oct26_base.xlsx",
+        "row_1_based": 10
+       },
+       "code": "papr_world",
+       "description": "World total",
+       "section_heading": "Production (million barrels per day) (a)",
+       "section_heading_row_1_based": 5,
+       "footnote_markers": [
+        "a"
+       ],
+       "values_sha256": "cf988d3212a59c4143d81455be77833ee0559cf0e0192d9eec01bafc47a8347b"
+      }
+     ]
     }
    },
    "units_section_by_series": {
@@ -863,7 +1213,42 @@
       6,
       10
      ],
-     "values_identical": true
+     "values_identical": true,
+     "classification": "VERIFIED_DUPLICATE",
+     "classification_reason": "values and all compared metadata identical",
+     "selected_for_extraction": true,
+     "selected_occurrence_row_1_based": 6,
+     "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+     "occurrences": [
+      {
+       "locator": {
+        "file": "evidence/original/eia_steo/nov26_base.xlsx",
+        "row_1_based": 6
+       },
+       "code": "papr_world",
+       "description": "World total",
+       "section_heading": "Production (million barrels per day) (a)",
+       "section_heading_row_1_based": 5,
+       "footnote_markers": [
+        "a"
+       ],
+       "values_sha256": "a0429c1b5e74f04d8bd78c6a1e575d4df04f89dede63629d0b1da817d6c0563a"
+      },
+      {
+       "locator": {
+        "file": "evidence/original/eia_steo/nov26_base.xlsx",
+        "row_1_based": 10
+       },
+       "code": "papr_world",
+       "description": "World total",
+       "section_heading": "Production (million barrels per day) (a)",
+       "section_heading_row_1_based": 5,
+       "footnote_markers": [
+        "a"
+       ],
+       "values_sha256": "a0429c1b5e74f04d8bd78c6a1e575d4df04f89dede63629d0b1da817d6c0563a"
+      }
+     ]
     }
    },
    "units_section_by_series": {

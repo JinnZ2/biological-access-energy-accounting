@@ -116,7 +116,30 @@
    },
    "note": "Two US refiners moved fourth-quarter 2026 turnarounds to 2027. High utilization (US peak 98% end-August) is continued production, not evidence of equipment integrity (BAEA-003-E §6)",
    "joint_compatibility": "UNKNOWN",
-   "verification_outcome": "NOT_VERIFIED"
+   "verification_outcome": "NOT_VERIFIED",
+   "joint_correspondence": {
+    "boundary_correspondence": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "operating_condition_compatibility": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "temporal_overlap": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "joint_functional_compatibility": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "note": "2026-11-30 (BAEA-003-R2 R15, Perplexity Computer): no correspondence operation or evidence is recorded. Boundary labels on this record are not read as establishing or refuting correspondence."
+   }
   }
  ],
  "revision_notes": [
@@ -125,6 +148,12 @@
    "work_order": "BAEA-003-R1",
    "author": "Perplexity Computer",
    "note": "joint_conditions changed from status strings to objects; every existing status was UNKNOWN and is kept as status UNKNOWN with null interval and boundaries. Added joint_compatibility UNKNOWN and verification_outcome NOT_VERIFIED. The first rule's phrase 'the validator enforces this' was true only for labels at 8dfed60; interval compatibility is enforced from R1 on."
+  },
+  {
+   "date": "2026-11-30",
+   "work_order": "BAEA-003-R2",
+   "author": "Perplexity Computer",
+   "note": "Added joint_correspondence to SC-001 (R15; all UNRESOLVED). Boundary labels are no longer compared to decide compatibility."
   }
  ]
 }

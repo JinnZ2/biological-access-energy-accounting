@@ -263,6 +263,19 @@
    "sha256": "635d28508e4ac3aa809cadb1c622037875fdac7f0d1126dcc910f5956b1ad891",
    "evidence_category": "MODEL_DOCUMENTATION",
    "note": "Preserved; not yet read for this pass."
+  },
+  {
+   "source_id": "OPEC-MOMR-2026-11-APPENDIX-XLSX",
+   "title": "OPEC Monthly Oil Market Report, November 2026: appendix tables (Tables 11-1 to 11-5)",
+   "publisher": "Organization of the Petroleum Exporting Countries",
+   "publication_date": "2026-11-11 (OPEC release calendar)",
+   "version": "November 2026",
+   "url": "https://www.opec.org/assets/assetdb/momr-appendix-november-2026.xlsx",
+   "retrieval_date": "2026-11-30",
+   "preserved_file": "evidence/original/opec_momr/momr-appendix-november-2026.xlsx",
+   "sha256": "680a02cdc7e65ba45f7b7fa2c2023222c34410654d0d3b70ed420af9ca8b5402",
+   "evidence_category": "FORECAST_DATA_TABLES",
+   "note": "Linked from https://www.opec.org/monthly-oil-market-report.html. The full report link (https://momr.opec.org/pdf-download/) returned HTTP 403 on 2026-11-30, so the PDF remains read only via the IEF summary and a third-party copy."
   }
  ],
  "acquisition_checklist_section_2": [
@@ -375,7 +388,10 @@
   {
    "item": "OPEC forecast (\u00a72, subsequent)",
    "status": "NOT_YET_ACQUIRED",
-   "sources": []
+   "sources": [
+    "OPEC-MOMR-2026-11-APPENDIX-XLSX"
+   ],
+   "status_note_2026-11-30_BAEA-003-R2": "PARTIAL: OPEC appendix workbook preserved (OPEC-MOMR-2026-11-APPENDIX-XLSX); full MOMR PDF not obtained from OPEC (HTTP 403). Original status kept above."
   }
  ]
 }

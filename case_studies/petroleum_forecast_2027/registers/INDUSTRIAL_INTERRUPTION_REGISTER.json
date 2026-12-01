@@ -233,7 +233,14 @@
    "preservation": "UNPRESERVED_WEB",
    "reporting_level": "SECONDARY_REPORTING",
    "content_class": "NEWS_REPORTING",
-   "independent_verification": "NOT_INDEPENDENTLY_VERIFIED"
+   "independent_verification": "NOT_INDEPENDENTLY_VERIFIED",
+   "corresponds_to": {
+    "source_ref": "ENTERPRISEAM-2026-11-25",
+    "declared_in": "SPATIOTEMPORAL_CAPABILITY_REGISTER.json",
+    "relationship": "ISSUE_PAGE_CONTAINS_ARTICLE",
+    "evidence": "Both URLs were read on 2026-11-30 and carry the same passages (47 VLCCs, E.A. Gibson; Asyad Duqm 119 projects). The issue page also carries other articles.",
+    "basis": "2026-11-30 BAEA-003-R2 R11, Perplexity Computer; not independently verified"
+   }
   }
  ],
  "records": [
@@ -275,7 +282,25 @@
    "affected_capacity": "19% of 1.62 million t/yr, about 0.31 million t/yr (derived)",
    "capability_loss": "NOT_ESTABLISHED",
    "capacity_status": "PARTIALLY_OPERATIONAL",
-   "capacity_status_basis": "Three lines suspended; remaining lines not reported stopped"
+   "capacity_status_basis": "Three lines suspended; remaining lines not reported stopped",
+   "capacity_status_verification": "NOT_INDEPENDENTLY_VERIFIED",
+   "capacity_status_evidence": [
+    {
+     "source_ref": "REUTERS-2026-03-15",
+     "accessibility": "ACCESSIBLE_AT_RETRIEVAL",
+     "locator": "NOT_RECORDED",
+     "supported_claim": "capacity_status PARTIALLY_OPERATIONAL",
+     "applicable_boundary": "Gulf (Bahrain)",
+     "correspondence": "UNRESOLVED",
+     "note": "Source read at retrieval; the passage carrying the status was not recorded.",
+     "verification": {
+      "status": "NOT_INDEPENDENTLY_VERIFIED",
+      "verified_by": "NONE",
+      "date": "NONE",
+      "method": "NONE"
+     }
+    }
+   ]
   },
   {
    "record_id": "II-002",
@@ -313,7 +338,25 @@
    "affected_capacity": "Held at about 60% of capacity from mid-March; about 70% by 2026-11-25",
    "capability_loss": "NOT_ESTABLISHED",
    "capacity_status": "PARTIALLY_OPERATIONAL",
-   "capacity_status_basis": "Operating at about 70% of capacity per operator"
+   "capacity_status_basis": "Operating at about 70% of capacity per operator",
+   "capacity_status_verification": "NOT_INDEPENDENTLY_VERIFIED",
+   "capacity_status_evidence": [
+    {
+     "source_ref": "MW-2026-11-26",
+     "accessibility": "ACCESSIBLE_AT_RETRIEVAL",
+     "locator": "NOT_RECORDED",
+     "supported_claim": "capacity_status PARTIALLY_OPERATIONAL",
+     "applicable_boundary": "Gulf (Qatar)",
+     "correspondence": "UNRESOLVED",
+     "note": "Source read at retrieval; the passage carrying the status was not recorded.",
+     "verification": {
+      "status": "NOT_INDEPENDENTLY_VERIFIED",
+      "verified_by": "NONE",
+      "date": "NONE",
+      "method": "NONE"
+     }
+    }
+   ]
   },
   {
    "record_id": "II-003",
@@ -349,7 +392,8 @@
    "affected_capacity": "UNKNOWN",
    "capability_loss": "NOT_ESTABLISHED",
    "capacity_status": "UNKNOWN",
-   "capacity_status_basis": "Damage reported; operating state not acquired"
+   "capacity_status_basis": "Damage reported; operating state not acquired",
+   "capacity_status_verification": "NOT_INDEPENDENTLY_VERIFIED"
   },
   {
    "record_id": "II-004",
@@ -387,7 +431,8 @@
    "affected_capacity": "315,000 t/yr nameplate",
    "capability_loss": "NOT_ESTABLISHED",
    "capacity_status": "TEMPORARILY_IDLED",
-   "capacity_status_basis": "Production stopped from 2026-11-30 under strategic review; no closure decision; MOTHBALLED not established"
+   "capacity_status_basis": "Production stopped from 2026-11-30 under strategic review; no closure decision; MOTHBALLED not established",
+   "capacity_status_verification": "NOT_INDEPENDENTLY_VERIFIED"
   },
   {
    "record_id": "II-005",
@@ -426,7 +471,40 @@
    "affected_capacity": "UNKNOWN",
    "capability_loss": "NOT_ESTABLISHED",
    "capacity_status": "PARTIALLY_OPERATIONAL",
-   "capacity_status_basis": "Regional reductions; plant states vary"
+   "capacity_status_basis": "Regional reductions; plant states vary",
+   "capacity_status_verification": "NOT_INDEPENDENTLY_VERIFIED",
+   "capacity_status_evidence": [
+    {
+     "source_ref": "SPGLOBAL-2026-11-12",
+     "accessibility": "ACCESSIBLE_AT_RETRIEVAL",
+     "locator": "NOT_RECORDED",
+     "supported_claim": "capacity_status PARTIALLY_OPERATIONAL",
+     "applicable_boundary": "Europe (Italy, Germany, Poland)",
+     "correspondence": "UNRESOLVED",
+     "note": "Source read at retrieval; the passage carrying the status was not recorded.",
+     "verification": {
+      "status": "NOT_INDEPENDENTLY_VERIFIED",
+      "verified_by": "NONE",
+      "date": "NONE",
+      "method": "NONE"
+     }
+    },
+    {
+     "source_ref": "MEPS-2026-11-19",
+     "accessibility": "ACCESSIBLE_AT_RETRIEVAL",
+     "locator": "NOT_RECORDED",
+     "supported_claim": "capacity_status PARTIALLY_OPERATIONAL",
+     "applicable_boundary": "Europe (Italy, Germany, Poland)",
+     "correspondence": "UNRESOLVED",
+     "note": "Source read at retrieval; the passage carrying the status was not recorded.",
+     "verification": {
+      "status": "NOT_INDEPENDENTLY_VERIFIED",
+      "verified_by": "NONE",
+      "date": "NONE",
+      "method": "NONE"
+     }
+    }
+   ]
   },
   {
    "record_id": "II-006",
@@ -465,7 +543,8 @@
    "affected_capacity": "37 million t/yr, about 9% of European capacity (announced)",
    "capability_loss": "ANNOUNCED_PERMANENT",
    "capacity_status": "UNKNOWN",
-   "capacity_status_basis": "Announced permanent closures; whether equipment is decommissioned or dismantled is not established"
+   "capacity_status_basis": "Announced permanent closures; whether equipment is decommissioned or dismantled is not established",
+   "capacity_status_verification": "NOT_INDEPENDENTLY_VERIFIED"
   },
   {
    "record_id": "II-007",
@@ -504,7 +583,25 @@
    "affected_capacity": "1,600 t/d nameplate; reduced amount UNKNOWN",
    "capability_loss": "NOT_ESTABLISHED",
    "capacity_status": "PARTIALLY_OPERATIONAL",
-   "capacity_status_basis": "Running at technical minimum"
+   "capacity_status_basis": "Running at technical minimum",
+   "capacity_status_verification": "NOT_INDEPENDENTLY_VERIFIED",
+   "capacity_status_evidence": [
+    {
+     "source_ref": "EC-QR-2026-06",
+     "accessibility": "ACCESSIBLE_AT_RETRIEVAL",
+     "locator": "NOT_RECORDED",
+     "supported_claim": "capacity_status PARTIALLY_OPERATIONAL",
+     "applicable_boundary": "Central Europe (Slovakia)",
+     "correspondence": "UNRESOLVED",
+     "note": "Source read at retrieval; the passage carrying the status was not recorded.",
+     "verification": {
+      "status": "NOT_INDEPENDENTLY_VERIFIED",
+      "verified_by": "NONE",
+      "date": "NONE",
+      "method": "NONE"
+     }
+    }
+   ]
   },
   {
    "record_id": "II-008",
@@ -541,7 +638,8 @@
    "affected_capacity": "UNKNOWN",
    "capability_loss": "NOT_ESTABLISHED",
    "capacity_status": "TEMPORARILY_IDLED",
-   "capacity_status_basis": "Plants idled; permanence not stated"
+   "capacity_status_basis": "Plants idled; permanence not stated",
+   "capacity_status_verification": "NOT_INDEPENDENTLY_VERIFIED"
   },
   {
    "record_id": "II-009",
@@ -584,7 +682,8 @@
    "affected_capacity": "UNKNOWN",
    "capability_loss": "NOT_ESTABLISHED",
    "capacity_status": "UNKNOWN",
-   "capacity_status_basis": "Mixed idling and guidance cuts across the region"
+   "capacity_status_basis": "Mixed idling and guidance cuts across the region",
+   "capacity_status_verification": "NOT_INDEPENDENTLY_VERIFIED"
   },
   {
    "record_id": "II-010",
@@ -623,7 +722,8 @@
    "affected_capacity": "Qatar about 30% of global helium supply (USGS via AP); effect on that capacity not quantified",
    "capability_loss": "REPORTED_MULTI_YEAR_REPAIR",
    "capacity_status": "UNKNOWN",
-   "capacity_status_basis": "Halted; producer says repairs take years; UNDER_RESTORATION would need evidence that repair work is under way"
+   "capacity_status_basis": "Halted; producer says repairs take years; UNDER_RESTORATION would need evidence that repair work is under way",
+   "capacity_status_verification": "NOT_INDEPENDENTLY_VERIFIED"
   },
   {
    "record_id": "II-011",
@@ -660,7 +760,8 @@
    "affected_capacity": "UNKNOWN",
    "capability_loss": "NOT_ESTABLISHED",
    "capacity_status": "UNKNOWN",
-   "capacity_status_basis": "No interruption documented; this does not establish OPERATIONAL"
+   "capacity_status_basis": "No interruption documented; this does not establish OPERATIONAL",
+   "capacity_status_verification": "NOT_INDEPENDENTLY_VERIFIED"
   },
   {
    "record_id": "II-012",
@@ -700,7 +801,8 @@
    "affected_capacity": "3.3 million t/yr ethylene left Europe in two years; further 1.1 million t/yr announced for 2027",
    "capability_loss": "PERMANENT",
    "capacity_status": "UNKNOWN",
-   "capacity_status_basis": "Closures; dismantling not established"
+   "capacity_status_basis": "Closures; dismantling not established",
+   "capacity_status_verification": "NOT_INDEPENDENTLY_VERIFIED"
   },
   {
    "record_id": "II-013",
@@ -742,7 +844,8 @@
    "affected_capacity": "Three Gulf producers supply about 44% of US Group III (ILMA)",
    "capability_loss": "NOT_ESTABLISHED",
    "capacity_status": "UNKNOWN",
-   "capacity_status_basis": "Not acquired"
+   "capacity_status_basis": "Not acquired",
+   "capacity_status_verification": "NOT_INDEPENDENTLY_VERIFIED"
   },
   {
    "record_id": "II-014",
@@ -776,7 +879,25 @@
    "affected_capacity": "UNKNOWN",
    "capability_loss": "NOT_ESTABLISHED",
    "capacity_status": "OPERATIONAL",
-   "capacity_status_basis": "Repair yards reported taking work (ST-003); sufficiency not established"
+   "capacity_status_basis": "Repair yards reported taking work (ST-003); sufficiency not established",
+   "capacity_status_verification": "NOT_INDEPENDENTLY_VERIFIED",
+   "capacity_status_evidence": [
+    {
+     "source_ref": "EAM-2026-11-25",
+     "accessibility": "ACCESSIBLE_AT_RETRIEVAL",
+     "locator": "Issue page 'Idle hands' (2026-11-25), article 'The Gulf's nearest big repair docks sit in the waters where tankers are being hit'; Passage on Asyad Drydock, Duqm (Oman): 119 repair and maintenance projects completed January-August 2026 and 10 simultaneous dockings; passage citing E.A. Gibson (Richard Matthews): at least 47 VLCCs damaged since 2026-02-28",
+     "supported_claim": "capacity_status OPERATIONAL",
+     "applicable_boundary": "Gulf and Arabian Sea",
+     "correspondence": "PARTIALLY_SUPPORTS",
+     "note": "One yard outside the Gulf was operating and taking repair work in January-August 2026; this does not show the capability of the aggregate boundary.",
+     "verification": {
+      "status": "CHECKED_BY_IMPLEMENTER",
+      "verified_by": "Perplexity Computer",
+      "date": "2026-11-30",
+      "method": "Read of the fetched page text on the retrieval date; not independent"
+     }
+    }
+   ]
   },
   {
    "record_id": "II-015",
@@ -810,7 +931,8 @@
    "affected_capacity": "UNKNOWN",
    "capability_loss": "NOT_ESTABLISHED",
    "capacity_status": "UNKNOWN",
-   "capacity_status_basis": "Not acquired"
+   "capacity_status_basis": "Not acquired",
+   "capacity_status_verification": "NOT_INDEPENDENTLY_VERIFIED"
   },
   {
    "record_id": "II-016",
@@ -844,7 +966,8 @@
    "affected_capacity": "UNKNOWN",
    "capability_loss": "NOT_ESTABLISHED",
    "capacity_status": "UNKNOWN",
-   "capacity_status_basis": "Not acquired"
+   "capacity_status_basis": "Not acquired",
+   "capacity_status_verification": "NOT_INDEPENDENTLY_VERIFIED"
   },
   {
    "record_id": "II-017",
@@ -882,7 +1005,8 @@
    "affected_capacity": "263,000 t/yr nameplate; 75,000 t/yr planned restart",
    "capability_loss": "NOT_ESTABLISHED",
    "capacity_status": "UNDER_RESTORATION",
-   "capacity_status_basis": "Idled 2016, restarted 2018, closed early 2024; restart of one 75,000 t/yr potline planned by end-2026"
+   "capacity_status_basis": "Idled 2016, restarted 2018, closed early 2024; restart of one 75,000 t/yr potline planned by end-2026",
+   "capacity_status_verification": "NOT_INDEPENDENTLY_VERIFIED"
   },
   {
    "record_id": "II-018",
@@ -922,7 +1046,8 @@
    "affected_capacity": "175,000 t/yr idle in total (75,000 + 100,000), derived",
    "capability_loss": "NOT_ESTABLISHED",
    "capacity_status": "UNDER_RESTORATION",
-   "capacity_status_basis": "Restart of 75,000 t/yr targeted by end-February 2027, conditional on a power contract and EU ETS indirect-cost compensation; remaining 100,000 t/yr depends on post-2030 conditions"
+   "capacity_status_basis": "Restart of 75,000 t/yr targeted by end-February 2027, conditional on a power contract and EU ETS indirect-cost compensation; remaining 100,000 t/yr depends on post-2030 conditions",
+   "capacity_status_verification": "NOT_INDEPENDENTLY_VERIFIED"
   },
   {
    "record_id": "II-019",
@@ -961,7 +1086,8 @@
    "affected_capacity": "around half of 2022 primary capacity (not quantified in tonnes)",
    "capability_loss": "NOT_ESTABLISHED",
    "capacity_status": "UNKNOWN",
-   "capacity_status_basis": "Around half of primary capacity lost since 2022; some curtailed capacity has returned (Spain full operation April 2026; Iceland second potline restored)"
+   "capacity_status_basis": "Around half of primary capacity lost since 2022; some curtailed capacity has returned (Spain full operation April 2026; Iceland second potline restored)",
+   "capacity_status_verification": "NOT_INDEPENDENTLY_VERIFIED"
   }
  ],
  "capacity_status_vocabulary": [
@@ -995,6 +1121,12 @@
    "work_order": "BAEA-003-R1",
    "author": "Perplexity Computer",
    "note": "Added preservation, reporting_level, content_class and independent_verification to every web source (R11). Classes are Perplexity's reading of each title, publisher and URL; retrieval_date is the date read, not an observation date."
+  },
+  {
+   "date": "2026-11-30",
+   "work_order": "BAEA-003-R2",
+   "author": "Perplexity Computer",
+   "note": "Added capacity_status_verification (R16; NOT_INDEPENDENTLY_VERIFIED) to every record and capacity_status_evidence to II-001, II-002, II-005, II-007 and II-014. The capacity statuses remain as reported by the cited sources."
   }
  ],
  "web_source_pointers": [

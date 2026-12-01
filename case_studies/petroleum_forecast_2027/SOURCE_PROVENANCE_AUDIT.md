@@ -36,3 +36,20 @@ The counts are recomputed from the registers; the validator requires each web so
 - `EAM-2026-11-25` (INDUSTRIAL_INTERRUPTION, `https://enterpriseam.com/infrastructure/issues/idle-hands/`) and `ENTERPRISEAM-2026-11-25` (SPATIOTEMPORAL, a dated article URL) may be the same EnterpriseAM issue reached by two URLs. The URLs differ, so they are not merged. UNRESOLVED.
 - OPEC MOMR figures are recorded from IEF's comparative summary (`OPEC-MOMR-2026-11`, secondary) and a third-party PDF copy (`OPEC-MOMR-2026-11-COPY`). OPEC's own page was not preserved. UNRESOLVED.
 - No web page is preserved as bytes. A page that changes or disappears cannot be rechecked from this repository.
+
+## Note 2026-11-30 (BAEA-003-R2 R11, §4)
+
+Perplexity Computer. Additions only; the text above is unchanged.
+
+- OPEC primary source, now partly preserved. OPEC's report page (https://www.opec.org/monthly-oil-market-report.html) links the November 2026 appendix tables. The workbook was downloaded on 2026-11-30 (HTTP 200, 148,865 bytes). It is preserved as `evidence/original/opec_momr/momr-appendix-november-2026.xlsx`, with manifest id `OPEC-MOMR-2026-11-APPENDIX-XLSX` and sha256 `680a02cd…b5402` in `evidence/original/SHA256SUMS`.
+  - Publisher: OPEC Secretariat. Publication date: 2026-11-11, from the OPEC release calendar.
+  - Locator: Table 11-1, row "Total world", columns 2026 and 2027.
+  - Values: world oil demand of 105.7206560093503 mb/d (2026) and 108.27554177043297 mb/d (2027). The year-on-year change is 2.554885761082673 mb/d.
+  - Units and definition: mb/d as defined in the table. The definition of demand is OPEC's own and is not EIA's.
+  - Agreement: these values match the secondary figures already recorded in PU-003 and TP-009 (105.72, 108.28, +2.55). PU-003 and TP-009 now carry evidence records with status SUPPORTS and CHECKED_BY_IMPLEMENTER, which means they are not independently verified.
+  - Not preserved: the full report PDF (https://momr.opec.org/pdf-download/ returned HTTP 403). Narrative, revision and regional text still rest on the IEF summary (`OPEC-MOMR-2026-11`) and the third-party copy (`OPEC-MOMR-2026-11-COPY`). Both remain registered.
+  - Status of the open item above: PARTIALLY RESOLVED.
+- EnterpriseAM. `EAM-2026-11-25` is the issue page and `ENTERPRISEAM-2026-11-25` is the dated article. Both were read on 2026-11-30 and carry the same passages on Gulf repair docks. They are linked with a reciprocal `corresponds_to` and are not merged. Each register keeps its own declaration, and the validator checks that the link is reciprocal. The link records what the two pages show (the same passages at two URLs). It does not record which URL is canonical. Status of the open item above: CORRESPONDENCE RECORDED; CANONICAL URL UNRESOLVED.
+- Conflicts still kept unaveraged: VLCC orders 217 vs 164; machine-tool production EUR 76.1 bn (VDW) vs USD 86.0 bn (Gardner); Russia runs CC-021 vs CC-022; Russia October crude 8.73 (IEA) vs 8.781 (EIA). No methodological basis for choosing one value was found, so none was chosen.
+- Repeated EIA series rows (R18). Rows that repeat a series code in the same sheet are now recorded with locators and metadata in `duplicate_series_rows`, whether selected or not. All four repeats are classified VERIFIED_DUPLICATE: `papr_world` and `patc_world` (selected), and `papr_opecplus` and `copr_opecplus` (not selected). 4atab `COPRPUS` repeats at rows 6 and 19, but no extraction script reads 4atab. It is observed only and does not enter any derived file.
+- Still unresolved: no web page is preserved as bytes, and no web source other than OPEC has been cross-checked against its primary.

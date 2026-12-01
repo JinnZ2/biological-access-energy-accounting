@@ -87,7 +87,14 @@
    "preservation": "UNPRESERVED_WEB",
    "reporting_level": "SECONDARY_REPORTING",
    "content_class": "NEWS_REPORTING",
-   "independent_verification": "NOT_INDEPENDENTLY_VERIFIED"
+   "independent_verification": "NOT_INDEPENDENTLY_VERIFIED",
+   "corresponds_to": {
+    "source_ref": "EAM-2026-11-25",
+    "declared_in": "INDUSTRIAL_INTERRUPTION_REGISTER.json",
+    "relationship": "ARTICLE_CONTAINED_IN_ISSUE_PAGE",
+    "evidence": "Article URL; metadata published 2026-11-24, page dated 2026-11-25. Same passages as the issue page.",
+    "basis": "2026-11-30 BAEA-003-R2 R11, Perplexity Computer; not independently verified"
+   }
   },
   {
    "source_id": "SWP-2026-C20",
@@ -221,7 +228,31 @@
     }
    },
    "verification_outcome": "NOT_VERIFIED",
-   "historical_capacity_basis": "PHYSICAL_OUTPUT"
+   "historical_capacity_basis": "PHYSICAL_OUTPUT",
+   "joint_correspondence": {
+    "boundary_correspondence": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "operating_condition_compatibility": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "temporal_overlap": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "joint_functional_compatibility": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "note": "2026-11-30 (BAEA-003-R2 R15, Perplexity Computer): no correspondence operation or evidence is recorded. Boundary labels on this record are not read as establishing or refuting correspondence."
+   },
+   "capacity_status_verification": "NOT_INDEPENDENTLY_VERIFIED"
   },
   {
    "capability_id": "ST-002",
@@ -298,7 +329,31 @@
     }
    },
    "verification_outcome": "NOT_VERIFIED",
-   "historical_capacity_basis": "UNKNOWN"
+   "historical_capacity_basis": "UNKNOWN",
+   "joint_correspondence": {
+    "boundary_correspondence": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "operating_condition_compatibility": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "temporal_overlap": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "joint_functional_compatibility": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "note": "2026-11-30 (BAEA-003-R2 R15, Perplexity Computer): no correspondence operation or evidence is recorded. Boundary labels on this record are not read as establishing or refuting correspondence."
+   },
+   "capacity_status_verification": "NOT_INDEPENDENTLY_VERIFIED"
   },
   {
    "capability_id": "ST-003",
@@ -375,7 +430,63 @@
     }
    },
    "verification_outcome": "NOT_VERIFIED",
-   "historical_capacity_basis": "UNKNOWN"
+   "historical_capacity_basis": "UNKNOWN",
+   "joint_correspondence": {
+    "boundary_correspondence": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "operating_condition_compatibility": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "temporal_overlap": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "joint_functional_compatibility": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "note": "2026-11-30 (BAEA-003-R2 R15, Perplexity Computer): no correspondence operation or evidence is recorded. Boundary labels on this record are not read as establishing or refuting correspondence."
+   },
+   "capacity_status_verification": "NOT_INDEPENDENTLY_VERIFIED",
+   "capacity_status_evidence": [
+    {
+     "source_ref": "ENTERPRISEAM-2026-11-25",
+     "accessibility": "ACCESSIBLE_AT_RETRIEVAL",
+     "locator": "Passage on Asyad Drydock, Duqm (Oman): 119 repair and maintenance projects completed January-August 2026 and 10 simultaneous dockings; passage citing E.A. Gibson (Richard Matthews): at least 47 VLCCs damaged since 2026-02-28",
+     "supported_claim": "capacity_status OPERATIONAL",
+     "applicable_boundary": "Gulf and Arabian Sea",
+     "correspondence": "PARTIALLY_SUPPORTS",
+     "note": "One yard outside the Gulf was operating and taking repair work in January-August 2026; this does not show the capability of the aggregate boundary.",
+     "verification": {
+      "status": "CHECKED_BY_IMPLEMENTER",
+      "verified_by": "Perplexity Computer",
+      "date": "2026-11-30",
+      "method": "Read of the fetched page text on the retrieval date; not independent"
+     }
+    },
+    {
+     "source_ref": "UNCTAD-RMT-2025",
+     "accessibility": "ACCESSIBLE_AT_RETRIEVAL",
+     "locator": "NOT_RECORDED",
+     "supported_claim": "capacity_status OPERATIONAL",
+     "applicable_boundary": "Gulf and Arabian Sea",
+     "correspondence": "UNRESOLVED",
+     "note": "No passage on ship-repair capacity was located (record uncertainty field).",
+     "verification": {
+      "status": "NOT_INDEPENDENTLY_VERIFIED",
+      "verified_by": "NONE",
+      "date": "NONE",
+      "method": "NONE"
+     }
+    }
+   ]
   },
   {
    "capability_id": "ST-004",
@@ -452,7 +563,31 @@
     }
    },
    "verification_outcome": "NOT_VERIFIED",
-   "historical_capacity_basis": "UNKNOWN"
+   "historical_capacity_basis": "UNKNOWN",
+   "joint_correspondence": {
+    "boundary_correspondence": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "operating_condition_compatibility": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "temporal_overlap": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "joint_functional_compatibility": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "note": "2026-11-30 (BAEA-003-R2 R15, Perplexity Computer): no correspondence operation or evidence is recorded. Boundary labels on this record are not read as establishing or refuting correspondence."
+   },
+   "capacity_status_verification": "NOT_INDEPENDENTLY_VERIFIED"
   },
   {
    "capability_id": "ST-005",
@@ -530,7 +665,31 @@
     }
    },
    "verification_outcome": "NOT_VERIFIED",
-   "historical_capacity_basis": "MONETARY_PRODUCTION_VALUE"
+   "historical_capacity_basis": "MONETARY_PRODUCTION_VALUE",
+   "joint_correspondence": {
+    "boundary_correspondence": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "operating_condition_compatibility": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "temporal_overlap": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "joint_functional_compatibility": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "note": "2026-11-30 (BAEA-003-R2 R15, Perplexity Computer): no correspondence operation or evidence is recorded. Boundary labels on this record are not read as establishing or refuting correspondence."
+   },
+   "capacity_status_verification": "NOT_INDEPENDENTLY_VERIFIED"
   },
   {
    "capability_id": "ST-006",
@@ -605,7 +764,31 @@
     }
    },
    "verification_outcome": "NOT_VERIFIED",
-   "historical_capacity_basis": "UNKNOWN"
+   "historical_capacity_basis": "UNKNOWN",
+   "joint_correspondence": {
+    "boundary_correspondence": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "operating_condition_compatibility": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "temporal_overlap": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "joint_functional_compatibility": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "note": "2026-11-30 (BAEA-003-R2 R15, Perplexity Computer): no correspondence operation or evidence is recorded. Boundary labels on this record are not read as establishing or refuting correspondence."
+   },
+   "capacity_status_verification": "NOT_INDEPENDENTLY_VERIFIED"
   },
   {
    "capability_id": "ST-007",
@@ -682,7 +865,31 @@
     }
    },
    "verification_outcome": "NOT_VERIFIED",
-   "historical_capacity_basis": "UNKNOWN"
+   "historical_capacity_basis": "UNKNOWN",
+   "joint_correspondence": {
+    "boundary_correspondence": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "operating_condition_compatibility": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "temporal_overlap": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "joint_functional_compatibility": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "note": "2026-11-30 (BAEA-003-R2 R15, Perplexity Computer): no correspondence operation or evidence is recorded. Boundary labels on this record are not read as establishing or refuting correspondence."
+   },
+   "capacity_status_verification": "NOT_INDEPENDENTLY_VERIFIED"
   },
   {
    "capability_id": "ST-008",
@@ -755,7 +962,31 @@
     }
    },
    "verification_outcome": "NOT_VERIFIED",
-   "historical_capacity_basis": "UNKNOWN"
+   "historical_capacity_basis": "UNKNOWN",
+   "joint_correspondence": {
+    "boundary_correspondence": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "operating_condition_compatibility": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "temporal_overlap": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "joint_functional_compatibility": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "note": "2026-11-30 (BAEA-003-R2 R15, Perplexity Computer): no correspondence operation or evidence is recorded. Boundary labels on this record are not read as establishing or refuting correspondence."
+   },
+   "capacity_status_verification": "NOT_INDEPENDENTLY_VERIFIED"
   },
   {
    "capability_id": "ST-009",
@@ -830,7 +1061,31 @@
     }
    },
    "verification_outcome": "NOT_VERIFIED",
-   "historical_capacity_basis": "UNKNOWN"
+   "historical_capacity_basis": "UNKNOWN",
+   "joint_correspondence": {
+    "boundary_correspondence": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "operating_condition_compatibility": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "temporal_overlap": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "joint_functional_compatibility": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "note": "2026-11-30 (BAEA-003-R2 R15, Perplexity Computer): no correspondence operation or evidence is recorded. Boundary labels on this record are not read as establishing or refuting correspondence."
+   },
+   "capacity_status_verification": "NOT_INDEPENDENTLY_VERIFIED"
   },
   {
    "capability_id": "ST-010",
@@ -904,7 +1159,31 @@
     }
    },
    "verification_outcome": "NOT_VERIFIED",
-   "historical_capacity_basis": "UNKNOWN"
+   "historical_capacity_basis": "UNKNOWN",
+   "joint_correspondence": {
+    "boundary_correspondence": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "operating_condition_compatibility": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "temporal_overlap": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "joint_functional_compatibility": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "note": "2026-11-30 (BAEA-003-R2 R15, Perplexity Computer): no correspondence operation or evidence is recorded. Boundary labels on this record are not read as establishing or refuting correspondence."
+   },
+   "capacity_status_verification": "NOT_INDEPENDENTLY_VERIFIED"
   },
   {
    "capability_id": "ST-011",
@@ -975,7 +1254,31 @@
     }
    },
    "verification_outcome": "NOT_VERIFIED",
-   "historical_capacity_basis": "UNKNOWN"
+   "historical_capacity_basis": "UNKNOWN",
+   "joint_correspondence": {
+    "boundary_correspondence": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "operating_condition_compatibility": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "temporal_overlap": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "joint_functional_compatibility": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "note": "2026-11-30 (BAEA-003-R2 R15, Perplexity Computer): no correspondence operation or evidence is recorded. Boundary labels on this record are not read as establishing or refuting correspondence."
+   },
+   "capacity_status_verification": "NOT_INDEPENDENTLY_VERIFIED"
   },
   {
    "capability_id": "ST-012",
@@ -1049,7 +1352,31 @@
     }
    },
    "verification_outcome": "NOT_VERIFIED",
-   "historical_capacity_basis": "POINTER"
+   "historical_capacity_basis": "POINTER",
+   "joint_correspondence": {
+    "boundary_correspondence": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "operating_condition_compatibility": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "temporal_overlap": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "joint_functional_compatibility": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "note": "2026-11-30 (BAEA-003-R2 R15, Perplexity Computer): no correspondence operation or evidence is recorded. Boundary labels on this record are not read as establishing or refuting correspondence."
+   },
+   "capacity_status_verification": "NOT_INDEPENDENTLY_VERIFIED"
   },
   {
    "capability_id": "ST-013",
@@ -1122,7 +1449,31 @@
     }
    },
    "verification_outcome": "NOT_VERIFIED",
-   "historical_capacity_basis": "UNKNOWN"
+   "historical_capacity_basis": "UNKNOWN",
+   "joint_correspondence": {
+    "boundary_correspondence": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "operating_condition_compatibility": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "temporal_overlap": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "joint_functional_compatibility": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "note": "2026-11-30 (BAEA-003-R2 R15, Perplexity Computer): no correspondence operation or evidence is recorded. Boundary labels on this record are not read as establishing or refuting correspondence."
+   },
+   "capacity_status_verification": "NOT_INDEPENDENTLY_VERIFIED"
   },
   {
    "capability_id": "ST-014",
@@ -1193,7 +1544,31 @@
     }
    },
    "verification_outcome": "NOT_VERIFIED",
-   "historical_capacity_basis": "UNKNOWN"
+   "historical_capacity_basis": "UNKNOWN",
+   "joint_correspondence": {
+    "boundary_correspondence": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "operating_condition_compatibility": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "temporal_overlap": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "joint_functional_compatibility": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "note": "2026-11-30 (BAEA-003-R2 R15, Perplexity Computer): no correspondence operation or evidence is recorded. Boundary labels on this record are not read as establishing or refuting correspondence."
+   },
+   "capacity_status_verification": "NOT_INDEPENDENTLY_VERIFIED"
   },
   {
    "capability_id": "ST-015",
@@ -1268,7 +1643,31 @@
     }
    },
    "verification_outcome": "NOT_VERIFIED",
-   "historical_capacity_basis": "UNKNOWN"
+   "historical_capacity_basis": "UNKNOWN",
+   "joint_correspondence": {
+    "boundary_correspondence": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "operating_condition_compatibility": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "temporal_overlap": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "joint_functional_compatibility": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "note": "2026-11-30 (BAEA-003-R2 R15, Perplexity Computer): no correspondence operation or evidence is recorded. Boundary labels on this record are not read as establishing or refuting correspondence."
+   },
+   "capacity_status_verification": "NOT_INDEPENDENTLY_VERIFIED"
   },
   {
    "capability_id": "ST-016",
@@ -1339,7 +1738,31 @@
     }
    },
    "verification_outcome": "NOT_VERIFIED",
-   "historical_capacity_basis": "UNKNOWN"
+   "historical_capacity_basis": "UNKNOWN",
+   "joint_correspondence": {
+    "boundary_correspondence": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "operating_condition_compatibility": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "temporal_overlap": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "joint_functional_compatibility": {
+     "status": "UNRESOLVED",
+     "operation": null,
+     "evidence": []
+    },
+    "note": "2026-11-30 (BAEA-003-R2 R15, Perplexity Computer): no correspondence operation or evidence is recorded. Boundary labels on this record are not read as establishing or refuting correspondence."
+   },
+   "capacity_status_verification": "NOT_INDEPENDENTLY_VERIFIED"
   }
  ],
  "functional_availability_vocabulary": [
@@ -1366,7 +1789,8 @@
    "author": "Perplexity Computer",
    "note": "Added preservation, reporting_level, content_class and independent_verification to every web source (R11). Classes are Perplexity's reading of each title, publisher and URL; retrieval_date is the date read, not an observation date."
   },
-  "2026-11-30 (BAEA-003-R1 R12, Perplexity Computer): the historical_capacity field of ST-001 holds output shares by gross tonnage (completions, not capacity) and that of ST-005 holds a monetary production value (EUR). The text is kept as written. historical_capacity_basis now states what each value is, so a monetary or output value is not read as physical capacity. ST-005 physical capability stays UNKNOWN (U-060)."
+  "2026-11-30 (BAEA-003-R1 R12, Perplexity Computer): the historical_capacity field of ST-001 holds output shares by gross tonnage (completions, not capacity) and that of ST-005 holds a monetary production value (EUR). The text is kept as written. historical_capacity_basis now states what each value is, so a monetary or output value is not read as physical capacity. ST-005 physical capability stays UNKNOWN (U-060).",
+  "2026-11-30 (BAEA-003-R2, Perplexity Computer): Added joint_correspondence (R15; all UNRESOLVED), capacity_status_verification (R16; NOT_INDEPENDENTLY_VERIFIED) and capacity_status_evidence for ST-003 (R16). No existing value was changed."
  ],
  "web_source_pointers": [
   {

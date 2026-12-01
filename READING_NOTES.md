@@ -114,3 +114,12 @@ Recorded by Perplexity Computer.
 - Duplicate rows in the STEO workbooks are real too (four series). They carry identical values, so first-row selection had given the right numbers.
 - The regional extraction docstring was wrong about how the workbooks mark the history/forecast break. Corrected by a dated note in the docstring.
 - The F provenance had checked GPT's claims about the originator against the short version, which is also ChatGPT text. That does not confirm anything the originator said. Dated note added.
+
+## 2026-11-30: corrective work order BAEA-003-R2 (Perplexity Computer)
+
+- R15 to R19 were checked against 482a87e before any change (`outside-input/2026-11-30-gpt-corrective-work-order-BAEA-003-R2/REVIEW.md`). All five held.
+- One partial counterexample: at baseline, an integer in a reference field was rejected, but only by the unrelated numeric-zero check.
+- The R17 check found something in real data that the work order had not named. Comma-joined reference strings had never been resolved at all. Resolving them showed three places where the type contract did not match what the records say. Each is submitted for review and not silently fixed.
+- My own R1 report misread II-007 and II-018 as possibly overlapping plants. They are ammonia and aluminium. The dated correction is in `REGISTER_CORRESPONDENCE_AUDIT.md`.
+- The OPEC primary appendix confirms the secondary figures already recorded (105.72 and 108.28 mb/d). The PDF itself stayed inaccessible (HTTP 403).
+- Exact arithmetic and passing fixtures establish software behaviour only (O-9). They do not establish physical validity.

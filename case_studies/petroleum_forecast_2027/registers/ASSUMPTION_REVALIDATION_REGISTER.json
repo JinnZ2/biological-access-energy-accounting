@@ -115,5 +115,8 @@
    "remaining_uncertainty": "Whether Russian crude extraction follows refinery losses is not established; Rystad reports diversion to exports (CC-022)",
    "temporal_compatibility_status": "CONDITIONALLY_COMPATIBLE"
   }
+ ],
+ "revision_notes": [
+  "2026-11-30 (BAEA-003-R2, Perplexity Computer): AR-002, AR-006 and AR-007 reference RC and CD records in assumption_reference. Contract v1 typed the field FA only but never checked comma-joined values; v2 checks them and permits FA, RC and CD, pending review (R17)."
  ]
 }

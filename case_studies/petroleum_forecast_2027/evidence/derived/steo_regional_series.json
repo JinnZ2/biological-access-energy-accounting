@@ -10,13 +10,103 @@
    "sheets": {
     "3ctab": {
      "title": "Table 3c.  World Petroleum and Other Liquid Fuels Production (million barrels per day)",
-     "duplicate_series_rows": {},
+     "duplicate_series_rows": {
+      "papr_opecplus": {
+       "sheet_rows_1_based": [
+        7,
+        25
+       ],
+       "values_identical": true,
+       "classification": "VERIFIED_DUPLICATE",
+       "classification_reason": "values and all compared metadata identical",
+       "selected_for_extraction": false,
+       "selected_occurrence_row_1_based": null,
+       "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+       "occurrences": [
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/jan26_base.xlsx",
+          "row_1_based": 7
+         },
+         "code": "papr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Petroleum and other liquid fuels production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "91990e57cdb57f2a8e1971adcf4c3ca61b5b0dc0300fc1e4c47fa7857622123f"
+        },
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/jan26_base.xlsx",
+          "row_1_based": 25
+         },
+         "code": "papr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Petroleum and other liquid fuels production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "91990e57cdb57f2a8e1971adcf4c3ca61b5b0dc0300fc1e4c47fa7857622123f"
+        }
+       ]
+      }
+     },
      "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
      "date_columns": "2022-01 to 2027-12"
     },
     "3dtab": {
      "title": "Table 3d.  World Crude Oil Production (million barrels per day)",
-     "duplicate_series_rows": {},
+     "duplicate_series_rows": {
+      "copr_opecplus": {
+       "sheet_rows_1_based": [
+        7,
+        25
+       ],
+       "values_identical": true,
+       "classification": "VERIFIED_DUPLICATE",
+       "classification_reason": "values and all compared metadata identical",
+       "selected_for_extraction": false,
+       "selected_occurrence_row_1_based": null,
+       "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+       "occurrences": [
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/jan26_base.xlsx",
+          "row_1_based": 7
+         },
+         "code": "copr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Crude oil production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "f01cfd805d49e3ae16146378f5911c229485882dfe9e1a4b5fbcdcf8ceb6e0fe"
+        },
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/jan26_base.xlsx",
+          "row_1_based": 25
+         },
+         "code": "copr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Crude oil production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "f01cfd805d49e3ae16146378f5911c229485882dfe9e1a4b5fbcdcf8ceb6e0fe"
+        }
+       ]
+      }
+     },
      "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
      "date_columns": "2022-01 to 2027-12"
     },
@@ -28,7 +118,42 @@
         6,
         10
        ],
-       "values_identical": true
+       "values_identical": true,
+       "classification": "VERIFIED_DUPLICATE",
+       "classification_reason": "values and all compared metadata identical",
+       "selected_for_extraction": true,
+       "selected_occurrence_row_1_based": 6,
+       "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+       "occurrences": [
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/jan26_base.xlsx",
+          "row_1_based": 6
+         },
+         "code": "patc_world",
+         "description": "World total",
+         "section_heading": "Petroleum and other liquid fuels consumption (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a"
+         ],
+         "values_sha256": "20a79c37d4eaf2a92b225b33a1ea854873b1927d96b9e910b979a029da2f62ad"
+        },
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/jan26_base.xlsx",
+          "row_1_based": 10
+         },
+         "code": "patc_world",
+         "description": "World total",
+         "section_heading": "Petroleum and other liquid fuels consumption (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a"
+         ],
+         "values_sha256": "20a79c37d4eaf2a92b225b33a1ea854873b1927d96b9e910b979a029da2f62ad"
+        }
+       ]
       }
      },
      "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
@@ -41,13 +166,103 @@
    "sheets": {
     "3ctab": {
      "title": "Table 3c.  World Petroleum and Other Liquid Fuels Production (million barrels per day)",
-     "duplicate_series_rows": {},
+     "duplicate_series_rows": {
+      "papr_opecplus": {
+       "sheet_rows_1_based": [
+        7,
+        25
+       ],
+       "values_identical": true,
+       "classification": "VERIFIED_DUPLICATE",
+       "classification_reason": "values and all compared metadata identical",
+       "selected_for_extraction": false,
+       "selected_occurrence_row_1_based": null,
+       "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+       "occurrences": [
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/feb26_base.xlsx",
+          "row_1_based": 7
+         },
+         "code": "papr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Petroleum and other liquid fuels production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "579e035b6a4001df58190e983e8996f1a6a31a07365eb20fd06fc577944fdd3c"
+        },
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/feb26_base.xlsx",
+          "row_1_based": 25
+         },
+         "code": "papr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Petroleum and other liquid fuels production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "579e035b6a4001df58190e983e8996f1a6a31a07365eb20fd06fc577944fdd3c"
+        }
+       ]
+      }
+     },
      "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
      "date_columns": "2022-01 to 2027-12"
     },
     "3dtab": {
      "title": "Table 3d.  World Crude Oil Production (million barrels per day)",
-     "duplicate_series_rows": {},
+     "duplicate_series_rows": {
+      "copr_opecplus": {
+       "sheet_rows_1_based": [
+        7,
+        25
+       ],
+       "values_identical": true,
+       "classification": "VERIFIED_DUPLICATE",
+       "classification_reason": "values and all compared metadata identical",
+       "selected_for_extraction": false,
+       "selected_occurrence_row_1_based": null,
+       "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+       "occurrences": [
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/feb26_base.xlsx",
+          "row_1_based": 7
+         },
+         "code": "copr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Crude oil production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "2f9685e397d9abe1699342e257fec5abc7e9e4ca80d1720b8ecc2910e6ad47d4"
+        },
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/feb26_base.xlsx",
+          "row_1_based": 25
+         },
+         "code": "copr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Crude oil production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "2f9685e397d9abe1699342e257fec5abc7e9e4ca80d1720b8ecc2910e6ad47d4"
+        }
+       ]
+      }
+     },
      "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
      "date_columns": "2022-01 to 2027-12"
     },
@@ -59,7 +274,42 @@
         6,
         10
        ],
-       "values_identical": true
+       "values_identical": true,
+       "classification": "VERIFIED_DUPLICATE",
+       "classification_reason": "values and all compared metadata identical",
+       "selected_for_extraction": true,
+       "selected_occurrence_row_1_based": 6,
+       "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+       "occurrences": [
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/feb26_base.xlsx",
+          "row_1_based": 6
+         },
+         "code": "patc_world",
+         "description": "World total",
+         "section_heading": "Petroleum and other liquid fuels consumption (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a"
+         ],
+         "values_sha256": "dc97ef11139227a27a0184a87cc7a60a236ed435af06c44f9b95cee15f731ed5"
+        },
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/feb26_base.xlsx",
+          "row_1_based": 10
+         },
+         "code": "patc_world",
+         "description": "World total",
+         "section_heading": "Petroleum and other liquid fuels consumption (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a"
+         ],
+         "values_sha256": "dc97ef11139227a27a0184a87cc7a60a236ed435af06c44f9b95cee15f731ed5"
+        }
+       ]
       }
      },
      "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
@@ -72,13 +322,103 @@
    "sheets": {
     "3ctab": {
      "title": "Table 3c.  World Petroleum and Other Liquid Fuels Production (million barrels per day)",
-     "duplicate_series_rows": {},
+     "duplicate_series_rows": {
+      "papr_opecplus": {
+       "sheet_rows_1_based": [
+        7,
+        25
+       ],
+       "values_identical": true,
+       "classification": "VERIFIED_DUPLICATE",
+       "classification_reason": "values and all compared metadata identical",
+       "selected_for_extraction": false,
+       "selected_occurrence_row_1_based": null,
+       "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+       "occurrences": [
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/mar26_base.xlsx",
+          "row_1_based": 7
+         },
+         "code": "papr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Petroleum and other liquid fuels production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "21ca3cb3380cdbb6088cfd85c9325832d16d60b69cd87ead13d9297f283a8eae"
+        },
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/mar26_base.xlsx",
+          "row_1_based": 25
+         },
+         "code": "papr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Petroleum and other liquid fuels production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "21ca3cb3380cdbb6088cfd85c9325832d16d60b69cd87ead13d9297f283a8eae"
+        }
+       ]
+      }
+     },
      "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
      "date_columns": "2022-01 to 2027-12"
     },
     "3dtab": {
      "title": "Table 3d.  World Crude Oil Production (million barrels per day)",
-     "duplicate_series_rows": {},
+     "duplicate_series_rows": {
+      "copr_opecplus": {
+       "sheet_rows_1_based": [
+        7,
+        25
+       ],
+       "values_identical": true,
+       "classification": "VERIFIED_DUPLICATE",
+       "classification_reason": "values and all compared metadata identical",
+       "selected_for_extraction": false,
+       "selected_occurrence_row_1_based": null,
+       "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+       "occurrences": [
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/mar26_base.xlsx",
+          "row_1_based": 7
+         },
+         "code": "copr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Crude oil production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "de37c39be2c41eefee7c2ea420ad67ff4f45481bc828f76692a47ad7776eff05"
+        },
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/mar26_base.xlsx",
+          "row_1_based": 25
+         },
+         "code": "copr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Crude oil production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "de37c39be2c41eefee7c2ea420ad67ff4f45481bc828f76692a47ad7776eff05"
+        }
+       ]
+      }
+     },
      "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
      "date_columns": "2022-01 to 2027-12"
     },
@@ -90,7 +430,42 @@
         6,
         10
        ],
-       "values_identical": true
+       "values_identical": true,
+       "classification": "VERIFIED_DUPLICATE",
+       "classification_reason": "values and all compared metadata identical",
+       "selected_for_extraction": true,
+       "selected_occurrence_row_1_based": 6,
+       "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+       "occurrences": [
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/mar26_base.xlsx",
+          "row_1_based": 6
+         },
+         "code": "patc_world",
+         "description": "World total",
+         "section_heading": "Petroleum and other liquid fuels consumption (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a"
+         ],
+         "values_sha256": "db3793467b57792110650bce76cea3a0c31e4b4d79a95d26b1795f771e8c74d3"
+        },
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/mar26_base.xlsx",
+          "row_1_based": 10
+         },
+         "code": "patc_world",
+         "description": "World total",
+         "section_heading": "Petroleum and other liquid fuels consumption (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a"
+         ],
+         "values_sha256": "db3793467b57792110650bce76cea3a0c31e4b4d79a95d26b1795f771e8c74d3"
+        }
+       ]
       }
      },
      "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
@@ -103,13 +478,103 @@
    "sheets": {
     "3ctab": {
      "title": "Table 3c.  World Petroleum and Other Liquid Fuels Production (million barrels per day)",
-     "duplicate_series_rows": {},
+     "duplicate_series_rows": {
+      "papr_opecplus": {
+       "sheet_rows_1_based": [
+        7,
+        25
+       ],
+       "values_identical": true,
+       "classification": "VERIFIED_DUPLICATE",
+       "classification_reason": "values and all compared metadata identical",
+       "selected_for_extraction": false,
+       "selected_occurrence_row_1_based": null,
+       "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+       "occurrences": [
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/apr26_base.xlsx",
+          "row_1_based": 7
+         },
+         "code": "papr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Petroleum and other liquid fuels production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "9f2f4dccee5c48685071a278139455f467e888d621f3bcde40ee6378a594bb4c"
+        },
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/apr26_base.xlsx",
+          "row_1_based": 25
+         },
+         "code": "papr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Petroleum and other liquid fuels production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "9f2f4dccee5c48685071a278139455f467e888d621f3bcde40ee6378a594bb4c"
+        }
+       ]
+      }
+     },
      "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
      "date_columns": "2022-01 to 2027-12"
     },
     "3dtab": {
      "title": "Table 3d.  World Crude Oil Production (million barrels per day)",
-     "duplicate_series_rows": {},
+     "duplicate_series_rows": {
+      "copr_opecplus": {
+       "sheet_rows_1_based": [
+        7,
+        25
+       ],
+       "values_identical": true,
+       "classification": "VERIFIED_DUPLICATE",
+       "classification_reason": "values and all compared metadata identical",
+       "selected_for_extraction": false,
+       "selected_occurrence_row_1_based": null,
+       "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+       "occurrences": [
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/apr26_base.xlsx",
+          "row_1_based": 7
+         },
+         "code": "copr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Crude oil production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "2dba4c21d7ec2ac6780a3912ebe8dcd16ff8804a8d62bee8acc441bd0d87a4fd"
+        },
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/apr26_base.xlsx",
+          "row_1_based": 25
+         },
+         "code": "copr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Crude oil production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "2dba4c21d7ec2ac6780a3912ebe8dcd16ff8804a8d62bee8acc441bd0d87a4fd"
+        }
+       ]
+      }
+     },
      "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
      "date_columns": "2022-01 to 2027-12"
     },
@@ -121,7 +586,42 @@
         6,
         10
        ],
-       "values_identical": true
+       "values_identical": true,
+       "classification": "VERIFIED_DUPLICATE",
+       "classification_reason": "values and all compared metadata identical",
+       "selected_for_extraction": true,
+       "selected_occurrence_row_1_based": 6,
+       "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+       "occurrences": [
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/apr26_base.xlsx",
+          "row_1_based": 6
+         },
+         "code": "patc_world",
+         "description": "World total",
+         "section_heading": "Petroleum and other liquid fuels consumption (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a"
+         ],
+         "values_sha256": "f3edff4c3c48a90991a285a17a0da969fcf5ab7dc53b108f03561bf92805d928"
+        },
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/apr26_base.xlsx",
+          "row_1_based": 10
+         },
+         "code": "patc_world",
+         "description": "World total",
+         "section_heading": "Petroleum and other liquid fuels consumption (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a"
+         ],
+         "values_sha256": "f3edff4c3c48a90991a285a17a0da969fcf5ab7dc53b108f03561bf92805d928"
+        }
+       ]
       }
      },
      "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
@@ -134,13 +634,103 @@
    "sheets": {
     "3ctab": {
      "title": "Table 3c.  World Petroleum and Other Liquid Fuels Production (million barrels per day)",
-     "duplicate_series_rows": {},
+     "duplicate_series_rows": {
+      "papr_opecplus": {
+       "sheet_rows_1_based": [
+        7,
+        24
+       ],
+       "values_identical": true,
+       "classification": "VERIFIED_DUPLICATE",
+       "classification_reason": "values and all compared metadata identical",
+       "selected_for_extraction": false,
+       "selected_occurrence_row_1_based": null,
+       "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+       "occurrences": [
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/may26_base.xlsx",
+          "row_1_based": 7
+         },
+         "code": "papr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Petroleum and other liquid fuels production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "b43f36c41c82214f0687830a6139457f7bca563b7c10cf097c180da7e9039456"
+        },
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/may26_base.xlsx",
+          "row_1_based": 24
+         },
+         "code": "papr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Petroleum and other liquid fuels production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "b43f36c41c82214f0687830a6139457f7bca563b7c10cf097c180da7e9039456"
+        }
+       ]
+      }
+     },
      "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
      "date_columns": "2022-01 to 2027-12"
     },
     "3dtab": {
      "title": "Table 3d.  World Crude Oil Production (million barrels per day)",
-     "duplicate_series_rows": {},
+     "duplicate_series_rows": {
+      "copr_opecplus": {
+       "sheet_rows_1_based": [
+        7,
+        24
+       ],
+       "values_identical": true,
+       "classification": "VERIFIED_DUPLICATE",
+       "classification_reason": "values and all compared metadata identical",
+       "selected_for_extraction": false,
+       "selected_occurrence_row_1_based": null,
+       "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+       "occurrences": [
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/may26_base.xlsx",
+          "row_1_based": 7
+         },
+         "code": "copr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Crude oil production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "4d9e3bf76f7f411e34af39c99d443a8a28713fa0cc238646e74efcdff935c584"
+        },
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/may26_base.xlsx",
+          "row_1_based": 24
+         },
+         "code": "copr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Crude oil production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "4d9e3bf76f7f411e34af39c99d443a8a28713fa0cc238646e74efcdff935c584"
+        }
+       ]
+      }
+     },
      "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
      "date_columns": "2022-01 to 2027-12"
     },
@@ -152,7 +742,42 @@
         6,
         10
        ],
-       "values_identical": true
+       "values_identical": true,
+       "classification": "VERIFIED_DUPLICATE",
+       "classification_reason": "values and all compared metadata identical",
+       "selected_for_extraction": true,
+       "selected_occurrence_row_1_based": 6,
+       "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+       "occurrences": [
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/may26_base.xlsx",
+          "row_1_based": 6
+         },
+         "code": "patc_world",
+         "description": "World total",
+         "section_heading": "Petroleum and other liquid fuels consumption (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a"
+         ],
+         "values_sha256": "d7f02294cab9224259993e8bc97c0a374d29e39cb9c465e238183ff4e832cdbf"
+        },
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/may26_base.xlsx",
+          "row_1_based": 10
+         },
+         "code": "patc_world",
+         "description": "World total",
+         "section_heading": "Petroleum and other liquid fuels consumption (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a"
+         ],
+         "values_sha256": "d7f02294cab9224259993e8bc97c0a374d29e39cb9c465e238183ff4e832cdbf"
+        }
+       ]
       }
      },
      "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
@@ -165,13 +790,103 @@
    "sheets": {
     "3ctab": {
      "title": "Table 3c.  World Petroleum and Other Liquid Fuels Production (million barrels per day)",
-     "duplicate_series_rows": {},
+     "duplicate_series_rows": {
+      "papr_opecplus": {
+       "sheet_rows_1_based": [
+        7,
+        24
+       ],
+       "values_identical": true,
+       "classification": "VERIFIED_DUPLICATE",
+       "classification_reason": "values and all compared metadata identical",
+       "selected_for_extraction": false,
+       "selected_occurrence_row_1_based": null,
+       "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+       "occurrences": [
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/jun26_base.xlsx",
+          "row_1_based": 7
+         },
+         "code": "papr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Petroleum and other liquid fuels production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "568c5088c7e8cc6b1858e7edcdf103b2ed30cfcf2519551e15b4847de4b7ec09"
+        },
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/jun26_base.xlsx",
+          "row_1_based": 24
+         },
+         "code": "papr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Petroleum and other liquid fuels production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "568c5088c7e8cc6b1858e7edcdf103b2ed30cfcf2519551e15b4847de4b7ec09"
+        }
+       ]
+      }
+     },
      "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
      "date_columns": "2022-01 to 2027-12"
     },
     "3dtab": {
      "title": "Table 3d.  World Crude Oil Production (million barrels per day)",
-     "duplicate_series_rows": {},
+     "duplicate_series_rows": {
+      "copr_opecplus": {
+       "sheet_rows_1_based": [
+        7,
+        24
+       ],
+       "values_identical": true,
+       "classification": "VERIFIED_DUPLICATE",
+       "classification_reason": "values and all compared metadata identical",
+       "selected_for_extraction": false,
+       "selected_occurrence_row_1_based": null,
+       "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+       "occurrences": [
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/jun26_base.xlsx",
+          "row_1_based": 7
+         },
+         "code": "copr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Crude oil production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "312fa201dbd1a93e4dba099961171f7946a48b3affc9cb11fd905716451caa21"
+        },
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/jun26_base.xlsx",
+          "row_1_based": 24
+         },
+         "code": "copr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Crude oil production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "312fa201dbd1a93e4dba099961171f7946a48b3affc9cb11fd905716451caa21"
+        }
+       ]
+      }
+     },
      "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
      "date_columns": "2022-01 to 2027-12"
     },
@@ -183,7 +898,42 @@
         6,
         10
        ],
-       "values_identical": true
+       "values_identical": true,
+       "classification": "VERIFIED_DUPLICATE",
+       "classification_reason": "values and all compared metadata identical",
+       "selected_for_extraction": true,
+       "selected_occurrence_row_1_based": 6,
+       "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+       "occurrences": [
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/jun26_base.xlsx",
+          "row_1_based": 6
+         },
+         "code": "patc_world",
+         "description": "World total",
+         "section_heading": "Petroleum and other liquid fuels consumption (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a"
+         ],
+         "values_sha256": "035f537566287a5da101c6948e7bc91e0861810c416c67906e5e60e51eb611db"
+        },
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/jun26_base.xlsx",
+          "row_1_based": 10
+         },
+         "code": "patc_world",
+         "description": "World total",
+         "section_heading": "Petroleum and other liquid fuels consumption (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a"
+         ],
+         "values_sha256": "035f537566287a5da101c6948e7bc91e0861810c416c67906e5e60e51eb611db"
+        }
+       ]
       }
      },
      "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
@@ -196,13 +946,103 @@
    "sheets": {
     "3ctab": {
      "title": "Table 3c.  World Petroleum and Other Liquid Fuels Production (million barrels per day)",
-     "duplicate_series_rows": {},
+     "duplicate_series_rows": {
+      "papr_opecplus": {
+       "sheet_rows_1_based": [
+        7,
+        24
+       ],
+       "values_identical": true,
+       "classification": "VERIFIED_DUPLICATE",
+       "classification_reason": "values and all compared metadata identical",
+       "selected_for_extraction": false,
+       "selected_occurrence_row_1_based": null,
+       "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+       "occurrences": [
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/jul26_base.xlsx",
+          "row_1_based": 7
+         },
+         "code": "papr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Petroleum and other liquid fuels production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "70fdea1630f86f29eff4a27b5343c74fd4048befc1524a7fca09d242e5dec3f6"
+        },
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/jul26_base.xlsx",
+          "row_1_based": 24
+         },
+         "code": "papr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Petroleum and other liquid fuels production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "70fdea1630f86f29eff4a27b5343c74fd4048befc1524a7fca09d242e5dec3f6"
+        }
+       ]
+      }
+     },
      "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
      "date_columns": "2022-01 to 2027-12"
     },
     "3dtab": {
      "title": "Table 3d.  World Crude Oil Production (million barrels per day)",
-     "duplicate_series_rows": {},
+     "duplicate_series_rows": {
+      "copr_opecplus": {
+       "sheet_rows_1_based": [
+        7,
+        24
+       ],
+       "values_identical": true,
+       "classification": "VERIFIED_DUPLICATE",
+       "classification_reason": "values and all compared metadata identical",
+       "selected_for_extraction": false,
+       "selected_occurrence_row_1_based": null,
+       "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+       "occurrences": [
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/jul26_base.xlsx",
+          "row_1_based": 7
+         },
+         "code": "copr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Crude oil production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "0cd6676edc5b6dee6d4d9562c4c11a15c87599dacf85a6dfdbb8de41eeca4ba1"
+        },
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/jul26_base.xlsx",
+          "row_1_based": 24
+         },
+         "code": "copr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Crude oil production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "0cd6676edc5b6dee6d4d9562c4c11a15c87599dacf85a6dfdbb8de41eeca4ba1"
+        }
+       ]
+      }
+     },
      "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
      "date_columns": "2022-01 to 2027-12"
     },
@@ -214,7 +1054,42 @@
         6,
         10
        ],
-       "values_identical": true
+       "values_identical": true,
+       "classification": "VERIFIED_DUPLICATE",
+       "classification_reason": "values and all compared metadata identical",
+       "selected_for_extraction": true,
+       "selected_occurrence_row_1_based": 6,
+       "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+       "occurrences": [
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/jul26_base.xlsx",
+          "row_1_based": 6
+         },
+         "code": "patc_world",
+         "description": "World total",
+         "section_heading": "Petroleum and other liquid fuels consumption (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a"
+         ],
+         "values_sha256": "6439e987971bc0ac658da0c1c66864e24a4859f8e33f497ce28f73f9ab6f177e"
+        },
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/jul26_base.xlsx",
+          "row_1_based": 10
+         },
+         "code": "patc_world",
+         "description": "World total",
+         "section_heading": "Petroleum and other liquid fuels consumption (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a"
+         ],
+         "values_sha256": "6439e987971bc0ac658da0c1c66864e24a4859f8e33f497ce28f73f9ab6f177e"
+        }
+       ]
       }
      },
      "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
@@ -227,13 +1102,103 @@
    "sheets": {
     "3ctab": {
      "title": "Table 3c.  World Petroleum and Other Liquid Fuels Production (million barrels per day)",
-     "duplicate_series_rows": {},
+     "duplicate_series_rows": {
+      "papr_opecplus": {
+       "sheet_rows_1_based": [
+        7,
+        24
+       ],
+       "values_identical": true,
+       "classification": "VERIFIED_DUPLICATE",
+       "classification_reason": "values and all compared metadata identical",
+       "selected_for_extraction": false,
+       "selected_occurrence_row_1_based": null,
+       "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+       "occurrences": [
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/aug26_base.xlsx",
+          "row_1_based": 7
+         },
+         "code": "papr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Petroleum and other liquid fuels production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "b72c47c6c06ab6adb5854e33febe4305b29c3795503bedacda19dd9c5ee557b9"
+        },
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/aug26_base.xlsx",
+          "row_1_based": 24
+         },
+         "code": "papr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Petroleum and other liquid fuels production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "b72c47c6c06ab6adb5854e33febe4305b29c3795503bedacda19dd9c5ee557b9"
+        }
+       ]
+      }
+     },
      "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
      "date_columns": "2022-01 to 2027-12"
     },
     "3dtab": {
      "title": "Table 3d.  World Crude Oil Production (million barrels per day)",
-     "duplicate_series_rows": {},
+     "duplicate_series_rows": {
+      "copr_opecplus": {
+       "sheet_rows_1_based": [
+        7,
+        24
+       ],
+       "values_identical": true,
+       "classification": "VERIFIED_DUPLICATE",
+       "classification_reason": "values and all compared metadata identical",
+       "selected_for_extraction": false,
+       "selected_occurrence_row_1_based": null,
+       "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+       "occurrences": [
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/aug26_base.xlsx",
+          "row_1_based": 7
+         },
+         "code": "copr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Crude oil production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "f8f8f7e91262aafbc5feb53ebfe4e9f4e1dcdead749441e8a198cfb5d061816d"
+        },
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/aug26_base.xlsx",
+          "row_1_based": 24
+         },
+         "code": "copr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Crude oil production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "f8f8f7e91262aafbc5feb53ebfe4e9f4e1dcdead749441e8a198cfb5d061816d"
+        }
+       ]
+      }
+     },
      "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
      "date_columns": "2022-01 to 2027-12"
     },
@@ -245,7 +1210,42 @@
         6,
         10
        ],
-       "values_identical": true
+       "values_identical": true,
+       "classification": "VERIFIED_DUPLICATE",
+       "classification_reason": "values and all compared metadata identical",
+       "selected_for_extraction": true,
+       "selected_occurrence_row_1_based": 6,
+       "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+       "occurrences": [
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/aug26_base.xlsx",
+          "row_1_based": 6
+         },
+         "code": "patc_world",
+         "description": "World total",
+         "section_heading": "Petroleum and other liquid fuels consumption (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a"
+         ],
+         "values_sha256": "012a3a1c20481680ff243c9e11651512b1fe87e3d87a33726b24c197af334dae"
+        },
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/aug26_base.xlsx",
+          "row_1_based": 10
+         },
+         "code": "patc_world",
+         "description": "World total",
+         "section_heading": "Petroleum and other liquid fuels consumption (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a"
+         ],
+         "values_sha256": "012a3a1c20481680ff243c9e11651512b1fe87e3d87a33726b24c197af334dae"
+        }
+       ]
       }
      },
      "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
@@ -258,13 +1258,103 @@
    "sheets": {
     "3ctab": {
      "title": "Table 3c.  World Petroleum and Other Liquid Fuels Production (million barrels per day)",
-     "duplicate_series_rows": {},
+     "duplicate_series_rows": {
+      "papr_opecplus": {
+       "sheet_rows_1_based": [
+        7,
+        24
+       ],
+       "values_identical": true,
+       "classification": "VERIFIED_DUPLICATE",
+       "classification_reason": "values and all compared metadata identical",
+       "selected_for_extraction": false,
+       "selected_occurrence_row_1_based": null,
+       "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+       "occurrences": [
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/sep26_base.xlsx",
+          "row_1_based": 7
+         },
+         "code": "papr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Petroleum and other liquid fuels production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "ff24cafbb84a8e6933816d57288a7d9ee2a79543087f5f28d7eb5584cf4b985a"
+        },
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/sep26_base.xlsx",
+          "row_1_based": 24
+         },
+         "code": "papr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Petroleum and other liquid fuels production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "ff24cafbb84a8e6933816d57288a7d9ee2a79543087f5f28d7eb5584cf4b985a"
+        }
+       ]
+      }
+     },
      "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
      "date_columns": "2022-01 to 2027-12"
     },
     "3dtab": {
      "title": "Table 3d.  World Crude Oil Production (million barrels per day)",
-     "duplicate_series_rows": {},
+     "duplicate_series_rows": {
+      "copr_opecplus": {
+       "sheet_rows_1_based": [
+        7,
+        24
+       ],
+       "values_identical": true,
+       "classification": "VERIFIED_DUPLICATE",
+       "classification_reason": "values and all compared metadata identical",
+       "selected_for_extraction": false,
+       "selected_occurrence_row_1_based": null,
+       "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+       "occurrences": [
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/sep26_base.xlsx",
+          "row_1_based": 7
+         },
+         "code": "copr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Crude oil production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "9cbd10ec3bd1d6d36e65fde1a5e7c50edfb9be6b109d59a24d355f3dc6f82657"
+        },
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/sep26_base.xlsx",
+          "row_1_based": 24
+         },
+         "code": "copr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Crude oil production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "9cbd10ec3bd1d6d36e65fde1a5e7c50edfb9be6b109d59a24d355f3dc6f82657"
+        }
+       ]
+      }
+     },
      "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
      "date_columns": "2022-01 to 2027-12"
     },
@@ -276,7 +1366,42 @@
         6,
         10
        ],
-       "values_identical": true
+       "values_identical": true,
+       "classification": "VERIFIED_DUPLICATE",
+       "classification_reason": "values and all compared metadata identical",
+       "selected_for_extraction": true,
+       "selected_occurrence_row_1_based": 6,
+       "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+       "occurrences": [
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/sep26_base.xlsx",
+          "row_1_based": 6
+         },
+         "code": "patc_world",
+         "description": "World total",
+         "section_heading": "Petroleum and other liquid fuels consumption (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a"
+         ],
+         "values_sha256": "5e882770148e318df1225ebbc753e4ee1da11015e5134912df5bd28222a6343f"
+        },
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/sep26_base.xlsx",
+          "row_1_based": 10
+         },
+         "code": "patc_world",
+         "description": "World total",
+         "section_heading": "Petroleum and other liquid fuels consumption (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a"
+         ],
+         "values_sha256": "5e882770148e318df1225ebbc753e4ee1da11015e5134912df5bd28222a6343f"
+        }
+       ]
       }
      },
      "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
@@ -289,13 +1414,103 @@
    "sheets": {
     "3ctab": {
      "title": "Table 3c.  World Petroleum and Other Liquid Fuels Production (million barrels per day)",
-     "duplicate_series_rows": {},
+     "duplicate_series_rows": {
+      "papr_opecplus": {
+       "sheet_rows_1_based": [
+        7,
+        24
+       ],
+       "values_identical": true,
+       "classification": "VERIFIED_DUPLICATE",
+       "classification_reason": "values and all compared metadata identical",
+       "selected_for_extraction": false,
+       "selected_occurrence_row_1_based": null,
+       "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+       "occurrences": [
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/oct26_base.xlsx",
+          "row_1_based": 7
+         },
+         "code": "papr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Petroleum and other liquid fuels production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "2784f35e31f419e6d367e830809a3e6071a5cf44044dee366873c83459186c6d"
+        },
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/oct26_base.xlsx",
+          "row_1_based": 24
+         },
+         "code": "papr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Petroleum and other liquid fuels production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "2784f35e31f419e6d367e830809a3e6071a5cf44044dee366873c83459186c6d"
+        }
+       ]
+      }
+     },
      "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
      "date_columns": "2022-01 to 2027-12"
     },
     "3dtab": {
      "title": "Table 3d.  World Crude Oil Production (million barrels per day)",
-     "duplicate_series_rows": {},
+     "duplicate_series_rows": {
+      "copr_opecplus": {
+       "sheet_rows_1_based": [
+        7,
+        24
+       ],
+       "values_identical": true,
+       "classification": "VERIFIED_DUPLICATE",
+       "classification_reason": "values and all compared metadata identical",
+       "selected_for_extraction": false,
+       "selected_occurrence_row_1_based": null,
+       "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+       "occurrences": [
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/oct26_base.xlsx",
+          "row_1_based": 7
+         },
+         "code": "copr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Crude oil production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "d52a7a8416351aff3c0cb0f5d4f3844f145bd930f8d0b69f623b86103ae5e8b7"
+        },
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/oct26_base.xlsx",
+          "row_1_based": 24
+         },
+         "code": "copr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Crude oil production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "d52a7a8416351aff3c0cb0f5d4f3844f145bd930f8d0b69f623b86103ae5e8b7"
+        }
+       ]
+      }
+     },
      "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
      "date_columns": "2022-01 to 2027-12"
     },
@@ -307,7 +1522,42 @@
         6,
         10
        ],
-       "values_identical": true
+       "values_identical": true,
+       "classification": "VERIFIED_DUPLICATE",
+       "classification_reason": "values and all compared metadata identical",
+       "selected_for_extraction": true,
+       "selected_occurrence_row_1_based": 6,
+       "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+       "occurrences": [
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/oct26_base.xlsx",
+          "row_1_based": 6
+         },
+         "code": "patc_world",
+         "description": "World total",
+         "section_heading": "Petroleum and other liquid fuels consumption (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a"
+         ],
+         "values_sha256": "8ed4c50b54f7a8955841312b9ce362c4365386a02006d0743d04aa581f699c16"
+        },
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/oct26_base.xlsx",
+          "row_1_based": 10
+         },
+         "code": "patc_world",
+         "description": "World total",
+         "section_heading": "Petroleum and other liquid fuels consumption (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a"
+         ],
+         "values_sha256": "8ed4c50b54f7a8955841312b9ce362c4365386a02006d0743d04aa581f699c16"
+        }
+       ]
       }
      },
      "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
@@ -320,13 +1570,103 @@
    "sheets": {
     "3ctab": {
      "title": "Table 3c.  World Petroleum and Other Liquid Fuels Production (million barrels per day)",
-     "duplicate_series_rows": {},
+     "duplicate_series_rows": {
+      "papr_opecplus": {
+       "sheet_rows_1_based": [
+        7,
+        24
+       ],
+       "values_identical": true,
+       "classification": "VERIFIED_DUPLICATE",
+       "classification_reason": "values and all compared metadata identical",
+       "selected_for_extraction": false,
+       "selected_occurrence_row_1_based": null,
+       "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+       "occurrences": [
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/nov26_base.xlsx",
+          "row_1_based": 7
+         },
+         "code": "papr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Petroleum and other liquid fuels production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "d44787c07bd2970d67f8d2f01f53368cc13d8266899dcb02299b2aab4af994ca"
+        },
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/nov26_base.xlsx",
+          "row_1_based": 24
+         },
+         "code": "papr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Petroleum and other liquid fuels production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "d44787c07bd2970d67f8d2f01f53368cc13d8266899dcb02299b2aab4af994ca"
+        }
+       ]
+      }
+     },
      "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
      "date_columns": "2022-01 to 2027-12"
     },
     "3dtab": {
      "title": "Table 3d.  World Crude Oil Production (million barrels per day)",
-     "duplicate_series_rows": {},
+     "duplicate_series_rows": {
+      "copr_opecplus": {
+       "sheet_rows_1_based": [
+        7,
+        24
+       ],
+       "values_identical": true,
+       "classification": "VERIFIED_DUPLICATE",
+       "classification_reason": "values and all compared metadata identical",
+       "selected_for_extraction": false,
+       "selected_occurrence_row_1_based": null,
+       "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+       "occurrences": [
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/nov26_base.xlsx",
+          "row_1_based": 7
+         },
+         "code": "copr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Crude oil production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "91de81ee326b49cbf003d46e44308121faafb6938afa2d00946162244ab5f100"
+        },
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/nov26_base.xlsx",
+          "row_1_based": 24
+         },
+         "code": "copr_opecplus",
+         "description": "OPEC+ total (b)",
+         "section_heading": "Crude oil production (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a",
+          "b"
+         ],
+         "values_sha256": "91de81ee326b49cbf003d46e44308121faafb6938afa2d00946162244ab5f100"
+        }
+       ]
+      }
+     },
      "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",
      "date_columns": "2022-01 to 2027-12"
     },
@@ -338,7 +1678,42 @@
         6,
         10
        ],
-       "values_identical": true
+       "values_identical": true,
+       "classification": "VERIFIED_DUPLICATE",
+       "classification_reason": "values and all compared metadata identical",
+       "selected_for_extraction": true,
+       "selected_occurrence_row_1_based": 6,
+       "comparison_scope": "Compared for every occurrence: series code (column A), description (column B), nearest preceding section heading (a row with no code and text in column B), footnote markers such as '(a)' in the description and heading, and every value over the date columns. Not compared: cell formatting, comments, hidden rows, sheet notes beyond the heading, and why EIA repeats the row.",
+       "occurrences": [
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/nov26_base.xlsx",
+          "row_1_based": 6
+         },
+         "code": "patc_world",
+         "description": "World total",
+         "section_heading": "Petroleum and other liquid fuels consumption (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a"
+         ],
+         "values_sha256": "9e5c14961fcd3fb4dd6c8a3033c58fa29c8c39d70c1bc0340e931dc95716e11d"
+        },
+        {
+         "locator": {
+          "file": "evidence/original/eia_steo/nov26_base.xlsx",
+          "row_1_based": 10
+         },
+         "code": "patc_world",
+         "description": "World total",
+         "section_heading": "Petroleum and other liquid fuels consumption (a)",
+         "section_heading_row_1_based": 5,
+         "footnote_markers": [
+          "a"
+         ],
+         "values_sha256": "9e5c14961fcd3fb4dd6c8a3033c58fa29c8c39d70c1bc0340e931dc95716e11d"
+        }
+       ]
       }
      },
      "historical_forecast_break_note": "The approximate break between historical and forecast values is shown with historical data with no shading; estimates and forecasts are shaded gray.",

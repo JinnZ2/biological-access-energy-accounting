@@ -51,5 +51,8 @@
    "source_reference": "STEO-2026-11-PDF p.10",
    "status": "INVESTIGATION_CATEGORY"
   }
+ ],
+ "revision_notes": [
+  "2026-11-30 (BAEA-003-R2, Perplexity Computer): RC-001, RC-002 and RC-003 give an FA record id as source_reference. The value is kept; contract v2 permits this indirection here only and checks that the FA record has a resolvable source (R17)."
  ]
 }

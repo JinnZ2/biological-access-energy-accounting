@@ -19,3 +19,23 @@
 - "Europe has lost around half of its primary smelting capacity since 2022" appears in MT-005 `installed_capacity` and in II-019 `affected_capacity`. It is one secondary-reported statement, not a tonnage, so it cannot be summed twice. MT-005 records installed capacity as UNKNOWN beside it. Left as written.
 - II-018 states "175,000 t/yr idle in total (75,000 + 100,000), derived" and references II-007. It is marked derived. Whether II-007 and II-018 overlap in the plants counted is not established from the sources. UNRESOLVED.
 - Specialty maintenance records that describe the same material as a specialized polymer record (for example SM-006 and SP-005) point to it with `same_material_as` instead of repeating its data.
+
+## Note 2026-11-30 (BAEA-003-R2 R12): correction of the II-007 / II-018 framing
+
+Perplexity Computer. The R1 text above is kept as written. Its last list item, and the R1 report, framed the open question as "whether II-007 and II-018 overlap in the plants counted". That was a misreading of the records:
+
+- II-007 records ammonia production in Slovakia: chemical manufacturing, 1,600 t/d nameplate, source `EC-QR-2026-06`.
+- II-018 records primary aluminium smelting in Slovakia: 175,000 t/yr idle, derived as 75,000 + 100,000, sources `REUTERS-2026-07-09` and `ALULINK-2026-11`.
+- The two records have different products, different units, different sources and different physical plants. II-018 lists II-007 in `dependency_references`, which records a related energy-cost driver in the same country. It is not a capacity overlap.
+- Status: NO CAPACITY OVERLAP between II-007 and II-018. The question was posed wrongly, and the R1 statement is not resolved by this note; it is withdrawn as a misreading.
+
+Other candidate correspondences, each named by the distinction it involves (R12):
+
+| Pair | Shared evidence | Shared event | Overlapping boundary | Independently represented relationship | Status |
+|---|---|---|---|---|---|
+| II-017 / II-018 | REUTERS-2026-07-09 | No. II-017 is a Missouri closure and restart; II-018 is Slovak smelters | No. United States vs Central Europe | Yes. Each holds its own plant | Distinct. The two 75,000 t/yr figures are separate potlines in separate countries and must not be read as one |
+| II-019 / MT-005 | Same secondary statement ("around half of primary smelting capacity since 2022") | Same | Europe | II-019 records the interruption; MT-005 records installed capacity | Already recorded above: one statement, not summable twice |
+| II-019 / II-017, II-018 | REUTERS-2026-07-09, ALULINK-2026-11 | Partly | II-018 lies inside II-019's Europe; II-017 does not | II-019 is unquantified | Whether II-018's tonnage is part of II-019's "half" is UNRESOLVED; II-019 holds no tonnage, so nothing is counted twice |
+| II-014 / ST-003 | EnterpriseAM, same passages (`EAM-2026-11-25` ↔ `ENTERPRISEAM-2026-11-25`) | Same reporting | Gulf repair docks | II-014 records the absence of a documented interruption; ST-003 records operating capability and depends on II-014 | Correspondence recorded through the `corresponds_to` link and ST-003 `dependency_references`. Kept as two records because they record different relationships |
+
+No record was consolidated.

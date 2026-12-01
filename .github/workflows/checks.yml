@@ -3,6 +3,8 @@ on: [push, pull_request]
 # BAEA-003-R1 R09: two jobs.
 # validation: standard library only, no pip install and no network use by the code under test.
 # extraction: pinned openpyxl (requirements-extract.txt); regenerates derived files and fails on any difference.
+# BAEA-003-R2: contract v2 is checked against its derivation from frozen v1, the register migration is checked
+# as applied, and the R2 fixture matrix runs each fixture against the R1 baseline (482a87e) and the corrected code.
 # Passing either job is a software check. It does not establish forecast validity, recovery feasibility
 # or industrial availability, and it does not execute FSA11-FSA39 (BAEA-003-R1 §5).
 jobs:
@@ -10,6 +12,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with: {fetch-depth: 0}
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: python --version && python -m pip list
@@ -19,7 +22,10 @@ jobs:
       - run: python case_studies/petroleum_forecast_2027/scripts/record_build_environment.py --check
       - run: for d in outside-input/*/; do if [ -f "$d/SHA256SUMS" ]; then (cd "$d" && sha256sum -c SHA256SUMS) || exit 1; fi; done
       - run: python scripts/validate_registers.py
+      - run: python contracts/derivations/build_v2_from_v1.py --check
+      - run: python case_studies/petroleum_forecast_2027/scripts/migrations/BAEA-003-R2_migrate.py --check
       - run: python -m unittest discover -s tests -v
+      - run: python scripts/run_fixture_matrix.py --out /tmp/fixture_matrix
       - run: python -m unittest experiments/known_answer_tests/test_llnl_2024_balance.py -v
       - run: python -m unittest case_studies/petroleum_forecast_2027/experiments/known_answer_tests/test_steo_nov2026_derived_annuals.py -v
       - run: python -m unittest case_studies/petroleum_forecast_2027/experiments/known_answer_tests/test_steo_regional_revisions.py -v

@@ -43,7 +43,7 @@ def annual(vals, dates, year):
     a = annual_mean(vals, dates, year)[0]
     return None if a is None else round(a, 4)
 
-def sheet_rows(rows, sh, want):
+def sheet_rows(rows, sh, want, source_file=None):
     """Checked rows for one sheet: title, unit, dates, expected and duplicate series (R08)."""
     title = require_text(rows, TITLE[sh], sh, max_rows=2)
     if "(million barrels per day)" not in title:
@@ -56,7 +56,7 @@ def sheet_rows(rows, sh, want):
     codes = set(want) if want is not None else {r[0] for r in rows if isinstance(r[0], str) and r[0].startswith("patc_")}
     if want is None and not codes:
         raise ExtractionError(f"{sh}: no consumption series found")
-    chosen, dups = select_rows(rows, codes, sh, width)
+    chosen, dups = select_rows(rows, codes, sh, width, source_file)
     note = require_text(rows, BREAK_NOTE, sh)
     return title, d, chosen, dups, note
 
@@ -72,7 +72,7 @@ def main():
         vo, meta = {}, {"source_sha256": sha256(ORIG / f"{v}26_base.xlsx"), "sheets": {}}
         for sh, want in WANT.items():
             rows = list(wb[sh].iter_rows(values_only=True))
-            title, d, chosen, dups, note = sheet_rows(rows, sh, want)
+            title, d, chosen, dups, note = sheet_rows(rows, sh, want, f"evidence/original/eia_steo/{v}26_base.xlsx")
             meta["sheets"][sh] = {"title": title, "duplicate_series_rows": dups, "historical_forecast_break_note": note,
                                   "date_columns": f"{d[0][0]}-{d[0][1]:02d} to {d[-1][0]}-{d[-1][1]:02d}"}
             for code in sorted(chosen, key=lambda c: rows.index(chosen[c])):

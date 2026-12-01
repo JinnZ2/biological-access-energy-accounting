@@ -35,3 +35,5 @@ These are checks to make, not decisions.
   Use pointers where those records already hold the relationship.
 - **Regional reconstruction.** `evidence/derived/steo_regional_series.json` already holds the 2026–2027 STEO regional series. The 2023 to 2025 stages need new sources (EIA international, UNIDO, Eurostat).
 - **Money.** Economic access conditions go in their own domain. They are not converted to energy (§8, BAEA-002 §11).
+
+2026-11-30 note (BAEA-003-R2 §7): BAEA-003-F stays PENDING. R2 did not start it, and the fallback, reconstructive capability and regenerative mentorship project stays outside PR #3.

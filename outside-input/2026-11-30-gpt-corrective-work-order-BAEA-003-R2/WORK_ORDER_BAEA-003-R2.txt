@@ -1,0 +1,245 @@
+Work Order — BAEA-003-R2
+
+Second Corrective Pass and Independent Review Preparation
+
+Assigned to: Perplexity
+Repository: JinnZ2/biological-access-energy-accounting
+Pull request: #3
+Reviewed commit: 482a87e4625a945370faa55aed3cace4749b0cc2
+Status: HOLD MERGE
+
+1. Objective
+
+Address remaining implementation gaps identified during independent inspection of the R1 corrective commit, reconcile outstanding partial dispositions, and prepare a reproducible independent review package.
+
+The R1 corrections represent substantial methodological progress. Preserve those corrections and their provenance.
+
+Do not interpret unresolved physical measurements as implementation failures.
+
+2. Additional corrective requirements
+
+R15 — Boundary and Operating-Condition Compatibility
+
+The spatiotemporal capability validator currently requires geographic boundaries and operating conditions to be present, but does not establish their mutual compatibility.
+
+Extend the validation contract to distinguish:
+
+* Presence of boundary information.
+* Established boundary correspondence.
+* Operating-condition compatibility.
+* Temporal overlap.
+* Joint functional compatibility.
+
+Identical boundary labels must not automatically establish physical correspondence. Different labels must not automatically establish incompatibility.
+
+Require explicit evidence or a documented correspondence operation before functional availability can be classified as established.
+
+Test compatible, incompatible and unresolved synthetic cases.
+
+R16 — Evidence-to-Claim Correspondence
+
+The current evidence_ok() operation establishes that referenced source identifiers resolve. This does not establish that the sources support the specific claim.
+
+Separate:
+
+* Source identifier resolution.
+* Source accessibility.
+* Evidence location within the source.
+* Evidence-to-claim correspondence.
+* Independent verification status.
+
+A valid source identifier alone must not permit a claim to become verified.
+
+Introduce explicit evidence locators, supported claim references, applicable boundaries and verification records.
+
+Where semantic correspondence requires independent inspection, retain an unresolved verification state rather than representing structural validation as evidentiary verification.
+
+R17 — Reference Integrity
+
+Some reference-validation paths ignore strings that do not match the expected identifier pattern.
+
+Inspect all reference fields for:
+
+* Malformed identifiers.
+* Incorrect identifier types.
+* Unexpected field types.
+* Empty required references.
+* Dangling references.
+* Duplicate declarations.
+* References to inappropriate record classes.
+
+Distinguish structured reference fields from ordinary explanatory prose.
+
+Malformed structured references must produce explicit validation failures.
+
+Add synthetic regression fixtures for each bypass condition.
+
+R18 — Duplicate Series and Metadata Correspondence
+
+The shared extraction function compares duplicate series by their numerical values. Identical values alone do not establish that their units, descriptions, definitions or measurement boundaries correspond.
+
+Extend duplicate-series inspection to include available:
+
+* Series identifiers.
+* Descriptions.
+* Units.
+* Measurement definitions.
+* Geographic boundaries.
+* Applicable temporal classifications.
+* Workbook and worksheet provenance.
+
+Distinguish:
+
+* Verified duplicate series.
+* Numerically identical series with unresolved metadata correspondence.
+* Conflicting duplicate series.
+
+Do not silently select the first occurrence when relevant metadata differs or remains unresolved.
+
+Preserve all original occurrences and their locators.
+
+R19 — Top-Level Zero and Unknown Semantics
+
+The top-level UNKNOWN_REGISTER validator still rejects zero-valued bounds unconditionally.
+
+Reconcile its behavior with the corrected case-study quantity semantics.
+
+Distinguish:
+
+* Measured zero.
+* Derived zero.
+* Estimated zero.
+* Established zero bound.
+* Unknown bound.
+* Below detection floor.
+* Not measured.
+
+A legitimate zero bound must not be converted into null.
+
+An unknown bound must not be converted into zero.
+
+Preserve existing baseline records. Any necessary contract migration must be versioned, documented and independently reviewable.
+
+3. Reconcile R11, R12 and R14
+
+R11 — Evidence Provenance
+
+Continue the source provenance audit.
+
+Where available, inspect primary sources and record:
+
+* Original publisher.
+* Publication and measurement intervals.
+* Exact evidence locator.
+* Original units and definitions.
+* Source lineage.
+* Retrieval date.
+* Verification status.
+* Preservation limitations.
+
+Preserve source disagreements without averaging or selecting a preferred value without a documented methodological basis.
+
+Unobtainable sources may remain unresolved.
+
+R12 — Register Correspondence
+
+Inspect the possible overlap between II-007 and II-018 and any other candidate duplicate records.
+
+Distinguish shared evidence, shared events, overlapping boundaries and independently represented physical relationships.
+
+Do not consolidate records merely because their descriptions appear similar.
+
+Record confirmed correspondence and unresolved relationships explicitly.
+
+R14 — Attribution
+
+Preserve the unresolved attribution of D §13 and F §19.
+
+Do not treat one AI-generated summary as independent confirmation of another AI-generated summary.
+
+Original contributor confirmation remains pending.
+
+Attribution uncertainty must remain visible without requiring removal of the underlying research material.
+
+4. Additional R1 findings requiring disposition
+
+Inspect and report the following findings already disclosed by Perplexity:
+
+* Uncontrolled evidence_basis vocabulary and near-synonymous values.
+* Declared but unused restoration_type_vocabulary.
+* Forecast edition identifiers being represented as source identifiers.
+* Possible duplicate EnterpriseAM sources.
+* OPEC primary-source availability.
+* Remaining source definition and measurement conflicts.
+
+Preserve original vocabulary and record provenance before proposing normalization.
+
+Do not assume near-synonymous terms are operationally equivalent.
+
+Submit unresolved vocabulary decisions for review.
+
+5. Independent review preparation
+
+Produce a reproducible review package containing:
+
+* Exact baseline and corrective commit references.
+* Complete file-by-file change manifest.
+* R01–R19 disposition matrix.
+* Evidence supporting each disposition.
+* Regression fixtures and expected results.
+* Exact commands for independent test execution.
+* Runtime and dependency versions.
+* Original and derived evidence checksums.
+* Known-answer test results.
+* CI results.
+* Remaining validator limitations.
+* Unresolved measurement and provenance gaps.
+
+For every corrected defect, provide at least one synthetic fixture demonstrating the original failure condition and the corrected behavior.
+
+Include legitimate acceptance cases to detect excessive rejection.
+
+Distinguish tests executed by Perplexity from tests subsequently executed by an independent reviewer.
+
+6. Merge acceptance conditions
+
+Separate remaining findings into:
+
+* Implementation defects.
+* Methodological contract defects.
+* Evidence provenance gaps.
+* Unresolved physical measurements.
+* Attribution questions.
+* Future research requirements.
+
+Implementation and methodological defects affecting baseline integrity require correction or explicit reviewed disposition before merge.
+
+Unresolved physical measurements may remain open when represented accurately, with applicable boundaries and revalidation requirements.
+
+Passing CI does not establish forecast validity, industrial availability or recovery feasibility.
+
+7. Isolation and preservation
+
+* Preserve original evidence and work orders.
+* Preserve frozen baselines.
+* Use isolated synthetic regression fixtures.
+* Keep public industrial information at aggregate scope.
+* Keep FSA11–FSA39 NOT_EXECUTED.
+* Keep BAEA-003-F PENDING.
+* Keep the separate fallback, reconstructive capability and regenerative mentorship project outside PR #3.
+* Keep Claude’s research instrument dispatcher project independent of this corrective pass.
+* Do not merge automatically.
+
+8. Review provenance and limitations
+
+R15–R19 originate from ChatGPT’s inspection of the R1 validator and shared extraction implementation at commit 482a87e4625a945370faa55aed3cace4749b0cc2.
+
+These findings are based on code inspection. They have not yet been independently reproduced through execution.
+
+ChatGPT has not inspected all 113 changed files or independently executed the complete test suite.
+
+Perplexity should verify each finding against the reviewed commit before implementing corrections. If a finding does not hold, return the counterexample and supporting evidence.
+
+Required final status: HOLD MERGE — submitted for independent review.
+
+End of work order.
