@@ -30,3 +30,18 @@ U-032 to U-051 cover regional paths and revisions, the 80% correspondence, recon
 - Registers: 13 new case-study registers and candidate edges G-021 to G-029.
 - Tests: the validator enforces the vocabularies, aggregate-only detail and the joint-condition completion rule, with 19 unit tests.
 - Data checks: a known-answer test for the regional revisions, and a CI check that the extraction is reproducible.
+
+## 2026-11-30 note: BAEA-003-D
+
+D was received after this report was written and has been implemented (MC-008):
+- Spatiotemporal capability register ST-001 to ST-016.
+- Metallurgical register MT-001 to MT-012.
+- A capacity_status field on II- records, and II-017 to II-019.
+- U-052 to U-060, G-030 to G-034, and FSA26 to FSA32, which are NOT_EXECUTED.
+
+Observations:
+- 2025 shipbuilding orders: China 63%, Korea 21%, Japan about 5%. These are commitments, not capacity.
+- 2025 machine-tool value: China 36%, Germany 13%. These are monetary values only.
+- Europe has lost around half of its primary aluminium capacity since 2022. Two restarts are under way, and both are conditional.
+
+The statement above that D had not been received describes the state when the report was written.

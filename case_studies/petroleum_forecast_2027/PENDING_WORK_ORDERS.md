@@ -2,8 +2,8 @@
 
 | Work order | Received | Preserved at | Status | Blocking condition |
 |---|---|---|---|---|
-| BAEA-003-D | not received | n.a. | MISSING | Referenced by BAEA-003-E; FSA26–FSA32 unassigned |
-| BAEA-003-F | 2026-11-30: short version (screenshot), then full text | `outside-input/2026-11-30-gpt-work-order-BAEA-003-F/` | PENDING, not started | §1: preceding work orders must reach "their documented completion or review boundaries" (verbatim); the originator decides when that is met |
+| BAEA-003-D | 2026-11-30 (after E and F) | `outside-input/2026-11-30-gpt-work-order-BAEA-003-D/` | IMPLEMENTED (registers and documents; experiments NOT_EXECUTED), MC-008 | none (this row previously read MISSING) |
+| BAEA-003-F | 2026-11-30: short version (screenshot), then full text | `outside-input/2026-11-30-gpt-work-order-BAEA-003-F/` | PENDING, not started | §1: preceding work orders (now BAEA-003 to -E, including D) must reach "their documented completion or review boundaries" (verbatim); the originator decides when that is met |
 
 ## BAEA-003-F: Regional Reconstruction, Assumed Externalities and Coupled Service Continuity
 
@@ -27,6 +27,7 @@ These are checks to make, not decisions.
   - `INDUSTRIAL_STABILITY_REGISTER.json` and `RECOVERY_CONDITION_REGISTER.json` (stability and recovery conditions)
   - `TEMPORAL_PROVENANCE_REGISTER.json` and `ASSUMPTION_REVALIDATION_REGISTER.json` (measurement interval, temporal_compatibility, expiry)
   - `SERVICE_COMPLETION_REGISTER.json` and `MAINTENANCE_ACCUMULATION_REGISTER.json` (maintenance requirements)
+  - `SPATIOTEMPORAL_CAPABILITY_REGISTER.json` (BAEA-003-D: current verified capacity, correspondences, expiry)
   - `registers/BOUNDARY_REGISTER.json` and `registers/EXCLUSION_REGISTER.json` (reporting boundary, §5)
   
   Use pointers where those records already hold the relationship.

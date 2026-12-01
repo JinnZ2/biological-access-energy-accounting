@@ -99,3 +99,11 @@ Recorded by Perplexity Computer.
 - Emergency provisional licensing changes how lubricant equivalence is certified. That is not evidence that substitutes are equivalent.
 - The work order chain skips from C to E; D was not received.
 
+## 2026-11-30: BAEA-003-D pass (Perplexity Computer)
+
+- Shipbuilding: the available numbers are orders (commitments) and delivered-tonnage shares. Repair capacity has no quantitative estimate even in UNCTAD.
+- Two VLCC order datasets disagree by 53 vessels for 2026. Recorded, not averaged.
+- Machine-tool production is published as money in different currencies and country sets. It says nothing directly about machine capability.
+- SEMI equipment billings are by region of purchase. Producing-region shares for equipment and components were not found.
+- Aluminium restarts are the clearest evidence for D §5. They are happening, but slowly and on named conditions (power contracts, carbon-cost compensation).
+

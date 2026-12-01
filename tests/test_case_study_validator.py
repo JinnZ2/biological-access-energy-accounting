@@ -75,5 +75,25 @@ class CaseStudyNegative(unittest.TestCase):
         r = run("INDUSTRIAL_INTERRUPTION_REGISTER.json", lambda o: o["records"][0]["reported_causes"].append("SANCTIONS"))
         self.assertNotEqual(r.returncode, 0); self.assertIn("cause_vocabulary", r.stdout)
 
+    # BAEA-003-D
+    def test_functional_availability_needs_all_five_correspondences(self):
+        def m(o):
+            x = o["records"][0]; x["functional_availability"] = "ESTABLISHED"
+            for k in o["correspondences_required"]: x[k] = "SATISFIED"
+            x["geographic_correspondence"] = "PARTIALLY_SATISFIED"
+        r = run("SPATIOTEMPORAL_CAPABILITY_REGISTER.json", m)
+        self.assertNotEqual(r.returncode, 0); self.assertIn("correspondence is not SATISFIED", r.stdout)
+
+    def test_functional_availability_with_all_five_passes(self):
+        def m(o):
+            x = o["records"][0]; x["functional_availability"] = "ESTABLISHED"
+            for k in o["correspondences_required"]: x[k] = "SATISFIED"
+        r = run("SPATIOTEMPORAL_CAPABILITY_REGISTER.json", m)
+        self.assertEqual(r.returncode, 0, r.stdout)
+
+    def test_capacity_status_outside_vocabulary_fails(self):
+        r = run("INDUSTRIAL_INTERRUPTION_REGISTER.json", lambda o: o["records"][0].update(capacity_status="CLOSED"))
+        self.assertNotEqual(r.returncode, 0); self.assertIn("capacity_status", r.stdout)
+
 if __name__ == "__main__":
     unittest.main()

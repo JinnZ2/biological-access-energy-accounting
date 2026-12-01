@@ -33,12 +33,13 @@
   "Aggregate regional boundaries only. Operator names appear only in source titles."
  ],
  "summary": {
-  "records": 16,
-  "with_documented_interruption": 12,
+  "records": 19,
+  "with_documented_interruption": 15,
   "no_interruption_documented": 2,
   "not_acquired": 2,
   "capacity_stated": "aluminium about 0.31 Mt/yr (derived) plus a 30-40% utilization cut at a second smelter; zinc 0.315 Mt/yr; European chemicals 37 Mt/yr announced (mostly pre-war); European ethylene 3.3 Mt/yr closed",
-  "note": "The capacities are on different bases (nameplate, share, announced) and are not summed."
+  "note": "The capacities are on different bases (nameplate, share, announced) and are not summed.",
+  "revision_note": "2026-11-30 (BAEA-003-D): II-017 to II-019 added; all three document an interruption (II-017 closed early 2024, before the 2026 war). Earlier counts were 16 records and 12 documented."
  },
  "web_sources": [
   {
@@ -159,6 +160,20 @@
    "url": "https://enterpriseam.com/infrastructure/issues/idle-hands/",
    "retrieval_date": "2026-11-30",
    "preserved_copy": false
+  },
+  {
+   "source_id": "REUTERS-2026-07-09",
+   "title": "Reuters (Andy Home), Aluminium supply shock revives long-idled Western smelters",
+   "url": "https://www.reuters.com/commentary/reuters-open-interest/aluminium-supply-shock-revives-long-idled-western-smelters-2026-07-09",
+   "retrieval_date": "2026-11-30",
+   "preserved_copy": false
+  },
+  {
+   "source_id": "ALULINK-2026-11",
+   "title": "Alulink, Europe 9M 2026 primary aluminium production",
+   "url": "https://www.alulinking.com/news/1145.html",
+   "retrieval_date": "2026-11-30",
+   "preserved_copy": false
   }
  ],
  "records": [
@@ -198,7 +213,9 @@
    ],
    "cause_note": "Unable to ship metal (force majeure 2026-03-04) and unable to bring in alumina by sea; both reported",
    "affected_capacity": "19% of 1.62 million t/yr, about 0.31 million t/yr (derived)",
-   "capability_loss": "NOT_ESTABLISHED"
+   "capability_loss": "NOT_ESTABLISHED",
+   "capacity_status": "PARTIALLY_OPERATIONAL",
+   "capacity_status_basis": "Three lines suspended; remaining lines not reported stopped"
   },
   {
    "record_id": "II-002",
@@ -234,7 +251,9 @@
    ],
    "cause_note": "Gas supply suspension after attacks on the gas supplier",
    "affected_capacity": "Held at about 60% of capacity from mid-March; about 70% by 2026-11-25",
-   "capability_loss": "NOT_ESTABLISHED"
+   "capability_loss": "NOT_ESTABLISHED",
+   "capacity_status": "PARTIALLY_OPERATIONAL",
+   "capacity_status_basis": "Operating at about 70% of capacity per operator"
   },
   {
    "record_id": "II-003",
@@ -268,7 +287,9 @@
    ],
    "cause_note": "PHYSICAL_DAMAGE added to the BAEA-003-E §2 list; attack damage is not equipment degradation",
    "affected_capacity": "UNKNOWN",
-   "capability_loss": "NOT_ESTABLISHED"
+   "capability_loss": "NOT_ESTABLISHED",
+   "capacity_status": "UNKNOWN",
+   "capacity_status_basis": "Damage reported; operating state not acquired"
   },
   {
    "record_id": "II-004",
@@ -304,7 +325,9 @@
    ],
    "cause_note": "Energy cost increase on top of weak smelting market conditions; two interacting causes, not one",
    "affected_capacity": "315,000 t/yr nameplate",
-   "capability_loss": "NOT_ESTABLISHED"
+   "capability_loss": "NOT_ESTABLISHED",
+   "capacity_status": "TEMPORARILY_IDLED",
+   "capacity_status_basis": "Production stopped from 2026-11-30 under strategic review; no closure decision; MOTHBALLED not established"
   },
   {
    "record_id": "II-005",
@@ -341,7 +364,9 @@
    ],
    "cause_note": "Italian power prices doubled since 2026-02-28 per Platts; MEPS also reports weak demand",
    "affected_capacity": "UNKNOWN",
-   "capability_loss": "NOT_ESTABLISHED"
+   "capability_loss": "NOT_ESTABLISHED",
+   "capacity_status": "PARTIALLY_OPERATIONAL",
+   "capacity_status_basis": "Regional reductions; plant states vary"
   },
   {
    "record_id": "II-006",
@@ -378,7 +403,9 @@
    ],
    "cause_note": "Cefic cites energy and feedstock costs, lack of demand and decarbonization costs (EC meeting minutes 2026-04-24). FEEDSTOCK_SHORTAGE here means feedstock cost, recorded as stated",
    "affected_capacity": "37 million t/yr, about 9% of European capacity (announced)",
-   "capability_loss": "ANNOUNCED_PERMANENT"
+   "capability_loss": "ANNOUNCED_PERMANENT",
+   "capacity_status": "UNKNOWN",
+   "capacity_status_basis": "Announced permanent closures; whether equipment is decommissioned or dismantled is not established"
   },
   {
    "record_id": "II-007",
@@ -415,7 +442,9 @@
    ],
    "cause_note": "Gas prices up more than 50%; gas is both feedstock and fuel for ammonia, so the cost is not only an energy cost",
    "affected_capacity": "1,600 t/d nameplate; reduced amount UNKNOWN",
-   "capability_loss": "NOT_ESTABLISHED"
+   "capability_loss": "NOT_ESTABLISHED",
+   "capacity_status": "PARTIALLY_OPERATIONAL",
+   "capacity_status_basis": "Running at technical minimum"
   },
   {
    "record_id": "II-008",
@@ -450,7 +479,9 @@
    ],
    "cause_note": "Gas prices relative to US and Asia, plus carbon costs",
    "affected_capacity": "UNKNOWN",
-   "capability_loss": "NOT_ESTABLISHED"
+   "capability_loss": "NOT_ESTABLISHED",
+   "capacity_status": "TEMPORARILY_IDLED",
+   "capacity_status_basis": "Plants idled; permanence not stated"
   },
   {
    "record_id": "II-009",
@@ -491,7 +522,9 @@
    ],
    "cause_note": "Reduced availability and high cost of sulfur; the cost component is a chemical cost recorded under the closest listed class",
    "affected_capacity": "UNKNOWN",
-   "capability_loss": "NOT_ESTABLISHED"
+   "capability_loss": "NOT_ESTABLISHED",
+   "capacity_status": "UNKNOWN",
+   "capacity_status_basis": "Mixed idling and guidance cuts across the region"
   },
   {
    "record_id": "II-010",
@@ -528,7 +561,9 @@
    ],
    "cause_note": "Producer reported 'extensive' damage that 'will take years to repair'; annual helium exports cut 14%",
    "affected_capacity": "Qatar about 30% of global helium supply (USGS via AP); effect on that capacity not quantified",
-   "capability_loss": "REPORTED_MULTI_YEAR_REPAIR"
+   "capability_loss": "REPORTED_MULTI_YEAR_REPAIR",
+   "capacity_status": "UNKNOWN",
+   "capacity_status_basis": "Halted; producer says repairs take years; UNDER_RESTORATION would need evidence that repair work is under way"
   },
   {
    "record_id": "II-011",
@@ -563,7 +598,9 @@
    "reported_causes": [],
    "cause_note": "Dow Jones: the feared crunch 'never materialized' because of long-term gas contracts",
    "affected_capacity": "UNKNOWN",
-   "capability_loss": "NOT_ESTABLISHED"
+   "capability_loss": "NOT_ESTABLISHED",
+   "capacity_status": "UNKNOWN",
+   "capacity_status_basis": "No interruption documented; this does not establish OPERATIONAL"
   },
   {
    "record_id": "II-012",
@@ -601,7 +638,9 @@
    ],
    "cause_note": "Overcapacity from new Asian, US and Middle East assets; feedstock and energy competitiveness",
    "affected_capacity": "3.3 million t/yr ethylene left Europe in two years; further 1.1 million t/yr announced for 2027",
-   "capability_loss": "PERMANENT"
+   "capability_loss": "PERMANENT",
+   "capacity_status": "UNKNOWN",
+   "capacity_status_basis": "Closures; dismantling not established"
   },
   {
    "record_id": "II-013",
@@ -641,7 +680,9 @@
    ],
    "cause_note": "A Gulf gas-to-liquids base oil plant damaged in March; exports blocked",
    "affected_capacity": "Three Gulf producers supply about 44% of US Group III (ILMA)",
-   "capability_loss": "NOT_ESTABLISHED"
+   "capability_loss": "NOT_ESTABLISHED",
+   "capacity_status": "UNKNOWN",
+   "capacity_status_basis": "Not acquired"
   },
   {
    "record_id": "II-014",
@@ -673,7 +714,9 @@
    "reported_causes": [],
    "cause_note": "At least 47 VLCCs damaged since 2026-02-28 (E.A. Gibson). A yard outside the Gulf completed 119 projects in Jan-Aug, a record. This is repair demand, not a yard interruption",
    "affected_capacity": "UNKNOWN",
-   "capability_loss": "NOT_ESTABLISHED"
+   "capability_loss": "NOT_ESTABLISHED",
+   "capacity_status": "OPERATIONAL",
+   "capacity_status_basis": "Repair yards reported taking work (ST-003); sufficiency not established"
   },
   {
    "record_id": "II-015",
@@ -705,7 +748,9 @@
    ],
    "cause_note": "Not searched in depth this pass",
    "affected_capacity": "UNKNOWN",
-   "capability_loss": "NOT_ESTABLISHED"
+   "capability_loss": "NOT_ESTABLISHED",
+   "capacity_status": "UNKNOWN",
+   "capacity_status_basis": "Not acquired"
   },
   {
    "record_id": "II-016",
@@ -737,7 +782,141 @@
    ],
    "cause_note": "See REPLACEMENT_COMPONENT_REGISTER",
    "affected_capacity": "UNKNOWN",
-   "capability_loss": "NOT_ESTABLISHED"
+   "capability_loss": "NOT_ESTABLISHED",
+   "capacity_status": "UNKNOWN",
+   "capacity_status_basis": "Not acquired"
+  },
+  {
+   "record_id": "II-017",
+   "industrial_category": "Aluminum smelting",
+   "functional_requirement": "Primary aluminium output",
+   "aggregate_geographic_boundary": "United States (Missouri)",
+   "operating_status": "OPERATIONAL_SUSPENSION",
+   "measurement_interval": "early 2024 to 2026-07",
+   "historical_calibration_interval": "n.a.",
+   "last_verified_conditions": "early 2024 to 2026-07",
+   "physical_requirements": "UNKNOWN",
+   "functional_compatibility": "UNKNOWN",
+   "availability_status": "n.a.",
+   "completion_status": "n.a.",
+   "revalidation_conditions": "Operator production data",
+   "forecast_representation": "NOT_REPRESENTED (non-petroleum)",
+   "evidence_basis": "REPORTED_BY_PRESS",
+   "measurement_validity": "Capacity is stated by operators as reported; restart not yet observed",
+   "uncertainty": "Restart timing is planned, not completed",
+   "unknowns": [
+    "U-056"
+   ],
+   "expiry_condition": "Observed restart or cancellation",
+   "source_references": [
+    "REUTERS-2026-07-09"
+   ],
+   "dependency_references": [
+    "MT-005"
+   ],
+   "public_detail_level": "AGGREGATE",
+   "reported_causes": [
+    "UNKNOWN"
+   ],
+   "cause_note": "The closure in early 2024 was without stated cause in the source; the restart is linked to tariffs and the war-driven supply shock",
+   "affected_capacity": "263,000 t/yr nameplate; 75,000 t/yr planned restart",
+   "capability_loss": "NOT_ESTABLISHED",
+   "capacity_status": "UNDER_RESTORATION",
+   "capacity_status_basis": "Idled 2016, restarted 2018, closed early 2024; restart of one 75,000 t/yr potline planned by end-2026"
+  },
+  {
+   "record_id": "II-018",
+   "industrial_category": "Aluminum smelting",
+   "functional_requirement": "Primary aluminium output",
+   "aggregate_geographic_boundary": "Central Europe (Slovakia)",
+   "operating_status": "OPERATIONAL_SUSPENSION",
+   "measurement_interval": "to 2026-11",
+   "historical_calibration_interval": "n.a.",
+   "last_verified_conditions": "to 2026-11",
+   "physical_requirements": "UNKNOWN",
+   "functional_compatibility": "UNKNOWN",
+   "availability_status": "n.a.",
+   "completion_status": "n.a.",
+   "revalidation_conditions": "Operator production data",
+   "forecast_representation": "NOT_REPRESENTED (non-petroleum)",
+   "evidence_basis": "REPORTED_BY_PRESS",
+   "measurement_validity": "Capacity is stated by operators as reported; restart not yet observed",
+   "uncertainty": "Restart timing is planned, not completed",
+   "unknowns": [
+    "U-056"
+   ],
+   "expiry_condition": "Observed restart or cancellation",
+   "source_references": [
+    "REUTERS-2026-07-09",
+    "ALULINK-2026-11"
+   ],
+   "dependency_references": [
+    "MT-005",
+    "II-007"
+   ],
+   "public_detail_level": "AGGREGATE",
+   "reported_causes": [
+    "ENERGY_COST"
+   ],
+   "cause_note": "Restart conditions stated as power supply and carbon-cost compensation",
+   "affected_capacity": "175,000 t/yr idle in total (75,000 + 100,000), derived",
+   "capability_loss": "NOT_ESTABLISHED",
+   "capacity_status": "UNDER_RESTORATION",
+   "capacity_status_basis": "Restart of 75,000 t/yr targeted by end-February 2027, conditional on a power contract and EU ETS indirect-cost compensation; remaining 100,000 t/yr depends on post-2030 conditions"
+  },
+  {
+   "record_id": "II-019",
+   "industrial_category": "Aluminum smelting",
+   "functional_requirement": "Primary aluminium output",
+   "aggregate_geographic_boundary": "Europe",
+   "operating_status": "UNKNOWN",
+   "measurement_interval": "2022 to 2026-09",
+   "historical_calibration_interval": "n.a.",
+   "last_verified_conditions": "2022 to 2026-09",
+   "physical_requirements": "UNKNOWN",
+   "functional_compatibility": "UNKNOWN",
+   "availability_status": "n.a.",
+   "completion_status": "n.a.",
+   "revalidation_conditions": "Operator production data",
+   "forecast_representation": "NOT_REPRESENTED (non-petroleum)",
+   "evidence_basis": "REPORTED_BY_PRESS",
+   "measurement_validity": "Capacity is stated by operators as reported; restart not yet observed",
+   "uncertainty": "Restart timing is planned, not completed",
+   "unknowns": [
+    "U-056"
+   ],
+   "expiry_condition": "Observed restart or cancellation",
+   "source_references": [
+    "REUTERS-2026-07-09",
+    "ALULINK-2026-11"
+   ],
+   "dependency_references": [
+    "MT-005"
+   ],
+   "public_detail_level": "AGGREGATE",
+   "reported_causes": [
+    "ENERGY_COST"
+   ],
+   "cause_note": "Energy cost reported as the main factor; mix of curtailment and closure not separated",
+   "affected_capacity": "around half of 2022 primary capacity (not quantified in tonnes)",
+   "capability_loss": "NOT_ESTABLISHED",
+   "capacity_status": "UNKNOWN",
+   "capacity_status_basis": "Around half of primary capacity lost since 2022; some curtailed capacity has returned (Spain full operation April 2026; Iceland second potline restored)"
   }
+ ],
+ "capacity_status_vocabulary": [
+  "OPERATIONAL",
+  "PARTIALLY_OPERATIONAL",
+  "TEMPORARILY_IDLED",
+  "MOTHBALLED",
+  "REPURPOSED",
+  "DECOMMISSIONED",
+  "DISMANTLED",
+  "UNDER_CONSTRUCTION",
+  "UNDER_RESTORATION",
+  "UNKNOWN"
+ ],
+ "revision_notes": [
+  "2026-11-30 (Perplexity Computer, BAEA-003-D §5, MC-008): added capacity_status (D vocabulary) and capacity_status_basis to every record, and records II-017 to II-019. operating_status (E vocabulary, describing the interruption event) is unchanged. The two vocabularies answer different questions and do not map one to one: an announced permanent closure does not establish DECOMMISSIONED or DISMANTLED, and NO_INTERRUPTION_DOCUMENTED does not establish OPERATIONAL. BAEA-003-D's proposed INDUSTRIAL_CAPACITY_STATUS_REGISTER.json is not created as a separate file, to avoid duplicate records."
  ]
 }

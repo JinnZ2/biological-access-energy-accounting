@@ -1136,6 +1136,219 @@
    "dated_notes": [
     "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-E)."
    ]
+  },
+  {
+   "unknown_id": "U-052",
+   "associated_node": "ST-006, ST-008..ST-011, ST-013..ST-016, MT-007, MT-009..MT-011",
+   "associated_relationship": "category -> producing regions",
+   "variable": "Independently measured producing-region shares and functional specifications for equipment and component categories",
+   "expected_units": "share of physical output",
+   "reason_unknown": "Not acquired; available series are sales by region of purchase or monetary values",
+   "source_search_history": [
+    "2026-11-30 BAEA-003-D pass (sources in case_studies/petroleum_forecast_2027/registers/SPATIOTEMPORAL_CAPABILITY_REGISTER.json web_sources)"
+   ],
+   "known_lower_bound": null,
+   "known_upper_bound": null,
+   "dependent_calculations": [
+    "SPATIOTEMPORAL_CAPABILITY_REGISTER",
+    "FSA27"
+   ],
+   "required_evidence": "Production statistics by producing country and specification",
+   "candidate_measurement_method": "Statistical agency and industry association data with stated boundary",
+   "review_condition": "next EIA STEO release (2026-12-08) or next BAEA-003 pass",
+   "resolution_status": "UNRESOLVED",
+   "dated_notes": [
+    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-D)."
+   ]
+  },
+  {
+   "unknown_id": "U-053",
+   "associated_node": "ST-007",
+   "associated_relationship": "fab -> installed capacity",
+   "variable": "Installed wafer capacity by region including China",
+   "expected_units": "200 mm-equivalent wafers per month",
+   "reason_unknown": "SEMI World Fab Forecast is subscription data; not acquired",
+   "source_search_history": [
+    "2026-11-30 BAEA-003-D pass (sources in case_studies/petroleum_forecast_2027/registers/SPATIOTEMPORAL_CAPABILITY_REGISTER.json web_sources)"
+   ],
+   "known_lower_bound": null,
+   "known_upper_bound": null,
+   "dependent_calculations": [
+    "ST-007"
+   ],
+   "required_evidence": "Capacity by region and node",
+   "candidate_measurement_method": "Licensed SEMI data or national statistics",
+   "review_condition": "next EIA STEO release (2026-12-08) or next BAEA-003 pass",
+   "resolution_status": "UNRESOLVED",
+   "dated_notes": [
+    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-D)."
+   ]
+  },
+  {
+   "unknown_id": "U-054",
+   "associated_node": "ST-001..ST-003",
+   "associated_relationship": "shipyard -> repair and construction capacity",
+   "variable": "Ship repair capacity and replacement construction capacity, by segment, against repair demand",
+   "expected_units": "dockings per year; CGT per year",
+   "reason_unknown": "UNCTAD 2025 gives no quantitative repair capacity; orders are commitments",
+   "source_search_history": [
+    "2026-11-30 BAEA-003-D pass (sources in case_studies/petroleum_forecast_2027/registers/SPATIOTEMPORAL_CAPABILITY_REGISTER.json web_sources)"
+   ],
+   "known_lower_bound": null,
+   "known_upper_bound": null,
+   "dependent_calculations": [
+    "MARITIME_CAPACITY_CORRESPONDENCE",
+    "FSA29"
+   ],
+   "required_evidence": "Dock counts, dock-days and completions by segment",
+   "candidate_measurement_method": "Classification society and shipyard association data",
+   "review_condition": "next EIA STEO release (2026-12-08) or next BAEA-003 pass",
+   "resolution_status": "UNRESOLVED",
+   "dated_notes": [
+    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-D)."
+   ]
+  },
+  {
+   "unknown_id": "U-055",
+   "associated_node": "ST-004",
+   "associated_relationship": "fleet -> operational fleet",
+   "variable": "Operational and accessible crude and product tanker fleet versus existing fleet",
+   "expected_units": "dwt",
+   "reason_unknown": "Damage, sanctions and shadow-fleet status overlap; no consistent measurement acquired",
+   "source_search_history": [
+    "2026-11-30 BAEA-003-D pass (sources in case_studies/petroleum_forecast_2027/registers/SPATIOTEMPORAL_CAPABILITY_REGISTER.json web_sources)"
+   ],
+   "known_lower_bound": null,
+   "known_upper_bound": null,
+   "dependent_calculations": [
+    "FSA29"
+   ],
+   "required_evidence": "Fleet status by vessel over a stated interval",
+   "candidate_measurement_method": "AIS and registry compilation with stated method",
+   "review_condition": "next EIA STEO release (2026-12-08) or next BAEA-003 pass",
+   "resolution_status": "UNRESOLVED",
+   "dated_notes": [
+    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-D)."
+   ]
+  },
+  {
+   "unknown_id": "U-056",
+   "associated_node": "II-006, II-012, II-017..II-019, MT-005",
+   "associated_relationship": "closed capacity -> recoverable capacity",
+   "variable": "Physical state of closed or curtailed capacity (equipment present, personnel, cell or line condition) and restart requirements",
+   "expected_units": "t/yr recoverable; months",
+   "reason_unknown": "Announcements state decisions, not equipment state",
+   "source_search_history": [
+    "2026-11-30 BAEA-003-D pass (sources in case_studies/petroleum_forecast_2027/registers/SPATIOTEMPORAL_CAPABILITY_REGISTER.json web_sources)"
+   ],
+   "known_lower_bound": null,
+   "known_upper_bound": null,
+   "dependent_calculations": [
+    "HISTORICAL_CAPACITY_REVALIDATION",
+    "FSA28"
+   ],
+   "required_evidence": "Operator disclosures of equipment state and restart work",
+   "candidate_measurement_method": "Follow-up of restart observations",
+   "review_condition": "next EIA STEO release (2026-12-08) or next BAEA-003 pass",
+   "resolution_status": "UNRESOLVED",
+   "dated_notes": [
+    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-D)."
+   ]
+  },
+  {
+   "unknown_id": "U-057",
+   "associated_node": "MT-001..MT-007",
+   "associated_relationship": "production -> specification-compliant output",
+   "variable": "Share of metal output meeting required industrial specifications, by grade",
+   "expected_units": "t",
+   "reason_unknown": "Production series do not report grade compliance",
+   "source_search_history": [
+    "2026-11-30 BAEA-003-D pass (sources in case_studies/petroleum_forecast_2027/registers/SPATIOTEMPORAL_CAPABILITY_REGISTER.json web_sources)"
+   ],
+   "known_lower_bound": null,
+   "known_upper_bound": null,
+   "dependent_calculations": [
+    "FSA32"
+   ],
+   "required_evidence": "Output by grade and qualification",
+   "candidate_measurement_method": "Producer and association grade data",
+   "review_condition": "next EIA STEO release (2026-12-08) or next BAEA-003 pass",
+   "resolution_status": "UNRESOLVED",
+   "dated_notes": [
+    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-D)."
+   ]
+  },
+  {
+   "unknown_id": "U-058",
+   "associated_node": "ST-001..ST-016, MT-001..MT-012",
+   "associated_relationship": "forecast -> capability",
+   "variable": "Treatment in EIA, IEA and OPEC forecasts of manufacturing distribution, shipbuilding and repair, metallurgical capacity, closures, conversions, replacement equipment and reconstruction energy (D \u00a79)",
+   "expected_units": "text",
+   "reason_unknown": "Not found in the EIA documents already retrieved; IEA and OPEC not checked at this level; not assumed absent",
+   "source_search_history": [
+    "2026-11-30 BAEA-003-D pass (sources in case_studies/petroleum_forecast_2027/registers/SPATIOTEMPORAL_CAPABILITY_REGISTER.json web_sources)"
+   ],
+   "known_lower_bound": null,
+   "known_upper_bound": null,
+   "dependent_calculations": [
+    "FSA31"
+   ],
+   "required_evidence": "Agency method statements",
+   "candidate_measurement_method": "Documentation search; direct inquiry",
+   "review_condition": "next EIA STEO release (2026-12-08) or next BAEA-003 pass",
+   "resolution_status": "UNRESOLVED",
+   "dated_notes": [
+    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-D)."
+   ]
+  },
+  {
+   "unknown_id": "U-059",
+   "associated_node": "D \u00a78 restoration types",
+   "associated_relationship": "restoration type -> requirements",
+   "variable": "Energy, material and time requirements for each restoration type (resume, repair, recommission, reverse conversion, replace, construct, re-establish workforce)",
+   "expected_units": "GJ, t, months",
+   "reason_unknown": "No measured case acquired for any category",
+   "source_search_history": [
+    "2026-11-30 BAEA-003-D pass (sources in case_studies/petroleum_forecast_2027/registers/SPATIOTEMPORAL_CAPABILITY_REGISTER.json web_sources)"
+   ],
+   "known_lower_bound": null,
+   "known_upper_bound": null,
+   "dependent_calculations": [
+    "MANUFACTURING_RESTORATION_ACCOUNTING",
+    "FSA30",
+    "FSA31"
+   ],
+   "required_evidence": "Documented restoration projects with inputs and intervals",
+   "candidate_measurement_method": "Case records from operators",
+   "review_condition": "next EIA STEO release (2026-12-08) or next BAEA-003 pass",
+   "resolution_status": "UNRESOLVED",
+   "dated_notes": [
+    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-D)."
+   ]
+  },
+  {
+   "unknown_id": "U-060",
+   "associated_node": "ST-005",
+   "associated_relationship": "monetary output -> physical capability",
+   "variable": "Correspondence between machine-tool production value and physical machine capability",
+   "expected_units": "machines by type and specification",
+   "reason_unknown": "Compilers report value in different currencies and boundaries (VDW EUR 76.1 bn; Gardner USD 86.0 bn); no physical series acquired",
+   "source_search_history": [
+    "2026-11-30 BAEA-003-D pass (sources in case_studies/petroleum_forecast_2027/registers/SPATIOTEMPORAL_CAPABILITY_REGISTER.json web_sources)"
+   ],
+   "known_lower_bound": null,
+   "known_upper_bound": null,
+   "dependent_calculations": [
+    "ST-005",
+    "FSA27"
+   ],
+   "required_evidence": "Unit production by machine type",
+   "candidate_measurement_method": "Association unit statistics",
+   "review_condition": "next EIA STEO release (2026-12-08) or next BAEA-003 pass",
+   "resolution_status": "UNRESOLVED",
+   "dated_notes": [
+    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-D)."
+   ]
   }
  ]
 }

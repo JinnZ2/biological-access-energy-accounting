@@ -29,7 +29,13 @@ Recorded 2026-11-30. Designs are from the BAEA-003 work order (§17). Nothing he
 | FSA23 | Intermediate inventory masking (BAEA-003-C §10) | NOT_EXECUTED | `RECOVERY_SEQUENCE_METHOD.md` | none for the synthetic design |
 | FSA24 | Concurrent recovery compatibility (BAEA-003-C §10) | NOT_EXECUTED | `RECOVERY_SEQUENCE_METHOD.md` | none for the synthetic design |
 | FSA25 | Historical allocation revalidation (BAEA-003-C §10) | NOT_EXECUTED | none | U-043 |
-| FSA26–FSA32 | Unassigned (BAEA-003-D not received) | n.a. | n.a. | n.a. |
+| FSA26 | Geographic aggregation test (BAEA-003-D §11) | NOT_EXECUTED | none | none for the synthetic design |
+| FSA27 | Manufacturing specialization test (BAEA-003-D §11) | NOT_EXECUTED | ST-005, ST-006 | U-052, U-060 |
+| FSA28 | Historical capacity persistence test (BAEA-003-D §11) | NOT_EXECUTED | II- capacity_status | U-056 |
+| FSA29 | Transportation replacement test (BAEA-003-D §11) | NOT_EXECUTED | ST-001 to ST-004 | U-054, U-055 |
+| FSA30 | Recursive manufacturing recovery test (BAEA-003-D §11) | NOT_EXECUTED | G-030 | none for the synthetic design |
+| FSA31 | Concurrent industrial restoration test (BAEA-003-D §11) | NOT_EXECUTED | none | U-059 |
+| FSA32 | Functional substitution test (BAEA-003-D §11) | NOT_EXECUTED | MT- specification fields | U-057 |
 | FSA33 | Contractor availability versus completion (BAEA-003-E §12) | NOT_EXECUTED | SERVICE_COMPLETION_REGISTER joint-condition rule | U-049 |
 | FSA34 | Specialty product substitution (BAEA-003-E §12) | NOT_EXECUTED | SM-001 to SM-019 | U-046 |
 | FSA35 | Maintenance accumulation (BAEA-003-E §12) | NOT_EXECUTED | MA-001 to MA-007 | U-048 |
@@ -45,3 +51,4 @@ Completion of an experiment does not mean the forecast has been validated or inv
 ## Dated notes
 
 - 2026-11-30 (Perplexity Computer, from work orders BAEA-003-A, -B, -C and -E in `outside-input/`): Added FSA11–FSA25 and FSA33–FSA39. The names are verbatim from those work orders, and each row cites its section. All are NOT_EXECUTED. FSA26–FSA32 are unassigned because BAEA-003-D has not been received. The FSA01–FSA10 rows are unchanged.
+- 2026-11-30, later (Perplexity Computer, work order BAEA-003-D, MC-008): BAEA-003-D was received. The row that read "FSA26–FSA32 | Unassigned (BAEA-003-D not received)" is replaced by FSA26–FSA32, with names taken verbatim from D §11. All are NOT_EXECUTED.

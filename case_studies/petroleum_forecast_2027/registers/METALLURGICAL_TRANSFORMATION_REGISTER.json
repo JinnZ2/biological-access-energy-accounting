@@ -1,0 +1,338 @@
+{
+ "case_study": "petroleum_forecast_2027",
+ "register": "METALLURGICAL_TRANSFORMATION_REGISTER",
+ "work_order": "BAEA-003-D",
+ "rules": [
+  "Installed capacity, operational capacity, actual production and specification-compliant output are separate fields (D §4).",
+  "Raw metal availability does not establish availability of a qualified alloy or finished component.",
+  "Forecasts by study groups are recorded as forecasts, not measurements.",
+  "Energy and material inputs are requirement types; no quantities are entered, so nothing is counted twice against E02/E03."
+ ],
+ "web_sources": [
+  {
+   "source_id": "WORLDSTEEL-2026-11-24",
+   "title": "worldsteel, October 2026 crude steel production",
+   "url": "https://worldsteel.org/media/press-releases/2026/october-2026-crude-steel-production/",
+   "retrieval_date": "2026-11-30",
+   "preserved_copy": false
+  },
+  {
+   "source_id": "WORLDSTEEL-HOME-2026-11-30",
+   "title": "worldsteel home page: world stainless association 9M 2026 melt shop production",
+   "url": "https://worldsteel.org/",
+   "retrieval_date": "2026-11-30",
+   "preserved_copy": false
+  },
+  {
+   "source_id": "SMM-IAI-2026-11",
+   "title": "SMM reporting IAI October 2026 primary aluminium production",
+   "url": "https://news.metal.com/newscontent/MR372HAUOTGF7W4KJ7GV7WYWCLFMJX7JB2WWRZQ-global-primary-aluminum-output-down-10-yoy-in-october-2026-up-37-mom",
+   "retrieval_date": "2026-11-30",
+   "preserved_copy": false
+  },
+  {
+   "source_id": "REUTERS-2026-07-09",
+   "title": "Reuters (Andy Home), Aluminium supply shock revives long-idled Western smelters",
+   "url": "https://www.reuters.com/commentary/reuters-open-interest/aluminium-supply-shock-revives-long-idled-western-smelters-2026-07-09",
+   "retrieval_date": "2026-11-30",
+   "preserved_copy": false
+  },
+  {
+   "source_id": "ALULINK-2026-11",
+   "title": "Alulink, Europe 9M 2026 primary aluminium production",
+   "url": "https://www.alulinking.com/news/1145.html",
+   "retrieval_date": "2026-11-30",
+   "preserved_copy": false
+  },
+  {
+   "source_id": "ICSG-2026-09-24",
+   "title": "ICSG monthly press release, preliminary data July 2026",
+   "url": "https://icsg.org/download/2026-09-24-monthly-press-release/?wpdmdl=9360&refresh=6ab682ebbf0d61790345963",
+   "retrieval_date": "2026-11-30",
+   "preserved_copy": false
+  },
+  {
+   "source_id": "ICSG-2026-10-14",
+   "title": "ICSG Copper Market Forecast 2026/2027",
+   "url": "https://icsg.org/download/2026-10-14-press-release-icsg-copper-market-forecast-2026-2027/?wpdmdl=9365&ind=6acf5c9ee4a67&refresh=f7325336&filename=2026-10-14-ICSG-Forecast-Press-Release.pdf",
+   "retrieval_date": "2026-11-30",
+   "preserved_copy": false
+  }
+ ],
+ "stages": [
+  {
+   "stage_id": "MT-001",
+   "transformation_stage": "Primary metal production (aggregate)",
+   "aggregate_geographic_boundary": "Global",
+   "installed_capacity": "see MT-003 to MT-006",
+   "operational_capacity": "see MT-003 to MT-006",
+   "actual_production": "see MT-003 to MT-006",
+   "specification_compliant_output": "UNKNOWN",
+   "energy_inputs": "electricity and thermal energy (requirement types; quantities not entered)",
+   "material_inputs": "ores and concentrates, reductants, refractories",
+   "measurement_interval": "n.a.",
+   "source_references": [],
+   "unknowns": [
+    "U-057"
+   ],
+   "dependency_references": [
+    "MT-003",
+    "MT-005",
+    "MT-006"
+   ],
+   "public_detail_level": "AGGREGATE",
+   "note": ""
+  },
+  {
+   "stage_id": "MT-002",
+   "transformation_stage": "Secondary metal recovery (copper from scrap shown)",
+   "aggregate_geographic_boundary": "Global",
+   "installed_capacity": "UNKNOWN",
+   "operational_capacity": "UNKNOWN",
+   "actual_production": "Secondary refined copper 5,348 kt in 2025; up 4.3% in Jan-Jul 2026",
+   "specification_compliant_output": "UNKNOWN",
+   "energy_inputs": "electricity",
+   "material_inputs": "scrap",
+   "measurement_interval": "2025; Jan-Jul 2026",
+   "source_references": [
+    "ICSG-2026-09-24"
+   ],
+   "unknowns": [
+    "U-057"
+   ],
+   "dependency_references": [
+    "MT-006"
+   ],
+   "public_detail_level": "AGGREGATE",
+   "note": ""
+  },
+  {
+   "stage_id": "MT-003",
+   "transformation_stage": "Steelmaking (crude steel)",
+   "aggregate_geographic_boundary": "70 reporting countries (about 98% of world output)",
+   "installed_capacity": "UNKNOWN",
+   "operational_capacity": "UNKNOWN",
+   "actual_production": "October 2026: 142.4 Mt (down 1.1% y/y); Jan-Oct 2026: 1,509.3 Mt (down 0.8%). Middle East October down 27.7%, Jan-Oct down 11.5%; EU-27 October down 4.0%; Russia, other CIS and Ukraine October down 6.8%",
+   "specification_compliant_output": "UNKNOWN",
+   "energy_inputs": "electricity (EAF), coal and coke or gas (BF-BOF, DRI)",
+   "material_inputs": "iron ore, scrap, alloying elements, refractories",
+   "measurement_interval": "2026-10; Jan-Oct 2026",
+   "source_references": [
+    "WORLDSTEEL-2026-11-24"
+   ],
+   "unknowns": [
+    "U-057"
+   ],
+   "dependency_references": [
+    "II-005"
+   ],
+   "public_detail_level": "AGGREGATE",
+   "note": "Actual production, not capacity; a fall in output does not establish lost capacity."
+  },
+  {
+   "stage_id": "MT-004",
+   "transformation_stage": "Specialty steel (stainless shown)",
+   "aggregate_geographic_boundary": "Global",
+   "installed_capacity": "UNKNOWN",
+   "operational_capacity": "UNKNOWN",
+   "actual_production": "Stainless melt shop production 49.8 Mt in the first nine months of 2026, up 4.2%",
+   "specification_compliant_output": "UNKNOWN (grades not measured)",
+   "energy_inputs": "electricity",
+   "material_inputs": "nickel, chromium, molybdenum, scrap",
+   "measurement_interval": "Jan-Sep 2026",
+   "source_references": [
+    "WORLDSTEEL-HOME-2026-11-30"
+   ],
+   "unknowns": [
+    "U-057"
+   ],
+   "dependency_references": [
+    "MT-003"
+   ],
+   "public_detail_level": "AGGREGATE",
+   "note": "Stainless is one specialty class; other specialty grades not measured."
+  },
+  {
+   "stage_id": "MT-005",
+   "transformation_stage": "Aluminium smelting",
+   "aggregate_geographic_boundary": "Global; Europe; Gulf",
+   "installed_capacity": "UNKNOWN (Europe has lost around half of its primary smelting capacity since 2022)",
+   "operational_capacity": "UNKNOWN",
+   "actual_production": "World primary aluminium October 2026: 6.251 Mt, down about 1.0% y/y (IAI via SMM). Europe including Russia Jan-Sep 2026: 5.56 Mt, up 5.69%",
+   "specification_compliant_output": "UNKNOWN",
+   "energy_inputs": "electricity (dominant), carbon anodes",
+   "material_inputs": "alumina, carbon anodes, cryolite/fluorides",
+   "measurement_interval": "2026-10; Jan-Sep 2026",
+   "source_references": [
+    "SMM-IAI-2026-11",
+    "REUTERS-2026-07-09",
+    "ALULINK-2026-11"
+   ],
+   "unknowns": [
+    "U-056",
+    "U-057"
+   ],
+   "dependency_references": [
+    "II-001",
+    "II-002",
+    "II-003",
+    "II-017",
+    "II-018",
+    "II-019",
+    "G-031"
+   ],
+   "public_detail_level": "AGGREGATE",
+   "note": ""
+  },
+  {
+   "stage_id": "MT-006",
+   "transformation_stage": "Copper refining",
+   "aggregate_geographic_boundary": "Global",
+   "installed_capacity": "Refinery capacity 35,646 kt in 2025",
+   "operational_capacity": "UNKNOWN",
+   "actual_production": "World refined production 28,578 kt in 2025 (ICSG adjusted); refinery utilization 80.4% in 2025",
+   "specification_compliant_output": "UNKNOWN",
+   "energy_inputs": "electricity (electrolytic refining, SX-EW), fuel (smelting)",
+   "material_inputs": "concentrates (constrained in 2026), sulfuric acid (SX-EW), scrap",
+   "measurement_interval": "2025",
+   "source_references": [
+    "ICSG-2026-09-24",
+    "ICSG-2026-10-14"
+   ],
+   "unknowns": [
+    "U-057"
+   ],
+   "dependency_references": [
+    "CI-001",
+    "G-034"
+   ],
+   "public_detail_level": "AGGREGATE",
+   "note": "ICSG forecasts 2026 +0.4% and 2027 +3.4%; these are forecasts and are not entered as measurements. ICSG expects primary electrolytic output to fall in 2026 because concentrate availability is constrained."
+  },
+  {
+   "stage_id": "MT-007",
+   "transformation_stage": "Specialty alloy manufacturing",
+   "aggregate_geographic_boundary": "Global",
+   "installed_capacity": "UNKNOWN",
+   "operational_capacity": "UNKNOWN",
+   "actual_production": "UNKNOWN",
+   "specification_compliant_output": "UNKNOWN",
+   "energy_inputs": "UNKNOWN",
+   "material_inputs": "UNKNOWN",
+   "measurement_interval": "n.a.",
+   "source_references": [],
+   "unknowns": [
+    "U-057",
+    "U-052"
+   ],
+   "dependency_references": [
+    "MT-004"
+   ],
+   "public_detail_level": "AGGREGATE",
+   "note": ""
+  },
+  {
+   "stage_id": "MT-008",
+   "transformation_stage": "Rare earth separation and refining",
+   "aggregate_geographic_boundary": "see RE-",
+   "installed_capacity": "see RE-",
+   "operational_capacity": "see RE-",
+   "actual_production": "see RE-",
+   "specification_compliant_output": "see RE-",
+   "energy_inputs": "see RE-",
+   "material_inputs": "see RE-",
+   "measurement_interval": "n.a.",
+   "source_references": [],
+   "unknowns": [
+    "U-042"
+   ],
+   "dependency_references": [
+    "RE-001",
+    "RE-009"
+   ],
+   "public_detail_level": "AGGREGATE",
+   "note": "Pointer record; stages held in RARE_EARTH_TRANSFORMATION_REGISTER."
+  },
+  {
+   "stage_id": "MT-009",
+   "transformation_stage": "Industrial casting and forging",
+   "aggregate_geographic_boundary": "Global",
+   "installed_capacity": "UNKNOWN",
+   "operational_capacity": "UNKNOWN",
+   "actual_production": "UNKNOWN",
+   "specification_compliant_output": "UNKNOWN",
+   "energy_inputs": "thermal energy",
+   "material_inputs": "metal, refractories, dies",
+   "measurement_interval": "n.a.",
+   "source_references": [],
+   "unknowns": [
+    "U-052"
+   ],
+   "dependency_references": [],
+   "public_detail_level": "AGGREGATE",
+   "note": ""
+  },
+  {
+   "stage_id": "MT-010",
+   "transformation_stage": "Heat treatment",
+   "aggregate_geographic_boundary": "Global",
+   "installed_capacity": "UNKNOWN",
+   "operational_capacity": "UNKNOWN",
+   "actual_production": "UNKNOWN",
+   "specification_compliant_output": "UNKNOWN",
+   "energy_inputs": "thermal energy, process gases",
+   "material_inputs": "quench media, process gases",
+   "measurement_interval": "n.a.",
+   "source_references": [],
+   "unknowns": [
+    "U-052"
+   ],
+   "dependency_references": [],
+   "public_detail_level": "AGGREGATE",
+   "note": ""
+  },
+  {
+   "stage_id": "MT-011",
+   "transformation_stage": "Precision machining",
+   "aggregate_geographic_boundary": "Global",
+   "installed_capacity": "UNKNOWN",
+   "operational_capacity": "UNKNOWN",
+   "actual_production": "UNKNOWN",
+   "specification_compliant_output": "UNKNOWN",
+   "energy_inputs": "electricity",
+   "material_inputs": "cutting tools, coolants, lubricants",
+   "measurement_interval": "n.a.",
+   "source_references": [],
+   "unknowns": [
+    "U-052"
+   ],
+   "dependency_references": [
+    "ST-005",
+    "SM-001"
+   ],
+   "public_detail_level": "AGGREGATE",
+   "note": ""
+  },
+  {
+   "stage_id": "MT-012",
+   "transformation_stage": "Zinc processing",
+   "aggregate_geographic_boundary": "Western Europe",
+   "installed_capacity": "see II-004",
+   "operational_capacity": "see II-004",
+   "actual_production": "UNKNOWN",
+   "specification_compliant_output": "UNKNOWN",
+   "energy_inputs": "electricity",
+   "material_inputs": "concentrates, sulfuric acid by-product",
+   "measurement_interval": "n.a.",
+   "source_references": [],
+   "unknowns": [
+    "U-045"
+   ],
+   "dependency_references": [
+    "II-004"
+   ],
+   "public_detail_level": "AGGREGATE",
+   "note": "Pointer record to the BAEA-003-E interruption record."
+  }
+ ]
+}

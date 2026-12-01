@@ -126,7 +126,7 @@ gids = {e["edge_id"] for e in dep.get("edges", [])}
 cs_text, cs_ids = "", set()
 ID_KEYS = ("assumption_id", "relationship_id", "mechanism_id", "condition_id", "revision_id",
            "measurement_id", "change_id", "revalidation_id",
-           "utilization_id", "polymer_id", "stage_id", "chemical_id", "record_id")
+           "utilization_id", "polymer_id", "stage_id", "chemical_id", "record_id", "capability_id")
 def walk(o, path, f):
     if isinstance(o, dict):
         for k, v in o.items():
@@ -197,6 +197,20 @@ for f in sorted(CS.glob("*/registers/*.json")) if CS.exists() else []:
         for x in d.get("records", []):
             if x.get("standardization_class") not in d["standardization_class_vocabulary"]:
                 errors.append(f"{x['record_id']}: standardization_class not in vocabulary")
+    # BAEA-003-D
+    if "capacity_status_vocabulary" in d:
+        for x in d.get("records", []):
+            if x.get("capacity_status") not in d["capacity_status_vocabulary"]:
+                errors.append(f"{x['record_id']}: capacity_status not in capacity_status_vocabulary")
+    if "correspondences_required" in d:
+        for x in d.get("records", []):
+            if x["operating_status"] not in d["operating_status_vocabulary"]:
+                errors.append(f"{x['capability_id']}: operating_status not in vocabulary")
+            for k in d["correspondences_required"]:
+                if x.get(k) not in d["correspondence_vocabulary"]:
+                    errors.append(f"{x['capability_id']}: {k} missing or not in correspondence_vocabulary")
+            if x.get("functional_availability") == "ESTABLISHED" and any(x.get(k) != "SATISFIED" for k in d["correspondences_required"]):
+                errors.append(f"{x['capability_id']}: functional availability established while a correspondence is not SATISFIED (BAEA-003-D §7)")
     for key in ("changes", "categories", "stages", "records"):
         for x in d.get(key, []):
             if isinstance(x, dict) and "public_detail_level" in x and x["public_detail_level"] != "AGGREGATE":
@@ -206,7 +220,7 @@ for f in sorted(CS.glob("*/registers/*.json")) if CS.exists() else []:
             errors.append(f"{x['measurement_id']}: publication date substituted for measurement interval (BAEA-003-A §2)")
 for ref in set(re.findall(r"\bG-\d{3}\b", cs_text)) - gids:
     errors.append(f"dangling dependency edge reference {ref}")
-for ref in set(re.findall(r"\b(?:FA|CD|IS|RC|FR|TP|CC|AR|PU|SP|RE|CI|II|SM|CP|SC|MA)-\d{3}\b", cs_text)) - cs_ids:
+for ref in set(re.findall(r"\b(?:FA|CD|IS|RC|FR|TP|CC|AR|PU|SP|RE|CI|II|SM|CP|SC|MA|ST|MT)-\d{3}\b", cs_text)) - cs_ids:
     errors.append(f"dangling case-study reference {ref}")
 
 text = "".join((R / f).read_text() for f in sorted(p.name for p in R.glob("*.json")))

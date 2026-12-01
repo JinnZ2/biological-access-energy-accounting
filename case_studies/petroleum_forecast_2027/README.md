@@ -8,7 +8,8 @@ Forecast examined: EIA Short-Term Energy Outlook (STEO), November 2026 vintage, 
 - Phase: initial discovery (§19 phase 1).
 - Forecast validated: no. Forecast invalidated: no. Completion of this phase does not mean either (§20).
 - No probability has been assigned to any outcome (§13).
-- Experiments FSA01–FSA25 and FSA33–FSA39: proposed, not executed (`PREREGISTRATION.md`). FSA26–FSA32 are unassigned; they would come from BAEA-003-D, which has not been received.
+- Experiments FSA01–FSA39: proposed, not executed (`PREREGISTRATION.md`). FSA40–FSA48 (BAEA-003-F) are pending and not yet entered.
+- 2026-11-30 note: this line earlier said FSA26–FSA32 were unassigned because BAEA-003-D had not been received. D has since arrived and been implemented (MC-008).
 - Public detail level: aggregate only (§13). Where detailed dependency work would be kept is open decision O-10 (top-level `PREREGISTRATION.md`).
 
 ## Contents
@@ -27,6 +28,8 @@ Forecast examined: EIA Short-Term Energy Outlook (STEO), November 2026 vintage, 
 | `MATERIAL_RECOVERY_CORRESPONDENCE.md` | BAEA-003-B output |
 | `CHEMICAL_TRANSFORMATION_CORRESPONDENCE.md`, `RECOVERY_SEQUENCE_METHOD.md`, `CHEMICAL_MEASUREMENT_GAP_REPORT.md` | BAEA-003-C outputs |
 | `INDUSTRIAL_CAPABILITY_AND_MAINTENANCE.md` | BAEA-003-E outputs (§13) |
+| `SPATIOTEMPORAL_CAPABILITY_REGISTER.json`, `METALLURGICAL_TRANSFORMATION_REGISTER.json` (in `registers/`) | BAEA-003-D: capability by category and region, with five correspondences; metal stages |
+| `MARITIME_CAPACITY_CORRESPONDENCE.md`, `HISTORICAL_CAPACITY_REVALIDATION.md`, `MANUFACTURING_RESTORATION_ACCOUNTING.md` | BAEA-003-D outputs |
 | `PENDING_WORK_ORDERS.md` | BAEA-003-D (missing) and BAEA-003-F (received 2026-11-30, pending, not started) |
 
 ## Reconciliation with the work order's proposed structure (§18)
@@ -46,6 +49,14 @@ Forecast examined: EIA Short-Term Energy Outlook (STEO), November 2026 vintage, 
 - BAEA-003-E's common fields are used as given, with `record_id`. Register-specific fields (causes, capacity, joint conditions) are added alongside.
 - Condition-change and interruption registers use aggregate regional descriptions. They do not hold facility-level detail (BAEA-003-A §5, BAEA-003-E §7).
 - Web sources for these passes are listed in each register's `web_sources` with retrieval date. They are not preserved under `evidence/original/`, which holds only the EIA files.
+
+### BAEA-003-D (added 2026-11-30)
+
+- D arrived after E and was implemented after it. FSA26–FSA32 now fill the gap E left.
+- The proposed `INDUSTRIAL_CAPACITY_STATUS_REGISTER.json` is not created. D's capacity-status vocabulary is added as a new field, `capacity_status`, to the existing interruption register, with a dated revision note, and II-017 to II-019 are added. The E field `operating_status` is unchanged, because the two fields answer different questions (`HISTORICAL_CAPACITY_REVALIDATION.md`).
+- The proposed capability fields include geographic, temporal and functional correspondence only. Resource and transformation correspondence from D §7 are added, so all five are held separately.
+- The capability ID prefix is ST-, because SC- was already used for service completion.
+- Specialized polymer and rare earth categories are pointer records (ST-012, MT-008), not copies.
 
 ## How to reproduce
 

@@ -60,3 +60,8 @@ A change to this file after acceptance needs a dated entry in `revisions/METHOD_
   - A service is not FUNCTIONAL_OPERATION_VERIFIED unless every joint condition is SATISFIED; the validator enforces this (BAEA-003-E §5).
   - Contracts, purchase orders and continued production are not evidence of completed maintenance.
   BAEA-003-D has not been received and none of its requirements are applied.
+- 2026-11-30 (Perplexity Computer, work order BAEA-003-D, MC-008): Added fixed rules:
+  - Functional availability requires all five correspondences (resource, transformation, geographic, temporal, functional) to be SATISFIED; the validator enforces this.
+  - Order books and expenditure are not completed capacity.
+  - An announced closure does not establish DECOMMISSIONED or DISMANTLED, and no report of interruption does not establish OPERATIONAL.
+  The earlier note that BAEA-003-D was not received describes the state at that time.

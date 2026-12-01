@@ -331,6 +331,66 @@
    "quantity_status": "NOT_MEASURED",
    "case_study": "BAEA-003-E",
    "edge_status": "CANDIDATE (BAEA-003-E §7: reciprocal maintenance dependency to be measured, not a quantitative model)"
+  },
+  {
+   "edge_id": "G-030",
+   "from": "C:machine tool and precision equipment manufacturing",
+   "to": "C:manufacture of components and industrial equipment (D §6 recursion)",
+   "relation_type": "physical",
+   "candidate_sources": "VDW 2025",
+   "measurement_obligation": "machine tools per unit of equipment output; synthetic fixtures only (FSA30)",
+   "quantity": null,
+   "quantity_status": "NOT_MEASURED",
+   "case_study": "BAEA-003-D",
+   "edge_status": "CANDIDATE (BAEA-003-D: dependency to be measured, not a quantitative model)"
+  },
+  {
+   "edge_id": "G-031",
+   "from": "C:electricity supply under contract",
+   "to": "C:primary aluminium smelting and restart",
+   "relation_type": "physical",
+   "candidate_sources": "Reuters 2026-07-09",
+   "measurement_obligation": "electricity per tonne; restart conditional on power contracts (II-018)",
+   "quantity": null,
+   "quantity_status": "NOT_MEASURED",
+   "case_study": "BAEA-003-D",
+   "edge_status": "CANDIDATE (BAEA-003-D: dependency to be measured, not a quantitative model)"
+  },
+  {
+   "edge_id": "G-032",
+   "from": "C:steel, alloys, coatings, polymers, electronics, propulsion systems",
+   "to": "C:shipbuilding and ship repair",
+   "relation_type": "physical",
+   "candidate_sources": "UNCTAD RMT 2025",
+   "measurement_obligation": "material per CGT by segment",
+   "quantity": null,
+   "quantity_status": "NOT_MEASURED",
+   "case_study": "BAEA-003-D",
+   "edge_status": "CANDIDATE (BAEA-003-D: dependency to be measured, not a quantitative model)"
+  },
+  {
+   "edge_id": "G-033",
+   "from": "C:ship repair and construction capacity",
+   "to": "C:operational tanker fleet -> petroleum transport",
+   "relation_type": "physical",
+   "candidate_sources": "EnterpriseAM 2026-11-25; SWP 2026",
+   "measurement_obligation": "dock-days per damaged vessel; fleet returned to service",
+   "quantity": null,
+   "quantity_status": "NOT_MEASURED",
+   "case_study": "BAEA-003-D",
+   "edge_status": "CANDIDATE (BAEA-003-D: dependency to be measured, not a quantitative model)"
+  },
+  {
+   "edge_id": "G-034",
+   "from": "C:copper concentrate and scrap",
+   "to": "C:refined copper -> industrial electrical systems",
+   "relation_type": "physical",
+   "candidate_sources": "ICSG 2026-10-14",
+   "measurement_obligation": "concentrate per tonne refined; links ST-015",
+   "quantity": null,
+   "quantity_status": "NOT_MEASURED",
+   "case_study": "BAEA-003-D",
+   "edge_status": "CANDIDATE (BAEA-003-D: dependency to be measured, not a quantitative model)"
   }
  ],
  "edges_note_2026-11-30": "G-014 to G-020 added for BAEA-003 at aggregate level; no quantities."

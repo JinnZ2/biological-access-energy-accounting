@@ -126,6 +126,22 @@
     "tests/test_case_study_validator.py",
     "outside-input/2026-11-30-gpt-work-order-BAEA-003-E/"
    ]
+  },
+  {
+   "change_id": "MC-008",
+   "date": "2026-11-30",
+   "source": "outside-input/2026-11-30-gpt-work-order-BAEA-003-D/",
+   "accepted_by": "forwarded by the project originator as work order BAEA-003-D",
+   "implemented_by": "Perplexity Computer",
+   "summary": "BAEA-003-D received after BAEA-003-E had been implemented. Adds SPATIOTEMPORAL_CAPABILITY_REGISTER (ST-001..016) with five separate correspondences and a rule that functional availability needs all five SATISFIED, and METALLURGICAL_TRANSFORMATION_REGISTER (MT-001..012). Adds capacity_status (D \u00a75 vocabulary) to the BAEA-003-E interruption register with a dated revision note, plus II-017..II-019, instead of a separate INDUSTRIAL_CAPACITY_STATUS_REGISTER. Adds U-052..U-060, G-030..G-034 and FSA26..FSA32 as NOT_EXECUTED.",
+   "files_changed": [
+    "case_studies/petroleum_forecast_2027/",
+    "registers/UNKNOWN_REGISTER.json",
+    "registers/ENERGY_DEPENDENCY_REGISTER.json",
+    "scripts/validate_registers.py",
+    "tests/test_case_study_validator.py",
+    "outside-input/2026-11-30-gpt-work-order-BAEA-003-D/"
+   ]
   }
  ]
 }

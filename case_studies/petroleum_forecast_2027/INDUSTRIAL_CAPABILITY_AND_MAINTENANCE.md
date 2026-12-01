@@ -64,3 +64,7 @@ Maintenance work falls under E03 (physical transformation) in `registers/ENERGY_
 ## Not established
 
 That industrial recovery is feasible or infeasible in 2027, or any probability of cascade. The registers record obligations and documented events.
+
+## 2026-11-30 note
+
+BAEA-003-D has since been received and implemented (MC-008). The interruption register now has 19 records, 15 of them with a documented interruption, and a separate `capacity_status` field. The counts above describe the register as it stood at the BAEA-003-E pass.
