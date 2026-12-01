@@ -2,14 +2,13 @@
 import json, pathlib, shutil, subprocess, sys, tempfile, unittest
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
+from harness import build  # noqa: E402
 
 class ValidatorNegative(unittest.TestCase):
     def test_zero_bound_fails(self):
         with tempfile.TemporaryDirectory() as d:
             d = pathlib.Path(d)
-            shutil.copytree(ROOT / "registers", d / "registers")
-            (d / "scripts").mkdir()
-            shutil.copy(ROOT / "scripts/validate_registers.py", d / "scripts")
+            build(d)  # BAEA-003-R1: also copies contracts/ and case-study registers
             p = d / "registers/UNKNOWN_REGISTER.json"
             u = json.loads(p.read_text()); u["unknowns"][0]["known_lower_bound"] = 0
             p.write_text(json.dumps(u))
@@ -20,9 +19,7 @@ class ValidatorNegative(unittest.TestCase):
     def _run_with(self, name, mutate):
         with tempfile.TemporaryDirectory() as d:
             d = pathlib.Path(d)
-            shutil.copytree(ROOT / "registers", d / "registers")
-            (d / "scripts").mkdir()
-            shutil.copy(ROOT / "scripts/validate_registers.py", d / "scripts")
+            build(d)  # BAEA-003-R1: also copies contracts/ and case-study registers
             p = d / "registers" / name
             o = json.loads(p.read_text()); mutate(o); p.write_text(json.dumps(o))
             return subprocess.run([sys.executable, str(d / "scripts/validate_registers.py")], capture_output=True, text=True)

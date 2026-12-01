@@ -28,7 +28,8 @@
  "rules": [
   "completion_status FUNCTIONAL_OPERATION_VERIFIED requires every joint condition to be SATISFIED within compatible intervals; the validator enforces this.",
   "A contract, purchase order or expenditure is not a completion stage.",
-  "This is a logical representation, not a quantitative maintenance model."
+  "This is a logical representation, not a quantitative maintenance model.",
+  "BAEA-003-R1 R06: each joint condition carries status, interval {start, end}, geographic_boundary, functional_boundary and evidence. SATISFIED needs all four. joint_compatibility JOINTLY_COMPATIBLE needs all seven SATISFIED with overlapping intervals and boundaries equal to the record's aggregate_geographic_boundary and functional_requirement. FUNCTIONAL_OPERATION_VERIFIED needs JOINTLY_COMPATIBLE and verification_outcome VERIFIED_WITHIN_SCOPE. The seven required conditions come from contracts/BAEA-003_VALIDATION_CONTRACT_v1.json, not from this file."
  ],
  "records": [
   {
@@ -63,15 +64,67 @@
    ],
    "public_detail_level": "AGGREGATE",
    "joint_conditions": {
-    "qualified_personnel": "UNKNOWN",
-    "compatible_replacement_components": "UNKNOWN",
-    "required_maintenance_consumables": "UNKNOWN",
-    "appropriate_tools_and_equipment": "UNKNOWN",
-    "required_operating_access": "UNKNOWN",
-    "sufficient_energy_and_time": "UNKNOWN",
-    "successful_verification": "UNKNOWN"
+    "qualified_personnel": {
+     "status": "UNKNOWN",
+     "interval": null,
+     "geographic_boundary": null,
+     "functional_boundary": null,
+     "evidence": []
+    },
+    "compatible_replacement_components": {
+     "status": "UNKNOWN",
+     "interval": null,
+     "geographic_boundary": null,
+     "functional_boundary": null,
+     "evidence": []
+    },
+    "required_maintenance_consumables": {
+     "status": "UNKNOWN",
+     "interval": null,
+     "geographic_boundary": null,
+     "functional_boundary": null,
+     "evidence": []
+    },
+    "appropriate_tools_and_equipment": {
+     "status": "UNKNOWN",
+     "interval": null,
+     "geographic_boundary": null,
+     "functional_boundary": null,
+     "evidence": []
+    },
+    "required_operating_access": {
+     "status": "UNKNOWN",
+     "interval": null,
+     "geographic_boundary": null,
+     "functional_boundary": null,
+     "evidence": []
+    },
+    "sufficient_energy_and_time": {
+     "status": "UNKNOWN",
+     "interval": null,
+     "geographic_boundary": null,
+     "functional_boundary": null,
+     "evidence": []
+    },
+    "successful_verification": {
+     "status": "UNKNOWN",
+     "interval": null,
+     "geographic_boundary": null,
+     "functional_boundary": null,
+     "evidence": []
+    }
    },
-   "note": "Two US refiners moved fourth-quarter 2026 turnarounds to 2027. High utilization (US peak 98% end-August) is continued production, not evidence of equipment integrity (BAEA-003-E §6)"
+   "note": "Two US refiners moved fourth-quarter 2026 turnarounds to 2027. High utilization (US peak 98% end-August) is continued production, not evidence of equipment integrity (BAEA-003-E §6)",
+   "joint_compatibility": "UNKNOWN",
+   "verification_outcome": "NOT_VERIFIED"
+  }
+ ],
+ "revision_notes": [
+  {
+   "date": "2026-11-30",
+   "work_order": "BAEA-003-R1",
+   "author": "Perplexity Computer",
+   "note": "joint_conditions changed from status strings to objects; every existing status was UNKNOWN and is kept as status UNKNOWN with null interval and boundaries. Added joint_compatibility UNKNOWN and verification_outcome NOT_VERIFIED. The first rule's phrase 'the validator enforces this' was true only for labels at 8dfed60; interval compatibility is enforced from R1 on."
   }
  ]
 }

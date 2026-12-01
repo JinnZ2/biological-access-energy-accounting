@@ -5,6 +5,8 @@
 | BAEA-003-D | 2026-11-30 (after E and F) | `outside-input/2026-11-30-gpt-work-order-BAEA-003-D/` | IMPLEMENTED (registers and documents; experiments NOT_EXECUTED), MC-008 | none (this row previously read MISSING) |
 | BAEA-003-F | 2026-11-30: short version (screenshot), then full text | `outside-input/2026-11-30-gpt-work-order-BAEA-003-F/` | PENDING, not started | §1: preceding work orders (now BAEA-003 to -E, including D) must reach "their documented completion or review boundaries" (verbatim); the originator decides when that is met |
 
+2026-11-30 note (BAEA-003-R1 §6): BAEA-003-F stays PENDING until the corrected A to E baseline (PR #3 after the R1 corrective commit) is independently reviewed and merged. The table row above is kept as written. The reconciliation notes below are kept unchanged. The separate fallback, reconstructive capability and regenerative mentorship research project is not part of this PR.
+
 ## BAEA-003-F: Regional Reconstruction, Assumed Externalities and Coupled Service Continuity
 
 Scope, summarized and not implemented:

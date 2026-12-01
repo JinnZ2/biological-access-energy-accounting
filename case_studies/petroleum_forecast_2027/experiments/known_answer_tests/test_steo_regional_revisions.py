@@ -4,7 +4,7 @@ Expected values were read from the preserved base workbooks (sheet 3dtab) on 202
 pinned here so a change to the extraction or the files is caught. Passing shows the trace is
 reproducible. It does not show which value is closer to physical production.
 """
-import json, pathlib, subprocess, sys, unittest
+import json, pathlib, unittest
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 OUT = ROOT / "evidence/derived/steo_regional_series.json"
@@ -12,7 +12,8 @@ OUT = ROOT / "evidence/derived/steo_regional_series.json"
 class RevisionTrace(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        subprocess.run([sys.executable, str(ROOT / "scripts/extract_regional_series.py")], check=True, capture_output=True)
+        # BAEA-003-R1 R09: reads the committed derived file (standard library only). The extraction job
+        # in CI regenerates that file with pinned openpyxl and fails if it differs.
         cls.v = json.loads(OUT.read_text())["vintages"]
 
     def m(self, vint, code, month):

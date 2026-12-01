@@ -107,3 +107,10 @@ Recorded by Perplexity Computer.
 - SEMI equipment billings are by region of purchase. Producing-region shares for equipment and components were not found.
 - Aluminium restarts are the clearest evidence for D §5. They are happening, but slowly and on named conditions (power contracts, carbon-cost compensation).
 
+## 2026-11-30: corrective work order BAEA-003-R1 (Perplexity Computer)
+
+- R01 to R09 were checked against 8dfed60 before any change (`outside-input/2026-11-30-gpt-corrective-work-order-BAEA-003-R1/REVIEW.md`). All nine held. R05 and R06 described gaps that had not yet let anything false through: no record claimed ESTABLISHED or verified completion.
+- The duplicate-identifier finding was real: seven web sources were declared two or three times.
+- Duplicate rows in the STEO workbooks are real too (four series). They carry identical values, so first-row selection had given the right numbers.
+- The regional extraction docstring was wrong about how the workbooks mark the history/forecast break. Corrected by a dated note in the docstring.
+- The F provenance had checked GPT's claims about the originator against the short version, which is also ChatGPT text. That does not confirm anything the originator said. Dated note added.

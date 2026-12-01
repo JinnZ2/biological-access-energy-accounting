@@ -39,7 +39,13 @@
   "not_acquired": 2,
   "capacity_stated": "aluminium about 0.31 Mt/yr (derived) plus a 30-40% utilization cut at a second smelter; zinc 0.315 Mt/yr; European chemicals 37 Mt/yr announced (mostly pre-war); European ethylene 3.3 Mt/yr closed",
   "note": "The capacities are on different bases (nameplate, share, announced) and are not summed.",
-  "revision_note": "2026-11-30 (BAEA-003-D): II-017 to II-019 added; all three document an interruption (II-017 closed early 2024, before the 2026 war). Earlier counts were 16 records and 12 documented."
+  "revision_note": "2026-11-30 (BAEA-003-D): II-017 to II-019 added; all three document an interruption (II-017 closed early 2024, before the 2026 war). Earlier counts were 16 records and 12 documented.",
+  "quantity_status": {
+   "records": "DERIVED",
+   "with_documented_interruption": "DERIVED",
+   "no_interruption_documented": "DERIVED",
+   "not_acquired": "DERIVED"
+  }
  },
  "web_sources": [
   {
@@ -47,133 +53,187 @@
    "title": "Reuters, Bahrain's Alba shuts 19% of aluminium capacity as Hormuz disruption continues (2026-03-15)",
    "url": "https://www.reuters.com/world/middle-east/bahrains-alba-shuts-19-aluminium-capacity-hormuz-disruption-continues-2026-03-15/",
    "retrieval_date": "2026-11-30",
-   "preserved_copy": false
+   "preserved_copy": false,
+   "preservation": "UNPRESERVED_WEB",
+   "reporting_level": "SECONDARY_REPORTING",
+   "content_class": "NEWS_REPORTING",
+   "independent_verification": "NOT_INDEPENDENTLY_VERIFIED"
   },
   {
    "source_id": "REUTERS-2026-03-30",
    "title": "Reuters, Iran's strikes on major Gulf producers intensify aluminium supply fears (2026-03-30)",
    "url": "https://www.reuters.com/world/middle-east/irans-strikes-major-gulf-producers-intensify-aluminium-supply-fears-2026-03-30",
    "retrieval_date": "2026-11-30",
-   "preserved_copy": false
+   "preserved_copy": false,
+   "preservation": "UNPRESERVED_WEB",
+   "reporting_level": "SECONDARY_REPORTING",
+   "content_class": "NEWS_REPORTING",
+   "independent_verification": "NOT_INDEPENDENTLY_VERIFIED"
   },
   {
    "source_id": "MW-2026-11-26",
    "title": "Mining Weekly, Norsk Hydro expects full return of Qatalum aluminium output early next year (2026-11-26)",
    "url": "https://www.miningweekly.com/article/norsk-hydro-expects-full-return-of-qatalum-aluminium-output-early-next-year-2026-11-26",
    "retrieval_date": "2026-11-30",
-   "preserved_copy": false
+   "preserved_copy": false,
+   "preservation": "UNPRESERVED_WEB",
+   "reporting_level": "SECONDARY_REPORTING",
+   "content_class": "INDUSTRY_PRESS_REPORTING",
+   "independent_verification": "NOT_INDEPENDENTLY_VERIFIED"
   },
   {
    "source_id": "NYRSTAR-2026-11-26",
    "title": "Nyrstar press release, Nyrstar Budel to stop zinc production (2026-11-26)",
    "url": "https://www.nyrstar.com/resource-center/press-releases/nyrstar-budel-to-stop-zinc-production",
    "retrieval_date": "2026-11-30",
-   "preserved_copy": false
+   "preserved_copy": false,
+   "preservation": "UNPRESERVED_WEB",
+   "reporting_level": "PRIMARY",
+   "content_class": "OPERATOR_STATEMENT",
+   "independent_verification": "NOT_INDEPENDENTLY_VERIFIED"
   },
   {
    "source_id": "REUTERS-2026-11-26",
    "title": "Reuters, Nyrstar to halt zinc production at Dutch plant from November 30 (2026-11-26)",
    "url": "https://www.reuters.com/markets/commodities/nyrstar-halt-zinc-production-dutch-plant-november-30-2026-11-26/",
    "retrieval_date": "2026-11-30",
-   "preserved_copy": false
+   "preserved_copy": false,
+   "preservation": "UNPRESERVED_WEB",
+   "reporting_level": "SECONDARY_REPORTING",
+   "content_class": "NEWS_REPORTING",
+   "independent_verification": "NOT_INDEPENDENTLY_VERIFIED"
   },
   {
    "source_id": "SPGLOBAL-2026-11-12",
    "title": "S&P Global, Italy's steelmakers halt output as power prices reach 2026 high (2026-11-12)",
    "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/111226-italys-steelmakers-halt-output-as-power-prices-reach-2026-high",
    "retrieval_date": "2026-11-30",
-   "preserved_copy": false
+   "preserved_copy": false,
+   "preservation": "UNPRESERVED_WEB",
+   "reporting_level": "SECONDARY_REPORTING",
+   "content_class": "INDUSTRY_PRESS_REPORTING",
+   "independent_verification": "NOT_INDEPENDENTLY_VERIFIED"
   },
   {
    "source_id": "MEPS-2026-11-19",
    "title": "MEPS International, Soaring energy costs stall EU steel production and support prices (2026-11-19)",
    "url": "https://mepsinternational.com/gb/en/news/soaring-energy-costs-stall-production-and-support-prices",
    "retrieval_date": "2026-11-30",
-   "preserved_copy": false
+   "preserved_copy": false,
+   "preservation": "UNPRESERVED_WEB",
+   "reporting_level": "SECONDARY_REPORTING",
+   "content_class": "INDUSTRY_PRESS_REPORTING",
+   "independent_verification": "NOT_INDEPENDENTLY_VERIFIED"
   },
   {
    "source_id": "CEFIC-2026-01-28",
    "title": "Cefic, European Chemical Closures & Investments Radar 2022-2025 (2026-01-28)",
    "url": "https://cefic.org/resources/european-chemical-closures-investments-radar-2022-2025",
    "retrieval_date": "2026-11-30",
-   "preserved_copy": false
+   "preserved_copy": false,
+   "preservation": "UNPRESERVED_WEB",
+   "reporting_level": "PRIMARY",
+   "content_class": "PUBLISHED_STATISTIC",
+   "independent_verification": "NOT_INDEPENDENTLY_VERIFIED"
   },
   {
    "source_id": "EC-QR-2026-06",
    "title": "European Commission, chemical industry quarterly report June 2026 (Roland Berger radar May 2026 update; Duslo case study)",
    "url": "https://webgate.ec.europa.eu/circabc-ewpp/d/d/workspace/SpacesStore/471c025b-a039-4211-a9b5-7100e08fbba3/download",
    "retrieval_date": "2026-11-30",
-   "preserved_copy": false
+   "preserved_copy": false,
+   "preservation": "UNPRESERVED_WEB",
+   "reporting_level": "PRIMARY",
+   "content_class": "PUBLISHED_STATISTIC",
+   "independent_verification": "NOT_INDEPENDENTLY_VERIFIED"
   },
   {
    "source_id": "DJ-OPIS-2026-10-21",
    "title": "Dow Jones / OPIS, European energy crisis forces acetyls plant closures (2026-10-21)",
    "url": "https://www.dowjones.com/business-intelligence/blog/european-energy-crisis-forces-acetyls-plant-closures-tightening-global-chemical-markets/",
    "retrieval_date": "2026-11-30",
-   "preserved_copy": false
+   "preserved_copy": false,
+   "preservation": "UNPRESERVED_WEB",
+   "reporting_level": "SECONDARY_REPORTING",
+   "content_class": "INDUSTRY_PRESS_REPORTING",
+   "independent_verification": "NOT_INDEPENDENTLY_VERIFIED"
   },
   {
    "source_id": "PLATTS-CHEM-H1-2026",
    "title": "S&P Global Platts, Chemical Trends H1 2026",
    "url": "https://spglobal.scene7.com/is/content/spglobalcom/DR_H126_Chem_Trendspdf",
    "retrieval_date": "2026-11-30",
-   "preserved_copy": false
+   "preserved_copy": false,
+   "preservation": "UNPRESERVED_WEB",
+   "reporting_level": "PRIMARY",
+   "content_class": "ANALYSIS_OR_COMMENTARY",
+   "independent_verification": "NOT_INDEPENDENTLY_VERIFIED"
   },
   {
    "source_id": "AP-2026-03-21",
    "title": "AP, Iran war halts Qatar helium output (updated 2026-03-21)",
    "url": "https://apnews.com/article/fe934332f7c83bb722ca87db22cd57d0",
    "retrieval_date": "2026-11-30",
-   "preserved_copy": false
+   "preserved_copy": false,
+   "preservation": "UNPRESERVED_WEB",
+   "reporting_level": "SECONDARY_REPORTING",
+   "content_class": "NEWS_REPORTING",
+   "independent_verification": "NOT_INDEPENDENTLY_VERIFIED"
   },
   {
    "source_id": "DJ-2026-06-25",
    "title": "Dow Jones via Morningstar, Why the Middle East helium supply shock didn't hit chip makers (2026-06-25)",
    "url": "http://morningstar.com/news/dow-jones/202606253275/why-the-middle-east-helium-supply-shock-didnt-hit-chip-makers",
    "retrieval_date": "2026-11-30",
-   "preserved_copy": false
+   "preserved_copy": false,
+   "preservation": "UNPRESERVED_WEB",
+   "reporting_level": "SECONDARY_REPORTING",
+   "content_class": "NEWS_REPORTING",
+   "independent_verification": "NOT_INDEPENDENTLY_VERIFIED"
   },
   {
    "source_id": "ILMA-2026-05-11",
    "title": "ILMA, Customer information: base oil supply crisis (last updated 2026-05-11)",
    "url": "https://ilma.org/wp-content/uploads/2026/05/ILMA-Customer-Info-Base-Oil-Supply-Crisis.pdf",
    "retrieval_date": "2026-11-30",
-   "preserved_copy": false
+   "preserved_copy": false,
+   "preservation": "UNPRESERVED_WEB",
+   "reporting_level": "PRIMARY",
+   "content_class": "TRADE_ASSOCIATION_STATEMENT",
+   "independent_verification": "NOT_INDEPENDENTLY_VERIFIED"
   },
   {
    "source_id": "STLE-2026-08",
    "title": "STLE Tribology & Lubrication Technology, Lubricant supply (August 2026)",
    "url": "https://www.stle.org/files/TLTArchives/2026/08_August/Lubricant_Supply.aspx",
    "retrieval_date": "2026-11-30",
-   "preserved_copy": false
+   "preserved_copy": false,
+   "preservation": "UNPRESERVED_WEB",
+   "reporting_level": "SECONDARY_REPORTING",
+   "content_class": "INDUSTRY_PRESS_REPORTING",
+   "independent_verification": "NOT_INDEPENDENTLY_VERIFIED"
   },
   {
    "source_id": "ARGUS-2026-11-16",
    "title": "Argus, US refiners keep rates high, defer some work (2026-11-16)",
    "url": "https://www.argusmedia.com/es/news-and-insights/latest-market-news/2904988-us-refiners-keep-rates-high-defer-some-work",
    "retrieval_date": "2026-11-30",
-   "preserved_copy": false
+   "preserved_copy": false,
+   "preservation": "UNPRESERVED_WEB",
+   "reporting_level": "SECONDARY_REPORTING",
+   "content_class": "INDUSTRY_PRESS_REPORTING",
+   "independent_verification": "NOT_INDEPENDENTLY_VERIFIED"
   },
   {
    "source_id": "EAM-2026-11-25",
    "title": "EnterpriseAM, Idle hands: tanker damage and Gulf repair docks (2026-11-25)",
    "url": "https://enterpriseam.com/infrastructure/issues/idle-hands/",
    "retrieval_date": "2026-11-30",
-   "preserved_copy": false
-  },
-  {
-   "source_id": "REUTERS-2026-07-09",
-   "title": "Reuters (Andy Home), Aluminium supply shock revives long-idled Western smelters",
-   "url": "https://www.reuters.com/commentary/reuters-open-interest/aluminium-supply-shock-revives-long-idled-western-smelters-2026-07-09",
-   "retrieval_date": "2026-11-30",
-   "preserved_copy": false
-  },
-  {
-   "source_id": "ALULINK-2026-11",
-   "title": "Alulink, Europe 9M 2026 primary aluminium production",
-   "url": "https://www.alulinking.com/news/1145.html",
-   "retrieval_date": "2026-11-30",
-   "preserved_copy": false
+   "preserved_copy": false,
+   "preservation": "UNPRESERVED_WEB",
+   "reporting_level": "SECONDARY_REPORTING",
+   "content_class": "NEWS_REPORTING",
+   "independent_verification": "NOT_INDEPENDENTLY_VERIFIED"
   }
  ],
  "records": [
@@ -917,6 +977,34 @@
   "UNKNOWN"
  ],
  "revision_notes": [
-  "2026-11-30 (Perplexity Computer, BAEA-003-D §5, MC-008): added capacity_status (D vocabulary) and capacity_status_basis to every record, and records II-017 to II-019. operating_status (E vocabulary, describing the interruption event) is unchanged. The two vocabularies answer different questions and do not map one to one: an announced permanent closure does not establish DECOMMISSIONED or DISMANTLED, and NO_INTERRUPTION_DOCUMENTED does not establish OPERATIONAL. BAEA-003-D's proposed INDUSTRIAL_CAPACITY_STATUS_REGISTER.json is not created as a separate file, to avoid duplicate records."
+  "2026-11-30 (Perplexity Computer, BAEA-003-D §5, MC-008): added capacity_status (D vocabulary) and capacity_status_basis to every record, and records II-017 to II-019. operating_status (E vocabulary, describing the interruption event) is unchanged. The two vocabularies answer different questions and do not map one to one: an announced permanent closure does not establish DECOMMISSIONED or DISMANTLED, and NO_INTERRUPTION_DOCUMENTED does not establish OPERATIONAL. BAEA-003-D's proposed INDUSTRIAL_CAPACITY_STATUS_REGISTER.json is not created as a separate file, to avoid duplicate records.",
+  {
+   "date": "2026-11-30",
+   "work_order": "BAEA-003-R1",
+   "author": "Perplexity Computer",
+   "note": "Removed repeated declarations of REUTERS-2026-07-09, ALULINK-2026-11; they were byte-identical to the declarations in METALLURGICAL_TRANSFORMATION_REGISTER.json (all added in 8dfed60). Records still cite the same ids; web_source_pointers records where each is declared."
+  },
+  {
+   "date": "2026-11-30",
+   "work_order": "BAEA-003-R1",
+   "author": "Perplexity Computer",
+   "note": "Summary counts marked DERIVED (counted from records). The validator now recomputes records, no_interruption_documented (operating_status NO_INTERRUPTION_DOCUMENTED), not_acquired (evidence_basis NONE_ACQUIRED) and with_documented_interruption (the remainder) and fails on a mismatch."
+  },
+  {
+   "date": "2026-11-30",
+   "work_order": "BAEA-003-R1",
+   "author": "Perplexity Computer",
+   "note": "Added preservation, reporting_level, content_class and independent_verification to every web source (R11). Classes are Perplexity's reading of each title, publisher and URL; retrieval_date is the date read, not an observation date."
+  }
+ ],
+ "web_source_pointers": [
+  {
+   "source_ref": "REUTERS-2026-07-09",
+   "declared_in": "METALLURGICAL_TRANSFORMATION_REGISTER.json"
+  },
+  {
+   "source_ref": "ALULINK-2026-11",
+   "declared_in": "METALLURGICAL_TRANSFORMATION_REGISTER.json"
+  }
  ]
 }

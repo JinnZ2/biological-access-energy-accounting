@@ -30,7 +30,11 @@
    "url": "https://www.iea.org/reports/oil-market-report-november-2026?language=en",
    "retrieval_date": "2026-11-30",
    "preserved_copy": false,
-   "note": "Read via web fetch; not preserved under evidence/original. News and analyst reports are secondary; an authority confirmation is recorded only where the text says so."
+   "note": "Read via web fetch; not preserved under evidence/original. News and analyst reports are secondary; an authority confirmation is recorded only where the text says so.",
+   "preservation": "UNPRESERVED_WEB",
+   "reporting_level": "PRIMARY",
+   "content_class": "PUBLISHED_ESTIMATES_AND_FORECASTS",
+   "independent_verification": "NOT_INDEPENDENTLY_VERIFIED"
   },
   {
    "source_id": "OPEC-MOMR-2026-11",
@@ -38,7 +42,11 @@
    "url": "https://www.ief.org/news/comparative-analysis-of-monthly-reports-on-the-oil-market-81",
    "retrieval_date": "2026-11-30",
    "preserved_copy": false,
-   "note": "Read via web fetch; not preserved under evidence/original. News and analyst reports are secondary; an authority confirmation is recorded only where the text says so."
+   "note": "Read via web fetch; not preserved under evidence/original. News and analyst reports are secondary; an authority confirmation is recorded only where the text says so.",
+   "preservation": "UNPRESERVED_WEB",
+   "reporting_level": "SECONDARY_REPORTING",
+   "content_class": "PUBLISHED_ESTIMATES_AND_FORECASTS",
+   "independent_verification": "NOT_INDEPENDENTLY_VERIFIED"
   },
   {
    "source_id": "OPEC-MOMR-2026-11-COPY",
@@ -46,7 +54,11 @@
    "url": "https://static.poder360.com.br/uploads/2026/11/OPEC_MOMR_November_2026.pdf",
    "retrieval_date": "2026-11-30",
    "preserved_copy": false,
-   "note": "Read via web fetch; not preserved under evidence/original. News and analyst reports are secondary; an authority confirmation is recorded only where the text says so."
+   "note": "Read via web fetch; not preserved under evidence/original. News and analyst reports are secondary; an authority confirmation is recorded only where the text says so.",
+   "preservation": "UNPRESERVED_WEB",
+   "reporting_level": "THIRD_PARTY_COPY_OF_PRIMARY",
+   "content_class": "PUBLISHED_ESTIMATES_AND_FORECASTS",
+   "independent_verification": "NOT_INDEPENDENTLY_VERIFIED"
   },
   {
    "source_id": "EIA-STEO-PAGE",
@@ -54,7 +66,11 @@
    "url": "https://www.eia.gov/outlooks/steo/",
    "retrieval_date": "2026-11-30",
    "preserved_copy": false,
-   "note": "Read via web fetch; not preserved under evidence/original. News and analyst reports are secondary; an authority confirmation is recorded only where the text says so."
+   "note": "Read via web fetch; not preserved under evidence/original. News and analyst reports are secondary; an authority confirmation is recorded only where the text says so.",
+   "preservation": "UNPRESERVED_WEB",
+   "reporting_level": "PRIMARY",
+   "content_class": "RELEASE_METADATA",
+   "independent_verification": "NOT_INDEPENDENTLY_VERIFIED"
   },
   {
    "source_id": "AP-2026-09-11",
@@ -62,7 +78,11 @@
    "url": "https://apnews.com/article/yemen-houthis-iran-strait-mokha-shipping-ab2e69eb2959979bae44eb4d45ae637e",
    "retrieval_date": "2026-11-30",
    "preserved_copy": false,
-   "note": "Read via web fetch; not preserved under evidence/original. News and analyst reports are secondary; an authority confirmation is recorded only where the text says so."
+   "note": "Read via web fetch; not preserved under evidence/original. News and analyst reports are secondary; an authority confirmation is recorded only where the text says so.",
+   "preservation": "UNPRESERVED_WEB",
+   "reporting_level": "SECONDARY_REPORTING",
+   "content_class": "NEWS_REPORTING",
+   "independent_verification": "NOT_INDEPENDENTLY_VERIFIED"
   },
   {
    "source_id": "AP-2026-09-08",
@@ -70,7 +90,11 @@
    "url": "https://apnews.com/article/saudi-arabia-yemen-houthis-4ad9446f0bb8c096750c84b6e1ba86b8",
    "retrieval_date": "2026-11-30",
    "preserved_copy": false,
-   "note": "Read via web fetch; not preserved under evidence/original. News and analyst reports are secondary; an authority confirmation is recorded only where the text says so."
+   "note": "Read via web fetch; not preserved under evidence/original. News and analyst reports are secondary; an authority confirmation is recorded only where the text says so.",
+   "preservation": "UNPRESERVED_WEB",
+   "reporting_level": "SECONDARY_REPORTING",
+   "content_class": "NEWS_REPORTING",
+   "independent_verification": "NOT_INDEPENDENTLY_VERIFIED"
   },
   {
    "source_id": "REUTERS-2026-11-19",
@@ -78,7 +102,11 @@
    "url": "https://www.reuters.com/world/middle-east/houthi-attacks-saudi-arabia-2026-11-19/",
    "retrieval_date": "2026-11-30",
    "preserved_copy": false,
-   "note": "Read via web fetch; not preserved under evidence/original. News and analyst reports are secondary; an authority confirmation is recorded only where the text says so."
+   "note": "Read via web fetch; not preserved under evidence/original. News and analyst reports are secondary; an authority confirmation is recorded only where the text says so.",
+   "preservation": "UNPRESERVED_WEB",
+   "reporting_level": "SECONDARY_REPORTING",
+   "content_class": "NEWS_REPORTING",
+   "independent_verification": "NOT_INDEPENDENTLY_VERIFIED"
   },
   {
    "source_id": "REUTERS-2026-11-12",
@@ -86,7 +114,11 @@
    "url": "https://www.reuters.com/world/middle-east/yemens-houthis-say-they-attacked-pumping-station-saudi-arabias-east-west-oil-2026-11-12/",
    "retrieval_date": "2026-11-30",
    "preserved_copy": false,
-   "note": "Read via web fetch; not preserved under evidence/original. News and analyst reports are secondary; an authority confirmation is recorded only where the text says so."
+   "note": "Read via web fetch; not preserved under evidence/original. News and analyst reports are secondary; an authority confirmation is recorded only where the text says so.",
+   "preservation": "UNPRESERVED_WEB",
+   "reporting_level": "SECONDARY_REPORTING",
+   "content_class": "NEWS_REPORTING",
+   "independent_verification": "NOT_INDEPENDENTLY_VERIFIED"
   },
   {
    "source_id": "CNN-2026-11-26",
@@ -94,7 +126,11 @@
    "url": "https://edition.cnn.com/2026/11/26/middleeast/houthi-saudi-oil-refinery-strike-satellite-imagery-intl",
    "retrieval_date": "2026-11-30",
    "preserved_copy": false,
-   "note": "Read via web fetch; not preserved under evidence/original. News and analyst reports are secondary; an authority confirmation is recorded only where the text says so."
+   "note": "Read via web fetch; not preserved under evidence/original. News and analyst reports are secondary; an authority confirmation is recorded only where the text says so.",
+   "preservation": "UNPRESERVED_WEB",
+   "reporting_level": "SECONDARY_REPORTING",
+   "content_class": "NEWS_REPORTING",
+   "independent_verification": "NOT_INDEPENDENTLY_VERIFIED"
   },
   {
    "source_id": "REUTERS-2026-11-29",
@@ -102,7 +138,11 @@
    "url": "https://www.reuters.com/world/middle-east/houthis-threaten-saudi-red-sea-ports-after-coalition-calls-ras-isa-evacuation-2026-11-29/",
    "retrieval_date": "2026-11-30",
    "preserved_copy": false,
-   "note": "Read via web fetch; not preserved under evidence/original. News and analyst reports are secondary; an authority confirmation is recorded only where the text says so."
+   "note": "Read via web fetch; not preserved under evidence/original. News and analyst reports are secondary; an authority confirmation is recorded only where the text says so.",
+   "preservation": "UNPRESERVED_WEB",
+   "reporting_level": "SECONDARY_REPORTING",
+   "content_class": "NEWS_REPORTING",
+   "independent_verification": "NOT_INDEPENDENTLY_VERIFIED"
   },
   {
    "source_id": "DJ-2026-11-30",
@@ -110,7 +150,11 @@
    "url": "https://www.morningstar.com/news/dow-jones/202611302830/saudi-aramco-can-raise-oil-output-to-12-million-barrels-a-day-within-10-days-ceo-says",
    "retrieval_date": "2026-11-30",
    "preserved_copy": false,
-   "note": "Read via web fetch; not preserved under evidence/original. News and analyst reports are secondary; an authority confirmation is recorded only where the text says so."
+   "note": "Read via web fetch; not preserved under evidence/original. News and analyst reports are secondary; an authority confirmation is recorded only where the text says so.",
+   "preservation": "UNPRESERVED_WEB",
+   "reporting_level": "SECONDARY_REPORTING",
+   "content_class": "NEWS_REPORTING",
+   "independent_verification": "NOT_INDEPENDENTLY_VERIFIED"
   },
   {
    "source_id": "REUTERS-2026-04-17",
@@ -118,7 +162,11 @@
    "url": "https://www.reuters.com/markets/commodities/iran-wars-sulfurous-fallout-spreads-copper-nickel-2026-04-17/",
    "retrieval_date": "2026-11-30",
    "preserved_copy": false,
-   "note": "Read via web fetch; not preserved under evidence/original. News and analyst reports are secondary; an authority confirmation is recorded only where the text says so."
+   "note": "Read via web fetch; not preserved under evidence/original. News and analyst reports are secondary; an authority confirmation is recorded only where the text says so.",
+   "preservation": "UNPRESERVED_WEB",
+   "reporting_level": "SECONDARY_REPORTING",
+   "content_class": "NEWS_REPORTING",
+   "independent_verification": "NOT_INDEPENDENTLY_VERIFIED"
   },
   {
    "source_id": "REUTERS-2026-09-28",
@@ -126,7 +174,11 @@
    "url": "https://www.reuters.com/business/energy/putin-further-restricts-disclosures-about-russian-energy-refining-2026-09-28/",
    "retrieval_date": "2026-11-30",
    "preserved_copy": false,
-   "note": "Read via web fetch; not preserved under evidence/original. News and analyst reports are secondary; an authority confirmation is recorded only where the text says so."
+   "note": "Read via web fetch; not preserved under evidence/original. News and analyst reports are secondary; an authority confirmation is recorded only where the text says so.",
+   "preservation": "UNPRESERVED_WEB",
+   "reporting_level": "SECONDARY_REPORTING",
+   "content_class": "NEWS_REPORTING",
+   "independent_verification": "NOT_INDEPENDENTLY_VERIFIED"
   },
   {
    "source_id": "KI-2026-09-29",
@@ -134,7 +186,11 @@
    "url": "https://kyivindependent.com/putin-restricts-publication-of-russian-refinery-energy-data-amid-ukrainian-strikes/",
    "retrieval_date": "2026-11-30",
    "preserved_copy": false,
-   "note": "Read via web fetch; not preserved under evidence/original. News and analyst reports are secondary; an authority confirmation is recorded only where the text says so."
+   "note": "Read via web fetch; not preserved under evidence/original. News and analyst reports are secondary; an authority confirmation is recorded only where the text says so.",
+   "preservation": "UNPRESERVED_WEB",
+   "reporting_level": "SECONDARY_REPORTING",
+   "content_class": "NEWS_REPORTING",
+   "independent_verification": "NOT_INDEPENDENTLY_VERIFIED"
   },
   {
    "source_id": "REUTERS-2026-11-18",
@@ -142,7 +198,11 @@
    "url": "https://www.reuters.com/business/energy/drone-attacks-nearly-halve-russias-november-oil-refining-sources-say-2026-11-18/",
    "retrieval_date": "2026-11-30",
    "preserved_copy": false,
-   "note": "Read via web fetch; not preserved under evidence/original. News and analyst reports are secondary; an authority confirmation is recorded only where the text says so."
+   "note": "Read via web fetch; not preserved under evidence/original. News and analyst reports are secondary; an authority confirmation is recorded only where the text says so.",
+   "preservation": "UNPRESERVED_WEB",
+   "reporting_level": "SECONDARY_REPORTING",
+   "content_class": "NEWS_REPORTING",
+   "independent_verification": "NOT_INDEPENDENTLY_VERIFIED"
   },
   {
    "source_id": "RIGZONE-2026-11-28",
@@ -150,7 +210,11 @@
    "url": "https://www.rigzone.com/news/wire/rystad_says_russian_refinery_runs_drop_to_lowest_in_decades-28-nov-2026-185187-article/",
    "retrieval_date": "2026-11-30",
    "preserved_copy": false,
-   "note": "Read via web fetch; not preserved under evidence/original. News and analyst reports are secondary; an authority confirmation is recorded only where the text says so."
+   "note": "Read via web fetch; not preserved under evidence/original. News and analyst reports are secondary; an authority confirmation is recorded only where the text says so.",
+   "preservation": "UNPRESERVED_WEB",
+   "reporting_level": "SECONDARY_REPORTING",
+   "content_class": "NEWS_REPORTING",
+   "independent_verification": "NOT_INDEPENDENTLY_VERIFIED"
   },
   {
    "source_id": "IFPRI-2026-09-18",
@@ -158,7 +222,11 @@
    "url": "https://www.ifpri.org/blog/how-are-fertilizer-markets-coping-with-the-continued-closure-of-the-strait-of-hormuz/",
    "retrieval_date": "2026-11-30",
    "preserved_copy": false,
-   "note": "Read via web fetch; not preserved under evidence/original. News and analyst reports are secondary; an authority confirmation is recorded only where the text says so."
+   "note": "Read via web fetch; not preserved under evidence/original. News and analyst reports are secondary; an authority confirmation is recorded only where the text says so.",
+   "preservation": "UNPRESERVED_WEB",
+   "reporting_level": "PRIMARY",
+   "content_class": "ANALYSIS_OR_COMMENTARY",
+   "independent_verification": "NOT_INDEPENDENTLY_VERIFIED"
   },
   {
    "source_id": "UN-ITC-2026-08-04",
@@ -166,7 +234,11 @@
    "url": "https://news.un.org/en/story/2026/08/1168074",
    "retrieval_date": "2026-11-30",
    "preserved_copy": false,
-   "note": "Read via web fetch; not preserved under evidence/original. News and analyst reports are secondary; an authority confirmation is recorded only where the text says so."
+   "note": "Read via web fetch; not preserved under evidence/original. News and analyst reports are secondary; an authority confirmation is recorded only where the text says so.",
+   "preservation": "UNPRESERVED_WEB",
+   "reporting_level": "SECONDARY_REPORTING",
+   "content_class": "NEWS_REPORTING",
+   "independent_verification": "NOT_INDEPENDENTLY_VERIFIED"
   },
   {
    "source_id": "ICIS-2026-11-24",
@@ -174,7 +246,11 @@
    "url": "https://www.icis.com/explore/resources/news/2026/11/24/11243176/gpca-26-gcc-retains-cost-edge-but-faces-structural-shifts-icis/",
    "retrieval_date": "2026-11-30",
    "preserved_copy": false,
-   "note": "Read via web fetch; not preserved under evidence/original. News and analyst reports are secondary; an authority confirmation is recorded only where the text says so."
+   "note": "Read via web fetch; not preserved under evidence/original. News and analyst reports are secondary; an authority confirmation is recorded only where the text says so.",
+   "preservation": "UNPRESERVED_WEB",
+   "reporting_level": "SECONDARY_REPORTING",
+   "content_class": "INDUSTRY_PRESS_REPORTING",
+   "independent_verification": "NOT_INDEPENDENTLY_VERIFIED"
   },
   {
    "source_id": "USGS-MCS-2026-REE",
@@ -182,7 +258,11 @@
    "url": "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-rare-earths.pdf",
    "retrieval_date": "2026-11-30",
    "preserved_copy": false,
-   "note": "Read via web fetch; not preserved under evidence/original. News and analyst reports are secondary; an authority confirmation is recorded only where the text says so."
+   "note": "Read via web fetch; not preserved under evidence/original. News and analyst reports are secondary; an authority confirmation is recorded only where the text says so.",
+   "preservation": "UNPRESERVED_WEB",
+   "reporting_level": "PRIMARY",
+   "content_class": "PUBLISHED_STATISTIC",
+   "independent_verification": "NOT_INDEPENDENTLY_VERIFIED"
   },
   {
    "source_id": "TR-2026-11-09",
@@ -190,7 +270,11 @@
    "url": "https://www.thomsonreuters.com/en-us/help/onesource-global-trade/regulatory-insights/2026/november-9th/china-extends-rare-earth-export-controls-2027",
    "retrieval_date": "2026-11-30",
    "preserved_copy": false,
-   "note": "Read via web fetch; not preserved under evidence/original. News and analyst reports are secondary; an authority confirmation is recorded only where the text says so."
+   "note": "Read via web fetch; not preserved under evidence/original. News and analyst reports are secondary; an authority confirmation is recorded only where the text says so.",
+   "preservation": "UNPRESERVED_WEB",
+   "reporting_level": "SECONDARY_REPORTING",
+   "content_class": "INDUSTRY_PRESS_REPORTING",
+   "independent_verification": "NOT_INDEPENDENTLY_VERIFIED"
   },
   {
    "source_id": "REUTERS-2026-11-16",
@@ -198,7 +282,11 @@
    "url": "https://www.reuters.com/markets/asia/chinas-top-rare-earth-firms-profits-surge-supply-caps-2026-11-16/",
    "retrieval_date": "2026-11-30",
    "preserved_copy": false,
-   "note": "Read via web fetch; not preserved under evidence/original. News and analyst reports are secondary; an authority confirmation is recorded only where the text says so."
+   "note": "Read via web fetch; not preserved under evidence/original. News and analyst reports are secondary; an authority confirmation is recorded only where the text says so.",
+   "preservation": "UNPRESERVED_WEB",
+   "reporting_level": "SECONDARY_REPORTING",
+   "content_class": "NEWS_REPORTING",
+   "independent_verification": "NOT_INDEPENDENTLY_VERIFIED"
   }
  ],
  "changes": [
@@ -596,6 +684,14 @@
     "U-042"
    ],
    "public_detail_level": "AGGREGATE"
+  }
+ ],
+ "revision_notes": [
+  {
+   "date": "2026-11-30",
+   "work_order": "BAEA-003-R1",
+   "author": "Perplexity Computer",
+   "note": "Added preservation, reporting_level, content_class and independent_verification to every web source (R11). Classes are Perplexity's reading of each title, publisher and URL; retrieval_date is the date read, not an observation date."
   }
  ]
 }

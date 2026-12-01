@@ -58,14 +58,22 @@ Forecast examined: EIA Short-Term Energy Outlook (STEO), November 2026 vintage, 
 - The capability ID prefix is ST-, because SC- was already used for service completion.
 - Specialized polymer and rare earth categories are pointer records (ST-012, MT-008), not copies.
 
+## Corrective pass BAEA-003-R1 (2026-11-30)
+
+- Validation requirements are in `contracts/BAEA-003_VALIDATION_CONTRACT_v1.json`, not in the registers they check.
+- Audits: `SOURCE_PROVENANCE_AUDIT.md` (R11), `REGISTER_CORRESPONDENCE_AUDIT.md` (R12), `ATTRIBUTION.md` (R14). Report: `reports/CORRECTIVE_REVIEW_BAEA-003-R1_2026-11-30.md`.
+- `evidence/derived/SHA256SUMS` and `BUILD_ENVIRONMENT.json` record derived-file checksums and the build environment.
+- 2026-11-30 note: the reproduce block below said `pip install openpyxl` without a version. It now uses the pinned `requirements-extract.txt`. Validation and the non-workbook tests need only the standard library.
+
 ## How to reproduce
 
 ```
-pip install openpyxl
+pip install -r requirements-extract.txt   # extraction only; pinned (BAEA-003-R1 R09)
 python case_studies/petroleum_forecast_2027/scripts/reconstruct_steo_balance.py
 python case_studies/petroleum_forecast_2027/scripts/extract_regional_series.py
 python -m unittest case_studies/petroleum_forecast_2027/experiments/known_answer_tests/test_steo_nov2026_balance.py -v
-python scripts/validate_registers.py
+python case_studies/petroleum_forecast_2027/scripts/record_build_environment.py --check
+python scripts/validate_registers.py   # standard library only
 ```
 
 Page numbers in all registers are PDF page indices (printed page number + 1).

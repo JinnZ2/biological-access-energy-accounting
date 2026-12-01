@@ -439,8 +439,11 @@
    "review_condition": "next BAEA-003 pass",
    "resolution_status": "UNRESOLVED",
    "dated_notes": [
-    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003)."
-   ]
+    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003).",
+    "2026-11-30 (BAEA-003-R1 R13): applicable_boundary and revalidation_condition added; review_condition kept as written. The required_evidence field names the missing observation. Absence of a published value is not evidence of physical absence."
+   ],
+   "applicable_boundary": "EIA STEO November 2026, Table 1 (Persian Gulf shut-ins)",
+   "revalidation_condition": "EIA publishes a definition of Table 1 shut-ins or answers a query"
   },
   {
    "unknown_id": "U-023",
@@ -463,8 +466,11 @@
    "review_condition": "next BAEA-003 pass",
    "resolution_status": "UNRESOLVED",
    "dated_notes": [
-    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003)."
-   ]
+    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003).",
+    "2026-11-30 (BAEA-003-R1 R13): applicable_boundary and revalidation_condition added; review_condition kept as written. The required_evidence field names the missing observation. Absence of a published value is not evidence of physical absence."
+   ],
+   "applicable_boundary": "Aggregate producers affected by the 2026 Gulf disruption; 2026-2027",
+   "revalidation_condition": "A dated aggregate capacity assessment from an agency or operator group"
   },
   {
    "unknown_id": "U-024",
@@ -488,8 +494,11 @@
    "review_condition": "next BAEA-003 pass",
    "resolution_status": "UNRESOLVED",
    "dated_notes": [
-    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003)."
-   ]
+    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003).",
+    "2026-11-30 (BAEA-003-R1 R13): applicable_boundary and revalidation_condition added; review_condition kept as written. The required_evidence field names the missing observation. Absence of a published value is not evidence of physical absence."
+   ],
+   "applicable_boundary": "STEO Table 3a row t3_stchange_noecd, forecast months of the November 2026 vintage",
+   "revalidation_condition": "EIA definition of the row, or the row's composition in a later vintage"
   },
   {
    "unknown_id": "U-025",
@@ -511,8 +520,11 @@
    "review_condition": "next BAEA-003 pass",
    "resolution_status": "UNRESOLVED",
    "dated_notes": [
-    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003)."
-   ]
+    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003).",
+    "2026-11-30 (BAEA-003-R1 R13): applicable_boundary and revalidation_condition added; review_condition kept as written. The required_evidence field names the missing observation. Absence of a published value is not evidence of physical absence."
+   ],
+   "applicable_boundary": "Storage and transport outside the U.S. and Other OECD rows; 2027",
+   "revalidation_condition": "Aggregate storage and oil-on-water measurements with dates"
   },
   {
    "unknown_id": "U-026",
@@ -535,8 +547,11 @@
    "review_condition": "next BAEA-003 pass",
    "resolution_status": "UNRESOLVED",
    "dated_notes": [
-    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003)."
-   ]
+    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003).",
+    "2026-11-30 (BAEA-003-R1 R13): applicable_boundary and revalidation_condition added; review_condition kept as written. The required_evidence field names the missing observation. Absence of a published value is not evidence of physical absence."
+   ],
+   "applicable_boundary": "Middle East export workaround routes and tanker fleet; 2026-2027",
+   "revalidation_condition": "Route capacity and fleet availability measured over a stated interval"
   },
   {
    "unknown_id": "U-027",
@@ -558,8 +573,11 @@
    "review_condition": "next BAEA-003 pass",
    "resolution_status": "UNRESOLVED",
    "dated_notes": [
-    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003)."
-   ]
+    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003).",
+    "2026-11-30 (BAEA-003-R1 R13): applicable_boundary and revalidation_condition added; review_condition kept as written. The required_evidence field names the missing observation. Absence of a published value is not evidence of physical absence."
+   ],
+   "applicable_boundary": "Refining outside the U.S.; 2026-2027 turnaround seasons",
+   "revalidation_condition": "Aggregate operable capacity and turnaround schedules from an agency"
   },
   {
    "unknown_id": "U-028",
@@ -581,8 +599,11 @@
    "review_condition": "next BAEA-003 pass",
    "resolution_status": "UNRESOLVED",
    "dated_notes": [
-    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003)."
-   ]
+    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003).",
+    "2026-11-30 (BAEA-003-R1 R13): applicable_boundary and revalidation_condition added; review_condition kept as written. The required_evidence field names the missing observation. Absence of a published value is not evidence of physical absence."
+   ],
+   "applicable_boundary": "HB-CRUDE-PRICE §5.1 (2020) against the November 2026 vintage",
+   "revalidation_condition": "Current GSTOM demand documentation"
   },
   {
    "unknown_id": "U-029",
@@ -605,8 +626,11 @@
    "review_condition": "next BAEA-003 pass",
    "resolution_status": "UNRESOLVED",
    "dated_notes": [
-    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003)."
-   ]
+    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003).",
+    "2026-11-30 (BAEA-003-R1 R13): applicable_boundary and revalidation_condition added; review_condition kept as written. The required_evidence field names the missing observation. Absence of a published value is not evidence of physical absence."
+   ],
+   "applicable_boundary": "STIFS equations used in the November 2026 vintage",
+   "revalidation_condition": "EIA model documentation or a written EIA response"
   },
   {
    "unknown_id": "U-030",
@@ -628,8 +652,11 @@
    "review_condition": "next BAEA-003 pass",
    "resolution_status": "UNRESOLVED",
    "dated_notes": [
-    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003)."
-   ]
+    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003).",
+    "2026-11-30 (BAEA-003-R1 R13): applicable_boundary and revalidation_condition added; review_condition kept as written. The required_evidence field names the missing observation. Absence of a published value is not evidence of physical absence."
+   ],
+   "applicable_boundary": "STEO Table 3a 'Crude oil' row, all countries",
+   "revalidation_condition": "EIA definition by country"
   },
   {
    "unknown_id": "U-031",
@@ -651,8 +678,11 @@
    "review_condition": "next BAEA-003 pass",
    "resolution_status": "UNRESOLVED",
    "dated_notes": [
-    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003)."
-   ]
+    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003).",
+    "2026-11-30 (BAEA-003-R1 R13): applicable_boundary and revalidation_condition added; review_condition kept as written. The required_evidence field names the missing observation. Absence of a published value is not evidence of physical absence."
+   ],
+   "applicable_boundary": "U.S. commercial crude oil inventories; operational boundary",
+   "revalidation_condition": "A documented operational minimum with its source and conditions"
   },
   {
    "unknown_id": "U-032",
@@ -674,8 +704,11 @@
    "review_condition": "next EIA STEO release (2026-12-08) or next BAEA-003 pass",
    "resolution_status": "UNRESOLVED",
    "dated_notes": [
-    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-A)."
-   ]
+    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-A).",
+    "2026-11-30 (BAEA-003-R1 R13): applicable_boundary and revalidation_condition added; review_condition kept as written. The required_evidence field names the missing observation. Absence of a published value is not evidence of physical absence."
+   ],
+   "applicable_boundary": "EIA 3dtab copr_rs, June-August 2026, September-November 2026 vintages",
+   "revalidation_condition": "An EIA method note or an independent monthly Russia series for June-August 2026"
   },
   {
    "unknown_id": "U-033",
@@ -698,8 +731,11 @@
    "review_condition": "next EIA STEO release (2026-12-08) or next BAEA-003 pass",
    "resolution_status": "UNRESOLVED",
    "dated_notes": [
-    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-A)."
-   ]
+    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-A).",
+    "2026-11-30 (BAEA-003-R1 R13): applicable_boundary and revalidation_condition added; review_condition kept as written. The required_evidence field names the missing observation. Absence of a published value is not evidence of physical absence."
+   ],
+   "applicable_boundary": "EIA 3dtab/3ctab Saudi Arabia, November 2026 onward",
+   "revalidation_condition": "A country-level EIA forecast series or a documented allocation from the aggregate"
   },
   {
    "unknown_id": "U-034",
@@ -722,8 +758,11 @@
    "review_condition": "next EIA STEO release (2026-12-08) or next BAEA-003 pass",
    "resolution_status": "UNRESOLVED",
    "dated_notes": [
-    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-A)."
-   ]
+    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-A).",
+    "2026-11-30 (BAEA-003-R1 R13): applicable_boundary and revalidation_condition added; review_condition kept as written. The required_evidence field names the missing observation. Absence of a published value is not evidence of physical absence."
+   ],
+   "applicable_boundary": "EIA 3ctab papr_rs 2027, October to November 2026 vintages",
+   "revalidation_condition": "An EIA statement of the revision basis"
   },
   {
    "unknown_id": "U-035",
@@ -745,8 +784,11 @@
    "review_condition": "next EIA STEO release (2026-12-08) or next BAEA-003 pass",
    "resolution_status": "UNRESOLVED",
    "dated_notes": [
-    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-A)."
-   ]
+    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-A).",
+    "2026-11-30 (BAEA-003-R1 R13): applicable_boundary and revalidation_condition added; review_condition kept as written. The required_evidence field names the missing observation. Absence of a published value is not evidence of physical absence."
+   ],
+   "applicable_boundary": "STEO November 2026 inputs (TP-001 to TP-007)",
+   "revalidation_condition": "Per-input ingestion dates from EIA"
   },
   {
    "unknown_id": "U-036",
@@ -771,8 +813,11 @@
    "review_condition": "next EIA STEO release (2026-12-08) or next BAEA-003 pass",
    "resolution_status": "UNRESOLVED",
    "dated_notes": [
-    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-A)."
-   ]
+    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-A).",
+    "2026-11-30 (BAEA-003-R1 R13): applicable_boundary and revalidation_condition added; review_condition kept as written. The required_evidence field names the missing observation. Absence of a published value is not evidence of physical absence."
+   ],
+   "applicable_boundary": "Saudi Arabia, September-November 2026 events; production, refining and exports",
+   "revalidation_condition": "Official or independently measured November 2026 production and export volumes"
   },
   {
    "unknown_id": "U-037",
@@ -797,8 +842,11 @@
    "review_condition": "next EIA STEO release (2026-12-08) or next BAEA-003 pass",
    "resolution_status": "UNRESOLVED",
    "dated_notes": [
-    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-A)."
-   ]
+    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-A).",
+    "2026-11-30 (BAEA-003-R1 R13): applicable_boundary and revalidation_condition added; review_condition kept as written. The required_evidence field names the missing observation. Absence of a published value is not evidence of physical absence."
+   ],
+   "applicable_boundary": "Russia, after 2026-09-28; refinery throughput and crude production",
+   "revalidation_condition": "An independent measurement with stated method and interval"
   },
   {
    "unknown_id": "U-038",
@@ -821,8 +869,11 @@
    "review_condition": "next EIA STEO release (2026-12-08) or next BAEA-003 pass",
    "resolution_status": "UNRESOLVED",
    "dated_notes": [
-    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-B)."
-   ]
+    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-B).",
+    "2026-11-30 (BAEA-003-R1 R13): applicable_boundary and revalidation_condition added; review_condition kept as written. The required_evidence field names the missing observation. Absence of a published value is not evidence of physical absence."
+   ],
+   "applicable_boundary": "IEA OMR November 2026, 2027 petrochemical feedstock demand",
+   "revalidation_condition": "The IEA product-level 2027 table and its definitions"
   },
   {
    "unknown_id": "U-039",
@@ -844,8 +895,11 @@
    "review_condition": "next EIA STEO release (2026-12-08) or next BAEA-003 pass",
    "resolution_status": "UNRESOLVED",
    "dated_notes": [
-    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-B)."
-   ]
+    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-B).",
+    "2026-11-30 (BAEA-003-R1 R13): applicable_boundary and revalidation_condition added; review_condition kept as written. The required_evidence field names the missing observation. Absence of a published value is not evidence of physical absence."
+   ],
+   "applicable_boundary": "World demand aggregates of OPEC, EIA and IEA; 2026",
+   "revalidation_condition": "Published definitions of each agency's demand aggregate"
   },
   {
    "unknown_id": "U-040",
@@ -870,8 +924,11 @@
    "review_condition": "next EIA STEO release (2026-12-08) or next BAEA-003 pass",
    "resolution_status": "UNRESOLVED",
    "dated_notes": [
-    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-B)."
-   ]
+    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-B).",
+    "2026-11-30 (BAEA-003-R1 R13): applicable_boundary and revalidation_condition added; review_condition kept as written. The required_evidence field names the missing observation. Absence of a published value is not evidence of physical absence."
+   ],
+   "applicable_boundary": "EIA, IEA and OPEC 2027 demand forecasts",
+   "revalidation_condition": "An agency statement or method document on reconstruction demand"
   },
   {
    "unknown_id": "U-041",
@@ -894,8 +951,11 @@
    "review_condition": "next EIA STEO release (2026-12-08) or next BAEA-003 pass",
    "resolution_status": "UNRESOLVED",
    "dated_notes": [
-    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-B)."
-   ]
+    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-B).",
+    "2026-11-30 (BAEA-003-R1 R13): applicable_boundary and revalidation_condition added; review_condition kept as written. The required_evidence field names the missing observation. Absence of a published value is not evidence of physical absence."
+   ],
+   "applicable_boundary": "Ten specialized polymer categories SP-001 to SP-010; aggregate",
+   "revalidation_condition": "Industry capacity and inventory data by category with a stated boundary"
   },
   {
    "unknown_id": "U-042",
@@ -918,8 +978,11 @@
    "review_condition": "next EIA STEO release (2026-12-08) or next BAEA-003 pass",
    "resolution_status": "UNRESOLVED",
    "dated_notes": [
-    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-B)."
-   ]
+    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-B).",
+    "2026-11-30 (BAEA-003-R1 R13): applicable_boundary and revalidation_condition added; review_condition kept as written. The required_evidence field names the missing observation. Absence of a published value is not evidence of physical absence."
+   ],
+   "applicable_boundary": "Rare earth stages RE-001 to RE-009, inside and outside China",
+   "revalidation_condition": "Stage-resolved production and capacity data by element"
   },
   {
    "unknown_id": "U-043",
@@ -944,8 +1007,11 @@
    "review_condition": "next EIA STEO release (2026-12-08) or next BAEA-003 pass",
    "resolution_status": "UNRESOLVED",
    "dated_notes": [
-    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-C)."
-   ]
+    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-C).",
+    "2026-11-30 (BAEA-003-R1 R13): applicable_boundary and revalidation_condition added; review_condition kept as written. The required_evidence field names the missing observation. Absence of a published value is not evidence of physical absence."
+   ],
+   "applicable_boundary": "Chemical intermediates CI-001 to CI-018; aggregate, by grade",
+   "revalidation_condition": "Production and inventory by species and grade with a boundary"
   },
   {
    "unknown_id": "U-044",
@@ -968,8 +1034,12 @@
    "review_condition": "next EIA STEO release (2026-12-08) or next BAEA-003 pass",
    "resolution_status": "UNRESOLVED",
    "dated_notes": [
-    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-E)."
-   ]
+    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-E).",
+    "2026-11-30 (BAEA-003-R1 R13): applicable_boundary and revalidation_condition added; review_condition kept as written. The required_evidence field names the missing observation. Absence of a published value is not evidence of physical absence.",
+    "2026-11-30 (BAEA-003-R1 R13): associated_node 'II-001..II-016' predates II-017 to II-019 (added in BAEA-003-D). Left as written; whether U-044 should extend to them is open."
+   ],
+   "applicable_boundary": "Documented interruptions II-001 to II-016 as written; II-017 to II-019 added later (see dated note)",
+   "revalidation_condition": "Capacity and actual output by category over the same interval"
   },
   {
    "unknown_id": "U-045",
@@ -991,8 +1061,11 @@
    "review_condition": "next EIA STEO release (2026-12-08) or next BAEA-003 pass",
    "resolution_status": "UNRESOLVED",
    "dated_notes": [
-    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-E)."
-   ]
+    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-E).",
+    "2026-11-30 (BAEA-003-R1 R13): applicable_boundary and revalidation_condition added; review_condition kept as written. The required_evidence field names the missing observation. Absence of a published value is not evidence of physical absence."
+   ],
+   "applicable_boundary": "Suspensions II-004 to II-012",
+   "revalidation_condition": "Operator decisions and the physical status of each plant"
   },
   {
    "unknown_id": "U-046",
@@ -1015,8 +1088,11 @@
    "review_condition": "next EIA STEO release (2026-12-08) or next BAEA-003 pass",
    "resolution_status": "UNRESOLVED",
    "dated_notes": [
-    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-E)."
-   ]
+    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-E).",
+    "2026-11-30 (BAEA-003-R1 R13): applicable_boundary and revalidation_condition added; review_condition kept as written. The required_evidence field names the missing observation. Absence of a published value is not evidence of physical absence."
+   ],
+   "applicable_boundary": "Maintenance product categories SM-001 to SM-019, required grades",
+   "revalidation_condition": "Producer and distributor data by grade"
   },
   {
    "unknown_id": "U-047",
@@ -1039,8 +1115,11 @@
    "review_condition": "next EIA STEO release (2026-12-08) or next BAEA-003 pass",
    "resolution_status": "UNRESOLVED",
    "dated_notes": [
-    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-E)."
-   ]
+    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-E).",
+    "2026-11-30 (BAEA-003-R1 R13): applicable_boundary and revalidation_condition added; review_condition kept as written. The required_evidence field names the missing observation. Absence of a published value is not evidence of physical absence."
+   ],
+   "applicable_boundary": "Replacement component categories CP-001 to CP-015, by standardization class",
+   "revalidation_condition": "Measured lead times and capacity from manufacturers or statistical agencies"
   },
   {
    "unknown_id": "U-048",
@@ -1063,8 +1142,11 @@
    "review_condition": "next EIA STEO release (2026-12-08) or next BAEA-003 pass",
    "resolution_status": "UNRESOLVED",
    "dated_notes": [
-    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-E)."
-   ]
+    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-E).",
+    "2026-11-30 (BAEA-003-R1 R13): applicable_boundary and revalidation_condition added; review_condition kept as written. The required_evidence field names the missing observation. Absence of a published value is not evidence of physical absence."
+   ],
+   "applicable_boundary": "Maintenance records MA-001 to MA-007 and SC-001; same interval for identified and completed",
+   "revalidation_condition": "Paired identified and completed counts over one interval"
   },
   {
    "unknown_id": "U-049",
@@ -1087,8 +1169,11 @@
    "review_condition": "next EIA STEO release (2026-12-08) or next BAEA-003 pass",
    "resolution_status": "UNRESOLVED",
    "dated_notes": [
-    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-E)."
-   ]
+    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-E).",
+    "2026-11-30 (BAEA-003-R1 R13): applicable_boundary and revalidation_condition added; review_condition kept as written. The required_evidence field names the missing observation. Absence of a published value is not evidence of physical absence."
+   ],
+   "applicable_boundary": "SC-001 (global refinery turnarounds); qualified crafts",
+   "revalidation_condition": "Labor availability data by craft and region with an interval"
   },
   {
    "unknown_id": "U-050",
@@ -1111,8 +1196,11 @@
    "review_condition": "next EIA STEO release (2026-12-08) or next BAEA-003 pass",
    "resolution_status": "UNRESOLVED",
    "dated_notes": [
-    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-E)."
-   ]
+    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-E).",
+    "2026-11-30 (BAEA-003-R1 R13): applicable_boundary and revalidation_condition added; review_condition kept as written. The required_evidence field names the missing observation. Absence of a published value is not evidence of physical absence."
+   ],
+   "applicable_boundary": "EIA, IEA and OPEC forecast methods",
+   "revalidation_condition": "Agency method statements"
   },
   {
    "unknown_id": "U-051",
@@ -1134,8 +1222,11 @@
    "review_condition": "next EIA STEO release (2026-12-08) or next BAEA-003 pass",
    "resolution_status": "UNRESOLVED",
    "dated_notes": [
-    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-E)."
-   ]
+    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-E).",
+    "2026-11-30 (BAEA-003-R1 R13): applicable_boundary and revalidation_condition added; review_condition kept as written. The required_evidence field names the missing observation. Absence of a published value is not evidence of physical absence."
+   ],
+   "applicable_boundary": "Semiconductor fabrication after the 2026 Qatar helium outage (II-010, II-011)",
+   "revalidation_condition": "Fab output or helium delivery data over a stated interval"
   },
   {
    "unknown_id": "U-052",
@@ -1158,8 +1249,11 @@
    "review_condition": "next EIA STEO release (2026-12-08) or next BAEA-003 pass",
    "resolution_status": "UNRESOLVED",
    "dated_notes": [
-    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-D)."
-   ]
+    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-D).",
+    "2026-11-30 (BAEA-003-R1 R13): applicable_boundary and revalidation_condition added; review_condition kept as written. The required_evidence field names the missing observation. Absence of a published value is not evidence of physical absence."
+   ],
+   "applicable_boundary": "Equipment and component categories in ST-006, ST-008 to ST-011, ST-013 to ST-016 and MT records; by producing country",
+   "revalidation_condition": "Production statistics by producing country and specification"
   },
   {
    "unknown_id": "U-053",
@@ -1181,8 +1275,11 @@
    "review_condition": "next EIA STEO release (2026-12-08) or next BAEA-003 pass",
    "resolution_status": "UNRESOLVED",
    "dated_notes": [
-    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-D)."
-   ]
+    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-D).",
+    "2026-11-30 (BAEA-003-R1 R13): applicable_boundary and revalidation_condition added; review_condition kept as written. The required_evidence field names the missing observation. Absence of a published value is not evidence of physical absence."
+   ],
+   "applicable_boundary": "Wafer fabrication capacity by region including China (ST-007)",
+   "revalidation_condition": "Installed capacity by region and node with a date"
   },
   {
    "unknown_id": "U-054",
@@ -1205,8 +1302,11 @@
    "review_condition": "next EIA STEO release (2026-12-08) or next BAEA-003 pass",
    "resolution_status": "UNRESOLVED",
    "dated_notes": [
-    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-D)."
-   ]
+    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-D).",
+    "2026-11-30 (BAEA-003-R1 R13): applicable_boundary and revalidation_condition added; review_condition kept as written. The required_evidence field names the missing observation. Absence of a published value is not evidence of physical absence."
+   ],
+   "applicable_boundary": "Ship repair and newbuilding, by segment (ST-001 to ST-003)",
+   "revalidation_condition": "Dock counts, dock-days and completions by segment over a stated interval"
   },
   {
    "unknown_id": "U-055",
@@ -1228,8 +1328,11 @@
    "review_condition": "next EIA STEO release (2026-12-08) or next BAEA-003 pass",
    "resolution_status": "UNRESOLVED",
    "dated_notes": [
-    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-D)."
-   ]
+    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-D).",
+    "2026-11-30 (BAEA-003-R1 R13): applicable_boundary and revalidation_condition added; review_condition kept as written. The required_evidence field names the missing observation. Absence of a published value is not evidence of physical absence."
+   ],
+   "applicable_boundary": "Crude and product tanker fleet (ST-004)",
+   "revalidation_condition": "Fleet status by vessel over a stated interval"
   },
   {
    "unknown_id": "U-056",
@@ -1252,8 +1355,11 @@
    "review_condition": "next EIA STEO release (2026-12-08) or next BAEA-003 pass",
    "resolution_status": "UNRESOLVED",
    "dated_notes": [
-    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-D)."
-   ]
+    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-D).",
+    "2026-11-30 (BAEA-003-R1 R13): applicable_boundary and revalidation_condition added; review_condition kept as written. The required_evidence field names the missing observation. Absence of a published value is not evidence of physical absence."
+   ],
+   "applicable_boundary": "Closed or curtailed capacity in II-006, II-012, II-017 to II-019 and MT-005",
+   "revalidation_condition": "Operator disclosures of equipment state and restart work"
   },
   {
    "unknown_id": "U-057",
@@ -1275,14 +1381,17 @@
    "review_condition": "next EIA STEO release (2026-12-08) or next BAEA-003 pass",
    "resolution_status": "UNRESOLVED",
    "dated_notes": [
-    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-D)."
-   ]
+    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-D).",
+    "2026-11-30 (BAEA-003-R1 R13): applicable_boundary and revalidation_condition added; review_condition kept as written. The required_evidence field names the missing observation. Absence of a published value is not evidence of physical absence."
+   ],
+   "applicable_boundary": "Metal output MT-001 to MT-007, by grade",
+   "revalidation_condition": "Output by grade and qualification"
   },
   {
    "unknown_id": "U-058",
    "associated_node": "ST-001..ST-016, MT-001..MT-012",
    "associated_relationship": "forecast -> capability",
-   "variable": "Treatment in EIA, IEA and OPEC forecasts of manufacturing distribution, shipbuilding and repair, metallurgical capacity, closures, conversions, replacement equipment and reconstruction energy (D \u00a79)",
+   "variable": "Treatment in EIA, IEA and OPEC forecasts of manufacturing distribution, shipbuilding and repair, metallurgical capacity, closures, conversions, replacement equipment and reconstruction energy (D §9)",
    "expected_units": "text",
    "reason_unknown": "Not found in the EIA documents already retrieved; IEA and OPEC not checked at this level; not assumed absent",
    "source_search_history": [
@@ -1298,12 +1407,15 @@
    "review_condition": "next EIA STEO release (2026-12-08) or next BAEA-003 pass",
    "resolution_status": "UNRESOLVED",
    "dated_notes": [
-    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-D)."
-   ]
+    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-D).",
+    "2026-11-30 (BAEA-003-R1 R13): applicable_boundary and revalidation_condition added; review_condition kept as written. The required_evidence field names the missing observation. Absence of a published value is not evidence of physical absence."
+   ],
+   "applicable_boundary": "EIA, IEA and OPEC forecast methods (D §9 topics)",
+   "revalidation_condition": "Agency method statements"
   },
   {
    "unknown_id": "U-059",
-   "associated_node": "D \u00a78 restoration types",
+   "associated_node": "D §8 restoration types",
    "associated_relationship": "restoration type -> requirements",
    "variable": "Energy, material and time requirements for each restoration type (resume, repair, recommission, reverse conversion, replace, construct, re-establish workforce)",
    "expected_units": "GJ, t, months",
@@ -1323,8 +1435,11 @@
    "review_condition": "next EIA STEO release (2026-12-08) or next BAEA-003 pass",
    "resolution_status": "UNRESOLVED",
    "dated_notes": [
-    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-D)."
-   ]
+    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-D).",
+    "2026-11-30 (BAEA-003-R1 R13): applicable_boundary and revalidation_condition added; review_condition kept as written. The required_evidence field names the missing observation. Absence of a published value is not evidence of physical absence."
+   ],
+   "applicable_boundary": "The seven BAEA-003-D §8 restoration types",
+   "revalidation_condition": "Documented restoration projects with inputs and intervals"
   },
   {
    "unknown_id": "U-060",
@@ -1347,8 +1462,12 @@
    "review_condition": "next EIA STEO release (2026-12-08) or next BAEA-003 pass",
    "resolution_status": "UNRESOLVED",
    "dated_notes": [
-    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-D)."
-   ]
+    "2026-11-30: added for case_studies/petroleum_forecast_2027 (BAEA-003-D).",
+    "2026-11-30 (BAEA-003-R1 R13): applicable_boundary and revalidation_condition added; review_condition kept as written. The required_evidence field names the missing observation. Absence of a published value is not evidence of physical absence."
+   ],
+   "applicable_boundary": "Machine tools (ST-005); value versus physical capability",
+   "revalidation_condition": "Unit production by machine type"
   }
- ]
+ ],
+ "rule_r13": "2026-11-30 (BAEA-003-R1 R13): unknowns introduced from BAEA-003 onward (U-022 to U-060) carry applicable_boundary and revalidation_condition; the validator requires them."
 }

@@ -3,8 +3,12 @@
 Expected values are the published annual figures on STEO-2026-11-PDF p.35 (PDF page index),
 transcribed 2026-11-30. Passing shows the preserved workbook and the stated aggregation
 reproduce the published table. It does not show that any forecast assumption is valid.
+
+BAEA-003-R1 R09: this test reads the workbook, so it needs openpyxl and runs only in the CI extraction
+job. test_steo_nov2026_derived_annuals.py checks the same published values against the committed
+derived file with the standard library only.
 """
-import calendar, importlib.util, pathlib, unittest
+import importlib.util, pathlib, sys, unittest
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 spec = importlib.util.spec_from_file_location("r", ROOT / "scripts/reconstruct_steo_balance.py")
@@ -44,10 +48,10 @@ class Nov2026(unittest.TestCase):
         """Derivation: Table 3a U.S. net withdrawals = 4a SPR + commercial crude + product net withdrawals."""
         import openpyxl
         ws = openpyxl.load_workbook(r.ORIG / "nov26_base.xlsx", read_only=True, data_only=True)["4atab"]
-        b = {}
-        for row in ws.iter_rows(values_only=True):
-            if row[0] in ("COSQ_DRAW", "COSX_DRAW", "PROD_DRAW") and row[0] not in b:
-                b[row[0]] = list(row[2:2 + len(self.dates)])
+        sys.path.insert(0, str(ROOT / "scripts"))
+        from steo_common import select_rows
+        chosen, _ = select_rows(list(ws.iter_rows(values_only=True)), {"COSQ_DRAW", "COSX_DRAW", "PROD_DRAW"}, "4atab", len(self.dates))
+        b = {k: list(v[2:2 + len(self.dates)]) for k, v in chosen.items()}
         us = self.data["t3_stchange_us"]
         for i in range(len(self.dates)):
             with_spr = b["COSQ_DRAW"][i] + b["COSX_DRAW"][i] + b["PROD_DRAW"][i]

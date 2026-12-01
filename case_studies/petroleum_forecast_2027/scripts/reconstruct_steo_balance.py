@@ -3,9 +3,16 @@
 Reads only files under evidence/original/eia_steo/. Writes evidence/derived/steo_table3a_reconstruction.json.
 No assumption of the forecast is modified. Annual values are day-weighted means of monthly values,
 which is the aggregation that reproduces the published annual figures (checked in the known-answer test).
+
+BAEA-003-R1 (2026-11-30): annual values now come from steo_common.annual_mean, which requires exactly
+twelve distinct months with finite values and records incomplete years separately as partial periods.
+Expected series must all be present; a repeated series code is accepted only if the repeated rows are
+identical, and the repeat is recorded in the output. Each selected row must sit under a section header
+stating million barrels per day. Source and dependency checksums are written to the output.
 """
-import calendar, json, pathlib
-import openpyxl
+import json, pathlib, sys
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from steo_common import ExtractionError, annual_mean, parse_dates, select_rows, sha256, value  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 ORIG = ROOT / "evidence/original/eia_steo"
@@ -24,38 +31,80 @@ SERIES = {
     "t3_stchange_noecd": "Other inventory draws and balance (million b/d)",
 }
 
+UNIT = "(million barrels per day)"
+
+def check_rows(rows, dates, data, sheet="3atab"):
+    """Structure, units and finiteness checks on rows already read from a workbook (R08)."""
+    if rows[0][1] is None or "Table 3a" not in str(rows[0][1]):
+        raise ExtractionError(f"{sheet}: title row is not Table 3a")
+    if not any(dates):
+        raise ExtractionError(f"{sheet}: no date columns")
+    section = None
+    units = {}
+    for r in rows:
+        if r[0] is None and isinstance(r[1], str) and "(million barrels" in r[1]:
+            section = r[1].strip()
+        if r[0] in data and r[0] not in units:
+            if section is None or UNIT not in section:
+                raise ExtractionError(f"{sheet}: series {r[0]} is not under a '{UNIT}' section (found {section!r})")
+            units[r[0]] = section
+    for k, vals in data.items():
+        for i, x in enumerate(vals):
+            if dates[i] is None:
+                raise ExtractionError(f"{sheet}: value column without a date")
+            v = value(x, f"{sheet} {k} {dates[i]}")
+            if v is None:
+                raise ExtractionError(f"{sheet}: series {k} has no value for {dates[i][0]}-{dates[i][1]:02d}")
+    return units
+
 def read(path):
+    import openpyxl  # extraction-only dependency, pinned in requirements-extract.txt
     ws = openpyxl.load_workbook(path, read_only=True, data_only=True)["3atab"]
     rows = list(ws.iter_rows(values_only=True))
-    dates, y = [], None
-    for yy, mm in zip(rows[2][2:], rows[3][2:]):
-        y = yy or y
-        dates.append((y, list(calendar.month_abbr).index(mm)))
-    data = {}
-    for r in rows:
-        if r[0] in SERIES and r[0] not in data:
-            data[r[0]] = list(r[2:2 + len(dates)])
+    dates = parse_dates(rows[2][2:], rows[3][2:])
+    width = len(dates)
+    while width and dates[width - 1] is None:
+        width -= 1
+    dates = dates[:width]
+    chosen, dups = select_rows(rows, set(SERIES), "3atab", width)
+    data = {k: list(r[2:2 + width]) for k, r in chosen.items()}
+    units = check_rows(rows, dates, data)
+    read.last = {"duplicate_series_rows": dups, "units": units}
     return rows[3][0], dates, data
 
 def annual(vals, dates, year):
-    idx = [i for i, d in enumerate(dates) if d[0] == year]
-    if not idx or any(vals[i] is None for i in idx):
-        return None
-    w = [calendar.monthrange(year, dates[i][1])[1] for i in idx]
-    return sum(vals[i] * x for i, x in zip(idx, w)) / sum(w)
+    """Complete-year day-weighted mean or None (see steo_common.annual_mean)."""
+    return annual_mean(vals, dates, year)[0]
+
+def dependency_record():
+    req = (ROOT.parents[1] / "requirements-extract.txt").read_text().split()
+    return {"declared_extraction_dependencies": [r for r in req if not r.startswith("#") and "==" in r],
+            "build_environment": "evidence/derived/BUILD_ENVIRONMENT.json"}
 
 def main():
     out = {"source_dir": "evidence/original/eia_steo", "aggregation": "day-weighted mean of monthly values",
-           "series": SERIES, "vintages": {}}
+           "annual_rule": "annual value only for a calendar year with exactly twelve distinct months, each with a finite value; otherwise null with a partial_periods entry (BAEA-003-R1 R07)",
+           "series": SERIES, "extraction": dependency_record(), "vintages": {}}
     for v in VINTAGES:
         f = ORIG / f"{v}26_base.xlsx"
         fd, dates, data = read(f)
         ident = max(abs((data["patc_world"][i] - data["papr_world"][i]) - data["t3_stchange_world"][i]) for i in range(len(dates)))
         comp = max(abs(data["t3_stchange_world"][i] - data["t3_stchange_us"][i] - data["t3_stchange_ooecd"][i] - data["t3_stchange_noecd"][i]) for i in range(len(dates)))
-        ann = {k: {str(yr): (None if (a := annual(data[k], dates, yr)) is None else round(a, 4)) for yr in (2025, 2026, 2027)} for k in SERIES}
+        ann, partial = {}, []
+        for k in SERIES:
+            ann[k] = {}
+            for yr in (2025, 2026, 2027):
+                a, p = annual_mean(data[k], dates, yr, f"{v}26 {k}")
+                ann[k][str(yr)] = None if a is None else round(a, 4)
+                if p:
+                    partial.append(dict(series=k, **p))
         s27, n27 = ann["t3_stchange_world"]["2027"], ann["t3_stchange_noecd"]["2027"]
         out["vintages"][v + "26"] = {
-            "file": f.name, "forecast_date_in_file": fd,
+            "file": f.name, "source_sha256": sha256(f), "forecast_date_in_file": fd,
+            "date_columns": f"{dates[0][0]}-{dates[0][1]:02d} to {dates[-1][0]}-{dates[-1][1]:02d} ({len(dates)} months)",
+            "duplicate_series_rows": read.last["duplicate_series_rows"],
+            "units_section_by_series": read.last["units"],
+            "partial_periods": partial,
             "max_abs_identity_residual_consumption_minus_production_vs_net_withdrawals": ident,
             "max_abs_component_residual_world_vs_sum_of_regions": comp,
             "annual": ann,

@@ -17,6 +17,7 @@ Governing principle (from the proposal): a comparative term is not a measurement
 | Preregistration | DRAFT, not filed |
 | BAEA-002 measurement invariance | Implemented as registers; MI01–MI13 preregistered, NOT_EXECUTED |
 | Code | Register validator, one known-answer test |
+| Case study petroleum_forecast_2027 (BAEA-003 to -E) | Corrective pass BAEA-003-R1 applied, awaiting independent review (PR #3, not merged); FSA11–FSA39 NOT_EXECUTED; BAEA-003-F PENDING |
 
 This repository makes no quantitative claims yet about institutional energy expenditure, how it is distributed across populations, whether regulation works, or how pharmaceutical institutions behave.
 
@@ -42,7 +43,7 @@ This repository is independent of [Study Aperture](https://github.com/JinnZ2/stu
 
 ```
 python scripts/build_source_register.py   # rebuild source register from the dated manifest
-python scripts/validate_registers.py      # hygiene: no unknown-to-zero, required fields, valid classes, no dangling ids
+python scripts/validate_registers.py      # hygiene: no unknown-to-zero, required fields, valid classes, no dangling ids; case-study rules come from contracts/
 python -m unittest discover -s tests
 python -m unittest experiments/known_answer_tests/test_llnl_2024_balance.py
 ```

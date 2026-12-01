@@ -6,7 +6,7 @@
    "source": "outside-input/2026-11-30-gpt-clarification-BAEA-002/BAEA-002.txt",
    "accepted_by": "project originator (status line of BAEA-002, relayed in session)",
    "implemented_by": "Perplexity Computer",
-   "summary": "Measurement invariance as a denominator requirement; evidence categories A/B/C; many-to-many channel\u2013layer correspondence; measurement regime register; MI01\u2013MI13 preregistered.",
+   "summary": "Measurement invariance as a denominator requirement; evidence categories A/B/C; many-to-many channel–layer correspondence; measurement regime register; MI01–MI13 preregistered.",
    "files_added": [
     "registers/ENERGY_CHANNEL_LAYER_CORRESPONDENCE_REGISTER.json",
     "registers/MEASUREMENT_REGIME_REGISTER.json",
@@ -16,14 +16,14 @@
    "files_changed": [
     "registers/SOURCE_REGISTER.json (evidence_categories added; no source removed)",
     "registers/DENOMINATOR_REGISTER.json (acceptance section added; pairs unchanged)",
-    "registers/UNKNOWN_REGISTER.json (U-017\u2013U-020 added; U-001\u2013U-016 unchanged)",
+    "registers/UNKNOWN_REGISTER.json (U-017–U-020 added; U-001–U-016 unchanged)",
     "scripts/validate_registers.py",
     "PREREGISTRATION.md (dated note; earlier text unchanged)"
    ],
    "prior_structures_preserved": [
-    "EC-v1 (proposal \u00a75)",
+    "EC-v1 (proposal §5)",
     "L5-v1 (ChatGPT notes)",
-    "L7-v1 (BAEA-001 \u00a74)"
+    "L7-v1 (BAEA-001 §4)"
    ]
   },
   {
@@ -133,7 +133,7 @@
    "source": "outside-input/2026-11-30-gpt-work-order-BAEA-003-D/",
    "accepted_by": "forwarded by the project originator as work order BAEA-003-D",
    "implemented_by": "Perplexity Computer",
-   "summary": "BAEA-003-D received after BAEA-003-E had been implemented. Adds SPATIOTEMPORAL_CAPABILITY_REGISTER (ST-001..016) with five separate correspondences and a rule that functional availability needs all five SATISFIED, and METALLURGICAL_TRANSFORMATION_REGISTER (MT-001..012). Adds capacity_status (D \u00a75 vocabulary) to the BAEA-003-E interruption register with a dated revision note, plus II-017..II-019, instead of a separate INDUSTRIAL_CAPACITY_STATUS_REGISTER. Adds U-052..U-060, G-030..G-034 and FSA26..FSA32 as NOT_EXECUTED.",
+   "summary": "BAEA-003-D received after BAEA-003-E had been implemented. Adds SPATIOTEMPORAL_CAPABILITY_REGISTER (ST-001..016) with five separate correspondences and a rule that functional availability needs all five SATISFIED, and METALLURGICAL_TRANSFORMATION_REGISTER (MT-001..012). Adds capacity_status (D §5 vocabulary) to the BAEA-003-E interruption register with a dated revision note, plus II-017..II-019, instead of a separate INDUSTRIAL_CAPACITY_STATUS_REGISTER. Adds U-052..U-060, G-030..G-034 and FSA26..FSA32 as NOT_EXECUTED.",
    "files_changed": [
     "case_studies/petroleum_forecast_2027/",
     "registers/UNKNOWN_REGISTER.json",
@@ -141,6 +141,29 @@
     "scripts/validate_registers.py",
     "tests/test_case_study_validator.py",
     "outside-input/2026-11-30-gpt-work-order-BAEA-003-D/"
+   ]
+  },
+  {
+   "change_id": "MC-009",
+   "date": "2026-11-30",
+   "source": "outside-input/2026-11-30-gpt-corrective-work-order-BAEA-003-R1/",
+   "accepted_by": "forwarded by the project originator as corrective work order BAEA-003-R1",
+   "implemented_by": "Perplexity Computer",
+   "summary": "Corrective pass on PR #3 (reviewed head 8dfed60). Validation requirements move out of the registers into an independently versioned contract, contracts/BAEA-003_VALIDATION_CONTRACT_v1.json (1.0.0). Validator: zero semantics via quantity_status instead of rejecting every 0; duplicate and conflicting declarations; namespaces; typed and source reference resolution, including case-study ids cited from top-level registers; required registers, fields and vocabularies; TP semantic checks replace the date-equality rule; SC-001 joint compatibility (intervals overlap, boundaries match, evidence) and verification_outcome; ST ESTABLISHED needs evidence, intervals and operating conditions; web-source provenance fields; manifest checksums; R13 boundary fields on U-022 to U-060. Extraction: shared stdlib checks (12 distinct months, partial periods kept apart, duplicate rows recorded or rejected, units, non-finite values); openpyxl pinned; CI split into stdlib validation and pinned extraction jobs; derived checksums and build environment recorded. Registers: seven duplicate web-source declarations removed in favour of pointers; web sources classified; ST historical_capacity_basis added. Annual values unchanged. Experiments FSA11 to FSA39 remain NOT_EXECUTED; BAEA-003-F remains PENDING.",
+   "files_changed": [
+    "contracts/",
+    "scripts/validate_registers.py",
+    "tests/",
+    "requirements-extract.txt",
+    ".github/workflows/checks.yml",
+    "registers/UNKNOWN_REGISTER.json",
+    "revisions/METHOD_CHANGE_REGISTER.json",
+    "case_studies/petroleum_forecast_2027/",
+    "outside-input/2026-11-30-gpt-corrective-work-order-BAEA-003-R1/",
+    "outside-input/2026-11-30-gpt-work-order-BAEA-003-F/PROVENANCE.md",
+    "reports/CORRECTIVE_REVIEW_BAEA-003-R1_2026-11-30.md",
+    "README.md",
+    "READING_NOTES.md"
    ]
   }
  ]

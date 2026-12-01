@@ -1,0 +1,3 @@
+# Optional source-extraction tooling (BAEA-003-R1 R09). Not needed for validation, unit tests or known-answer tests.
+openpyxl==3.1.5
+et-xmlfile==2.0.0

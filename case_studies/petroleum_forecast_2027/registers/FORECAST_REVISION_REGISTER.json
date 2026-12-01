@@ -10,7 +10,14 @@
    "world_consumption_2027": 106.09,
    "world_net_withdrawals_2027": -2.09,
    "other_inventory_draws_and_balance_2027": -1.78,
-   "world_net_withdrawals_2026": -2.83
+   "world_net_withdrawals_2026": -2.83,
+   "quantity_status": {
+    "world_production_2027": "DERIVED",
+    "world_consumption_2027": "DERIVED",
+    "world_net_withdrawals_2027": "DERIVED",
+    "other_inventory_draws_and_balance_2027": "DERIVED",
+    "world_net_withdrawals_2026": "DERIVED"
+   }
   },
   {
    "vintage": "feb26",
@@ -19,7 +26,14 @@
    "world_consumption_2027": 106.07,
    "world_net_withdrawals_2027": -2.68,
    "other_inventory_draws_and_balance_2027": -2.18,
-   "world_net_withdrawals_2026": -3.05
+   "world_net_withdrawals_2026": -3.05,
+   "quantity_status": {
+    "world_production_2027": "DERIVED",
+    "world_consumption_2027": "DERIVED",
+    "world_net_withdrawals_2027": "DERIVED",
+    "other_inventory_draws_and_balance_2027": "DERIVED",
+    "world_net_withdrawals_2026": "DERIVED"
+   }
   },
   {
    "vintage": "mar26",
@@ -28,7 +42,14 @@
    "world_consumption_2027": 106.61,
    "world_net_withdrawals_2027": -3.0,
    "other_inventory_draws_and_balance_2027": -2.39,
-   "world_net_withdrawals_2026": -1.86
+   "world_net_withdrawals_2026": -1.86,
+   "quantity_status": {
+    "world_production_2027": "DERIVED",
+    "world_consumption_2027": "DERIVED",
+    "world_net_withdrawals_2027": "DERIVED",
+    "other_inventory_draws_and_balance_2027": "DERIVED",
+    "world_net_withdrawals_2026": "DERIVED"
+   }
   },
   {
    "vintage": "apr26",
@@ -37,7 +58,14 @@
    "world_consumption_2027": 106.16,
    "world_net_withdrawals_2027": -3.31,
    "other_inventory_draws_and_balance_2027": -2.37,
-   "world_net_withdrawals_2026": 0.3
+   "world_net_withdrawals_2026": 0.3,
+   "quantity_status": {
+    "world_production_2027": "DERIVED",
+    "world_consumption_2027": "DERIVED",
+    "world_net_withdrawals_2027": "DERIVED",
+    "other_inventory_draws_and_balance_2027": "DERIVED",
+    "world_net_withdrawals_2026": "DERIVED"
+   }
   },
   {
    "vintage": "may26",
@@ -46,7 +74,14 @@
    "world_consumption_2027": 105.64,
    "world_net_withdrawals_2027": -3.86,
    "other_inventory_draws_and_balance_2027": -2.79,
-   "world_net_withdrawals_2026": 2.56
+   "world_net_withdrawals_2026": 2.56,
+   "quantity_status": {
+    "world_production_2027": "DERIVED",
+    "world_consumption_2027": "DERIVED",
+    "world_net_withdrawals_2027": "DERIVED",
+    "other_inventory_draws_and_balance_2027": "DERIVED",
+    "world_net_withdrawals_2026": "DERIVED"
+   }
   },
   {
    "vintage": "jun26",
@@ -55,7 +90,14 @@
    "world_consumption_2027": 105.32,
    "world_net_withdrawals_2027": -3.99,
    "other_inventory_draws_and_balance_2027": -2.88,
-   "world_net_withdrawals_2026": 3.86
+   "world_net_withdrawals_2026": 3.86,
+   "quantity_status": {
+    "world_production_2027": "DERIVED",
+    "world_consumption_2027": "DERIVED",
+    "world_net_withdrawals_2027": "DERIVED",
+    "other_inventory_draws_and_balance_2027": "DERIVED",
+    "world_net_withdrawals_2026": "DERIVED"
+   }
   },
   {
    "vintage": "jul26",
@@ -64,7 +106,14 @@
    "world_consumption_2027": 104.81,
    "world_net_withdrawals_2027": -5.03,
    "other_inventory_draws_and_balance_2027": -3.61,
-   "world_net_withdrawals_2026": 0.89
+   "world_net_withdrawals_2026": 0.89,
+   "quantity_status": {
+    "world_production_2027": "DERIVED",
+    "world_consumption_2027": "DERIVED",
+    "world_net_withdrawals_2027": "DERIVED",
+    "other_inventory_draws_and_balance_2027": "DERIVED",
+    "world_net_withdrawals_2026": "DERIVED"
+   }
   },
   {
    "vintage": "aug26",
@@ -73,7 +122,14 @@
    "world_consumption_2027": 104.96,
    "world_net_withdrawals_2027": -4.78,
    "other_inventory_draws_and_balance_2027": -3.32,
-   "world_net_withdrawals_2026": 1.91
+   "world_net_withdrawals_2026": 1.91,
+   "quantity_status": {
+    "world_production_2027": "DERIVED",
+    "world_consumption_2027": "DERIVED",
+    "world_net_withdrawals_2027": "DERIVED",
+    "other_inventory_draws_and_balance_2027": "DERIVED",
+    "world_net_withdrawals_2026": "DERIVED"
+   }
   },
   {
    "vintage": "sep26",
@@ -82,7 +138,14 @@
    "world_consumption_2027": 104.98,
    "world_net_withdrawals_2027": -4.9,
    "other_inventory_draws_and_balance_2027": -3.37,
-   "world_net_withdrawals_2026": 1.97
+   "world_net_withdrawals_2026": 1.97,
+   "quantity_status": {
+    "world_production_2027": "DERIVED",
+    "world_consumption_2027": "DERIVED",
+    "world_net_withdrawals_2027": "DERIVED",
+    "other_inventory_draws_and_balance_2027": "DERIVED",
+    "world_net_withdrawals_2026": "DERIVED"
+   }
   },
   {
    "vintage": "oct26",
@@ -91,7 +154,14 @@
    "world_consumption_2027": 104.64,
    "world_net_withdrawals_2027": -4.91,
    "other_inventory_draws_and_balance_2027": -3.37,
-   "world_net_withdrawals_2026": 1.34
+   "world_net_withdrawals_2026": 1.34,
+   "quantity_status": {
+    "world_production_2027": "DERIVED",
+    "world_consumption_2027": "DERIVED",
+    "world_net_withdrawals_2027": "DERIVED",
+    "other_inventory_draws_and_balance_2027": "DERIVED",
+    "world_net_withdrawals_2026": "DERIVED"
+   }
   },
   {
    "vintage": "nov26",
@@ -100,7 +170,14 @@
    "world_consumption_2027": 104.35,
    "world_net_withdrawals_2027": -4.05,
    "other_inventory_draws_and_balance_2027": -2.81,
-   "world_net_withdrawals_2026": 0.69
+   "world_net_withdrawals_2026": 0.69,
+   "quantity_status": {
+    "world_production_2027": "DERIVED",
+    "world_consumption_2027": "DERIVED",
+    "world_net_withdrawals_2027": "DERIVED",
+    "other_inventory_draws_and_balance_2027": "DERIVED",
+    "world_net_withdrawals_2026": "DERIVED"
+   }
   }
  ],
  "vintage_series_source": "evidence/derived/steo_table3a_reconstruction.json (regenerated by scripts/reconstruct_steo_balance.py)",
@@ -128,5 +205,13 @@
    "relationship_to_observed_outcomes": "NOT_YET_OBSERVABLE (2027)"
   }
  ],
- "not_yet_attributed": "Jan-Sep 2026 vintage-to-vintage revisions: quantities recorded above; causes not yet extracted (their PDFs not acquired)."
+ "not_yet_attributed": "Jan-Sep 2026 vintage-to-vintage revisions: quantities recorded above; causes not yet extracted (their PDFs not acquired).",
+ "revision_notes": [
+  {
+   "date": "2026-11-30",
+   "work_order": "BAEA-003-R1",
+   "author": "Perplexity Computer",
+   "note": "Added quantity_status DERIVED to each vintage_series number: annual values are day-weighted means computed by scripts/reconstruct_steo_balance.py from published EIA monthly estimates and forecasts. They are not physical measurements."
+  }
+ ]
 }

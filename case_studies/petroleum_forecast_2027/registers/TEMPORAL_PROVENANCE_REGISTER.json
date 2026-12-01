@@ -12,7 +12,8 @@
  "rules": [
   "Publication date is never entered as the physical measurement interval; the validator rejects identical values.",
   "Statuses describe applicability to later forecast months, not the original accuracy of the measurement.",
-  "UNKNOWN fields are strings 'UNKNOWN', never 0 or a guessed date."
+  "UNKNOWN fields are strings 'UNKNOWN', never 0 or a guessed date.",
+  "BAEA-003-R1 R03: measurement and publication dates may coincide. The validator no longer compares them for equality. It requires measurement_interval_basis_class and measurement_interval_basis, requires a source-stated basis when the two dates coincide, and rejects a measurement interval that starts after the earliest publication date."
  ],
  "measurements": [
   {
@@ -43,7 +44,9 @@
     "OPEC production"
    ],
    "temporal_compatibility_status": "REVALIDATION_REQUIRED",
-   "status_basis": "Post-cutoff condition changes are documented for the same region (CC-008 authority-confirmed). The value may still be accurate for October; this status concerns applicability to later months only"
+   "status_basis": "Post-cutoff condition changes are documented for the same region (CC-008 authority-confirmed). The value may still be accurate for October; this status concerns applicability to later months only",
+   "measurement_interval_basis_class": "SOURCE_STATED_PRIMARY",
+   "measurement_interval_basis": "Monthly column header (Oct 2026) of 3dtab row copr_sa in the preserved November workbook"
   },
   {
    "measurement_id": "TP-002",
@@ -66,7 +69,9 @@
     "FA-001"
    ],
    "temporal_compatibility_status": "UNKNOWN",
-   "status_basis": "The first published value was revised by +0.4 million b/d one month later. Which value is closer to physical production is not established"
+   "status_basis": "The first published value was revised by +0.4 million b/d one month later. Which value is closer to physical production is not established",
+   "measurement_interval_basis_class": "SOURCE_STATED_PRIMARY",
+   "measurement_interval_basis": "Monthly column header (Sep 2026) of 3dtab row copr_sa in the preserved October and November workbooks"
   },
   {
    "measurement_id": "TP-003",
@@ -92,7 +97,9 @@
     "Russia total liquids production 2026-2027"
    ],
    "temporal_compatibility_status": "CONDITIONALLY_COMPATIBLE",
-   "status_basis": "Applicable to forecast months only if crude extraction is not constrained by the refinery losses; that condition is not established (BAEA-003-A §6)"
+   "status_basis": "Applicable to forecast months only if crude extraction is not constrained by the refinery losses; that condition is not established (BAEA-003-A §6)",
+   "measurement_interval_basis_class": "SOURCE_STATED_PRIMARY",
+   "measurement_interval_basis": "Monthly column header (Oct 2026) of 3dtab row copr_rs; the IEA report text refers to October"
   },
   {
    "measurement_id": "TP-004",
@@ -119,7 +126,9 @@
     "world net withdrawals 2027"
    ],
    "temporal_compatibility_status": "REVALIDATION_REQUIRED",
-   "status_basis": "Most of the reported refinery decline (CC-021, CC-022) is dated after the cutoff. Cause of the -0.25 revision between vintages is not stated (U-034)"
+   "status_basis": "Most of the reported refinery decline (CC-021, CC-022) is dated after the cutoff. Cause of the -0.25 revision between vintages is not stated (U-034)",
+   "measurement_interval_basis_class": "NOT_APPLICABLE",
+   "measurement_interval_basis": "Forecast value; no physical measurement interval"
   },
   {
    "measurement_id": "TP-005",
@@ -147,7 +156,9 @@
     "world production"
    ],
    "temporal_compatibility_status": "REVALIDATION_REQUIRED",
-   "status_basis": "Shut-ins are estimates from capacity and production estimates (IS-003). Post-cutoff changes documented"
+   "status_basis": "Shut-ins are estimates from capacity and production estimates (IS-003). Post-cutoff changes documented",
+   "measurement_interval_basis_class": "SOURCE_STATED_PRIMARY",
+   "measurement_interval_basis": "October 2026 column of Table 1 in the preserved November PDF (p.6)"
   },
   {
    "measurement_id": "TP-006",
@@ -171,7 +182,9 @@
     "FA-012"
    ],
    "temporal_compatibility_status": "COMPATIBLE",
-   "status_basis": "Short reporting latency and a direct survey; no documented change in the measurement regime"
+   "status_basis": "Short reporting latency and a direct survey; no documented change in the measurement regime",
+   "measurement_interval_basis_class": "INFERRED_FROM_SOURCE_TEXT",
+   "measurement_interval_basis": "PDF p.3 gives an end-of-October level from the Weekly Petroleum Status Report; the report week is not stated and 'on or near 2026-10-30' is an inference"
   },
   {
    "measurement_id": "TP-007",
@@ -198,7 +211,9 @@
     "world consumption"
    ],
    "temporal_compatibility_status": "REVALIDATION_REQUIRED",
-   "status_basis": "Calibration interval unknown; documented supply-access regime change since February 2026. Not classified invalid because of age (BAEA-003-A §7)"
+   "status_basis": "Calibration interval unknown; documented supply-access regime change since February 2026. Not classified invalid because of age (BAEA-003-A §7)",
+   "measurement_interval_basis_class": "NOT_APPLICABLE",
+   "measurement_interval_basis": "Fitted relationship; see historical_calibration_interval"
   },
   {
    "measurement_id": "TP-008",
@@ -224,7 +239,9 @@
     "PU-002"
    ],
    "temporal_compatibility_status": "UNKNOWN",
-   "status_basis": "IEA gives no cutoff date, so which condition changes are inside its scope cannot be determined"
+   "status_basis": "IEA gives no cutoff date, so which condition changes are inside its scope cannot be determined",
+   "measurement_interval_basis_class": "NOT_APPLICABLE",
+   "measurement_interval_basis": "Forecast value; no physical measurement interval"
   },
   {
    "measurement_id": "TP-009",
@@ -247,7 +264,9 @@
     "PU-003"
    ],
    "temporal_compatibility_status": "UNKNOWN",
-   "status_basis": "Report not acquired from OPEC directly"
+   "status_basis": "Report not acquired from OPEC directly",
+   "measurement_interval_basis_class": "NOT_APPLICABLE",
+   "measurement_interval_basis": "Forecast value; no physical measurement interval"
   },
   {
    "measurement_id": "TP-010",
@@ -273,7 +292,24 @@
     "TP-004"
    ],
    "temporal_compatibility_status": "UNKNOWN",
-   "status_basis": "Two estimates five days apart differ by about 0.3-0.4 million b/d; method differs (unnamed sources vs tracking and imagery)"
+   "status_basis": "Two estimates five days apart differ by about 0.3-0.4 million b/d; method differs (unnamed sources vs tracking and imagery)",
+   "measurement_interval_basis_class": "SOURCE_STATED_SECONDARY",
+   "measurement_interval_basis": "Estimate dates as stated in the two secondary reports; here the measurement dates and publication dates coincide because the sources report same-day estimates"
+  }
+ ],
+ "measurement_interval_basis_vocabulary": [
+  "SOURCE_STATED_PRIMARY",
+  "SOURCE_STATED_SECONDARY",
+  "INFERRED_FROM_SOURCE_TEXT",
+  "NOT_APPLICABLE",
+  "UNKNOWN"
+ ],
+ "revision_notes": [
+  {
+   "date": "2026-11-30",
+   "work_order": "BAEA-003-R1",
+   "author": "Perplexity Computer",
+   "note": "Rule 1's clause 'the validator rejects identical values' described the 8dfed60 validator and is superseded by R1 R03. Added measurement_interval_basis_class and measurement_interval_basis to all ten measurements. No interval, date or status value was changed."
   }
  ]
 }
