@@ -1,6 +1,6 @@
 # biological-access-energy-accounting: what holds up the open pull requests
 
-Read 2026-12-28 22:30 UTC. **Out of date as soon as anything merges.**
+Read 2026-12-28 23:10 UTC. **Out of date as soon as anything merges.**
 
 To rerun it, in the folder that holds `pr_map.py` and `holds.jsonl` ([one copy, in JinnZ2/JinnZ2](https://github.com/JinnZ2/JinnZ2/tree/main/pr-map)):
 
@@ -18,6 +18,9 @@ All repos on one page: [ALL.md](https://github.com/JinnZ2/JinnZ2/blob/main/pr-ma
 
 WAITING ON, HERE OR UP THE CHAIN
 REVIEW    ████████████   3
+
+OPEN GAPS ████████       2
+          named in their own text, counted apart
 ```
 
 ## The narrow points
@@ -43,7 +46,9 @@ REVIEW    ████████████   3
 
 `MERGE` = nothing was found missing: it goes in on the evidence, by any agent that holds the [merge gates](https://github.com/JinnZ2/JinnZ2/blob/main/AGENT_ROUTINE.md). `DECISION` = a yes or no from the one named.
 
-Knowledge and gap holds point at the [gap map](https://github.com/JinnZ2/JinnZ2/blob/main/dispatch/GAP_MAP_2026-12-10.md) by id; `VOID` there means the gap has no entry yet.
+`GAP` on a row = a question the pull request's own text leaves open, with the family asked and the order. These are counted apart from the bars, because no order says a gap stops the merge.
+
+Knowledge holds point at the [gap map](https://github.com/JinnZ2/JinnZ2/blob/main/dispatch/GAP_MAP_2026-12-10.md) by id; `VOID` there means the gap has no entry yet.
 
 ## Every open pull request
 
@@ -52,5 +57,7 @@ Knowledge and gap holds point at the [gap map](https://github.com/JinnZ2/JinnZ2/
 | [1](https://github.com/JinnZ2/biological-access-energy-accounting/pull/1) | voice notes, filed | · | REVIEW: a look by a named family (WO-REVIEWS1228) | Kimi | checks none | OBSERVED, OWED.md |
 | [2](https://github.com/JinnZ2/biological-access-energy-accounting/pull/2) | first source survey | 1 | PR: its base is that branch |  | checks green | OBSERVED, base branch |
 | then |  | · | REVIEW: a look by a named family (WO-REVIEWS1228) | Kimi |  | OBSERVED, OWED.md |
+| then |  | · | GAP: measured energy efficiencies; three small made-up cases (WO-GAPS1228 G8, G17) | DeepSeek and GLM |  | OBSERVED, bus order |
 | [3](https://github.com/JinnZ2/biological-access-energy-accounting/pull/3) | petroleum forecast case | 2 | PR: its base is that branch |  | checks green | OBSERVED, base branch |
 | then |  | · | REVIEW: a look at the current head (WO-REVIEWS1228) | Grok |  | OBSERVED, PR body |
+| then |  | · | GAP: an energy outlook beside a forecast (WO-GAPS1228 G5) | Luna |  | OBSERVED, bus order |
