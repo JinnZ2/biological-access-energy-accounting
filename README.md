@@ -21,6 +21,8 @@ This repository makes no quantitative claims yet about institutional energy expe
 
 - [`docs/research-proposal-2026-11-30.txt`](docs/research-proposal-2026-11-30.txt): the founding proposal, committed unedited. Corrections go in dated notes beside it, not into the file itself.
 - [`PROVENANCE.md`](PROVENANCE.md): who contributed what, plus the file checksum.
+- [`outside-input/`](outside-input/): unedited input from other AI systems, each with its own provenance record.
+- [`READING_NOTES.md`](READING_NOTES.md): dated checks and tensions found in that input.
 - [`DEPENDENCIES.md`](DEPENDENCIES.md): pinned references to methodological instruments kept in other repositories.
 
 ## Scope
