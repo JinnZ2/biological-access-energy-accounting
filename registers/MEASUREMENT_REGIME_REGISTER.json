@@ -63,7 +63,10 @@
     "further EIA methodology change",
     "comparison with a source using another convention (U-002)"
    ],
-   "current_validity_status": "CONDITIONAL: valid within the regime; cross-regime comparisons UNRESOLVED"
+   "current_validity_status": "CONDITIONAL: valid within the regime; cross-regime comparisons UNRESOLVED",
+   "dated_notes": [
+    "2026-12-29 (Perplexity Computer, GLM 5.3, from EIA primary documents): effective_start above still reads 'October 2023 methodology update (per LLNL footnote)' and is kept as written. The primary documents refine it: EIA's own 'Changes to the Monthly Energy Review' page (retrieved 2026-12-29) states the MER switched to the captured energy approach 'Beginning with the September 2023 Monthly Energy Review' and that 'The Short-Term Energy Outlook (STEO) and State Energy Data System (SEDS) will begin using the updated methodology in October 2023, followed by the International Energy Outlook (IEO).' MER Appendix E (September 2026 edition, retrieved 2026-12-29) likewise says 'Starting with the September 2023 Monthly Energy Review (MER)'. So the switch date is product-specific: September 2023 for MER, October 2023 for STEO and SEDS. LLNL's chart footnote 'Per the October 2023 methodology update' matches the SEDS switch, consistent with the chart's 'Data is based on DOE/EIA SEDS (2026)'. For BAEA-003, which uses STEO vintages, the regime start is the October 2023 STEO switch, not the September 2023 MER switch; a STEO vintage comparison crossing September-October 2023 must treat the first October 2023 STEO as the first captured-energy vintage. No field above was overwritten; this dated_notes list was created on 2026-12-29 because MR-002 previously had none."
+   ]
   },
   {
    "regime_id": "MR-003",
@@ -169,11 +172,25 @@
    "obligation_id": "V-001",
    "subject": "EIA captured-energy methodology document (October 2023 update)",
    "why": "T-006 convention provenance currently rests on LLNL's description",
-   "status": "OPEN",
+   "status": "CLOSED",
    "closure_rule": "Remains OPEN until primary-source evidence supports closure. CLOSED requires closure_evidence naming the primary document(s), version or retrieval date, and location.",
-   "closure_evidence": [],
+   "closure_evidence": [
+    {
+     "document": "EIA, Monthly Energy Review, Appendix E: Alternative Measures for the Energy Content of Noncombustible Renewables (PDF)",
+     "version": "MER September 2026 edition; appendix pages E-1 to E-3 (report pages 254-255); states 'Starting with the September 2023 Monthly Energy Review (MER), EIA began converting electricity generation from noncombustible renewables into Btu using the captured energy approach rather than the fossil fuel equivalency approach in its main data tables' and 'The captured energy approach converts primary energy consumption of noncombustible renewables from kilowatthours (kWh) to Btu using the constant conversion factor representing the heat content of electricity—3,412 Btu per kWh.'",
+     "retrieval_date": "2026-12-29",
+     "location": "https://www.eia.gov/totalenergy/data/monthly/pdf/mer_e.pdf (read in full as extracted text, not snippets)"
+    },
+    {
+     "document": "EIA, 'Changes to the Monthly Energy Review' (web page)",
+     "version": "retrieved 2026-12-29; states 'Beginning with the September 2023 Monthly Energy Review (MER), we are calculating consumption of noncombustible renewable energy for electricity generation using the captured energy approach, which applies a constant conversion factor of 3,412 British thermal units per kilowatthour (Btu/kWh)' and 'The Short-Term Energy Outlook (STEO) and State Energy Data System (SEDS) will begin using the updated methodology in October 2023, followed by the International Energy Outlook (IEO).'",
+     "retrieval_date": "2026-12-29",
+     "location": "https://www.eia.gov/totalenergy/data/monthly/change/ (read in full)"
+    }
+   ],
    "dated_notes": [
-    "2026-11-30: closure rule added from outside-input/2026-11-30-chatgpt-verification-note/ (ChatGPT), added by Perplexity Computer."
+    "2026-11-30: closure rule added from outside-input/2026-11-30-chatgpt-verification-note/ (ChatGPT), added by Perplexity Computer.",
+    "2026-12-29 (Perplexity Computer, GLM 5.3): CLOSED per the closure rule. T-006's provenance no longer rests on LLNL's description alone; EIA's own documents state the same constant (3,412 Btu/kWh) and the same method change. Note the dates: MER switched in September 2023; STEO and SEDS in October 2023 (see MR-002 dated note of this date for the BAEA-003 implication). LLNL's footnote phrasing 'October 2023 methodology update' is consistent with the SEDS vintage LLNL's chart is built from."
    ]
   },
   {
@@ -184,13 +201,20 @@
    "closure_rule": "Remains OPEN until primary-source evidence supports closure. CLOSED requires closure_evidence naming the primary document(s), version or retrieval date, and location.",
    "closure_evidence": [],
    "dated_notes": [
-    "2026-11-30: per-institution requirement added from outside-input/2026-11-30-chatgpt-verification-note/ (ChatGPT), added by Perplexity Computer. V-002 closes only when both per-institution checks close."
+    "2026-11-30: per-institution requirement added from outside-input/2026-11-30-chatgpt-verification-note/ (ChatGPT), added by Perplexity Computer. V-002 closes only when both per-institution checks close.",
+    "2026-12-29 (Perplexity Computer, GLM 5.3): partial evidence collected; obligation stays OPEN because the LLNL check does not close. EIA check: EIA's glossary (retrieved 2026-12-29, https://www.eia.gov/tools/glossary/index.php?id=B) defines 'British thermal unit: The quantity of heat required to raise the temperature of 1 pound of liquid water by 1 degree Fahrenheit at the temperature at which water has its greatest density (approximately 39 degrees Fahrenheit).' This is a water-density (~39 degF) definition, not the International Table Btu and not the thermochemical Btu; EIA's statistical series do not state, in the documents read (MER Appendix E read in full, glossary entry read verbatim), which variant their published Btu conversion factors are computed with. LLNL check: LLNL's flow-chart pages and institutional articles describe the Btu only in rounded popular terms ('a unit of measurement for energy, and is equivalent to about 1.055 kilojoules', e.g. llnl.gov/article/33896, retrieved 2026-12-29) or by reference to EIA data; no primary LLNL methodology document states a Btu definition. Per the requirement above, rounded agreement is not evidence, so the LLNL check remains OPEN. EIA per-institution check closed with the glossary entry as evidence; that evidence is EIA's stated definition, and it does not establish that EIA's data series are computed with that definition (that narrower question stays inside U-001)."
    ],
    "per_institution_checks": [
     {
      "institution": "EIA",
-     "status": "OPEN",
-     "evidence": []
+     "status": "CLOSED",
+     "evidence": [
+      {
+       "document": "EIA glossary, 'British thermal unit' entry (web page)",
+       "version": "retrieved 2026-12-29; verbatim: 'The quantity of heat required to raise the temperature of 1 pound of liquid water by 1 degree Fahrenheit at the temperature at which water has its greatest density (approximately 39 degrees Fahrenheit).'",
+       "location": "https://www.eia.gov/tools/glossary/index.php?id=B"
+      }
+     ]
     },
     {
      "institution": "LLNL",
@@ -204,17 +228,31 @@
    "obligation_id": "V-003",
    "subject": "NIST SP 811 PDF footnote for the quad row",
    "why": "U-021",
-   "status": "OPEN",
+   "status": "CLOSED",
    "closure_rule": "Remains OPEN until primary-source evidence supports closure. CLOSED requires closure_evidence naming the primary document(s), version or retrieval date, and location.",
-   "closure_evidence": [],
+   "closure_evidence": [
+    {
+     "document": "NIST Special Publication 811, Guide for the Use of the International System of Units (SI), 2008 Edition (PDF)",
+     "version": "2008 Edition (March 2008; 2nd printing November 2008), retrieved 2026-12-29",
+     "location": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication811e2008.pdf, Appendix B.8 quad row and footnote 9",
+     "finding": "Appendix B.8 lists 'quad (10^15 Btu_IT)^9 ... 1.055 056 E+18' — the quad row carries footnote marker 9, not 11. The same marker 9 appears on the B.9 quad row. Footnote 9 reads: 'The Fifth International Conference on the Properties of Steam (London, July 1956) defined the International Table calorie as 4.1868 J. Therefore, the exact conversion factor for the International Table Btu is 1.055 055 852 62 kJ. ... Further, the thermochemical Btu, Btu_th, is based on the thermochemical calorie, cal_th, where cal_th = 4.184 J exactly.'"
+    },
+    {
+     "document": "NIST Guide to the SI, Appendix B.8 (HTML page)",
+     "version": "page dated 'Created February 1, 2016, Updated August 18, 2025'; retrieved 2026-12-29",
+     "location": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8, section Q",
+     "finding": "The HTML B.8 quad row reads 'quad (10^15 Btu_IT)^11 | joule (J) | 1.055 056 | E+18' — marker 11. Marker 11 elsewhere in the same table belongs to the nutrition-calorie rows ('calorie_IT, kilogram (nutrition)^11'), and per the 2026-11-30 observation (U-021) footnote 11 on the footnotes page is the kilocalorie/nutrition footnote. The HTML footnotes page itself returned a retrieval error on 2026-12-29; the 2026-11-30 observation of it is kept as recorded."
+    }
+   ],
    "dated_notes": [
-    "2026-11-30: PDF-versus-HTML comparison added from outside-input/2026-11-30-chatgpt-verification-note/ (ChatGPT), added by Perplexity Computer. No outcome is assumed."
+    "2026-11-30: PDF-versus-HTML comparison added from outside-input/2026-11-30-chatgpt-verification-note/ (ChatGPT), added by Perplexity Computer. No outcome is assumed.",
+    "2026-12-29 (Perplexity Computer, GLM 5.3): CLOSED. Outcome: RENDERING_OR_TRANSCRIPTION_ERROR (PDF differs from HTML). The published 2008-edition PDF gives the quad row footnote marker 9 in both B.8 and B.9, where footnote 9 is the International Table Btu footnote (Btu_IT = 1.055 055 852 62 kJ exactly, stated in the footnote itself). The HTML B.8 page instead attaches marker 11, the nutrition-calorie footnote, to the quad row. This is not a source-document inconsistency in SP 811; the HTML page's marker for the quad row is a rendering or transcription error. The numeric factor (1.055 056 E+18) agrees in both. The earlier dated note of 2026-11-30 and the U-021 observation are kept as written; this closure does not edit them. documents_to_compare[0] status changed from NOT_RETRIEVED to RETRIEVED to record the retrieval; that is the only other field changed besides this note, status and closure_evidence."
    ],
    "requirement": "Compare the original NIST SP 811 PDF with the HTML pages (B.8 and footnotes) for the quad row's footnote marker and the footnote it resolves to.",
    "documents_to_compare": [
     {
      "document": "NIST SP 811 PDF",
-     "status": "NOT_RETRIEVED"
+     "status": "RETRIEVED 2026-12-29 (2008 Edition, nvlpubs.nist.gov PDF)"
     },
     {
      "document": "NIST HTML B.8 and footnotes pages",

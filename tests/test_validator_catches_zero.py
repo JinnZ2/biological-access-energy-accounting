@@ -49,7 +49,8 @@ class ValidatorNegative(unittest.TestCase):
         return next(v for v in o["verification_obligations"] if v["obligation_id"] == vid)
 
     def test_closed_obligation_without_evidence_fails(self):
-        def m(o): self._v(o, "V-003")["status"] = "CLOSED"
+        def m(o):
+            v = self._v(o, "V-003"); v["status"] = "CLOSED"; v["closure_evidence"] = []
         r = self._run_with("MEASUREMENT_REGIME_REGISTER.json", m)
         self.assertNotEqual(r.returncode, 0); self.assertIn("CLOSED without closure_evidence", r.stdout)
 
