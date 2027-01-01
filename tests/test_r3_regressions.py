@@ -151,20 +151,53 @@ class Checklist(unittest.TestCase):
     def setUp(self):
         self.m = json.loads((ROOT / CS / "SOURCE_MANIFEST.json").read_text())["acquisition_checklist_section_2"]
 
+    @unittest.skip("SUPERSEDED 2026-12-31 (BAEA-003-MOMR-DEC): the 16-item count held at the R3 commit; "
+                   "the dated addition ACQ-17 makes 17. Replacement: test_dated_addition_acq17.")
     def test_sixteen_items(self):
         self.assertEqual([i["item_id"] for i in self.m], [f"ACQ-{n:02d}" for n in range(1, 17)])
+
+    def test_dated_addition_acq17(self):
+        ids = [i["item_id"] for i in self.m]
+        self.assertEqual(ids, [f"ACQ-{n:02d}" for n in range(1, 18)])
+        a = next(i for i in self.m if i["item_id"] == "ACQ-17")
+        self.assertEqual(a["effective_status"]["status"], "ACQUIRED")
+        self.assertEqual(a["outstanding_requirements"], [])
+        for c in a["acquisition_scope"]["components"]:
+            self.assertEqual(c["status"], "ACQUIRED_PRESERVED")
+            for sid in c["sources"]:
+                s = next(x for x in json.loads((ROOT / CS / "SOURCE_MANIFEST.json").read_text())["sources"] if x["source_id"] == sid)
+                self.assertTrue((ROOT / CS / s["preserved_file"]).exists())
+        seq = [ (e["event_seq"], e["kind"], e["status"]) for e in a["status_events"] ]
+        self.assertEqual(seq, [(1, "ORIGINAL_RECORD", "ACQUIRED"), (2, "ACQUISITION", "ACQUIRED"), (3, "ACQUISITION", "ACQUIRED")])
 
     def test_original_status_text_kept(self):
         for i in self.m:
             self.assertEqual(i["status_events"][0]["kind"], "ORIGINAL_RECORD")
             self.assertEqual(i["status_events"][0]["recorded_status_text"], i["status"])
 
+    @unittest.skip("SUPERSEDED 2026-12-31 (BAEA-003-MOMR-DEC): the full November report is now preserved "
+                   "from OPEC (ACQ-16 event 4), so its component is no longer outstanding. The item still "
+                   "must not read ACQUIRED. Replacement: test_opec_still_partial_after_full_report.")
     def test_opec_is_partial_not_acquired(self):
         o = next(i for i in self.m if i["item"].startswith("OPEC forecast"))
         self.assertEqual(o["status"], "NOT_YET_ACQUIRED")
         self.assertEqual(o["effective_status"]["status"], "PARTIALLY_ACQUIRED")
         self.assertIn("status_note_2026-11-30_BAEA-003-R2", o)
         self.assertIn("Full Monthly Oil Market Report from OPEC", o["outstanding_requirements"])
+
+    def test_opec_still_partial_after_full_report(self):
+        o = next(i for i in self.m if i["item_id"] == "ACQ-16")
+        self.assertEqual(o["status"], "NOT_YET_ACQUIRED")
+        self.assertEqual([e["kind"] for e in o["status_events"]],
+                         ["ORIGINAL_RECORD", "ACCESS", "ACQUISITION", "ACQUISITION"])
+        self.assertEqual(o["status_events"][3]["status"], "PARTIALLY_ACQUIRED")
+        self.assertEqual(o["status_events"][3]["transition_evidence"], ["OPEC-MOMR-2026-11-PDF"])
+        self.assertEqual(o["effective_status"]["status"], "PARTIALLY_ACQUIRED")
+        self.assertIn("status_note_2026-11-30_BAEA-003-R2", o)
+        full = next(c for c in o["acquisition_scope"]["components"] if c["component"] == "Full Monthly Oil Market Report from OPEC")
+        self.assertEqual(full["status"], "ACQUIRED_PRESERVED")
+        self.assertEqual(full["sources"], ["OPEC-MOMR-2026-11-PDF"])
+        self.assertIn(o["outstanding_requirements"], [["Report content via the IEF summary and a third-party copy"]])
 
 
 class DerivedDuplicates(unittest.TestCase):

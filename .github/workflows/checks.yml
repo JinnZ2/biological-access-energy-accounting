@@ -31,6 +31,9 @@ jobs:
       - run: python case_studies/petroleum_forecast_2027/scripts/migrations/BAEA-003-R2_migrate.py --check
       - run: python contracts/derivations/build_v3_from_v2.py --check
       - run: python case_studies/petroleum_forecast_2027/scripts/migrations/BAEA-003-R3_migrate.py --check
+      # BAEA-003-MOMR-DEC (2026-12-31): December 2026 OPEC MOMR PDF and appendix preserved; ACQ-16
+      # gains event 4 and new item ACQ-17 is added. The R3 --check tolerates later dated additions.
+      - run: python case_studies/petroleum_forecast_2027/scripts/migrations/BAEA-003-MOMR-DEC_migrate.py --check
       - run: python -m unittest discover -s tests -v
       - run: python scripts/run_fixture_matrix_r3.py --out /tmp/fixture_matrix_r3
       - run: python -m unittest experiments/known_answer_tests/test_llnl_2024_balance.py -v

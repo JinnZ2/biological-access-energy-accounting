@@ -133,7 +133,10 @@ def manifest():
                              "retrieval_date": DATE, "preserved_file": OPEC_FILE, "sha256": sha, "evidence_category": "FORECAST_DATA_TABLES",
                              "note": "Linked from https://www.opec.org/monthly-oil-market-report.html. The full report link (https://momr.opec.org/pdf-download/) returned HTTP 403 on 2026-11-30, so the PDF remains read only via the IEF summary and a third-party copy."})
     for it in m["acquisition_checklist_section_2"]:
-        if it["item"].startswith("OPEC forecast"):
+        # 2026-12-31 (BAEA-003-MOMR-DEC): matched by identity, not by prefix, because ACQ-17
+        # ("OPEC forecast, December 2026 edition...") also starts with "OPEC forecast" and must not
+        # receive the November R2 note.
+        if it["item"] == "OPEC forecast (§2, subsequent)":
             it.setdefault("status_note_2026-11-30_BAEA-003-R2", "PARTIAL: OPEC appendix workbook preserved (OPEC-MOMR-2026-11-APPENDIX-XLSX); full MOMR PDF not obtained from OPEC (HTTP 403). Original status kept above.")
             if "OPEC-MOMR-2026-11-APPENDIX-XLSX" not in it["sources"]:
                 it["sources"].append("OPEC-MOMR-2026-11-APPENDIX-XLSX")

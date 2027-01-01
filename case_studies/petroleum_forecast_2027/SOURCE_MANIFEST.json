@@ -275,7 +275,47 @@
    "preserved_file": "evidence/original/opec_momr/momr-appendix-november-2026.xlsx",
    "sha256": "680a02cdc7e65ba45f7b7fa2c2023222c34410654d0d3b70ed420af9ca8b5402",
    "evidence_category": "FORECAST_DATA_TABLES",
-   "note": "Linked from https://www.opec.org/monthly-oil-market-report.html. The full report link (https://momr.opec.org/pdf-download/) returned HTTP 403 on 2026-11-30, so the PDF remains read only via the IEF summary and a third-party copy."
+   "note": "Linked from https://www.opec.org/monthly-oil-market-report.html. The full report link (https://momr.opec.org/pdf-download/) returned HTTP 403 on 2026-11-30, so the PDF remains read only via the IEF summary and a third-party copy.",
+   "note_update_2026-12-31": "2026-12-31 (BAEA-003-MOMR-DEC): the full November 2026 report was later preserved from opec.org (OPEC-MOMR-2026-11-PDF); see ACQ-16 status event 4. The note above stays as written."
+  },
+  {
+   "source_id": "OPEC-MOMR-2026-11-PDF",
+   "title": "OPEC Monthly Oil Market Report, November 2026 (full report)",
+   "publisher": "Organization of the Petroleum Exporting Countries",
+   "publication_date": "2026-11-11 (OPEC release calendar)",
+   "version": "November 2026",
+   "url": "https://www.opec.org/assets/assetdb/momr-november-2026.pdf",
+   "retrieval_date": "2026-12-31",
+   "preserved_file": "evidence/original/opec_momr/momr-november-2026.pdf",
+   "sha256": "389aa7aebf8abbf006f4fd491415ebda43c4526ae8bd885948c0e6d360ab971a",
+   "evidence_category": "FORECAST_PUBLICATION",
+   "note": "Direct link shown on https://www.opec.org/monthly-oil-market-report.html. On 2026-11-30 only https://momr.opec.org/pdf-download/ was tried and it returned HTTP 403 (see the OPEC-MOMR-2026-11-APPENDIX-XLSX note); the assetdb link works by plain GET and yields the full report."
+  },
+  {
+   "source_id": "OPEC-MOMR-2026-12-PDF",
+   "title": "OPEC Monthly Oil Market Report, December 2026 (full report)",
+   "publisher": "Organization of the Petroleum Exporting Countries",
+   "publication_date": "2026-12-14 (OPEC release calendar)",
+   "version": "December 2026",
+   "url": "https://momr.opec.org/pdf-download/",
+   "retrieval_date": "2026-12-31",
+   "preserved_file": "evidence/original/opec_momr/OPEC_MOMR_December_2026.pdf",
+   "sha256": "5040504ac90a22da8c643c50ad678afedfd2991b6ee7beaa9893b91a1741966d",
+   "evidence_category": "FORECAST_PUBLICATION",
+   "note": "Delivery endpoint returns a Cloudflare challenge (HTTP 403) to plain GET, which passed in a browser session on 2026-12-31; the download page then served OPEC_MOMR_December_2026.pdf (2,385,543 bytes) after the publisher's data-policy disclaimer was acknowledged in the access flow."
+  },
+  {
+   "source_id": "OPEC-MOMR-2026-12-APPENDIX-XLSX",
+   "title": "OPEC Monthly Oil Market Report, December 2026: appendix tables (Tables 11-1 to 11-5)",
+   "publisher": "Organization of the Petroleum Exporting Countries",
+   "publication_date": "2026-12-14 (OPEC release calendar)",
+   "version": "December 2026",
+   "url": "https://www.opec.org/assets/assetdb/momr-appendix-december-2026.xlsx",
+   "retrieval_date": "2026-12-31",
+   "preserved_file": "evidence/original/opec_momr/momr-appendix-december-2026.xlsx",
+   "sha256": "503be3e5ceae1cc052840b7785028ff4df0b703c453acee989ff9a0328d79e03",
+   "evidence_category": "FORECAST_DATA_TABLES",
+   "note": "Linked from https://www.opec.org/monthly-oil-market-report.html. Plain GET; a second download via the browser session returned the identical 149,240 bytes."
   }
  ],
  "acquisition_checklist_section_2": [
@@ -1111,7 +1151,8 @@
    "item": "OPEC forecast (\u00a72, subsequent)",
    "status": "NOT_YET_ACQUIRED",
    "sources": [
-    "OPEC-MOMR-2026-11-APPENDIX-XLSX"
+    "OPEC-MOMR-2026-11-APPENDIX-XLSX",
+    "OPEC-MOMR-2026-11-PDF"
    ],
    "status_note_2026-11-30_BAEA-003-R2": "PARTIAL: OPEC appendix workbook preserved (OPEC-MOMR-2026-11-APPENDIX-XLSX); full MOMR PDF not obtained from OPEC (HTTP 403). Original status kept above.",
    "item_id": "ACQ-16",
@@ -1154,13 +1195,26 @@
      "work_order": "BAEA-003-R2",
      "classified_by": "Perplexity Computer (implementer; not independent)",
      "basis": "The appendix workbook was preserved; the full report from OPEC returned HTTP 403. This is the change the R2 note status_note_2026-11-30_BAEA-003-R2 records. One preserved source does not make the item ACQUIRED."
+    },
+    {
+     "event_seq": 4,
+     "kind": "ACQUISITION",
+     "at": "2027-01-01T03:02:28Z",
+     "recorded_at": "2026-12-31 (BAEA-003-MOMR-DEC)",
+     "status": "PARTIALLY_ACQUIRED",
+     "transition_evidence": [
+      "OPEC-MOMR-2026-11-PDF"
+     ],
+     "work_order": "BAEA-003-MOMR-DEC",
+     "classified_by": "Perplexity Computer (implementer; not independent)",
+     "basis": "The full November 2026 report is now preserved from OPEC's own assetdb, so the preservation target in the declared scope is met. The effective status stays PARTIALLY_ACQUIRED: under the contract-v3 derivation the components are computed, and the IEF/third-party content-access component remains ACCESSED_NOT_PRESERVED. The Reclassification rule is not used: nothing is re-read, a source was acquired."
     }
    ],
    "effective_status": {
     "status": "PARTIALLY_ACQUIRED",
-    "as_of": "2026-12-01T01:20:36Z",
-    "as_of_event_seq": 3,
-    "declared_in": "2026-11-30 (BAEA-003-R3)",
+    "as_of": "2027-01-01T03:02:28Z",
+    "as_of_event_seq": 4,
+    "declared_in": "2026-12-31 (BAEA-003-MOMR-DEC)",
     "note": "Effective at as_of. The original status above is kept as written."
    },
    "acquisition_scope": {
@@ -1175,9 +1229,12 @@
      },
      {
       "component": "Full Monthly Oil Market Report from OPEC",
-      "status": "INACCESSIBLE",
-      "sources": [],
-      "access_attempt": "https://momr.opec.org/pdf-download/ returned HTTP 403 on 2026-11-30."
+      "status": "ACQUIRED_PRESERVED",
+      "sources": [
+       "OPEC-MOMR-2026-11-PDF"
+      ],
+      "access_attempt": "https://momr.opec.org/pdf-download/ returned HTTP 403 on 2026-11-30.",
+      "access_update": "2026-12-31: downloaded from the assetdb link after the opec.org landing page passed its Cloudflare interstitial in a browser session. The 2026-11-30 access_attempt above stays as written."
      },
      {
       "component": "Report content via the IEF summary and a third-party copy",
@@ -1190,9 +1247,84 @@
     ]
    },
    "outstanding_requirements": [
-    "Full Monthly Oil Market Report from OPEC",
     "Report content via the IEF summary and a third-party copy"
    ]
+  },
+  {
+   "item": "OPEC forecast, December 2026 edition (supplementary to ACQ-16; added 2026-12-31)",
+   "status": "ADDED 2026-12-31: ACQUIRED. December 2026 edition; full report and appendix tables preserved from OPEC.",
+   "sources": [
+    "OPEC-MOMR-2026-12-PDF",
+    "OPEC-MOMR-2026-12-APPENDIX-XLSX"
+   ],
+   "item_id": "ACQ-17",
+   "status_events": [
+    {
+     "event_seq": 1,
+     "kind": "ORIGINAL_RECORD",
+     "at": "2027-01-01T03:00:57Z",
+     "recorded_at": "2026-12-31 (BAEA-003-MOMR-DEC)",
+     "status": "ACQUIRED",
+     "transition_evidence": [],
+     "work_order": "BAEA-003-MOMR-DEC",
+     "classified_by": "Perplexity Computer (implementer; not independent)",
+     "basis": "Item added on acquisition; there is no earlier record to classify. The R3 correction C-2 (16 items) described the checklist at 59238d5 and stays true for that commit.",
+     "recorded_status_text": "ADDED 2026-12-31: ACQUIRED. December 2026 edition; full report and appendix tables preserved from OPEC."
+    },
+    {
+     "event_seq": 2,
+     "kind": "ACQUISITION",
+     "at": "2027-01-01T03:00:57Z",
+     "recorded_at": "2026-12-31 (BAEA-003-MOMR-DEC)",
+     "status": "ACQUIRED",
+     "transition_evidence": [
+      "OPEC-MOMR-2026-12-APPENDIX-XLSX"
+     ],
+     "work_order": "BAEA-003-MOMR-DEC",
+     "classified_by": "Perplexity Computer (implementer; not independent)",
+     "basis": "Appendix workbook downloaded from opec.org assetdb by plain GET and verified against a second download (identical 149,240 bytes; six sheets, Tables 11-1 to 11-5)."
+    },
+    {
+     "event_seq": 3,
+     "kind": "ACQUISITION",
+     "at": "2027-01-01T03:01:47Z",
+     "recorded_at": "2026-12-31 (BAEA-003-MOMR-DEC)",
+     "status": "ACQUIRED",
+     "transition_evidence": [
+      "OPEC-MOMR-2026-12-PDF"
+     ],
+     "work_order": "BAEA-003-MOMR-DEC",
+     "classified_by": "Perplexity Computer (implementer; not independent)",
+     "basis": "Full report PDF delivered by https://momr.opec.org/pdf-download/ after the Cloudflare interstitial passed in a browser session and the publisher's data-policy disclaimer was acknowledged. 2,385,543 bytes, %PDF-1.6."
+    }
+   ],
+   "effective_status": {
+    "status": "ACQUIRED",
+    "as_of": "2027-01-01T03:01:47Z",
+    "as_of_event_seq": 3,
+    "declared_in": "2026-12-31 (BAEA-003-MOMR-DEC)",
+    "note": "Effective at as_of. The original status above is kept as written."
+   },
+   "acquisition_scope": {
+    "declared_scope": "The OPEC December 2026 forecast: full Monthly Oil Market Report and appendix tables, preserved from OPEC.",
+    "components": [
+     {
+      "component": "Appendix tables 11-1 to 11-5",
+      "status": "ACQUIRED_PRESERVED",
+      "sources": [
+       "OPEC-MOMR-2026-12-APPENDIX-XLSX"
+      ]
+     },
+     {
+      "component": "Full Monthly Oil Market Report from OPEC",
+      "status": "ACQUIRED_PRESERVED",
+      "sources": [
+       "OPEC-MOMR-2026-12-PDF"
+      ]
+     }
+    ]
+   },
+   "outstanding_requirements": []
   }
  ]
 }

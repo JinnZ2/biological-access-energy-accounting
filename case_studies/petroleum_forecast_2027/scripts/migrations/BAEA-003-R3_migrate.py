@@ -168,12 +168,26 @@ def migrate():
     mp = CS / "SOURCE_MANIFEST.json"
     m = json.loads(mp.read_text())
     items = m["acquisition_checklist_section_2"]
-    if len(items) != len(PLAN) or any(it["item"] not in PLAN for it in items):
+    # 2026-12-31 (BAEA-003-MOMR-DEC): dated additions after R3 (ACQ-17) are not in PLAN and are left
+    # untouched. This migration governs exactly the 16 items of the R3 commit and numbers them 1-16.
+    planned = [it for it in items if it["item"] in PLAN]
+    if len(planned) != len(PLAN):
         raise SystemExit("checklist items differ from the migration plan; nothing written")
-    for n, it in enumerate(items, 1):
+    # 2026-12-31 (BAEA-003-MOMR-DEC): an item extended by a later dated work order accepts that work
+    # order's events appended after the R3 events, and its effective status, scope and requirements as
+    # re-derived from them. What must stay byte-identical is what this migration wrote: original
+    # status text (structure reads it), the item numbering and the R3 events themselves, in order.
+    # The current-state validator and the later migration's own --check carry the rest.
+    LATER_OK = {"BAEA-003-MOMR-DEC"}
+    for n, it in enumerate(planned, 1):
         new = structure(n, it)
+        later = [e for e in it.get("status_events", [])[len(new["status_events"]):]]
+        tolerate = later and all(e.get("work_order") in LATER_OK for e in later)
         for k, v in new.items():
             if k in it and it[k] != v:
+                if tolerate and (k == "status_events" and it[k][:len(v)] == v
+                                 or k in ("effective_status", "acquisition_scope", "outstanding_requirements")):
+                    continue
                 raise SystemExit(f"{it['item']}: {k} already present with different content; nothing written")
             it[k] = v
     ver = {"register": "VERIFICATION_EVENT_REGISTER", "work_order": WO,

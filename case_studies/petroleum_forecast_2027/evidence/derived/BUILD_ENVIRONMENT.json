@@ -10,7 +10,7 @@
   "et-xmlfile": "2.0.0"
  },
  "source_checksums_file": "evidence/original/SHA256SUMS",
- "source_checksums_sha256": "ffbbfb56d29445bd05d0561568b189edb3dc4bb9577ed3508dc3ef82a9dc1278",
+ "source_checksums_sha256": "72f2a284143b3e7b1a0f6f2d9ab946d834afa063fbf2bf21882fd502ed1decf7",
  "extraction_script_sha256": {
   "scripts/steo_common.py": "f544de670f31cc322d4e1ab259e20ea44f5a83418707a0508a3ff1d8717cb56f",
   "scripts/reconstruct_steo_balance.py": "3ed16dac2326e0f9c209c562003601f5c4aafb4004f881de7fbc93c9c7ea6ac0",
