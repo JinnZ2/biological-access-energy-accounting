@@ -8,6 +8,7 @@ import contextlib, copy, json, pathlib, shutil, subprocess, sys, tempfile, unitt
 from harness import CS, ROOT
 
 LISTED = "BAEA-003-MOMR-DEC"
+PULL = "BAEA-003-MOMR-PULL"   # 2026-12-31 (WO-MOMRPULL1): the removal of the held OPEC files
 MIGRATIONS = CS + "/scripts/migrations"
 
 
@@ -18,6 +19,13 @@ def tree(mutate=None):
         shutil.copytree(ROOT / MIGRATIONS, d / MIGRATIONS, ignore=shutil.ignore_patterns("__pycache__"))
         (d / "registers").mkdir()
         shutil.copy(ROOT / "registers/VERIFICATION_EVENT_REGISTER.json", d / "registers")
+        # 2026-12-31 (WO-MOMRPULL1): the removal migration also rewrites the three registers and the
+        # checksums file, so the temporary tree carries them too.
+        (d / CS / "registers").mkdir(parents=True)
+        for f in ("PETROLEUM_UTILIZATION_REGISTER.json", "TEMPORAL_PROVENANCE_REGISTER.json", "CONDITION_CHANGE_REGISTER.json"):
+            shutil.copy(ROOT / CS / "registers" / f, d / CS / "registers" / f)
+        (d / CS / "evidence/original").mkdir(parents=True)
+        shutil.copy(ROOT / CS / "evidence/original/SHA256SUMS", d / CS / "evidence/original/SHA256SUMS")
         m = json.loads((ROOT / CS / "SOURCE_MANIFEST.json").read_text())
         if mutate:
             mutate({i["item_id"]: i for i in m["acquisition_checklist_section_2"]}, m)
@@ -65,7 +73,7 @@ class ChecklistGuards(unittest.TestCase):
         self.assertIn("nothing written", r.stderr)
 
     def test_current_record_is_accepted(self):
-        for wo in ("BAEA-003-R3", LISTED):
+        for wo in ("BAEA-003-R3", LISTED, PULL):   # 2026-12-31 (WO-MOMRPULL1): the removal check too
             r = self.check(wo=wo)
             self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
 
@@ -107,23 +115,47 @@ class ChecklistGuards(unittest.TestCase):
             with self.subTest(n):
                 self.refused(lambda i, m: i[n]["status_events"][0].update(basis="Rewritten."))
 
+    def test_removal_events_are_fixed(self):
+        # 2026-12-31 (WO-MOMRPULL1): the removal is a dated change like any other; its events are guarded.
+        self.refused(lambda i, m: i["ACQ-17"]["status_events"][3].update(basis="Rewritten."), PULL)
+        self.refused(lambda i, m: i["ACQ-16"]["status_events"][4].update(status="PARTIALLY_ACQUIRED"), PULL)
+
     def test_rebuilds_the_record_from_the_original_fields(self):
-        """Strip every structured field and ACQ-17, run both migrations: the record comes back the same."""
+        """Strip every structured field and ACQ-17, run all three migrations: the record comes back the same."""
+        # 2026-12-31 (WO-MOMRPULL1): the four manifest entries also go back to their pre-removal shape
+        # (preserved_file restored, removal note dropped), so the MOMR-DEC script accepts them and the
+        # MOMR-PULL script re-does the removal.
+        HELD = {"OPEC-MOMR-2026-11-APPENDIX-XLSX": "evidence/original/opec_momr/momr-appendix-november-2026.xlsx",
+                "OPEC-MOMR-2026-11-PDF": "evidence/original/opec_momr/momr-november-2026.pdf",
+                "OPEC-MOMR-2026-12-PDF": "evidence/original/opec_momr/OPEC_MOMR_December_2026.pdf",
+                "OPEC-MOMR-2026-12-APPENDIX-XLSX": "evidence/original/opec_momr/momr-appendix-december-2026.xlsx"}
+
         def strip(by_id, man):
             items = man["acquisition_checklist_section_2"]
             items.remove(by_id["ACQ-17"])
-            by_id["ACQ-16"]["sources"].remove("OPEC-MOMR-2026-11-PDF")
+            by_id["ACQ-16"]["sources"] = ["OPEC-MOMR-2026-11-APPENDIX-XLSX"]
+            for s in man["sources"]:
+                if s["source_id"] in HELD:
+                    s["preserved_file"] = HELD[s["source_id"]]
+                    s.pop("note_update_2026-12-31_WO-MOMRPULL1", None)
             for it in items:
                 for k in ("item_id", "status_events", "effective_status", "acquisition_scope", "outstanding_requirements"):
                     del it[k]
         with tree(strip) as d:
             self.assertNotEqual(script(d, "BAEA-003-R3", "--check").returncode, 0)
-            for wo in ("BAEA-003-R3", LISTED):
+            for wo in ("BAEA-003-R3", LISTED, PULL):
                 r = script(d, wo)
                 self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
                 self.assertEqual(script(d, "BAEA-003-R3", "--check").returncode, 0)
             rebuilt = json.loads((d / CS / "SOURCE_MANIFEST.json").read_text())
+            others = {rel: (d / CS / rel).read_text() for rel in (
+                "registers/PETROLEUM_UTILIZATION_REGISTER.json",
+                "registers/TEMPORAL_PROVENANCE_REGISTER.json",
+                "registers/CONDITION_CHANGE_REGISTER.json",
+                "evidence/original/SHA256SUMS")}
         self.assertEqual(rebuilt, json.loads((ROOT / CS / "SOURCE_MANIFEST.json").read_text()))
+        for rel, text in others.items():
+            self.assertEqual(text, (ROOT / CS / rel).read_text(), rel)
 
 
 if __name__ == "__main__":

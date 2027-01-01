@@ -160,15 +160,21 @@ class Checklist(unittest.TestCase):
         ids = [i["item_id"] for i in self.m]
         self.assertEqual(ids, [f"ACQ-{n:02d}" for n in range(1, 18)])
         a = next(i for i in self.m if i["item_id"] == "ACQ-17")
-        self.assertEqual(a["effective_status"]["status"], "ACQUIRED")
-        self.assertEqual(a["outstanding_requirements"], [])
+        # 2026-12-31 (WO-MOMRPULL1): the December files were removed from evidence/original/opec_momr,
+        # so the item is no longer ACQUIRED; its components read ACCESSED_NOT_PRESERVED at the web
+        # sources declared for OPEC's delivery URLs, and event 4 records the removal.
+        self.assertEqual(a["effective_status"]["status"], "ACCESSED_NOT_PRESERVED")
+        self.assertEqual(a["outstanding_requirements"],
+                         ["Appendix tables 11-1 to 11-5", "Full Monthly Oil Market Report from OPEC"])
+        cc = json.loads((ROOT / CS / "registers/CONDITION_CHANGE_REGISTER.json").read_text())["web_sources"]
         for c in a["acquisition_scope"]["components"]:
-            self.assertEqual(c["status"], "ACQUIRED_PRESERVED")
+            self.assertEqual(c["status"], "ACCESSED_NOT_PRESERVED")
             for sid in c["sources"]:
-                s = next(x for x in json.loads((ROOT / CS / "SOURCE_MANIFEST.json").read_text())["sources"] if x["source_id"] == sid)
-                self.assertTrue((ROOT / CS / s["preserved_file"]).exists())
+                self.assertTrue(any(w["source_id"] == sid for w in cc))
+        self.assertEqual(a["sources"], ["OPEC-MOMR-2026-12-PDF-SITE", "OPEC-MOMR-2026-12-APPENDIX-SITE"])
         seq = [ (e["event_seq"], e["kind"], e["status"]) for e in a["status_events"] ]
-        self.assertEqual(seq, [(1, "ORIGINAL_RECORD", "ACQUIRED"), (2, "ACQUISITION", "ACQUIRED"), (3, "ACQUISITION", "ACQUIRED")])
+        self.assertEqual(seq, [(1, "ORIGINAL_RECORD", "ACQUIRED"), (2, "ACQUISITION", "ACQUIRED"),
+                               (3, "ACQUISITION", "ACQUIRED"), (4, "ACCESS", "ACCESSED_NOT_PRESERVED")])
 
     def test_original_status_text_kept(self):
         for i in self.m:
@@ -188,16 +194,21 @@ class Checklist(unittest.TestCase):
     def test_opec_still_partial_after_full_report(self):
         o = next(i for i in self.m if i["item_id"] == "ACQ-16")
         self.assertEqual(o["status"], "NOT_YET_ACQUIRED")
+        # 2026-12-31 (WO-MOMRPULL1): the held November files were removed; event 5 (ACCESS) records it
+        # and the preservation components read ACCESSED_NOT_PRESERVED at the web sources.
         self.assertEqual([e["kind"] for e in o["status_events"]],
-                         ["ORIGINAL_RECORD", "ACCESS", "ACQUISITION", "ACQUISITION"])
+                         ["ORIGINAL_RECORD", "ACCESS", "ACQUISITION", "ACQUISITION", "ACCESS"])
         self.assertEqual(o["status_events"][3]["status"], "PARTIALLY_ACQUIRED")
         self.assertEqual(o["status_events"][3]["transition_evidence"], ["OPEC-MOMR-2026-11-PDF"])
-        self.assertEqual(o["effective_status"]["status"], "PARTIALLY_ACQUIRED")
+        self.assertEqual(o["status_events"][4]["status"], "ACCESSED_NOT_PRESERVED")
+        self.assertEqual(o["effective_status"]["status"], "ACCESSED_NOT_PRESERVED")
         self.assertIn("status_note_2026-11-30_BAEA-003-R2", o)
         full = next(c for c in o["acquisition_scope"]["components"] if c["component"] == "Full Monthly Oil Market Report from OPEC")
-        self.assertEqual(full["status"], "ACQUIRED_PRESERVED")
-        self.assertEqual(full["sources"], ["OPEC-MOMR-2026-11-PDF"])
-        self.assertIn(o["outstanding_requirements"], [["Report content via the IEF summary and a third-party copy"]])
+        self.assertEqual(full["status"], "ACCESSED_NOT_PRESERVED")
+        self.assertEqual(full["sources"], ["OPEC-MOMR-2026-11-PDF-SITE"])
+        self.assertEqual(o["outstanding_requirements"],
+                         ["Appendix tables 11-1 to 11-5", "Full Monthly Oil Market Report from OPEC",
+                          "Report content via the IEF summary and a third-party copy"])
 
 
 class DerivedDuplicates(unittest.TestCase):

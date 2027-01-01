@@ -10,7 +10,8 @@ file an `extend_checklist(items)` function that changes a list of items exactly 
 import copy, importlib.util, pathlib
 
 HERE = pathlib.Path(__file__).resolve().parent
-CHAIN = ["BAEA-003-R3_migrate.py", "BAEA-003-MOMR-DEC_migrate.py"]
+CHAIN = ["BAEA-003-R3_migrate.py", "BAEA-003-MOMR-DEC_migrate.py",
+         "BAEA-003-MOMR-PULL_migrate.py"]  # 2026-12-31 (WO-MOMRPULL1): the removal of the held OPEC files
 FIELDS = ("item_id", "status_events", "effective_status", "acquisition_scope", "outstanding_requirements")
 
 

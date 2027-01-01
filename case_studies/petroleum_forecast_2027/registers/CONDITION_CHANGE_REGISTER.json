@@ -287,6 +287,54 @@
    "reporting_level": "SECONDARY_REPORTING",
    "content_class": "NEWS_REPORTING",
    "independent_verification": "NOT_INDEPENDENTLY_VERIFIED"
+  },
+  {
+   "source_id": "OPEC-MOMR-2026-11-APPENDIX-SITE",
+   "title": "OPEC Monthly Oil Market Report, November 2026: appendix tables (Tables 11-1 to 11-5), at OPEC's delivery URL",
+   "url": "https://www.opec.org/assets/assetdb/momr-appendix-november-2026.xlsx",
+   "retrieval_date": "2026-11-30",
+   "preserved_copy": false,
+   "note": "The workbook this URL served was preserved as evidence/original/opec_momr/momr-appendix-november-2026.xlsx from 2026-11-30 (59238d5) and removed on 2026-12-31 (WO-MOMRPULL1) pending OPEC's answer to a permissions request sent through the General Inquiries form on opec.org, the only channel the site offers. The URL was not re-fetched on removal. The sha256 of the file as held is recorded in manifest entry OPEC-MOMR-2026-11-APPENDIX-XLSX, and the file stays readable in the git history. The OPEC Secretariat is the copyright holder.",
+   "preservation": "UNPRESERVED_WEB",
+   "reporting_level": "PRIMARY",
+   "content_class": "PUBLISHED_ESTIMATES_AND_FORECASTS",
+   "independent_verification": "NOT_INDEPENDENTLY_VERIFIED"
+  },
+  {
+   "source_id": "OPEC-MOMR-2026-11-PDF-SITE",
+   "title": "OPEC Monthly Oil Market Report, November 2026 (full report), at OPEC's delivery URL",
+   "url": "https://www.opec.org/assets/assetdb/momr-november-2026.pdf",
+   "retrieval_date": "2026-12-31",
+   "preserved_copy": false,
+   "note": "The PDF this URL served was preserved as evidence/original/opec_momr/momr-november-2026.pdf on 2026-12-31 (8bb9c12) and removed the same day (WO-MOMRPULL1) pending OPEC's answer to a permissions request sent through the General Inquiries form on opec.org, the only channel the site offers. The URL was not re-fetched on removal. The sha256 of the file as held is recorded in manifest entry OPEC-MOMR-2026-11-PDF, and the file stays readable in the git history. The OPEC Secretariat is the copyright holder.",
+   "preservation": "UNPRESERVED_WEB",
+   "reporting_level": "PRIMARY",
+   "content_class": "PUBLISHED_ESTIMATES_AND_FORECASTS",
+   "independent_verification": "NOT_INDEPENDENTLY_VERIFIED"
+  },
+  {
+   "source_id": "OPEC-MOMR-2026-12-PDF-SITE",
+   "title": "OPEC Monthly Oil Market Report, December 2026 (full report), at OPEC's download page",
+   "url": "https://momr.opec.org/pdf-download/",
+   "retrieval_date": "2026-12-31",
+   "preserved_copy": false,
+   "note": "The PDF this page delivered was preserved as evidence/original/opec_momr/OPEC_MOMR_December_2026.pdf on 2026-12-31 (8bb9c12) and removed the same day (WO-MOMRPULL1) pending OPEC's answer to a permissions request sent through the General Inquiries form on opec.org, the only channel the site offers. The page was not re-fetched on removal. The sha256 of the file as held is recorded in manifest entry OPEC-MOMR-2026-12-PDF, and the file stays readable in the git history. The OPEC Secretariat is the copyright holder.",
+   "preservation": "UNPRESERVED_WEB",
+   "reporting_level": "PRIMARY",
+   "content_class": "PUBLISHED_ESTIMATES_AND_FORECASTS",
+   "independent_verification": "NOT_INDEPENDENTLY_VERIFIED"
+  },
+  {
+   "source_id": "OPEC-MOMR-2026-12-APPENDIX-SITE",
+   "title": "OPEC Monthly Oil Market Report, December 2026: appendix tables (Tables 11-1 to 11-5), at OPEC's delivery URL",
+   "url": "https://www.opec.org/assets/assetdb/momr-appendix-december-2026.xlsx",
+   "retrieval_date": "2026-12-31",
+   "preserved_copy": false,
+   "note": "The workbook this URL served was preserved as evidence/original/opec_momr/momr-appendix-december-2026.xlsx on 2026-12-31 (8bb9c12) and removed the same day (WO-MOMRPULL1) pending OPEC's answer to a permissions request sent through the General Inquiries form on opec.org, the only channel the site offers. The URL was not re-fetched on removal. The sha256 of the file as held is recorded in manifest entry OPEC-MOMR-2026-12-APPENDIX-XLSX, and the file stays readable in the git history. The OPEC Secretariat is the copyright holder.",
+   "preservation": "UNPRESERVED_WEB",
+   "reporting_level": "PRIMARY",
+   "content_class": "PUBLISHED_ESTIMATES_AND_FORECASTS",
+   "independent_verification": "NOT_INDEPENDENTLY_VERIFIED"
   }
  ],
  "changes": [
@@ -692,6 +740,12 @@
    "work_order": "BAEA-003-R1",
    "author": "Perplexity Computer",
    "note": "Added preservation, reporting_level, content_class and independent_verification to every web source (R11). Classes are Perplexity's reading of each title, publisher and URL; retrieval_date is the date read, not an observation date."
+  },
+  {
+   "date": "2026-12-31",
+   "work_order": "WO-MOMRPULL1",
+   "author": "Perplexity Computer",
+   "note": "Four web sources declared at OPEC's own MOMR delivery URLs (WO-MOMRPULL1), recording where the removed held copies remain reachable. preserved_copy false; the OPEC Secretariat is the copyright holder."
   }
  ]
 }

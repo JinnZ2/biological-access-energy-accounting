@@ -14,6 +14,8 @@ Recorded 2026-11-30 by Perplexity Computer. Aggregate national and regional leve
 
 Units: million b/d. EIA values: `evidence/derived/steo_regional_series.json`, produced by `scripts/extract_regional_series.py` from the preserved workbooks and pinned by `experiments/known_answer_tests/test_steo_regional_revisions.py`. IEA values: [IEA Oil Market Report, November 2026](https://www.iea.org/reports/oil-market-report-november-2026?language=en). OPEC values are not transcribed until the report is preserved from OPEC directly; only the world totals are used ([IEF comparative analysis](https://www.ief.org/news/comparative-analysis-of-monthly-reports-on-the-oil-market-81)).
 
+2026-12-31 (WO-MOMRPULL1): the MOMR files preserved from OPEC were removed from `evidence/original/opec_momr/` pending OPEC's answer to a permissions request; the world totals used from them (105.72, 108.28, +2.55 mb/d) stay in PU-003 and TP-009 with the OPEC Secretariat named as the copyright holder. The 8.67 above is IEF's secondary reporting, not a value read from the MOMR.
+
 The sources differ for the same month (Saudi October: 9.3 vs 9.99). The difference is unresolved. It is not attributed to error in either source.
 
 ## Saudi Arabia: dated changes relative to the EIA cutoff

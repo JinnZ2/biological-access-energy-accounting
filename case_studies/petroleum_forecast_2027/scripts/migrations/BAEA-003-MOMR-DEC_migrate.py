@@ -129,22 +129,27 @@ def extend_checklist(items):
 def migrate():
     mp = CS / "SOURCE_MANIFEST.json"
     m = json.loads(mp.read_text())
-
-    srcs = {s["source_id"]: s for s in m["sources"]}
-    for s in NEW_SOURCES:
-        if s["source_id"] in srcs and srcs[s["source_id"]] != s:
-            raise SystemExit(f"source {s['source_id']} already present with different content; nothing written")
-    m["sources"].extend(s for s in NEW_SOURCES if s["source_id"] not in srcs)
-
-    app = srcs["OPEC-MOMR-2026-11-APPENDIX-XLSX"]
-    nu = app.get("note_update_2026-12-31")
-    if nu is not None and nu != NOTE_UPDATE:
-        raise SystemExit("note_update_2026-12-31 already present with different content; nothing written")
-    app["note_update_2026-12-31"] = NOTE_UPDATE
-
     items = m["acquisition_checklist_section_2"]
-    # Refuses any checklist that is not exactly the state before or after this work order.
+
+    # 2026-12-31 (WO-MOMRPULL1): the sources array is guarded by the checklist position, like the
+    # checklist itself. The sources are written only on a checklist in the state before this work
+    # order; on a later state (a later migration in checklist_chain.CHAIN, such as the removal) the
+    # entries may legitimately differ from NEW_SOURCES above, and nothing is written here. Comparing
+    # the entries exactly on every run would refuse any later deliberate edit, which is the chain's
+    # job to accept, not this script's.
     if position(items) == 0:
+        srcs = {s["source_id"]: s for s in m["sources"]}
+        for s in NEW_SOURCES:
+            if s["source_id"] in srcs and srcs[s["source_id"]] != s:
+                raise SystemExit(f"source {s['source_id']} already present with different content; nothing written")
+        m["sources"].extend(s for s in NEW_SOURCES if s["source_id"] not in srcs)
+
+        app = srcs["OPEC-MOMR-2026-11-APPENDIX-XLSX"]
+        nu = app.get("note_update_2026-12-31")
+        if nu is not None and nu != NOTE_UPDATE:
+            raise SystemExit("note_update_2026-12-31 already present with different content; nothing written")
+        app["note_update_2026-12-31"] = NOTE_UPDATE
+
         extend_checklist(items)
 
     return {mp: json.dumps(m, indent=1, ensure_ascii=True) + "\n"}

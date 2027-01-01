@@ -125,12 +125,29 @@ def migrate():
 def manifest():
     mp = ROOT / "SOURCE_MANIFEST.json"
     m = json.loads(mp.read_text())
-    sha = hashlib.sha256((ROOT / OPEC_FILE).read_bytes()).hexdigest()
-    if not any(s["source_id"] == "OPEC-MOMR-2026-11-APPENDIX-XLSX" for s in m["sources"]):
+    # 2026-12-31 (WO-MOMRPULL1): the workbook checksum is computed only when a write needs it. The
+    # file was removed from evidence/original/opec_momr on 2026-12-31 pending OPEC's answer to a
+    # permissions request, so reading it unconditionally stops with FileNotFoundError on the current
+    # tree. The manifest entry keeps its sha256 as the record of the file as held.
+    sha = None
+
+    def held_sha():
+        nonlocal sha
+        if sha is None:
+            sha = hashlib.sha256((ROOT / OPEC_FILE).read_bytes()).hexdigest()
+        return sha
+
+    app = next((s for s in m["sources"] if s["source_id"] == "OPEC-MOMR-2026-11-APPENDIX-XLSX"), None)
+    # 2026-12-31 (WO-MOMRPULL1): the source entry, the item-sources append and the sums line are
+    # written only while the manifest entry claims the file is preserved (the entry is absent, or
+    # still carries preserved_file). After the removal migration dropped preserved_file, re-adding
+    # them would call a removed file held.
+    held = app is None or bool(app.get("preserved_file"))
+    if app is None:
         m["sources"].append({"source_id": "OPEC-MOMR-2026-11-APPENDIX-XLSX", "title": "OPEC Monthly Oil Market Report, November 2026: appendix tables (Tables 11-1 to 11-5)",
                              "publisher": "Organization of the Petroleum Exporting Countries", "publication_date": "2026-11-11 (OPEC release calendar)",
                              "version": "November 2026", "url": "https://www.opec.org/assets/assetdb/momr-appendix-november-2026.xlsx",
-                             "retrieval_date": DATE, "preserved_file": OPEC_FILE, "sha256": sha, "evidence_category": "FORECAST_DATA_TABLES",
+                             "retrieval_date": DATE, "preserved_file": OPEC_FILE, "sha256": held_sha(), "evidence_category": "FORECAST_DATA_TABLES",
                              "note": "Linked from https://www.opec.org/monthly-oil-market-report.html. The full report link (https://momr.opec.org/pdf-download/) returned HTTP 403 on 2026-11-30, so the PDF remains read only via the IEF summary and a third-party copy."})
     for it in m["acquisition_checklist_section_2"]:
         # 2026-12-31 (BAEA-003-MOMR-DEC): matched by identity, not by prefix, because ACQ-17
@@ -138,13 +155,13 @@ def manifest():
         # receive the November R2 note.
         if it["item"] == "OPEC forecast (§2, subsequent)":
             it.setdefault("status_note_2026-11-30_BAEA-003-R2", "PARTIAL: OPEC appendix workbook preserved (OPEC-MOMR-2026-11-APPENDIX-XLSX); full MOMR PDF not obtained from OPEC (HTTP 403). Original status kept above.")
-            if "OPEC-MOMR-2026-11-APPENDIX-XLSX" not in it["sources"]:
+            if held and "OPEC-MOMR-2026-11-APPENDIX-XLSX" not in it["sources"]:
                 it["sources"].append("OPEC-MOMR-2026-11-APPENDIX-XLSX")
     sums = ROOT / "evidence/original/SHA256SUMS"
     lines = sums.read_text().splitlines()
     rel = OPEC_FILE.removeprefix("evidence/original/")
-    if not any(l.endswith(rel) for l in lines):
-        lines.append(f"{sha}  {rel}")
+    if held and not any(l.endswith(rel) for l in lines):
+        lines.append(f"{held_sha()}  {rel}")
     return m, "\n".join(lines) + "\n"
 
 

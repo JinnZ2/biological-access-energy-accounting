@@ -200,9 +200,11 @@ def _baseline_opec(i):
         i.pop(k)
 vx("F22-12", "R22", "OPEC baseline counterexample: the 59238d5 item (NOT_YET_ACQUIRED plus a PARTIAL note), no retrievable effective status",
    MANIFEST, edit("ACQ-16", _baseline_opec), None, "PASS", "FAIL", "not retrievable")
-vx("F22-13", "R22", "OPEC item structured but effective status left at NOT_ACQUIRED while the appendix is preserved",
+# 2026-12-31 (WO-MOMRPULL1): ACQ-16's components became ACCESSED_NOT_PRESERVED when the held OPEC files
+# were removed, so the derivation this fixture forces now gives ACCESSED_NOT_PRESERVED, not PARTIALLY_ACQUIRED.
+vx("F22-13", "R22", "OPEC item structured but effective status left at NOT_ACQUIRED while its components are accessed, not preserved",
    MANIFEST, edit("ACQ-16", lambda i: (i["status_events"].__delitem__(slice(1, None)),
-                                       i["effective_status"].update(status="NOT_ACQUIRED", as_of=T0, as_of_event_seq=1))), None, "PASS", "FAIL", "components give PARTIALLY_ACQUIRED")
+                                       i["effective_status"].update(status="NOT_ACQUIRED", as_of=T0, as_of_event_seq=1))), None, "PASS", "FAIL", "components give ACCESSED_NOT_PRESERVED")
 vx("F22-14", "R22", "A source from the original sources list dropped from every component",
    MANIFEST, edit("ACQ-02", lambda i: i["acquisition_scope"]["components"][0]["sources"].remove("STEO-2026-01-XLSX")), None, "PASS", "FAIL", "STEO-2026-01-XLSX")
 vx("F22-15", "R22", "Acceptance: reclassification at the original time with a basis and evidence",
