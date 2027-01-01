@@ -18,6 +18,8 @@ Run from the repository root:
 """
 import json, pathlib, sys
 
+from checklist_chain import position
+
 CS = pathlib.Path(__file__).resolve().parents[2]
 REPO = CS.parents[1]
 WO, BY = "BAEA-003-R3", "Perplexity Computer (implementer; not independent)"
@@ -164,32 +166,22 @@ def structure(n, it):
             "outstanding_requirements": [c["component"] for c in comps if c["status"] != "ACQUIRED_PRESERVED"]}
 
 
+def extend_checklist(items):
+    """Add the R3 structure to the 16 planned items, in place."""
+    if [it["item"] in PLAN for it in items] != [True] * len(PLAN):
+        raise SystemExit("checklist items differ from the migration plan; nothing written")
+    for n, it in enumerate(items, 1):
+        it.update(structure(n, it))
+
+
 def migrate():
     mp = CS / "SOURCE_MANIFEST.json"
     m = json.loads(mp.read_text())
     items = m["acquisition_checklist_section_2"]
-    # 2026-12-31 (BAEA-003-MOMR-DEC): dated additions after R3 (ACQ-17) are not in PLAN and are left
-    # untouched. This migration governs exactly the 16 items of the R3 commit and numbers them 1-16.
-    planned = [it for it in items if it["item"] in PLAN]
-    if len(planned) != len(PLAN):
-        raise SystemExit("checklist items differ from the migration plan; nothing written")
-    # 2026-12-31 (BAEA-003-MOMR-DEC): an item extended by a later dated work order accepts that work
-    # order's events appended after the R3 events, and its effective status, scope and requirements as
-    # re-derived from them. What must stay byte-identical is what this migration wrote: original
-    # status text (structure reads it), the item numbering and the R3 events themselves, in order.
-    # The current-state validator and the later migration's own --check carry the rest.
-    LATER_OK = {"BAEA-003-MOMR-DEC"}
-    for n, it in enumerate(planned, 1):
-        new = structure(n, it)
-        later = [e for e in it.get("status_events", [])[len(new["status_events"]):]]
-        tolerate = later and all(e.get("work_order") in LATER_OK for e in later)
-        for k, v in new.items():
-            if k in it and it[k] != v:
-                if tolerate and (k == "status_events" and it[k][:len(v)] == v
-                                 or k in ("effective_status", "acquisition_scope", "outstanding_requirements")):
-                    continue
-                raise SystemExit(f"{it['item']}: {k} already present with different content; nothing written")
-            it[k] = v
+    # The checklist must be exactly the state this migration leaves, or the state a later work order named in
+    # checklist_chain.CHAIN leaves after it. In a later state there is nothing for this migration to write.
+    if position(items) == 0:
+        extend_checklist(items)
     ver = {"register": "VERIFICATION_EVENT_REGISTER", "work_order": WO,
            "contract": "contracts/BAEA-003_VALIDATION_CONTRACT_v3.json verification_event_schema",
            "rule": "An evidence record may say INDEPENDENTLY_VERIFIED only by event_ref to an event here whose declared relationship to the implementation meets the contract's independence rule. Declarations are recorded as DECLARED_NOT_AUDITED.",

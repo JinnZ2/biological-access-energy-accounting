@@ -26,7 +26,9 @@ reading and are not independent.
 Run from the repository root:
     python case_studies/petroleum_forecast_2027/scripts/migrations/BAEA-003-MOMR-DEC_migrate.py [--check]
 """
-import json, pathlib, sys
+import copy, json, pathlib, sys
+
+from checklist_chain import position
 
 CS = pathlib.Path(__file__).resolve().parents[2]
 REPO = CS.parents[1]
@@ -104,6 +106,26 @@ NOTE_UPDATE = ("2026-12-31 (BAEA-003-MOMR-DEC): the full November 2026 report wa
  "opec.org (OPEC-MOMR-2026-11-PDF); see ACQ-16 status event 4. The note above stays as written.")
 
 
+def extend_checklist(items):
+    """ACQ-16 gains event 4 and the later access; ACQ-17 is added. In place, on a checklist in the R3 state."""
+    i16 = next(i for i in items if i.get("item_id") == "ACQ-16")
+    i16["status_events"].append(copy.deepcopy(EVENT_ACQ16))
+    i16["effective_status"] = {"status": "PARTIALLY_ACQUIRED", "as_of": EVENT_ACQ16["at"],
+                               "as_of_event_seq": 4, "declared_in": REC,
+                               "note": "Effective at as_of. The original status above is kept as written."}
+    comps = i16["acquisition_scope"]["components"]
+    full = next(c for c in comps if c["component"] == "Full Monthly Oil Market Report from OPEC")
+    full["status"] = "ACQUIRED_PRESERVED"
+    full["sources"] = ["OPEC-MOMR-2026-11-PDF"]
+    full["access_update"] = ("2026-12-31: downloaded from the assetdb link after the opec.org landing "
+                             "page passed its Cloudflare interstitial in a browser session. The "
+                             "2026-11-30 access_attempt above stays as written.")
+    i16["outstanding_requirements"] = [c["component"] for c in comps if c["status"] != "ACQUIRED_PRESERVED"]
+    if "OPEC-MOMR-2026-11-PDF" not in i16["sources"]:
+        i16["sources"].append("OPEC-MOMR-2026-11-PDF")
+    items.append(copy.deepcopy(ACQ17))
+
+
 def migrate():
     mp = CS / "SOURCE_MANIFEST.json"
     m = json.loads(mp.read_text())
@@ -121,32 +143,9 @@ def migrate():
     app["note_update_2026-12-31"] = NOTE_UPDATE
 
     items = m["acquisition_checklist_section_2"]
-    i16 = next(i for i in items if i.get("item_id") == "ACQ-16")
-    e4 = [e for e in i16["status_events"] if e.get("event_seq") == 4]
-    if e4 and e4[0] != EVENT_ACQ16:
-        raise SystemExit("ACQ-16 event 4 already present with different content; nothing written")
-    if not e4:
-        i16["status_events"].append(EVENT_ACQ16)
-        i16["effective_status"] = {"status": "PARTIALLY_ACQUIRED", "as_of": EVENT_ACQ16["at"],
-                                   "as_of_event_seq": 4, "declared_in": REC,
-                                   "note": "Effective at as_of. The original status above is kept as written."}
-        comps = i16["acquisition_scope"]["components"]
-        full = next(c for c in comps if c["component"] == "Full Monthly Oil Market Report from OPEC")
-        full["status"] = "ACQUIRED_PRESERVED"
-        full["sources"] = ["OPEC-MOMR-2026-11-PDF"]
-        full["access_update"] = ("2026-12-31: downloaded from the assetdb link after the opec.org landing "
-                                 "page passed its Cloudflare interstitial in a browser session. The "
-                                 "2026-11-30 access_attempt above stays as written.")
-        i16["outstanding_requirements"] = [c["component"] for c in comps if c["status"] != "ACQUIRED_PRESERVED"]
-        if "OPEC-MOMR-2026-11-PDF" not in i16["sources"]:
-            i16["sources"].append("OPEC-MOMR-2026-11-PDF")
-
-    have17 = [i for i in items if i.get("item_id") == "ACQ-17"]
-    if have17:
-        if have17[0] != ACQ17:
-            raise SystemExit("ACQ-17 already present with different content; nothing written")
-    else:
-        items.append(ACQ17)
+    # Refuses any checklist that is not exactly the state before or after this work order.
+    if position(items) == 0:
+        extend_checklist(items)
 
     return {mp: json.dumps(m, indent=1, ensure_ascii=True) + "\n"}
 
