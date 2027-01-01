@@ -1,0 +1,70 @@
+{
+ "item": "OPEC forecast, December 2026 edition (proposed item; ACQ-16 covers the November edition)",
+ "status": "ACCESSED_NOT_PRESERVED: December figures read in secondary reports; neither OPEC file reached. The refusal was this session's network, not OPEC.",
+ "sources": [
+  "IEF-CA-2026-12",
+  "ENERDATA-2026-12-16",
+  "EDGE-2026-12",
+  "INVEZZ-2026-12-14",
+  "FUELPRICE-2026-12",
+  "EGYPTOILGAS-2026-12-14",
+  "TASS-2026-12-14"
+ ],
+ "item_id": "ACQ-17",
+ "status_events": [
+  {
+   "event_seq": 1,
+   "kind": "ORIGINAL_RECORD",
+   "at": "2027-01-01T03:05:31Z",
+   "recorded_at": "2026-12-31 CT",
+   "status": "ACCESSED_NOT_PRESERVED",
+   "transition_evidence": [],
+   "work_order": "December 2026 acquisition attempt (owner's yes, 2026-12-31)",
+   "basis": "Text reads ACCESSED_NOT_PRESERVED.",
+   "classified_by": "Claude (implementer; not independent)",
+   "recorded_status_text": "ACCESSED_NOT_PRESERVED: December figures read in secondary reports; neither OPEC file reached. The refusal was this session's network, not OPEC."
+  }
+ ],
+ "effective_status": {
+  "status": "ACCESSED_NOT_PRESERVED",
+  "as_of": "2027-01-01T03:05:31Z",
+  "as_of_event_seq": 1,
+  "declared_in": "2026-12-31 CT",
+  "note": "Proposed. Not in SOURCE_MANIFEST.json, which is on PR 3's branch."
+ },
+ "acquisition_scope": {
+  "declared_scope": "The OPEC December 2026 forecast: full report and appendix tables, preserved from OPEC.",
+  "components": [
+   {
+    "component": "Appendix tables, December 2026 (spreadsheet)",
+    "status": "INACCESSIBLE",
+    "sources": [],
+    "access_attempt": "A plain web request to https://momr.opec.org/pdf-download/ and to https://www.opec.org/monthly-oil-market-report.html at 2027-01-01T03:05Z was refused by the working session's own network settings before it reached OPEC. OPEC's answer is not known. The November file's address is known; December's was not seen, so it was not guessed for this row."
+   },
+   {
+    "component": "Full Monthly Oil Market Report, December 2026 (PDF)",
+    "status": "INACCESSIBLE",
+    "sources": [],
+    "access_attempt": "A plain web request to https://momr.opec.org/pdf-download/ and to https://www.opec.org/monthly-oil-market-report.html at 2027-01-01T03:05Z was refused by the working session's own network settings before it reached OPEC. OPEC's answer is not known. One guessed address on www.opec.org was refused the same way. A search result on publications.opec.org did not open in a web reader either."
+   },
+   {
+    "component": "Report figures via IEF, Enerdata and press reports",
+    "status": "ACCESSED_NOT_PRESERVED",
+    "sources": [
+     "IEF-CA-2026-12",
+     "ENERDATA-2026-12-16",
+     "EDGE-2026-12",
+     "INVEZZ-2026-12-14",
+     "FUELPRICE-2026-12",
+     "EGYPTOILGAS-2026-12-14",
+     "TASS-2026-12-14"
+    ]
+   }
+  ]
+ },
+ "outstanding_requirements": [
+  "Appendix tables, December 2026 (spreadsheet)",
+  "Full Monthly Oil Market Report, December 2026 (PDF)",
+  "Report figures via IEF, Enerdata and press reports"
+ ]
+}

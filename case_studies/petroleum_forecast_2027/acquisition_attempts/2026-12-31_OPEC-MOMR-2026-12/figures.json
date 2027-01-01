@@ -1,0 +1,497 @@
+{
+ "record": "OPEC MOMR December 2026: figures read in secondary reports",
+ "opec_publication_date": "2026-12-14 (IEF release schedule)",
+ "read": "2026-12-31 CT (2027-01-01 UTC)",
+ "opec_original_held": false,
+ "how_read": "Through a web reader that returns a summary of a stored copy of each page, not its bytes. Nothing here is a verbatim quote, and no page is preserved.",
+ "independence": "Every December OPEC figure traces back to one report. Three pages printing the same number are three copies of it, not three witnesses.",
+ "sources": {
+  "IEF-CA-2026-12": {
+   "title": "IEF, Comparative Analysis of Monthly Reports on the Oil Market, December 2026 (dated 2026-12-15)",
+   "url": "https://www.ief.org/_resources/files/news/comparative-analysis-of-monthly-reports-on-the-oil-market/december-2026/ief-comparative-analysis-12-2026.pdf",
+   "reporting_level": "SECONDARY_REPORTING",
+   "preserved_copy": false,
+   "note": "Prints one decimal. Its IEA and EIA figures are secondary here too."
+  },
+  "ENERDATA-2026-12-16": {
+   "title": "Enerdata, OPEC maintains 2027 global oil demand growth forecast (2026-12-16)",
+   "url": "https://www.enerdata.net/publications/daily-energy-news/opec-maintains-2027-global-oil-demand-growth-forecast-26-mbd.html",
+   "reporting_level": "SECONDARY_REPORTING",
+   "preserved_copy": false
+  },
+  "EDGE-2026-12": {
+   "title": "Edge Consultancy, OPEC MOMR December 2026",
+   "url": "https://edgeconsultancykw.com/opec-momr-december-2026/",
+   "reporting_level": "SECONDARY_REPORTING",
+   "preserved_copy": false
+  },
+  "INVEZZ-2026-12-14": {
+   "title": "Invezz, OPEC cuts 2026 demand growth view as Saudi output falls (2026-12-14)",
+   "url": "https://invezz.com/news/2026/12/14/oil-price-today-opec-cuts-2026-demand-growth-saudi-output-falls/",
+   "reporting_level": "SECONDARY_REPORTING",
+   "preserved_copy": false
+  },
+  "FUELPRICE-2026-12": {
+   "title": "fuelprice.co.in, OPEC cuts 2026 oil-demand growth forecast",
+   "url": "https://fuelprice.co.in/news/opec-cuts-2026-oil-demand-forecast-december",
+   "reporting_level": "SECONDARY_REPORTING",
+   "preserved_copy": false
+  },
+  "EGYPTOILGAS-2026-12-14": {
+   "title": "Egypt Oil & Gas, OPEC: Saudi Arabia drives Gulf oil output increase as Russian production falls (2026-12-14)",
+   "url": "https://egyptoil-gas.com/news/opec-saudi-arabia-drives-gulf-oil-output-increase-as-russian-production-falls/",
+   "reporting_level": "SECONDARY_REPORTING",
+   "preserved_copy": false
+  },
+  "TASS-2026-12-14": {
+   "title": "TASS, Russia's November output per OPEC (2026-12-14)",
+   "url": "https://tass.com/economy/2234719",
+   "reporting_level": "SECONDARY_REPORTING",
+   "preserved_copy": false
+  }
+ },
+ "december": [
+  {
+   "id": "D26",
+   "agency": "OPEC",
+   "edition": "2026-12",
+   "quantity": "World demand 2026",
+   "value": 105.64,
+   "unit": "million b/d",
+   "basis": "forecast",
+   "sources": [
+    "EDGE-2026-12",
+    "INVEZZ-2026-12-14",
+    "FUELPRICE-2026-12"
+   ]
+  },
+  {
+   "id": "D27",
+   "agency": "OPEC",
+   "edition": "2026-12",
+   "quantity": "World demand 2027",
+   "value": 108.2,
+   "unit": "million b/d",
+   "basis": "forecast",
+   "sources": [
+    "INVEZZ-2026-12-14",
+    "FUELPRICE-2026-12"
+   ]
+  },
+  {
+   "id": "G26",
+   "agency": "OPEC",
+   "edition": "2026-12",
+   "quantity": "World demand change 2026",
+   "value": 0.12,
+   "unit": "million b/d",
+   "basis": "forecast",
+   "sources": [
+    "EDGE-2026-12",
+    "INVEZZ-2026-12-14",
+    "FUELPRICE-2026-12"
+   ]
+  },
+  {
+   "id": "G27",
+   "agency": "OPEC",
+   "edition": "2026-12",
+   "quantity": "World demand change 2027",
+   "value": 2.55,
+   "unit": "million b/d",
+   "basis": "forecast",
+   "sources": [
+    "EDGE-2026-12",
+    "INVEZZ-2026-12-14",
+    "FUELPRICE-2026-12"
+   ]
+  },
+  {
+   "id": "OECD26",
+   "agency": "OPEC",
+   "edition": "2026-12",
+   "quantity": "OECD demand 2026",
+   "value": 46.05,
+   "unit": "million b/d",
+   "basis": "forecast",
+   "sources": [
+    "EDGE-2026-12"
+   ]
+  },
+  {
+   "id": "OECDG27",
+   "agency": "OPEC",
+   "edition": "2026-12",
+   "quantity": "OECD demand change 2027",
+   "value": 0.54,
+   "unit": "million b/d",
+   "basis": "forecast",
+   "sources": [
+    "EDGE-2026-12"
+   ]
+  },
+  {
+   "id": "NON26",
+   "agency": "OPEC",
+   "edition": "2026-12",
+   "quantity": "Non-OECD demand 2026",
+   "value": 59.59,
+   "unit": "million b/d",
+   "basis": "forecast",
+   "sources": [
+    "EDGE-2026-12"
+   ]
+  },
+  {
+   "id": "NONG27",
+   "agency": "OPEC",
+   "edition": "2026-12",
+   "quantity": "Non-OECD demand change 2027",
+   "value": 2.01,
+   "unit": "million b/d",
+   "basis": "forecast",
+   "sources": [
+    "EDGE-2026-12"
+   ]
+  },
+  {
+   "id": "RU11",
+   "agency": "OPEC",
+   "edition": "2026-12",
+   "quantity": "Russia crude, November 2026",
+   "value": 8.488,
+   "unit": "million b/d",
+   "basis": "secondary sources, as EDGE labels the table",
+   "sources": [
+    "EDGE-2026-12",
+    "TASS-2026-12-14",
+    "EGYPTOILGAS-2026-12-14"
+   ]
+  },
+  {
+   "id": "RUCH",
+   "agency": "OPEC",
+   "edition": "2026-12",
+   "quantity": "Russia crude, change October to November 2026",
+   "value": -0.218,
+   "unit": "million b/d",
+   "basis": "secondary sources, as EDGE labels the table",
+   "sources": [
+    "EDGE-2026-12",
+    "TASS-2026-12-14",
+    "EGYPTOILGAS-2026-12-14"
+   ]
+  },
+  {
+   "id": "SA11S",
+   "agency": "OPEC",
+   "edition": "2026-12",
+   "quantity": "Saudi crude, November 2026",
+   "value": 9.502,
+   "unit": "million b/d",
+   "basis": "secondary sources",
+   "sources": [
+    "EDGE-2026-12",
+    "EGYPTOILGAS-2026-12-14"
+   ]
+  },
+  {
+   "id": "SACHS",
+   "agency": "OPEC",
+   "edition": "2026-12",
+   "quantity": "Saudi crude, change October to November 2026",
+   "value": 0.308,
+   "unit": "million b/d",
+   "basis": "secondary sources",
+   "sources": [
+    "EDGE-2026-12",
+    "EGYPTOILGAS-2026-12-14"
+   ]
+  },
+  {
+   "id": "SA11D",
+   "agency": "OPEC",
+   "edition": "2026-12",
+   "quantity": "Saudi crude, November 2026",
+   "value": 9.3,
+   "unit": "million b/d",
+   "basis": "direct communication",
+   "sources": [
+    "EDGE-2026-12",
+    "INVEZZ-2026-12-14",
+    "EGYPTOILGAS-2026-12-14"
+   ]
+  },
+  {
+   "id": "SA10D",
+   "agency": "OPEC",
+   "edition": "2026-12",
+   "quantity": "Saudi crude, October 2026",
+   "value": 10.563,
+   "unit": "million b/d",
+   "basis": "direct communication",
+   "sources": [
+    "EDGE-2026-12",
+    "INVEZZ-2026-12-14",
+    "EGYPTOILGAS-2026-12-14"
+   ]
+  },
+  {
+   "id": "IEF_OPEC25",
+   "agency": "OPEC",
+   "edition": "2026-12",
+   "quantity": "World demand 2025",
+   "value": 105.5,
+   "unit": "million b/d",
+   "basis": "forecast",
+   "sources": [
+    "IEF-CA-2026-12"
+   ]
+  },
+  {
+   "id": "IEF_OPEC26",
+   "agency": "OPEC",
+   "edition": "2026-12",
+   "quantity": "World demand 2026",
+   "value": 105.6,
+   "unit": "million b/d",
+   "basis": "forecast",
+   "sources": [
+    "IEF-CA-2026-12"
+   ]
+  },
+  {
+   "id": "IEF_OPEC27",
+   "agency": "OPEC",
+   "edition": "2026-12",
+   "quantity": "World demand 2027",
+   "value": 108.2,
+   "unit": "million b/d",
+   "basis": "forecast",
+   "sources": [
+    "IEF-CA-2026-12"
+   ]
+  },
+  {
+   "id": "IEF_IEA25",
+   "agency": "IEA",
+   "edition": "2026-12",
+   "quantity": "World demand 2025",
+   "value": 104.9,
+   "unit": "million b/d",
+   "basis": "forecast",
+   "sources": [
+    "IEF-CA-2026-12"
+   ]
+  },
+  {
+   "id": "IEF_IEA26",
+   "agency": "IEA",
+   "edition": "2026-12",
+   "quantity": "World demand 2026",
+   "value": 102.2,
+   "unit": "million b/d",
+   "basis": "forecast",
+   "sources": [
+    "IEF-CA-2026-12"
+   ]
+  },
+  {
+   "id": "IEF_IEA27",
+   "agency": "IEA",
+   "edition": "2026-12",
+   "quantity": "World demand 2027",
+   "value": 104.4,
+   "unit": "million b/d",
+   "basis": "forecast",
+   "sources": [
+    "IEF-CA-2026-12"
+   ]
+  },
+  {
+   "id": "IEF_EIA25",
+   "agency": "EIA",
+   "edition": "2026-12",
+   "quantity": "World demand 2025",
+   "value": 104.8,
+   "unit": "million b/d",
+   "basis": "forecast",
+   "sources": [
+    "IEF-CA-2026-12"
+   ]
+  },
+  {
+   "id": "IEF_EIA26",
+   "agency": "EIA",
+   "edition": "2026-12",
+   "quantity": "World demand 2026",
+   "value": 102.5,
+   "unit": "million b/d",
+   "basis": "forecast",
+   "sources": [
+    "IEF-CA-2026-12"
+   ]
+  },
+  {
+   "id": "IEF_EIA27",
+   "agency": "EIA",
+   "edition": "2026-12",
+   "quantity": "World demand 2027",
+   "value": 104.4,
+   "unit": "million b/d",
+   "basis": "forecast",
+   "sources": [
+    "IEF-CA-2026-12"
+   ]
+  }
+ ],
+ "november_held_on_pr3_branch": {
+  "commit": "e31da7ce93075638cb01cfe694cb80921dbcec4e",
+  "figures": [
+   {
+    "id": "N_D25",
+    "agency": "OPEC",
+    "edition": "2026-11",
+    "quantity": "World demand 2025",
+    "value": 105.5409,
+    "unit": "million b/d",
+    "basis": "Table 11-1 E22",
+    "sources": [
+     "OPEC-MOMR-2026-11-APPENDIX-XLSX"
+    ]
+   },
+   {
+    "id": "N_D26",
+    "agency": "OPEC",
+    "edition": "2026-11",
+    "quantity": "World demand 2026",
+    "value": 105.7207,
+    "unit": "million b/d",
+    "basis": "Table 11-1 J22",
+    "sources": [
+     "OPEC-MOMR-2026-11-APPENDIX-XLSX"
+    ]
+   },
+   {
+    "id": "N_D27",
+    "agency": "OPEC",
+    "edition": "2026-11",
+    "quantity": "World demand 2027",
+    "value": 108.2755,
+    "unit": "million b/d",
+    "basis": "Table 11-1 O22",
+    "sources": [
+     "OPEC-MOMR-2026-11-APPENDIX-XLSX"
+    ]
+   },
+   {
+    "id": "N_G26",
+    "agency": "OPEC",
+    "edition": "2026-11",
+    "quantity": "World demand change 2026",
+    "value": 0.1798,
+    "unit": "million b/d",
+    "basis": "Table 11-1 J23",
+    "sources": [
+     "OPEC-MOMR-2026-11-APPENDIX-XLSX"
+    ]
+   },
+   {
+    "id": "N_G27",
+    "agency": "OPEC",
+    "edition": "2026-11",
+    "quantity": "World demand change 2027",
+    "value": 2.5549,
+    "unit": "million b/d",
+    "basis": "Table 11-1 O23",
+    "sources": [
+     "OPEC-MOMR-2026-11-APPENDIX-XLSX"
+    ]
+   },
+   {
+    "id": "N_OECD26",
+    "agency": "OPEC",
+    "edition": "2026-11",
+    "quantity": "OECD demand 2026",
+    "value": 46.1021,
+    "unit": "million b/d",
+    "basis": "Table 11-1 J11",
+    "sources": [
+     "OPEC-MOMR-2026-11-APPENDIX-XLSX"
+    ]
+   },
+   {
+    "id": "N_OECD27",
+    "agency": "OPEC",
+    "edition": "2026-11",
+    "quantity": "OECD demand 2027",
+    "value": 46.6435,
+    "unit": "million b/d",
+    "basis": "Table 11-1 O11",
+    "sources": [
+     "OPEC-MOMR-2026-11-APPENDIX-XLSX"
+    ]
+   },
+   {
+    "id": "N_NON26",
+    "agency": "OPEC",
+    "edition": "2026-11",
+    "quantity": "Non-OECD demand 2026",
+    "value": 59.6185,
+    "unit": "million b/d",
+    "basis": "Table 11-1 J21",
+    "sources": [
+     "OPEC-MOMR-2026-11-APPENDIX-XLSX"
+    ]
+   },
+   {
+    "id": "N_NON27",
+    "agency": "OPEC",
+    "edition": "2026-11",
+    "quantity": "Non-OECD demand 2027",
+    "value": 61.632,
+    "unit": "million b/d",
+    "basis": "Table 11-1 O21",
+    "sources": [
+     "OPEC-MOMR-2026-11-APPENDIX-XLSX"
+    ]
+   },
+   {
+    "id": "N_EIA25",
+    "agency": "EIA",
+    "edition": "2026-11",
+    "quantity": "World demand 2025",
+    "value": 104.412,
+    "unit": "million b/d",
+    "basis": "derived file on PR 3's branch",
+    "sources": [
+     "steo_table3a_reconstruction.json nov26 patc_world"
+    ]
+   },
+   {
+    "id": "N_EIA26",
+    "agency": "EIA",
+    "edition": "2026-11",
+    "quantity": "World demand 2026",
+    "value": 102.3791,
+    "unit": "million b/d",
+    "basis": "derived file on PR 3's branch",
+    "sources": [
+     "steo_table3a_reconstruction.json nov26 patc_world"
+    ]
+   },
+   {
+    "id": "N_RU10",
+    "agency": "OPEC",
+    "edition": "2026-11",
+    "quantity": "Russia crude, October 2026",
+    "value": 8.67,
+    "unit": "million b/d",
+    "basis": "secondary sources, reported",
+    "sources": [
+     "REGIONAL_FORECAST_COMPARISON.md, Russia crude row"
+    ]
+   }
+  ]
+ }
+}
