@@ -1,0 +1,58 @@
+{
+ "case_study": "BAEA-003",
+ "register": "RECOVERY_CONDITION_REGISTER",
+ "rule": "Investigation categories, not operational recommendations (BAEA-003 §14).",
+ "conditions": [
+  {
+   "condition_id": "RC-001",
+   "condition": "Alternative export routes (pipeline and overland bypass, ship-to-ship transfers)",
+   "operation_supported": "Persian Gulf crude exports",
+   "constraint_addressed": "IS-003",
+   "resources_required": "pipeline and overland capacity; tankers for transfers (quantities not documented)",
+   "additional_dependencies_introduced": "G-016",
+   "expected_measurable_consequences": "Shut-in decline per FA-004",
+   "independently_observed_consequences": "Saudi East-West Pipeline restart and continued ship-to-ship transfers reported via Vortexa ship tracking (STEO-2026-11-PDF p.6); flow quantities not retrieved",
+   "source_reference": "FA-003",
+   "status": "INVESTIGATION_CATEGORY"
+  },
+  {
+   "condition_id": "RC-002",
+   "condition": "New UAE pipeline capacity expected in 2027",
+   "operation_supported": "Persian Gulf crude exports",
+   "constraint_addressed": "IS-003",
+   "resources_required": "construction materials, commissioning (not documented)",
+   "additional_dependencies_introduced": "G-018",
+   "expected_measurable_consequences": "Lower shut-ins in 2027",
+   "independently_observed_consequences": "None; not yet commissioned per the report",
+   "source_reference": "FA-003",
+   "status": "INVESTIGATION_CATEGORY"
+  },
+  {
+   "condition_id": "RC-003",
+   "condition": "Inventory replenishment",
+   "operation_supported": "Commercial supply continuity",
+   "constraint_addressed": "IS-001, IS-005",
+   "resources_required": "production exceeding consumption; storage; transport",
+   "additional_dependencies_introduced": "G-019",
+   "expected_measurable_consequences": "Inventory build per Table 3a",
+   "independently_observed_consequences": "None yet (forecast period)",
+   "source_reference": "FA-015",
+   "status": "INVESTIGATION_CATEGORY"
+  },
+  {
+   "condition_id": "RC-004",
+   "condition": "Completion of deferred refinery maintenance",
+   "operation_supported": "U.S. refining availability",
+   "constraint_addressed": "IS-004",
+   "resources_required": "maintenance capacity, parts, skilled labor (not documented)",
+   "additional_dependencies_introduced": "G-017",
+   "expected_measurable_consequences": "Not stated",
+   "independently_observed_consequences": "None",
+   "source_reference": "STEO-2026-11-PDF p.10",
+   "status": "INVESTIGATION_CATEGORY"
+  }
+ ],
+ "revision_notes": [
+  "2026-11-30 (BAEA-003-R2, Perplexity Computer): RC-001, RC-002 and RC-003 give an FA record id as source_reference. The value is kept; contract v2 permits this indirection here only and checks that the FA record has a resolvable source (R17)."
+ ]
+}

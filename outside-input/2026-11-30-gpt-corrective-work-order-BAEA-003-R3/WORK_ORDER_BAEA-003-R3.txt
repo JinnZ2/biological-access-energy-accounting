@@ -1,0 +1,166 @@
+BAEA-003-R3 — Review Findings Retransmission and Corrective Pass
+
+Repository: JinnZ2/biological-access-energy-accounting
+Pull request: #3
+Reviewed commit: 59238d5d5aaf2aafb7dabceb7dd147c2cf725ca7
+Subsequent review preservation commit: c2cfe76
+Disposition: HOLD MERGE
+
+1. Transmission correction
+
+The previous ChatGPT review was incompletely transmitted through the voice interface. This document supplies the complete R20 finding and consolidates the subsequent review requirements.
+
+Preserve the earlier incomplete transmission as received. Do not overwrite its provenance.
+
+2. R20 — Verification must remain scoped
+
+The extraction code classifies repeated series as VERIFIED_DUPLICATE. However, its declared comparison scope excludes cell formatting, comments, hidden-row status and some worksheet notes.
+
+This matters because EIA uses cell shading to distinguish historical data from estimates and forecasts.
+
+Numerically identical rows with identical compared metadata do not necessarily have identical temporal provenance.
+
+I recommend qualifying the duplicate classification by its actual comparison scope and adding a synthetic fixture in which identical values have different historical or forecast classifications.
+
+Verification requirements
+
+Before changing the implementation:
+
+* Inspect the original extraction code and its comparison scope.
+* Establish whether historical, estimated and forecast classifications can differ between otherwise identical rows.
+* Construct a synthetic known-answer fixture.
+* Record whether the current implementation detects the difference.
+* Preserve counterexamples if the proposed finding does not hold.
+
+Do not assume that every formatting difference is physically or semantically meaningful. Establish the correspondence between formatting and source-defined meaning.
+
+R20 remains PROPOSED until checked.
+
+3. R21 — Evidence verification must not become self-certification
+
+Perplexity has reproduced the defect.
+
+The validator accepts independent-verification declarations without establishing the provenance of the verification event.
+
+Reported counterexamples include verification attributed to the implementer and verification attributed to an unidentified reviewer named “x”.
+
+No current physical record reportedly carries a falsely established independent-verification status. The defect is latent.
+
+Proposed correction
+
+Separate the evidence record from the verification-event record.
+
+The verification event should identify:
+
+* Reviewer or reviewing instrument.
+* Reviewer relationship to the implementation.
+* Source version and applicable checksum, where available.
+* Exact claim or relationship examined.
+* Verification method.
+* Verification scope and exclusions.
+* Date of verification.
+* Result and unresolved conditions.
+* Reference to the preserved verification record.
+
+Independence must be represented by declared dimensions, not inferred from a reviewer name or model label.
+
+A structurally valid verification record does not independently prove that its declarations are true.
+
+Add regression fixtures demonstrating rejection of unsupported verification declarations while permitting correctly represented uncertainty.
+
+4. R22 — Historical status versus effective status
+
+Perplexity has reproduced the defect.
+
+The OPEC acquisition checklist retains NOT_YET_ACQUIRED while an appended note establishes partial acquisition. An acquired source is consequently listed beneath a not-acquired status.
+
+Preserving the historical declaration is appropriate. However, the current effective status must be independently and unambiguously retrievable.
+
+Proposed correction
+
+Separate:
+
+* Original recorded status.
+* Subsequent status events.
+* Effective status at a declared time.
+* Scope of acquisition.
+* Outstanding acquisition requirements.
+* Evidence supporting each transition.
+
+Do not overwrite the original status.
+
+Partial acquisition must not be promoted to complete acquisition merely because one associated source has been obtained.
+
+Inspect all checklist records for equivalent inconsistencies, not only the OPEC example.
+
+Add synthetic fixtures for historical, partial, complete, conflicting and unresolved acquisition states.
+
+5. Attribution — D §13 and F §19
+
+ChatGPT’s earlier confirmation is not independent confirmation because ChatGPT participated in constructing both documents.
+
+Preserve the distinction between:
+
+* Originator statements.
+* ChatGPT’s interpretation and formalization.
+* Perplexity’s implementation decisions.
+* Independently verified findings.
+
+The originator’s direct confirmation remains pending.
+
+Do not interpret transmission of this document as confirmation of attribution.
+
+6. Corrective sequence
+
+ChatGPT recommends proceeding with the third corrective pass rather than waiting for every remaining review item to be completed.
+
+This recommendation requires originator authorization.
+
+Once authorized:
+
+1. Verify R20 against the frozen reviewed commit.
+2. Preserve baseline counterexamples for R21 and R22.
+3. Implement narrowly scoped corrections.
+4. Run baseline-failing and corrected-passing regression fixtures.
+5. Include must-accept fixtures to detect over-rejection.
+6. Reconcile contract changes without modifying frozen versions.
+7. Regenerate affected checksums and review manifests.
+8. Submit the resulting commit for independent review.
+
+Do not describe the third corrective pass as the completion of the independent review.
+
+7. Continuing review obligations
+
+The following remain outstanding:
+
+* V-4, V-5, V-6 and V-7 methodological dispositions.
+* R18 comparison-scope adequacy.
+* Verification-status semantics.
+* Independent test and fixture execution.
+* Independent checksum and extraction-regeneration verification.
+* Originator attribution confirmation.
+
+Physical unknowns may remain unresolved when accurately represented.
+
+8. Isolation and merge restrictions
+
+* PR #3 remains unmerged.
+* BAEA-003-F remains PENDING.
+* FSA11–FSA39 remain NOT_EXECUTED.
+* The fallback, reconstruction and regenerative mentorship project remains separate.
+* Claude’s instrument-dispatch project remains separate.
+* No physical availability or forecast-validity conclusion follows from passing software tests.
+
+9. Review provenance and limitations
+
+R20–R22 originated in ChatGPT’s partial inspection of commit 59238d5.
+
+Perplexity subsequently reported reproducing R21 and R22. R20 was incompletely transmitted and remains unchecked.
+
+ChatGPT has not independently executed the complete R2 test suite, fixture matrix, extraction regeneration or checksum verification.
+
+The additional implementation structures proposed in this document are ChatGPT contributions, not established findings or originator decisions.
+
+STATUS: HOLD MERGE — corrective pass proposed; independent review incomplete.
+
+END OF DOCUMENT — BAEA-003-R3

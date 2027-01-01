@@ -1,0 +1,360 @@
+BAEA-003-E — Industrial Capability Loss, Specialty Maintenance and Service Completion
+
+Repository: JinnZ2/biological-access-energy-accounting
+Assigned research instrument: Perplexity
+Date: November 30, 2026
+Integration: BAEA-003 through BAEA-003-D
+Status: Supplemental research directive
+
+1. Research objective
+
+Investigate the physical conditions required to maintain, repair, recommission and restore complex industrial manufacturing systems.
+
+Extend the existing investigation beyond energy availability, manufacturing capacity and transportation to include specialized maintenance products, replacement components, qualified service personnel and the conditions required for completed maintenance.
+
+The availability of a qualified contractor does not establish that maintenance can be completed.
+
+The availability of replacement components does not establish that those components can be installed, calibrated, tested and returned to functional operation.
+
+These are independent measurement obligations.
+
+2. Industrial shutdown and curtailment register
+
+Investigate documented industrial production interruptions associated with the current energy crisis.
+
+Include aggregate industrial categories covering:
+
+* Aluminum smelting.
+* Zinc processing.
+* Steel manufacturing.
+* Specialty metal manufacturing.
+* Chemical manufacturing.
+* Polymer manufacturing.
+* Semiconductor manufacturing.
+* Industrial component manufacturing.
+* Shipbuilding and ship repair.
+* Industrial maintenance product manufacturing.
+
+Distinguish temporary production reductions, operational suspensions, mothballing, permanent closures, repurposing and dismantling.
+
+For each documented interruption, establish its reported causes independently.
+
+Candidate cause classifications include:
+
+* Physical energy shortage.
+* Energy cost.
+* Feedstock shortage.
+* Intermediate chemical shortage.
+* Transportation interruption.
+* Equipment degradation.
+* Replacement component unavailability.
+* Maintenance product unavailability.
+* Qualified personnel unavailability.
+* Reduced economic demand.
+* Multiple interacting causes.
+* UNKNOWN.
+
+Do not assign a single cause where multiple conditions contribute.
+
+Report both the number of documented interruptions and the associated productive capacity, where available.
+
+A facility count alone does not establish the magnitude of lost industrial capability.
+
+3. Specialized maintenance products
+
+Investigate aggregate manufacturing and availability of:
+
+* High-temperature lubricants.
+* Specialty greases.
+* Hydraulic fluids.
+* Compressor lubricants.
+* Industrial cleaning agents.
+* Chemical-resistant sealants.
+* Industrial adhesives.
+* Specialized coatings.
+* Corrosion inhibitors.
+* Heat-transfer fluids.
+* Filtration materials.
+* Industrial gaskets.
+* Specialized elastomers.
+* Refractory materials.
+* Welding and brazing consumables.
+* Electrical insulation materials.
+* Calibration materials.
+* Water treatment chemicals.
+* Industrial catalysts.
+
+Distinguish general product availability from availability of the specific functional grade required by industrial equipment.
+
+A chemically similar product is not necessarily a qualified substitute.
+
+4. Specialized replacement components
+
+Investigate aggregate manufacturing capability for:
+
+* Bearings.
+* Mechanical seals.
+* Pumps.
+* Compressors.
+* Valves.
+* Hydraulic components.
+* Industrial sensors.
+* Control electronics.
+* Electrical protection equipment.
+* Industrial motors.
+* Power conversion equipment.
+* Specialized fasteners.
+* Precision-machined components.
+* Heat exchanger components.
+* Industrial filtration components.
+
+Preserve distinctions between standardized components, manufacturer-specific components and components requiring specialized manufacturing or certification.
+
+Investigate whether discontinued product lines, manufacturing conversions or facility closures affect replacement availability.
+
+Do not assume that existing industrial equipment can be maintained indefinitely through historically available supply pathways.
+
+5. Maintenance service completion
+
+Establish a distinction between:
+
+* Maintenance identified.
+* Maintenance scheduled.
+* Contractor available.
+* Contractor mobilized.
+* Required components available.
+* Required maintenance products available.
+* Required tools available.
+* Maintenance performed.
+* Testing completed.
+* Functional operation verified.
+
+A maintenance contract, purchase order or financial expenditure does not independently establish completed physical maintenance.
+
+For a maintenance operation requiring multiple conditions, completion requires their joint satisfaction within compatible operating intervals.
+
+Use synthetic examples to test this relationship.
+
+Service completion requires:
+    Qualified personnel
+AND Compatible replacement components
+AND Required maintenance consumables
+AND Appropriate tools and equipment
+AND Required operating access
+AND Sufficient energy and time
+AND Successful verification
+
+This is a proposed logical representation, not a universal quantitative maintenance model.
+
+6. Maintenance accumulation
+
+Investigate whether deferred maintenance is accumulating faster than completed maintenance.
+
+Distinguish:
+
+* Routine preventive maintenance.
+* Condition-based maintenance.
+* Corrective maintenance.
+* Major equipment overhaul.
+* Scheduled industrial turnaround.
+* Emergency repair.
+* Equipment replacement.
+
+Record physical maintenance obligations independently of financial maintenance budgets.
+
+Investigate whether current production is sustained while maintenance obligations accumulate.
+
+Continued production does not independently establish continuing equipment integrity.
+
+7. Recursive maintenance dependencies
+
+Maintenance products and replacement components are themselves manufactured using industrial equipment that requires maintenance.
+
+Investigate this reciprocal relationship at aggregate industrial levels.
+
+For example:
+
+Chemical manufacturing produces specialized lubricants and polymers.
+
+Metal manufacturing produces replacement components.
+
+Electronics manufacturing produces instrumentation and control equipment.
+
+These materials support maintenance of industrial operations, including the manufacturing systems that produce them.
+
+Investigate whether restoration forecasts represent these reciprocal physical requirements.
+
+Use synthetic fixtures for detailed dependency experiments. Do not compile facility-specific vulnerabilities or exploitable failure sequences.
+
+8. Maintenance resource accounting
+
+For each investigated maintenance category, distinguish:
+
+* Physical material requirements.
+* Energy requirements.
+* Manufacturing requirements.
+* Transportation requirements.
+* Qualified labor requirements.
+* Installation requirements.
+* Calibration requirements.
+* Testing requirements.
+* Functional verification.
+
+Link physical energy requirements to the existing BAEA energy channels where supported.
+
+Preserve multiple functional correspondences without counting the same physical energy expenditure more than once.
+
+9. Temporal and functional compatibility
+
+Apply all requirements established in BAEA-003-A through BAEA-003-D.
+
+Investigate whether personnel, materials, replacement components and maintenance equipment are available during compatible operating intervals.
+
+A component arriving after a scheduled maintenance interval may require rescheduling, additional mobilization or extended downtime.
+
+Investigate these consequences independently.
+
+Do not substitute average historical delivery intervals for current measured conditions without revalidation.
+
+10. Forecast representation
+
+Determine whether EIA, IEA and OPEC recovery forecasts explicitly represent:
+
+* Deferred maintenance.
+* Maintenance completion rates.
+* Specialty maintenance product availability.
+* Replacement component manufacturing.
+* Qualified contractor availability.
+* Component compatibility.
+* Manufacturing discontinuation.
+* Maintenance-related production interruptions.
+* Recommissioning and verification intervals.
+
+Distinguish explicit representation, indirect statistical representation, external assumptions and UNKNOWN treatment.
+
+Do not infer that a dependency is absent solely because its treatment is not publicly disclosed.
+
+11. Supplemental registers
+
+Proposed records:
+
+INDUSTRIAL_INTERRUPTION_REGISTER.json
+
+SPECIALTY_MAINTENANCE_REGISTER.json
+
+REPLACEMENT_COMPONENT_REGISTER.json
+
+SERVICE_COMPLETION_REGISTER.json
+
+MAINTENANCE_ACCUMULATION_REGISTER.json
+
+Required common fields:
+
+record_id
+industrial_category
+functional_requirement
+aggregate_geographic_boundary
+operating_status
+measurement_interval
+historical_calibration_interval
+last_verified_conditions
+physical_requirements
+functional_compatibility
+availability_status
+completion_status
+revalidation_conditions
+forecast_representation
+evidence_basis
+measurement_validity
+uncertainty
+unknowns
+expiry_condition
+source_references
+dependency_references
+
+Reconcile these proposed structures with existing repository records before implementation.
+
+12. Supplemental experimental sequence
+
+FSA33 — Contractor availability versus completion
+
+Construct synthetic conditions in which qualified personnel are available but required materials are not.
+
+Determine whether the accounting system distinguishes service availability from completed maintenance.
+
+FSA34 — Specialty product substitution
+
+Hold aggregate maintenance product quantities constant while varying functional compatibility.
+
+Determine whether the accounting system preserves differences in achievable maintenance.
+
+FSA35 — Maintenance accumulation
+
+Construct synthetic conditions in which industrial output remains temporarily constant while maintenance obligations accumulate.
+
+Determine whether current output measurements distinguish these conditions.
+
+FSA36 — Temporal service compatibility
+
+Vary the arrival intervals of personnel, components and consumables independently.
+
+Investigate the conditions under which maintenance can be completed.
+
+FSA37 — Recursive maintenance correspondence
+
+Construct synthetic manufacturing systems that supply maintenance materials to one another.
+
+Investigate conditions supporting sustained operation and recovery.
+
+FSA38 — Production loss versus capability loss
+
+Compare synthetic temporary shutdowns, permanent closures and manufacturing conversions with identical initial production reductions.
+
+Determine whether the accounting architecture preserves their different recovery requirements.
+
+FSA39 — Joint service sufficiency
+
+Hold aggregate maintenance expenditure constant while varying physical service requirements.
+
+Determine whether the accounting method distinguishes financial activity from completed physical restoration.
+
+All experiments remain proposed and unexecuted.
+
+13. Required research outputs
+
+Produce:
+
+* An aggregate inventory of documented industrial shutdowns and curtailments.
+* A cause-classified industrial interruption register.
+* A distinction between temporary production loss and manufacturing capability loss.
+* An assessment of specialized maintenance product availability.
+* An assessment of replacement component manufacturing availability.
+* A documented distinction between contractor availability and service completion.
+* An assessment of how these conditions are represented in petroleum recovery forecasts.
+* A register of unresolved measurement obligations.
+
+Public-facing outputs must emphasize aggregate industrial continuity, measurement quality and stability-supporting conditions.
+
+14. Provenance and limitations
+
+The project originator identified specialized maintenance products, replacement components and the distinction between contractor availability and completed maintenance as additional investigation requirements.
+
+GPT-6.2 contributed the proposed classifications, register structures and synthetic experimental designs.
+
+Current global shutdown counts, maintenance product inventories, replacement component availability and accumulated maintenance obligations have not yet been comprehensively established.
+
+The proposed product categories are not exhaustive.
+
+No quantitative finding concerning industrial recovery feasibility or cascade probability has been established.
+
+No repository modifications have been performed by GPT-6.2.
+
+15. Governing research principle
+
+The availability of individual maintenance resources does not establish the joint availability of the conditions required to complete maintenance.
+
+Industrial continuity depends not only upon energy and primary materials but also upon the continuing production, distribution and functional compatibility of the specialized products that maintain the industrial system itself.
+
+The investigation must preserve these relationships when evaluating projected recovery.
+
+End of supplemental work order.

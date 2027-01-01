@@ -1,0 +1,109 @@
+{
+ "case_study": "BAEA-003",
+ "register": "CALIBRATION_DOMAIN_REGISTER",
+ "rule": "A historically observed relationship must not automatically become a present physical constant (BAEA-003 §5).",
+ "search_scope": "Retrieved documents only: HB-OVERVIEW, HB-INTL-SUPPLY, HB-CRUDE-PRICE, HB-REFINING, STEO-2026-11-PDF. HB-BIOFUELS and HB-HGL preserved but not read in this pass.",
+ "relationships": [
+  {
+   "relationship_id": "CD-001",
+   "relationship": "Global consumption vs GDP and price",
+   "documented_method": "Country-level GDP (Oxford Economics); relatively price-insensitive, except in times of rapid and significant price changes",
+   "source_reference": "HB-CRUDE-PRICE §5.1 (2020)",
+   "parameter_provenance": "Not disclosed",
+   "historical_calibration_period": "NOT_FOUND_IN_RETRIEVED_DOCUMENTS (absence of disclosure is not evidence of absence)",
+   "current_conditions": "Brent $124/b October 2026 vs $69/b 2025 average; EIA estimates 2026 consumption -2.0 million b/d (STEO-2026-11-PDF p.3, p.6, p.8)",
+   "within_calibration_domain": "UNDETERMINED: the documented exception condition ('rapid and significant price changes') is not quantified",
+   "forecast_response_documented": "November text names prices and oil flows as drivers of the 2027 recovery (FA-006)",
+   "revalidation_required": "YES",
+   "unknowns": [
+    "U-028"
+   ]
+  },
+  {
+   "relationship_id": "CD-002",
+   "relationship": "Brent price vs inventories and GDP",
+   "documented_method": "Linear regression on month-to-month change in U.S. inventories, OECD inventories relative to prior four-year average, month-to-month change in global GDP; pooled model of five models; analyst judgment",
+   "source_reference": "HB-CRUDE-PRICE §3-5 (2020)",
+   "parameter_provenance": "Not disclosed",
+   "historical_calibration_period": "NOT_FOUND_IN_RETRIEVED_DOCUMENTS (absence of disclosure is not evidence of absence)",
+   "current_conditions": "Derived: 1.24 of the 4.05 million b/d 2027 build is in the U.S. and Other OECD rows; 2.81 is in 'Other inventory draws and balance' (evidence/derived)",
+   "within_calibration_domain": "UNDETERMINED",
+   "forecast_response_documented": "Not documented for the current vintage",
+   "revalidation_required": "YES",
+   "unknowns": [
+    "U-024"
+   ]
+  },
+  {
+   "relationship_id": "CD-003",
+   "relationship": "U.S. Lower 48 production vs price",
+   "documented_method": "About six-month lag",
+   "source_reference": "HB-CRUDE-PRICE §5.2 (2020)",
+   "parameter_provenance": "'EIA research', not retrieved",
+   "historical_calibration_period": "NOT_FOUND_IN_RETRIEVED_DOCUMENTS (absence of disclosure is not evidence of absence)",
+   "current_conditions": "Not assessed in this pass",
+   "within_calibration_domain": "UNDETERMINED",
+   "forecast_response_documented": "n.a.",
+   "revalidation_required": "YES",
+   "unknowns": [
+    "U-029"
+   ]
+  },
+  {
+   "relationship_id": "CD-004",
+   "relationship": "Non-OPEC non-U.S. production vs decline and projects",
+   "documented_method": "Decline rates from historical trends via regression or analyst judgment; project tracking",
+   "source_reference": "HB-INTL-SUPPLY §4 (2023)",
+   "parameter_provenance": "Analyst assessment; third-party sources (Appendix A)",
+   "historical_calibration_period": "NOT_FOUND_IN_RETRIEVED_DOCUMENTS (absence of disclosure is not evidence of absence)",
+   "current_conditions": "Not assessed in this pass",
+   "within_calibration_domain": "UNDETERMINED",
+   "forecast_response_documented": "n.a.",
+   "revalidation_required": "YES",
+   "unknowns": []
+  },
+  {
+   "relationship_id": "CD-005",
+   "relationship": "Refinery processing gain vs refinery inputs",
+   "documented_method": "Simple regression on historical data, adjusted for capacity additions",
+   "source_reference": "HB-INTL-SUPPLY §4 (2023)",
+   "parameter_provenance": "Not disclosed",
+   "historical_calibration_period": "NOT_FOUND_IN_RETRIEVED_DOCUMENTS (absence of disclosure is not evidence of absence)",
+   "current_conditions": "Not assessed in this pass",
+   "within_calibration_domain": "UNDETERMINED",
+   "forecast_response_documented": "n.a.",
+   "revalidation_required": "YES",
+   "unknowns": []
+  },
+  {
+   "relationship_id": "CD-006",
+   "relationship": "USSTEM equations generally",
+   "documented_method": "Coefficients from historical data, re-estimated about once a year; add factors applied",
+   "source_reference": "HB-OVERVIEW (2020)",
+   "parameter_provenance": "Eviews database, not published",
+   "historical_calibration_period": "NOT_FOUND_IN_RETRIEVED_DOCUMENTS (absence of disclosure is not evidence of absence)",
+   "current_conditions": "EIA's own statement: 'prior estimated relationships often lose their forecasting significance' (HB-OVERVIEW)",
+   "within_calibration_domain": "UNDETERMINED",
+   "forecast_response_documented": "Documented mechanisms: annual re-estimation and add factors; values not published",
+   "revalidation_required": "YES",
+   "unknowns": [
+    "U-029"
+   ]
+  },
+  {
+   "relationship_id": "CD-007",
+   "relationship": "Restoration to pre-conflict production",
+   "documented_method": "Disruption measured against estimated effective capacity (reachable within one year) or, for OPEC+ participants, pre-disruption production",
+   "source_reference": "HB-INTL-SUPPLY §6 (2023); STEO-2026-11-PDF Table 1",
+   "parameter_provenance": "Capacity estimates from consultancies, trade press, industry analysts",
+   "historical_calibration_period": "NOT_FOUND_IN_RETRIEVED_DOCUMENTS (absence of disclosure is not evidence of absence)",
+   "current_conditions": "Shut-ins estimated at 2.5 million b/d in October 2026, down from 10.9 million b/d in May (p.6)",
+   "within_calibration_domain": "UNDETERMINED: whether effective capacity is unchanged after the disruption is not documented",
+   "forecast_response_documented": "Forecast shut-in path FA-004",
+   "revalidation_required": "YES",
+   "unknowns": [
+    "U-023"
+   ]
+  }
+ ]
+}

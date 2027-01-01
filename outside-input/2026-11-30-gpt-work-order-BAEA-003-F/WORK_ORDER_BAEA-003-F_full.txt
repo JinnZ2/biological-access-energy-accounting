@@ -1,0 +1,439 @@
+BAEA-003-F — Regional Reconstruction, Assumed Externalities and Coupled Service Continuity
+
+Repository: JinnZ2/biological-access-energy-accounting
+Assigned research instrument: Perplexity
+Date: November 30, 2026
+Integration: BAEA-003 through BAEA-003-E
+Status: PENDING — QUEUED FOR SUBSEQUENT EXECUTION
+
+1. Immediate posting instruction
+
+Post this supplemental work order to the repository as a pending research directive.
+
+Preserve the existing work queue. Do not interrupt, replace or prematurely consolidate preceding work orders.
+
+Execution may begin when the preceding work orders reach their documented completion or review boundaries.
+
+Posting this directive does not constitute execution or verification of its proposed research.
+
+2. Research objective
+
+Reconstruct regional industrial operating conditions between the 2023 historical energy allocation data and the projected 2027 petroleum recovery.
+
+Expand the accounting boundary to include physical, biological, infrastructural, institutional and computational services that industrial forecasts may assume remain continuously available.
+
+Investigate whether those assumed conditions remain compatible with measured changes in regional operating environments.
+
+3. Regional temporal reconstruction
+
+Establish four independent measurement stages:
+
+Stage 1 — 2023 historical reference
+
+Recover EIA international industrial energy consumption and sectoral allocation data.
+
+Identify original measurement sources, estimated allocations, geographic boundaries and historical calibration assumptions.
+
+Stage 2 — 2024–2025 industrial changes
+
+Investigate changes in regional industrial production, manufacturing specialization, facility operating status, transportation capacity and energy consumption.
+
+Stage 3 — 2026 measured operating conditions
+
+Investigate current industrial production, energy availability, manufacturing capacity, infrastructure continuity, biological access and computational service availability.
+
+Stage 4 — 2027 projected conditions
+
+Extract EIA regional petroleum consumption projections and documented forecast assumptions.
+
+Compare projected conditions with independently reconstructed regional operating conditions.
+
+Preserve the distinction between EIA projections and independently derived estimates.
+
+Do not attribute reconstructed assumptions to the original forecasting institution.
+
+4. Initial evidence sources
+
+Investigate and independently verify:
+
+* EIA international industrial energy consumption datasets.
+* EIA November 2026 Short-Term Energy Outlook and supporting documentation.
+* UNIDO monthly industrial production datasets.
+* Eurostat industrial production datasets.
+* National industrial production statistics.
+* National energy consumption statistics.
+* Aggregate transportation and infrastructure statistics.
+* Telecommunications and computational infrastructure statistics.
+* Household access and workforce continuity measurements.
+
+The source list is provisional and not exhaustive.
+
+Industrial production indices must not be directly converted into petroleum consumption quantities without a documented and validated correspondence model.
+
+5. Accounting boundary audit
+
+Identify services and operating conditions treated as external to industrial reporting boundaries.
+
+For each assumed service, investigate:
+
+* Whether its availability is explicitly measured.
+* Whether its availability is statistically estimated.
+* Whether its availability is assumed.
+* Whether its physical sustaining requirements are represented.
+* Whether changes in those requirements have been incorporated.
+* Whether its treatment remains UNKNOWN.
+
+Distinguish an economic externality from a dependency external to a particular accounting boundary.
+
+A physical dependency does not cease to exist because it is excluded from a reporting structure.
+
+6. Infrastructure continuity
+
+Investigate aggregate operating conditions associated with:
+
+* Roads.
+* Bridges.
+* Railways.
+* Ports.
+* Maritime transportation.
+* Electrical generation.
+* Electrical transmission and distribution.
+* Water supply.
+* Wastewater treatment.
+* Sanitation.
+* Fuel distribution.
+* Public transportation.
+* Infrastructure maintenance.
+
+Distinguish the existence of infrastructure from its continuing functional availability.
+
+Investigate the energy, materials, manufacturing and biological contributions required to maintain these services.
+
+Include accumulated maintenance obligations where measurable.
+
+Do not assume historical infrastructure capacity remains continuously available under changed operating conditions.
+
+7. Biological and workforce continuity
+
+Investigate the conditions sustaining the biological participation required for industrial operation.
+
+Include:
+
+* Food availability and access.
+* Potable water.
+* Housing availability and access.
+* Transportation availability and access.
+* Rest and recovery conditions.
+* Healthcare availability and access.
+* Household energy availability.
+* Workforce continuity.
+* Technical knowledge continuity.
+* Training and replacement workforce capacity.
+
+Distinguish the existence of a qualified workforce from its continuing ability to participate in industrial operations.
+
+A workforce population count does not independently establish operational workforce availability.
+
+8. Economic access correspondence
+
+Preserve distinctions between:
+
+* Physical resource availability.
+* Geographic resource accessibility.
+* Institutional access conditions.
+* Financial access conditions.
+* Actual resource acquisition.
+* Sustained biological participation.
+
+Housing may physically exist without being accessible to workers.
+
+Transportation capacity may exist without workers being able to obtain transportation.
+
+Food and household energy may be physically available without being continuously accessible.
+
+Investigate whether these differences affect industrial workforce continuity.
+
+Do not substitute monetary quantities for physical energy or material quantities.
+
+Record monetary and institutional access conditions in their own measurement domains.
+
+9. Computation and connectivity
+
+Establish computational and communication services as an independent accounting layer.
+
+Investigate aggregate availability and continuity of:
+
+* Industrial computing.
+* Process control.
+* Industrial automation.
+* Telecommunications.
+* Internet connectivity.
+* Industrial communication networks.
+* Data storage and retrieval.
+* Technical documentation access.
+* Inventory management systems.
+* Transportation coordination systems.
+* Manufacturing scheduling systems.
+* Software maintenance.
+* Hardware maintenance.
+* Computational service support.
+
+Distinguish physical computing equipment from delivered computational capability.
+
+Distinguish network infrastructure from usable communication services.
+
+Distinguish stored information from accessible and operationally usable information.
+
+10. Physical requirements of computational services
+
+Investigate the physical and biological conditions sustaining computation and connectivity, including:
+
+* Electrical energy.
+* Cooling.
+* Water, where applicable.
+* Semiconductor manufacturing.
+* Electronic component manufacturing.
+* Replacement hardware.
+* Specialized materials.
+* Telecommunications equipment.
+* Infrastructure maintenance.
+* Qualified technical personnel.
+* Software and information continuity.
+
+Preserve differences between computational services with distinct operating requirements.
+
+Do not treat all computational capacity as functionally interchangeable.
+
+11. Reciprocal industrial and computational correspondence
+
+Investigate the relationship between industrial production and computational service continuity.
+
+Industrial manufacturing contributes hardware, materials, electrical equipment and maintenance products to computational infrastructure.
+
+Computational services contribute information processing, coordination, communication and control to industrial manufacturing.
+
+Both depend upon infrastructure and biological participation.
+
+Investigate the conditions sustaining these reciprocal contributions without assuming that one system is independently available to the other.
+
+Do not assign unsupported physical energy equivalents to informational contributions.
+
+12. Regenerative continuity
+
+For every consequential service, distinguish:
+
+* Existing functional capacity.
+* Current service delivery.
+* Consumption of supporting resources.
+* Replenishment of supporting resources.
+* Maintenance completion.
+* Replacement capacity.
+* Restoration capacity.
+* Long-term functional continuity.
+
+A service may remain operational while its sustaining conditions degrade.
+
+Current service delivery does not independently establish regenerative continuity.
+
+Investigate whether projected industrial recovery requires simultaneous restoration of the services upon which that recovery depends.
+
+13. Coupled regional accounting layers
+
+Preserve the following proposed layers independently:
+
+L01 — Primary resources and energy
+
+L02 — Chemical and material transformations
+
+L03 — Specialized manufacturing
+
+L04 — Transportation and distribution
+
+L05 — Physical infrastructure
+
+L06 — Biological participation and continuity
+
+L07 — Economic and institutional access
+
+L08 — Computation and connectivity
+
+L09 — Maintenance and replacement
+
+L10 — Regenerative continuity
+
+These layers represent analytical boundaries, not a hierarchy.
+
+A process may contribute to multiple layers.
+
+Preserve multiple correspondences without double counting physical energy or material expenditures.
+
+14. Assumed-service continuity register
+
+Establish the proposed record:
+
+ASSUMED_SERVICE_CONTINUITY_REGISTER.json
+
+Proposed fields:
+
+service_id
+service_category
+functional_requirement
+aggregate_geographic_boundary
+reporting_boundary
+measurement_interval
+historical_calibration_interval
+forecast_assumption
+assumption_provenance
+current_verified_conditions
+physical_availability
+functional_availability
+geographic_accessibility
+temporal_compatibility
+biological_access_conditions
+institutional_access_conditions
+economic_access_conditions
+energy_requirements
+material_requirements
+maintenance_requirements
+replenishment_requirements
+computational_requirements
+service_delivery_status
+regenerative_continuity_status
+forecast_representation
+evidence_basis
+measurement_validity
+uncertainty
+unknowns
+expiry_condition
+source_references
+correspondence_references
+
+Reconcile these proposed fields with existing repository records before implementation.
+
+Unknown quantities must remain UNKNOWN. They must not be silently converted to zero, historical averages or assumed continuity.
+
+15. Regional reconstruction register
+
+Establish:
+
+REGIONAL_TEMPORAL_RECONSTRUCTION_REGISTER.json
+
+For each regional industrial category, preserve:
+
+* 2023 historical reference.
+* 2024 measured or estimated changes.
+* 2025 measured or estimated changes.
+* 2026 measured operating conditions.
+* 2027 original forecast.
+* Independently reconstructed estimates.
+* Measurement compatibility.
+* Geographic boundary compatibility.
+* Functional correspondence.
+* Changed operating conditions.
+* Unresolved assumptions.
+* Evidence provenance.
+
+Do not overwrite historical observations with subsequent estimates.
+
+16. Supplemental experimental sequence
+
+FSA40 — Historical regional reconstruction
+
+Test whether synthetic changes in regional industrial conditions remain visible when historical energy allocation coefficients are retained.
+
+FSA41 — Reporting boundary exclusion
+
+Construct synthetic systems with identical reported industrial quantities but different supporting service conditions.
+
+Determine whether the accounting method preserves differences in physical operating feasibility.
+
+FSA42 — Biological access correspondence
+
+Hold synthetic workforce population and physical resource availability constant while varying access conditions.
+
+Investigate whether the accounting method distinguishes population availability from sustained workforce participation.
+
+FSA43 — Infrastructure service correspondence
+
+Distinguish installed synthetic infrastructure capacity from delivered functional services and regenerative continuity.
+
+FSA44 — Computational service correspondence
+
+Hold synthetic computing equipment quantities constant while varying delivered computational service availability.
+
+Determine whether hardware availability and usable computational capability remain independently represented.
+
+FSA45 — Information accessibility
+
+Distinguish synthetic stored information from accessible, timely and functionally usable information.
+
+FSA46 — Reciprocal service continuity
+
+Construct synthetic industrial, biological, infrastructural and computational systems with reciprocal sustaining contributions.
+
+Investigate the conditions supporting continued operation and restoration.
+
+FSA47 — Assumed continuity revalidation
+
+Introduce changed synthetic operating conditions while retaining historical service availability assumptions.
+
+Determine whether the accounting architecture identifies the need for revalidation.
+
+FSA48 — Coupled regional compatibility
+
+Investigate whether independently projected synthetic regional recoveries remain jointly compatible when they share supporting services and physical resources.
+
+All experiments remain proposed and unexecuted.
+
+17. Isolation and publication boundaries
+
+Use synthetic systems for detailed dependency experiments.
+
+Do not publish facility-specific vulnerability maps, exploitable failure sequences or targeted infrastructure assessments.
+
+Public-facing research should emphasize aggregate continuity, measurement quality, regenerative conditions and industrial stability.
+
+Preserve the exploratory and experimental purpose of the research.
+
+18. Proposed deliverables
+
+* REGIONAL_TEMPORAL_RECONSTRUCTION_REGISTER.json
+* ASSUMED_SERVICE_CONTINUITY_REGISTER.json
+* BIOLOGICAL_ACCESS_CORRESPONDENCE.md
+* INFRASTRUCTURE_CONTINUITY_ACCOUNTING.md
+* COMPUTATIONAL_SERVICE_CORRESPONDENCE.md
+* REGENERATIVE_CONTINUITY_METHOD.md
+* FORECAST_BOUNDARY_ASSUMPTION_AUDIT.md
+* REGIONAL_MEASUREMENT_GAP_REPORT.md
+
+Reconcile proposed filenames and structures with existing repository contents before implementation.
+
+19. Provenance and limitations
+
+The project originator identified the need to reconstruct regional industrial conditions from the 2023 historical reference through current operating conditions.
+
+The project originator also identified roads, bridges, electrical infrastructure, housing, workforce access, computation, internet services and connectivity as consequential industrial dependencies that may fall outside conventional reporting boundaries.
+
+GPT-6.2 contributed the proposed analytical layers, register structures, boundary audit and synthetic experimental designs.
+
+The extent to which EIA explicitly represents these dependencies remains unverified.
+
+The regional datasets have not yet been extracted and reconciled.
+
+No regional petroleum allocation reconstruction, quantitative cascade assessment or industrial recovery feasibility conclusion has been established.
+
+No repository modifications have been performed by GPT-6.2.
+
+20. Governing research principle
+
+External to the accounting boundary does not mean external to the physical system.
+
+Industrial production is sustained through continuing relationships among biological, energetic, material, infrastructural, institutional and informational processes.
+
+The availability of a primary energy resource does not independently establish the availability of the coupled services necessary to transform that resource into sustained functional production.
+
+The research must preserve these relationships, investigate their operating conditions and explicitly register unresolved dependencies.
+
+Posting instruction: Preserve this directive as PENDING until the existing work queue reaches its next appropriate execution boundary.
+
+End of supplemental work order.

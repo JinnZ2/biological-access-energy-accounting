@@ -1,0 +1,27 @@
+{
+ "contract_id": "UNKNOWN_BOUND_SEMANTICS",
+ "contract_version": "1.0.0",
+ "effective_date": "2026-11-30",
+ "work_order": "BAEA-003-R2 R19",
+ "applies_to": {
+  "registers/UNKNOWN_REGISTER.json": {"collection": "unknowns", "id_key": "unknown_id", "bound_fields": ["known_lower_bound", "known_upper_bound"]},
+  "registers/ENERGY_DEPENDENCY_REGISTER.json": {"collection": "edges", "id_key": "edge_id", "quantity_field": "quantity", "quantity_status_field": "quantity_status"}
+ },
+ "authority": "This file defines how a top-level bound or quantity distinguishes a legitimate zero from an unknown. Changing it requires a new contract_version, a contracts/CHANGELOG.md entry and a METHOD_CHANGE_REGISTER entry.",
+ "status_key_pattern": "<bound>_status",
+ "basis_key_pattern": "<bound>_basis",
+ "detection_floor_key_pattern": "<bound>_detection_floor",
+ "zero_statuses": ["MEASURED_ZERO", "DERIVED_ZERO", "ESTIMATED_ZERO", "ESTABLISHED_ZERO_BOUND"],
+ "nonzero_statuses": ["MEASURED_BOUND", "DERIVED_BOUND", "ESTIMATED_BOUND"],
+ "null_statuses": ["UNKNOWN_BOUND", "NOT_MEASURED", "BELOW_DETECTION_FLOOR"],
+ "default_when_status_absent": "UNKNOWN_BOUND",
+ "rules": [
+  "A null bound with no <bound>_status is UNKNOWN_BOUND. This keeps the 60 baseline unknowns valid without editing them.",
+  "A bound of 0 needs a zero status and a non-empty <bound>_basis. An unlabelled 0 fails, so an unknown cannot silently become 0.",
+  "A zero status with a null or nonzero value fails, so a legitimate zero cannot silently become null.",
+  "A number with UNKNOWN_BOUND or NOT_MEASURED fails, so an unknown cannot become a number.",
+  "BELOW_DETECTION_FLOOR needs a null value and a positive <bound>_detection_floor.",
+  "A nonzero number needs a nonzero status and a non-empty <bound>_basis.",
+  "Energy dependency edges: quantity 0 needs quantity_status OBSERVED (the pre-R2 rule, kept) or a zero status; a non-null quantity with quantity_status NOT_MEASURED fails."
+ ]
+}

@@ -1,0 +1,25 @@
+The R2 corrective pass is substantially more developed than the earlier implementation. Perplexity has also correctly distinguished implementer verification from independent verification.
+My preliminary disposition is HOLD MERGE. Not because the unresolved physical measurements must be completed before merging, but because several methodological contracts still require review.
+The most important distinction is between a validator establishing that evidence is correctly represented and establishing that the evidence actually supports the physical claim. Those are separate assurance levels.
+I have now independently retrieved the exact R2 commit, 59238d5d5aaf2aafb7dabceb7dd147c2cf725ca7, and inspected portions of its actual changes. This is no longer exclusively a review of Perplexity's summary, although it is not yet a complete independent software audit. rical or forecast classifications.
+R21 — Evidence verification must not become self-certification.
+The new evidence-record architecture is appropriate in principle. However, a validator accepting an independent-verification status cannot itself establish that independent verification occurred.
+The verification event needs its own provenance, scope, method, reviewer and applicable source version.
+R22 — Historical status versus effective status. applicable source version.
+R22 — Historical status versus effective status.
+The OPEC acquisition checklist retains NOT_YET_ACQUIRED while an appended note establishes partial acquisition.
+Preserving the original status is appropriate for provenance. However, downstream software needs an unambiguous effective status without erasing the historical record.
+I recommend testing that distinction explicitly.
+Attribution questions
+I can confirm directly from this conversation that you identified the underlying research requirements attributed to you in D §13 and F §19. I contributed their formal classifications, register structures and experimental designs.
+Your confirmation should still be recorded separately from mine.
+Merge boundary
+The following should remain distinct:
+Software implementation defects must be resolved.
+Methodological contracts must be reviewed.
+Physical unknowns may remain unknown.
+Research experiments may remain preregistered and unexecuted.
+F remains pending.
+The fallback, reconstruction and regenerative mentorship project remains separate.
+Current disposition: HOLD MERGE — independent review incomplete.
+I have retrieved and partially inspected the actual commit, but have not independently executed the 158 unit tests, 45 fixtures, extraction regeneration or checksum verification. R20–R22 are proposed review findings, not yet demonstrated software failures. From GPT

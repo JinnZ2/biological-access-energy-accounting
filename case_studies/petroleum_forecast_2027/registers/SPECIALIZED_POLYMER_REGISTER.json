@@ -1,0 +1,230 @@
+{
+ "case_study": "petroleum_forecast_2027",
+ "register": "SPECIALIZED_POLYMER_REGISTER",
+ "work_order": "BAEA-003-B §3",
+ "rules": [
+  "Increased ethane, LPG or naphtha availability does not establish increased specialized polymer production.",
+  "Commodity polymer data are not substituted for specialized categories."
+ ],
+ "status": "Measurement obligations registered. No capacity, inventory or interval measurement acquired.",
+ "categories": [
+  {
+   "polymer_id": "SP-001",
+   "material_category": "Engineering thermoplastics",
+   "stage_boundary": "Distinguish primary feedstock, intermediate chemical, finished polymer and qualified component; no record yet at any stage",
+   "feedstock_requirements": "UNKNOWN",
+   "chemical_precursor_availability": "UNKNOWN",
+   "manufacturing_energy_requirements": "UNKNOWN",
+   "water_requirements": "UNKNOWN",
+   "catalyst_requirements": "UNKNOWN",
+   "operational_manufacturing_capacity": "UNKNOWN",
+   "inventory_conditions": "UNKNOWN",
+   "manufacturing_and_delivery_intervals": "UNKNOWN",
+   "material_substitution_constraints": "UNKNOWN",
+   "qualification_and_certification_requirements": "UNKNOWN",
+   "documented_changes_in_operating_conditions": [
+    "CC-032",
+    "CC-033"
+   ],
+   "evidence_basis": "NONE_ACQUIRED",
+   "unknowns": [
+    "U-041"
+   ],
+   "public_detail_level": "AGGREGATE",
+   "note": "CC-032 and CC-033 concern commodity polymers (polyethylene, polypropylene) and their feedstocks. They are linked here as context only and are not evidence about engineering thermoplastics."
+  },
+  {
+   "polymer_id": "SP-002",
+   "material_category": "Fluoropolymers",
+   "stage_boundary": "Distinguish primary feedstock, intermediate chemical, finished polymer and qualified component; no record yet at any stage",
+   "feedstock_requirements": "UNKNOWN",
+   "chemical_precursor_availability": "UNKNOWN",
+   "manufacturing_energy_requirements": "UNKNOWN",
+   "water_requirements": "UNKNOWN",
+   "catalyst_requirements": "UNKNOWN",
+   "operational_manufacturing_capacity": "UNKNOWN",
+   "inventory_conditions": "UNKNOWN",
+   "manufacturing_and_delivery_intervals": "UNKNOWN",
+   "material_substitution_constraints": "UNKNOWN",
+   "qualification_and_certification_requirements": "UNKNOWN",
+   "documented_changes_in_operating_conditions": [],
+   "evidence_basis": "NONE_ACQUIRED",
+   "unknowns": [
+    "U-041"
+   ],
+   "public_detail_level": "AGGREGATE",
+   "related_chemicals": [
+    "CI-007",
+    "CI-008"
+   ]
+  },
+  {
+   "polymer_id": "SP-003",
+   "material_category": "High-temperature polymers",
+   "stage_boundary": "Distinguish primary feedstock, intermediate chemical, finished polymer and qualified component; no record yet at any stage",
+   "feedstock_requirements": "UNKNOWN",
+   "chemical_precursor_availability": "UNKNOWN",
+   "manufacturing_energy_requirements": "UNKNOWN",
+   "water_requirements": "UNKNOWN",
+   "catalyst_requirements": "UNKNOWN",
+   "operational_manufacturing_capacity": "UNKNOWN",
+   "inventory_conditions": "UNKNOWN",
+   "manufacturing_and_delivery_intervals": "UNKNOWN",
+   "material_substitution_constraints": "UNKNOWN",
+   "qualification_and_certification_requirements": "UNKNOWN",
+   "documented_changes_in_operating_conditions": [],
+   "evidence_basis": "NONE_ACQUIRED",
+   "unknowns": [
+    "U-041"
+   ],
+   "public_detail_level": "AGGREGATE"
+  },
+  {
+   "polymer_id": "SP-004",
+   "material_category": "Industrial elastomers",
+   "stage_boundary": "Distinguish primary feedstock, intermediate chemical, finished polymer and qualified component; no record yet at any stage",
+   "feedstock_requirements": "UNKNOWN",
+   "chemical_precursor_availability": "UNKNOWN",
+   "manufacturing_energy_requirements": "UNKNOWN",
+   "water_requirements": "UNKNOWN",
+   "catalyst_requirements": "UNKNOWN",
+   "operational_manufacturing_capacity": "UNKNOWN",
+   "inventory_conditions": "UNKNOWN",
+   "manufacturing_and_delivery_intervals": "UNKNOWN",
+   "material_substitution_constraints": "UNKNOWN",
+   "qualification_and_certification_requirements": "UNKNOWN",
+   "documented_changes_in_operating_conditions": [],
+   "evidence_basis": "NONE_ACQUIRED",
+   "unknowns": [
+    "U-041"
+   ],
+   "public_detail_level": "AGGREGATE"
+  },
+  {
+   "polymer_id": "SP-005",
+   "material_category": "Chemical-resistant polymers",
+   "stage_boundary": "Distinguish primary feedstock, intermediate chemical, finished polymer and qualified component; no record yet at any stage",
+   "feedstock_requirements": "UNKNOWN",
+   "chemical_precursor_availability": "UNKNOWN",
+   "manufacturing_energy_requirements": "UNKNOWN",
+   "water_requirements": "UNKNOWN",
+   "catalyst_requirements": "UNKNOWN",
+   "operational_manufacturing_capacity": "UNKNOWN",
+   "inventory_conditions": "UNKNOWN",
+   "manufacturing_and_delivery_intervals": "UNKNOWN",
+   "material_substitution_constraints": "UNKNOWN",
+   "qualification_and_certification_requirements": "UNKNOWN",
+   "documented_changes_in_operating_conditions": [],
+   "evidence_basis": "NONE_ACQUIRED",
+   "unknowns": [
+    "U-041"
+   ],
+   "public_detail_level": "AGGREGATE"
+  },
+  {
+   "polymer_id": "SP-006",
+   "material_category": "Electrical insulation materials",
+   "stage_boundary": "Distinguish primary feedstock, intermediate chemical, finished polymer and qualified component; no record yet at any stage",
+   "feedstock_requirements": "UNKNOWN",
+   "chemical_precursor_availability": "UNKNOWN",
+   "manufacturing_energy_requirements": "UNKNOWN",
+   "water_requirements": "UNKNOWN",
+   "catalyst_requirements": "UNKNOWN",
+   "operational_manufacturing_capacity": "UNKNOWN",
+   "inventory_conditions": "UNKNOWN",
+   "manufacturing_and_delivery_intervals": "UNKNOWN",
+   "material_substitution_constraints": "UNKNOWN",
+   "qualification_and_certification_requirements": "UNKNOWN",
+   "documented_changes_in_operating_conditions": [],
+   "evidence_basis": "NONE_ACQUIRED",
+   "unknowns": [
+    "U-041"
+   ],
+   "public_detail_level": "AGGREGATE"
+  },
+  {
+   "polymer_id": "SP-007",
+   "material_category": "Industrial seal materials",
+   "stage_boundary": "Distinguish primary feedstock, intermediate chemical, finished polymer and qualified component; no record yet at any stage",
+   "feedstock_requirements": "UNKNOWN",
+   "chemical_precursor_availability": "UNKNOWN",
+   "manufacturing_energy_requirements": "UNKNOWN",
+   "water_requirements": "UNKNOWN",
+   "catalyst_requirements": "UNKNOWN",
+   "operational_manufacturing_capacity": "UNKNOWN",
+   "inventory_conditions": "UNKNOWN",
+   "manufacturing_and_delivery_intervals": "UNKNOWN",
+   "material_substitution_constraints": "UNKNOWN",
+   "qualification_and_certification_requirements": "UNKNOWN",
+   "documented_changes_in_operating_conditions": [],
+   "evidence_basis": "NONE_ACQUIRED",
+   "unknowns": [
+    "U-041"
+   ],
+   "public_detail_level": "AGGREGATE"
+  },
+  {
+   "polymer_id": "SP-008",
+   "material_category": "Composite materials",
+   "stage_boundary": "Distinguish primary feedstock, intermediate chemical, finished polymer and qualified component; no record yet at any stage",
+   "feedstock_requirements": "UNKNOWN",
+   "chemical_precursor_availability": "UNKNOWN",
+   "manufacturing_energy_requirements": "UNKNOWN",
+   "water_requirements": "UNKNOWN",
+   "catalyst_requirements": "UNKNOWN",
+   "operational_manufacturing_capacity": "UNKNOWN",
+   "inventory_conditions": "UNKNOWN",
+   "manufacturing_and_delivery_intervals": "UNKNOWN",
+   "material_substitution_constraints": "UNKNOWN",
+   "qualification_and_certification_requirements": "UNKNOWN",
+   "documented_changes_in_operating_conditions": [],
+   "evidence_basis": "NONE_ACQUIRED",
+   "unknowns": [
+    "U-041"
+   ],
+   "public_detail_level": "AGGREGATE"
+  },
+  {
+   "polymer_id": "SP-009",
+   "material_category": "Specialty coatings",
+   "stage_boundary": "Distinguish primary feedstock, intermediate chemical, finished polymer and qualified component; no record yet at any stage",
+   "feedstock_requirements": "UNKNOWN",
+   "chemical_precursor_availability": "UNKNOWN",
+   "manufacturing_energy_requirements": "UNKNOWN",
+   "water_requirements": "UNKNOWN",
+   "catalyst_requirements": "UNKNOWN",
+   "operational_manufacturing_capacity": "UNKNOWN",
+   "inventory_conditions": "UNKNOWN",
+   "manufacturing_and_delivery_intervals": "UNKNOWN",
+   "material_substitution_constraints": "UNKNOWN",
+   "qualification_and_certification_requirements": "UNKNOWN",
+   "documented_changes_in_operating_conditions": [],
+   "evidence_basis": "NONE_ACQUIRED",
+   "unknowns": [
+    "U-041"
+   ],
+   "public_detail_level": "AGGREGATE"
+  },
+  {
+   "polymer_id": "SP-010",
+   "material_category": "High-performance adhesives",
+   "stage_boundary": "Distinguish primary feedstock, intermediate chemical, finished polymer and qualified component; no record yet at any stage",
+   "feedstock_requirements": "UNKNOWN",
+   "chemical_precursor_availability": "UNKNOWN",
+   "manufacturing_energy_requirements": "UNKNOWN",
+   "water_requirements": "UNKNOWN",
+   "catalyst_requirements": "UNKNOWN",
+   "operational_manufacturing_capacity": "UNKNOWN",
+   "inventory_conditions": "UNKNOWN",
+   "manufacturing_and_delivery_intervals": "UNKNOWN",
+   "material_substitution_constraints": "UNKNOWN",
+   "qualification_and_certification_requirements": "UNKNOWN",
+   "documented_changes_in_operating_conditions": [],
+   "evidence_basis": "NONE_ACQUIRED",
+   "unknowns": [
+    "U-041"
+   ],
+   "public_detail_level": "AGGREGATE"
+  }
+ ]
+}

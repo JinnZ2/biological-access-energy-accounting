@@ -1,0 +1,626 @@
+BAEA-003 — Petroleum Forecast Assumption and Industrial Stability Audit
+
+Repository: JinnZ2/biological-access-energy-accounting
+Date: November 30, 2026
+Assigned research instrument: Perplexity
+Status: Proposed, exploratory and isolated
+Integration: BAEA-001, BAEA-002 and the existing Energy Dependency and Boundary Register.
+
+⸻
+
+1. Research objective
+
+Investigate the physical, statistical and institutional conditions underlying the projected global petroleum surplus for 2027.
+
+The objective is not to establish whether the forecast is correct or incorrect in advance.
+
+The objective is to identify:
+
+* How the projected quantities were produced.
+* Which quantities originate from physical measurements.
+* Which quantities originate from statistical models.
+* Which assumptions enable the projected recovery.
+* Which historical relationships are assumed to remain stable.
+* Which physical dependencies have changed.
+* Where instability could originate, accumulate or propagate.
+* Which measurable conditions could contribute to maintaining or restoring functional stability.
+
+The forecast itself becomes an object of investigation.
+
+2. Primary source acquisition
+
+Begin with the November 2026 EIA Short-Term Energy Outlook.
+
+Acquire and preserve, where publicly available:
+
+* Original forecast publication and data tables.
+* Historical forecast revisions.
+* EIA Handbook of Energy Modeling Methods.
+* Petroleum production model documentation.
+* International supply and demand model documentation.
+* Regression equations and coefficients.
+* Historical calibration periods.
+* Externally supplied variables.
+* Analyst adjustments.
+* Geopolitical recovery assumptions.
+* Transportation assumptions.
+* Refinery throughput assumptions.
+* Inventory accounting methods.
+* Alternative scenarios and uncertainty estimates.
+
+Record publication dates, dataset versions, source URLs, page references and retrieval dates.
+
+Preserve original documents independently of extracted or transformed information.
+
+Subsequently apply the same investigation to IEA and OPEC forecasts without assuming their definitions or measurement boundaries are equivalent.
+
+3. Forecast reconstruction
+
+Reconstruct the published petroleum balance using its original definitions and assumptions.
+
+Identify separately:
+
+* Crude oil.
+* Condensates.
+* Natural gas liquids.
+* Biofuels.
+* Other liquid fuels.
+* Refinery processing gains.
+* Petroleum consumption.
+* Commercial inventory changes.
+* Strategic reserve changes.
+* Unaccounted-for quantities.
+* Statistical balancing adjustments.
+
+Determine exactly what each forecast describes as supply, demand and surplus.
+
+A barrel is a volumetric unit. Equal volumes of different petroleum products do not necessarily represent equivalent energy content, chemical composition or functional availability.
+
+Distinguish:
+
+* Produced petroleum.
+* Transportable petroleum.
+* Refinable petroleum.
+* Refined products.
+* Inventory accumulation.
+* Economically expressed demand.
+* Petroleum available at the point of consumption.
+
+These categories must not be treated as interchangeable.
+
+4. Assumption provenance register
+
+Establish:
+
+FORECAST_ASSUMPTION_REGISTER.json
+
+Required fields:
+
+assumption_id
+forecast_id
+source_reference
+original_statement
+affected_model_component
+dependent_variables
+historical_calibration_period
+applicable_geography
+applicable_time_interval
+measurement_basis
+physical_dependencies
+supporting_evidence
+contradictory_evidence
+known_regime_changes
+uncertainty
+revalidation_conditions
+verification_status
+unresolved_variables
+
+Distinguish explicitly documented assumptions, mathematically derived assumptions, inferred assumptions and unknown assumptions.
+
+Do not infer that an assumption is absent merely because it is not disclosed in accessible documentation.
+
+5. Historical stability investigation
+
+Determine which historical relationships are carried forward into the 2027 forecast.
+
+Investigate:
+
+* Production relative to investment.
+* Production relative to drilling activity.
+* Reservoir decline rates.
+* Refinery utilization.
+* Maintenance frequency.
+* Transportation capacity.
+* Shipping availability.
+* Industrial manufacturing capacity.
+* Equipment replacement intervals.
+* Material availability.
+* Inventory replenishment rates.
+* Energy availability.
+* Skilled labor availability.
+* Geopolitical access conditions.
+
+For each relationship, identify the historical period from which its parameters were derived.
+
+Determine whether current operating conditions remain within that calibration domain.
+
+Where conditions have changed, investigate whether the forecast incorporates recalibration, explicit adjustment, alternative scenarios, increased uncertainty or structural model changes.
+
+A historically observed relationship must not automatically become a present physical constant.
+
+6. Physical production dependencies
+
+Investigate petroleum production at reservoir, field and regional levels, subject to available evidence.
+
+Include:
+
+* Reservoir pressure.
+* Historical production decline.
+* Water cut.
+* Gas-to-oil ratios.
+* Water and gas injection.
+* Electrical supply.
+* Artificial lift.
+* Replacement drilling.
+* Workover capacity.
+* Shut-in duration.
+* Restart conditions.
+* Gathering infrastructure.
+* Processing infrastructure.
+* Export capacity.
+
+Distinguish natural reservoir depletion from operational interruption and infrastructure damage.
+
+Restoration of a previous production rate must not be assumed solely because that rate was historically observed.
+
+Determine whether decline compensation and production recovery compete for the same physical resources.
+
+7. Refinery recovery and maintenance
+
+Investigate:
+
+* Installed versus operational refining capacity.
+* Actual throughput.
+* Utilization rates.
+* Deferred maintenance.
+* Scheduled turnarounds.
+* Unscheduled outages.
+* Equipment damage.
+* Replacement equipment availability.
+* Catalyst availability.
+* Feedstock compatibility.
+* Hydrogen availability.
+* Cooling water.
+* Electrical supply.
+* Skilled labor.
+* Product-specific yields.
+
+Distinguish crude petroleum availability from the capacity to produce specific usable fuels and industrial feedstocks.
+
+Investigate equipment-specific relationships between utilization, degradation, maintenance and subsequent operating availability.
+
+8. Recursive industrial dependencies
+
+Construct a many-to-many dependency map connecting petroleum operations with the industries required to maintain and restore them.
+
+Initial candidate nodes:
+
+* Petroleum extraction and refining.
+* Natural gas processing.
+* Sulfur recovery.
+* Sulfuric acid production.
+* Mineral extraction.
+* Metal refining.
+* Steel production.
+* Specialty alloys.
+* Petrochemical feedstocks.
+* Polymer production.
+* Industrial seals and insulation.
+* Pumps and compressors.
+* Electrical equipment.
+* Semiconductor manufacturing.
+* Sensors and instrumentation.
+* Industrial control systems.
+* Water treatment.
+* Electricity generation.
+* Transportation.
+* Maintenance and repair.
+
+Investigate the physical inputs required by each node and the outputs it supplies to other nodes.
+
+Identify recursive relationships.
+
+For example, petroleum refining supplies industrial fuels and chemical feedstocks. Metal and chemical industries use those inputs to manufacture materials and equipment. Petroleum extraction and refining require those materials and equipment to maintain their own operations.
+
+This is a candidate coupled dependency structure, not an established quantitative model.
+
+Link every registered relationship to the existing Energy Dependency and Boundary Register.
+
+9. Transportation and logistics
+
+Investigate:
+
+* Crude oil tanker availability.
+* VLCC fleet availability.
+* Refined-product tanker availability.
+* Container shipping capacity.
+* Pipeline capacity.
+* Port operational capacity.
+* Rail and road transportation.
+* Ship repair capacity.
+* Replacement vessel construction.
+* Marine fuel availability.
+* Route accessibility.
+* Transit times.
+* Loading and unloading constraints.
+* Equipment and spare-part delivery times.
+
+Distinguish nominal transportation capacity from operationally available capacity.
+
+Investigate how changes in transportation architecture affect previously calibrated production and distribution relationships.
+
+Financial freight rates and insurance costs must remain separate from physical transportation measurements.
+
+10. Inventory and replenishment
+
+For each relevant industrial material or petroleum product, investigate:
+
+* Available inventory.
+* Inventory location and accessibility.
+* Consumption rate.
+* Replenishment rate.
+* Production capacity.
+* Transportation delay.
+* Minimum operating inventory.
+* Reserve replenishment requirements.
+* Substitution possibilities.
+* Measurement uncertainty.
+
+Use the physical balance:
+
+Change in inventory =
+    Production
+  + Incoming transfers
+  - Consumption
+  - Outgoing transfers
+  - Physical losses
+
+Preserve distinctions between strategic reserves, commercial inventories, manufacturing stocks and material physically available for immediate use.
+
+Inventory depletion may remain temporarily invisible in production measurements while reducing subsequent operating continuity.
+
+11. Recovery timing and concurrency
+
+Do not evaluate each industrial recovery schedule exclusively in isolation.
+
+Investigate whether simultaneous recovery processes require overlapping resources.
+
+Candidate shared constraints include electricity, industrial fuels, water, steel, specialty metals, chemical feedstocks, replacement components, manufacturing capacity, transportation capacity, skilled labor and maintenance facilities.
+
+Record procurement, manufacturing, transportation, installation, commissioning and testing intervals independently.
+
+Determine which operations can proceed concurrently and which require sequential completion.
+
+A projected recovery date must be distinguished from a physically supported recovery schedule.
+
+12. Operational stability
+
+Do not define stability as an absence of change or a return to a historical average.
+
+For each investigated operation, declare the functional conditions required for continued operation or recovery.
+
+Candidate measurements include:
+
+* Inventory relative to consumption rate.
+* Replacement rate relative to degradation rate.
+* Available capacity relative to required throughput.
+* Recovery time relative to inventory depletion time.
+* Availability of alternative supply pathways.
+* Shared dependency loading.
+* Recovery following a documented disturbance.
+* Persistence of functional operation under changing conditions.
+
+Where thresholds exist, establish their provenance and operating conditions.
+
+Do not impose universal stability thresholds across unrelated industrial processes.
+
+13. Instability detection and propagation
+
+Establish:
+
+INDUSTRIAL_STABILITY_REGISTER.json
+
+Investigate candidate mechanisms:
+
+* Inventory depletion.
+* Replacement delays.
+* Maintenance accumulation.
+* Resource competition.
+* Transportation interruption.
+* Production decline.
+* Loss of enabling infrastructure.
+* Dependency feedback.
+* Delayed recovery.
+* Simultaneous capacity constraints.
+* Inability to substitute required materials.
+
+Required fields:
+
+mechanism_id
+affected_operation
+dependency_references
+observed_conditions
+required_operating_conditions
+measured_difference
+disturbance_magnitude
+propagation_conditions
+recovery_conditions
+time_to_functional_constraint
+evidence_basis
+measurement_validity
+uncertainty
+unknowns
+
+Separate observed instability from model-derived instability and hypothetical vulnerability.
+
+Do not assign probabilities without a documented statistical basis.
+
+Where probabilities cannot be established, investigate conditional consequences, sensitivity ranges and unresolved thresholds.
+
+Keep detailed dependency and vulnerability investigations isolated. Public-facing outputs should emphasize aggregate resilience conditions and measurement methodology, without exposing exploitable operational details.
+
+14. Stability-supporting conditions
+
+For each documented constraint, investigate which conditions could sustain or restore functional operation.
+
+Candidate conditions include:
+
+* Availability of replacement materials.
+* Inventory replenishment.
+* Maintenance capacity.
+* Alternative resource pathways.
+* Alternative transportation pathways.
+* Reduced competition for shared physical resources.
+* Restoration of enabling infrastructure.
+* Availability of required energy and water.
+* Coordination of interdependent recovery schedules.
+
+For every proposed contribution, declare:
+
+* Which operation it supports.
+* Which physical constraint it addresses.
+* What resources it requires.
+* Which additional dependencies it introduces.
+* What measurable consequences are expected.
+* Which consequences have been independently observed.
+
+These are investigation categories, not established operational recommendations.
+
+15. Measurement invariance and denominator hygiene
+
+Apply all requirements established in BAEA-002.
+
+Maintain independent records for:
+
+* Physical observations.
+* Monetary records.
+* Empirical transformations.
+* Statistical estimates.
+* Model-derived allocations.
+* Convention-based accounting transformations.
+
+Financial investment does not establish the physical availability of equipment, materials, energy or labor.
+
+A physical unit attached to a model output does not establish direct physical measurement provenance.
+
+Changes in pricing, subsidies, regulations or accounting conventions require reassessment of dependent comparisons.
+
+Physical measurement compatibility also requires compatible boundaries, functional definitions, time intervals and measurement procedures.
+
+Unknown quantities must remain unknown.
+
+16. Forecast revision investigation
+
+Compare successive EIA forecast versions.
+
+For every consequential revision, identify whether it originates from:
+
+* New physical measurements.
+* Revised historical data.
+* Changed statistical parameters.
+* Changed geopolitical assumptions.
+* Changed demand projections.
+* Changed production assumptions.
+* Changed transportation assumptions.
+* Changed inventory assumptions.
+* Changed accounting conventions.
+* Undisclosed adjustments.
+
+Preserve previous forecast versions.
+
+Do not treat the most recent forecast as automatically more representative of the physical system.
+
+Investigate the relationship between revisions and subsequently observed outcomes.
+
+17. Preregistered experimental sequence
+
+FSA01 — Published forecast reconstruction
+
+Reproduce the original published petroleum balance without modifying its assumptions. If complete reproduction is impossible, identify the missing information.
+
+FSA02 — Historical calibration test
+
+Investigate whether historical model relationships remain applicable under documented changes in operating conditions.
+
+FSA03 — Physical dependency test
+
+Compare projected production and recovery against independently documented physical capacity and resource availability.
+
+FSA04 — Concurrent recovery test
+
+Use synthetic known-answer conditions to investigate interacting recovery schedules and shared resource requirements.
+
+FSA05 — Inventory masking test
+
+Construct conditions in which inventory depletion temporarily sustains throughput despite reduced replenishment.
+
+Determine whether the accounting method distinguishes current throughput from continuing productive capacity.
+
+FSA06 — Recursive dependency test
+
+Investigate coupled industrial operations whose outputs contribute to maintaining one another.
+
+Preserve physical resource constraints and time delays.
+
+FSA07 — Surplus interpretation test
+
+Construct conditions in which economically expressed demand declines while physical requirements remain unchanged.
+
+Determine whether the model distinguishes market surplus from functional resource availability.
+
+FSA08 — Measurement regime test
+
+Hold physical operations constant while changing monetary or accounting conditions.
+
+Identify which forecast variables change without corresponding physical changes.
+
+FSA09 — Stability contribution test
+
+Introduce a synthetic restoration of an enabling condition.
+
+Measure its effects on functional continuity, resource requirements and additional dependencies.
+
+FSA10 — Unknown propagation test
+
+Remove a required physical measurement from a synthetic dataset.
+
+Verify that dependent calculations remain conditional or unresolved rather than silently substituting zero or historical averages.
+
+All experiments remain proposed and unexecuted.
+
+18. Repository integration
+
+Proposed case-study structure:
+
+case_studies/
+  petroleum_forecast_2027/
+    README.md
+    PREREGISTRATION.md
+    SOURCE_MANIFEST.json
+    FORECAST_RECONSTRUCTION.md
+    registers/
+      FORECAST_ASSUMPTION_REGISTER.json
+      CALIBRATION_DOMAIN_REGISTER.json
+      FORECAST_REVISION_REGISTER.json
+      INDUSTRIAL_STABILITY_REGISTER.json
+      RECOVERY_CONDITION_REGISTER.json
+    evidence/
+      original/
+      derived/
+    experiments/
+      synthetic_fixtures/
+      known_answer_tests/
+    reviews/
+      independent_reviews/
+      unresolved_differences/
+
+Reference existing repository registers through persistent identifiers and versioned references.
+
+Do not create duplicate records where existing records can preserve the required relationship.
+
+Reconcile this proposed structure against actual repository contents before implementation.
+
+Preserve BAEA-001 and BAEA-002 without silent modification.
+
+19. Initial work order for Perplexity
+
+Execute the following sequence:
+
+1. Inspect the existing repository and preserve its current contents.
+2. Register this case study and its relationship to the existing energy dependency architecture.
+3. Acquire the November 2026 EIA forecast and associated model documentation.
+4. Identify the exact definitions and boundaries of its petroleum balance.
+5. Extract explicitly documented assumptions.
+6. Identify historical calibration periods and parameter provenance.
+7. Register unavailable model components and unresolved assumptions.
+8. Identify independently available physical measurements relevant to the recovery assumptions.
+9. Construct an initial aggregate industrial dependency map.
+10. Register documented changes in operating conditions.
+11. Identify which historical relationships require revalidation.
+12. Establish the initial inventory, maintenance and recovery-time measurement obligations.
+13. Produce a dated discovery report separating observations, derivations, estimates and unknowns.
+
+Do not attempt to establish a comprehensive numerical instability forecast during this initial phase.
+
+20. Initial completion criteria
+
+The first phase is complete when the following exist:
+
+* A versioned source manifest.
+* A documented forecast reconstruction or reconstruction gap report.
+* An initial assumption register.
+* A historical calibration register.
+* A linked physical dependency map.
+* A measurement boundary comparison.
+* An unknowns register.
+* A list of physical recovery conditions requiring further investigation.
+* A documented distinction between observed, modeled and hypothetical instability.
+
+Completion does not mean that the forecast has been validated or invalidated.
+
+It means that its assumptions and dependencies have become independently inspectable to the extent permitted by available evidence.
+
+21. Methodological safeguards
+
+* No forced agreement.
+* No forced disagreement.
+* No artificial evidentiary symmetry.
+* No undeclared hierarchy.
+* No unknown-to-zero conversion.
+* No substitution of monetary expenditure for physical capacity.
+* No assumption of historical stationarity without investigation.
+* No silent boundary changes.
+* No double counting.
+* No unsupported probability assignments.
+* No predetermined conclusion concerning petroleum surplus or shortage.
+
+Apply identical evidentiary requirements to institutional sources, independent investigators, project contributors and AI-generated analysis.
+
+22. Provenance and limitations
+
+The project originator identified the need to investigate petroleum recovery assumptions, reservoir degradation, refinery maintenance, transportation constraints, recursive industrial dependencies and conditions supporting stability.
+
+GPT-6.2 contributed the proposed audit architecture, register fields, experimental sequence and repository integration structure.
+
+The specific file organization, experimental classifications and isolation requirements are proposed implementation decisions.
+
+Current status:
+
+research_direction:
+  ACCEPTED
+repository_integration:
+  ACCEPTED_IN_PRINCIPLE
+forecast_reconstruction:
+  NOT_PERFORMED
+complete_model_inputs:
+  NOT_OBTAINED
+historical_calibration_audit:
+  NOT_PERFORMED
+industrial_dependency_quantification:
+  NOT_PERFORMED
+instability_probability_estimation:
+  NOT_ESTABLISHED
+synthetic_experiments:
+  NOT_EXECUTED
+repository_modifications_by_GPT:
+  NONE
+
+No conclusion concerning the physical feasibility of the projected 2027 petroleum surplus has been established.
+
+23. Governing research principle
+
+To contribute to the stability of a system, first establish the physical conditions sustaining its operations, the assumptions underlying its representation, and the conditions under which those assumptions cease to hold.
+
+The investigation is intended to identify measurable contributions to functional continuity, not to manufacture agreement with or opposition to a forecast.
+
+End of work order.
